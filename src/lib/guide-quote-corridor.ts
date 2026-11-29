@@ -66,6 +66,9 @@ const SLUG_CORRIDOR_OVERRIDES: Record<string, InlineQuoteCorridor> = {
   // "Most pesos or naira for $1,000" leads with Mexico; show the live USD → MXN
   // field at $1,000 so readers see who delivers the most pesos today.
   "most-pesos-or-naira-for-1000": { from: "USD", to: "MXN", amount: 1000, heading: "Who sends the most pesos? Live USD → MXN rates" },
+  // 2027 best-exchange-rate playbook: show the live field so readers can grade a
+  // quote against the market as the guide recommends.
+  "best-exchange-rate-money-transfer-2027": { from: "USD", to: "INR", amount: 1000, heading: "Find the best rate — live USD → INR providers" },
   // "Is Wise the cheapest?" — the field on the route most of its readers send.
   // The widget shows the top rows only, so the heading must not promise Wise
   // is among them.
