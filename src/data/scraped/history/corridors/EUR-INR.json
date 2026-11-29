@@ -29885,7 +29885,7 @@
       "xe": {
         "rate": 100.878,
         "fee": 0.99,
-        "markup": 0.77,
+        "markup": 0.84,
         "receiveAmount": 9987.93
       },
       "western-union": {
@@ -29897,7 +29897,7 @@
       "currencyfair": {
         "rate": 100.934,
         "fee": 1.19,
-        "markup": 0.71,
+        "markup": 0.78,
         "receiveAmount": 9973.3
       },
       "worldremit": {
@@ -29909,7 +29909,7 @@
       "paysend": {
         "rate": 101.136,
         "fee": 0,
-        "markup": 0.51,
+        "markup": 0.58,
         "receiveAmount": 10113.56
       },
       "remitly": {
@@ -29919,10 +29919,10 @@
         "receiveAmount": 9796.07
       },
       "revolut": {
-        "rate": 101.077,
+        "rate": 101.072,
         "fee": 1.4,
-        "markup": 0.57,
-        "receiveAmount": 9966.24
+        "markup": 0.65,
+        "receiveAmount": 9965.74
       },
       "ria": {
         "rate": 100.93,
@@ -30013,6 +30013,12 @@
         "fee": 1.6,
         "markup": 0.16,
         "receiveAmount": 9999.51
+      },
+      "profee": {
+        "rate": 102.748,
+        "fee": 1.6,
+        "markup": -1,
+        "receiveAmount": 10110.4
       }
     }
   }

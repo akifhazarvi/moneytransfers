@@ -10324,37 +10324,37 @@
       "moneygram": {
         "rate": 58.3319,
         "fee": 0.99,
-        "markup": 1.06,
+        "markup": 1.28,
         "receiveAmount": 5775.44
       },
       "western-union": {
         "rate": 57.5845,
         "fee": 1.99,
-        "markup": 2.33,
+        "markup": 2.54,
         "receiveAmount": 5643.86
       },
       "transfergo": {
         "rate": 57.7654,
         "fee": 0,
-        "markup": 2.03,
+        "markup": 2.23,
         "receiveAmount": 5776.54
       },
       "paysend": {
         "rate": 58.4763,
         "fee": 1,
-        "markup": 0.82,
+        "markup": 1.03,
         "receiveAmount": 5789.15
       },
       "revolut": {
-        "rate": 58.2365,
+        "rate": 58.2015,
         "fee": 1,
-        "markup": 1.23,
-        "receiveAmount": 5765.41
+        "markup": 1.5,
+        "receiveAmount": 5761.95
       },
       "wise": {
         "rate": 58.9433,
         "fee": 1.45,
-        "markup": 0.03,
+        "markup": 0.24,
         "receiveAmount": 5808.86
       },
       "taptap-send": {
@@ -10362,6 +10362,12 @@
         "fee": 0,
         "markup": -0.63,
         "receiveAmount": 5946.6
+      },
+      "skrill": {
+        "rate": 57.8,
+        "fee": 0,
+        "markup": 2.18,
+        "receiveAmount": 5780
       }
     }
   }

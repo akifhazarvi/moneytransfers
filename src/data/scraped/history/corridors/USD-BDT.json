@@ -21605,7 +21605,7 @@
       "moneygram": {
         "rate": 124.32,
         "fee": 1.99,
-        "markup": 0.46,
+        "markup": 0.4,
         "receiveAmount": 12184.6
       },
       "ria": {
@@ -21617,7 +21617,7 @@
       "boss-money": {
         "rate": 123.383,
         "fee": 2.49,
-        "markup": 1.21,
+        "markup": 1.15,
         "receiveAmount": 12031.04
       },
       "western-union": {
@@ -21635,25 +21635,25 @@
       "worldremit": {
         "rate": 124.886,
         "fee": 0.99,
-        "markup": 0,
+        "markup": -0.05,
         "receiveAmount": 12365.01
       },
       "xe": {
         "rate": 124.747,
         "fee": 4,
-        "markup": 0.11,
+        "markup": 0.06,
         "receiveAmount": 11975.71
       },
       "paysend": {
-        "rate": 123.853,
+        "rate": 123.685,
         "fee": 1.99,
-        "markup": 0.83,
-        "receiveAmount": 12138.79
+        "markup": 0.91,
+        "receiveAmount": 12122.35
       },
       "sendwave": {
         "rate": 124.886,
         "fee": 0.99,
-        "markup": 0,
+        "markup": -0.05,
         "receiveAmount": 12365.01
       },
       "remitly": {

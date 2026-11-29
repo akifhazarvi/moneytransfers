@@ -20544,7 +20544,7 @@
       "moneygram": {
         "rate": 136.651,
         "fee": 1.99,
-        "markup": -0.06,
+        "markup": -0.07,
         "receiveAmount": 13393.19
       },
       "skrill": {
@@ -20562,7 +20562,7 @@
       "worldremit": {
         "rate": 135.975,
         "fee": 3.99,
-        "markup": 0.44,
+        "markup": 0.43,
         "receiveAmount": 13054.94
       },
       "instarem": {
@@ -20574,19 +20574,19 @@
       "xe": {
         "rate": 136.22,
         "fee": 4,
-        "markup": 0.26,
+        "markup": 0.25,
         "receiveAmount": 13077.09
       },
       "paysend": {
-        "rate": 136.597,
+        "rate": 136.412,
         "fee": 0,
-        "markup": -0.02,
-        "receiveAmount": 13659.74
+        "markup": 0.11,
+        "receiveAmount": 13641.24
       },
       "sendwave": {
         "rate": 135.866,
         "fee": 0.99,
-        "markup": 0.52,
+        "markup": 0.51,
         "receiveAmount": 13452.05
       },
       "remitly": {
@@ -20596,10 +20596,10 @@
         "receiveAmount": 13460.41
       },
       "revolut": {
-        "rate": 135.367,
+        "rate": 135.36,
         "fee": 3.3,
         "markup": 0.88,
-        "receiveAmount": 13089.94
+        "receiveAmount": 13089.28
       },
       "wise": {
         "rate": 137.125,

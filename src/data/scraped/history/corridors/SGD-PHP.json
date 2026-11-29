@@ -19085,7 +19085,7 @@
       "moneygram": {
         "rate": 48.7746,
         "fee": 6,
-        "markup": 1.24,
+        "markup": 1.19,
         "receiveAmount": 4584.81
       },
       "western-union": {
@@ -19097,25 +19097,25 @@
       "currencyfair": {
         "rate": 49.09,
         "fee": 1.63,
-        "markup": 0.6,
+        "markup": 0.55,
         "receiveAmount": 4828.98
       },
       "singx": {
         "rate": 49.2028,
         "fee": 3.5,
-        "markup": 0.37,
+        "markup": 0.32,
         "receiveAmount": 4748.07
       },
       "remitly": {
         "rate": 48.24,
         "fee": 0.99,
-        "markup": 2.32,
+        "markup": 2.27,
         "receiveAmount": 4776.24
       },
       "revolut": {
         "rate": 49.3453,
         "fee": 1.55,
-        "markup": 0.08,
+        "markup": 0.03,
         "receiveAmount": 4858.04
       },
       "wise": {
@@ -19141,6 +19141,12 @@
         "fee": 0,
         "markup": 2.91,
         "receiveAmount": 4793.96
+      },
+      "skrill": {
+        "rate": 47.0148,
+        "fee": 0,
+        "markup": 4.75,
+        "receiveAmount": 4701.48
       }
     }
   }

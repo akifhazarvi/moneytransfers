@@ -2754,8 +2754,14 @@
       "western-union": {
         "rate": 0.0096706,
         "fee": 0,
-        "markup": 1.69,
+        "markup": 1.62,
         "receiveAmount": 0.97
+      },
+      "skrill": {
+        "rate": 0.0094,
+        "fee": 0,
+        "markup": 4.37,
+        "receiveAmount": 0.94
       }
     }
   }

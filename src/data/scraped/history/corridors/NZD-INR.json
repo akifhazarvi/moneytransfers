@@ -15101,25 +15101,25 @@
       "moneygram": {
         "rate": 49.553,
         "fee": 4.99,
-        "markup": 2.47,
+        "markup": 2.48,
         "receiveAmount": 4708.03
       },
       "western-union": {
         "rate": 49.9382,
         "fee": 1.2,
-        "markup": 1.71,
+        "markup": 1.72,
         "receiveAmount": 4933.89
       },
       "remitly": {
         "rate": 50.12,
         "fee": 2.99,
-        "markup": 1.35,
+        "markup": 1.37,
         "receiveAmount": 4862.14
       },
       "revolut": {
         "rate": 50.5678,
         "fee": 1.75,
-        "markup": 0.47,
+        "markup": 0.48,
         "receiveAmount": 4968.28
       },
       "ria": {
@@ -15145,6 +15145,12 @@
         "fee": 1.77,
         "markup": 0,
         "receiveAmount": 4991.59
+      },
+      "skrill": {
+        "rate": 48.3898,
+        "fee": 0,
+        "markup": 4.77,
+        "receiveAmount": 4838.98
       }
     }
   }

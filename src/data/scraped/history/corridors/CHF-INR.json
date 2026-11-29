@@ -12825,7 +12825,7 @@
       "moneygram": {
         "rate": 108.732,
         "fee": 1.99,
-        "markup": 2.16,
+        "markup": 2.23,
         "receiveAmount": 10656.86
       },
       "western-union": {
@@ -12837,25 +12837,25 @@
       "currencyfair": {
         "rate": 110.346,
         "fee": 1.09,
-        "markup": 0.7,
+        "markup": 0.78,
         "receiveAmount": 10914.32
       },
       "postfinance": {
         "rate": 108.085,
-        "fee": 18.73,
-        "markup": 2.74,
-        "receiveAmount": 8784.05
+        "fee": 18.72,
+        "markup": 2.82,
+        "receiveAmount": 8785.13
       },
       "paysend": {
         "rate": 110.167,
         "fee": 2.9,
-        "markup": 0.86,
+        "markup": 0.94,
         "receiveAmount": 10697.23
       },
       "revolut": {
         "rate": 110.679,
         "fee": 2.1,
-        "markup": 0.4,
+        "markup": 0.48,
         "receiveAmount": 10835.47
       },
       "wise": {
@@ -12863,6 +12863,12 @@
         "fee": 1.63,
         "markup": 0.08,
         "receiveAmount": 10931.86
+      },
+      "skrill": {
+        "rate": 105.923,
+        "fee": 0,
+        "markup": 4.76,
+        "receiveAmount": 10592.29
       }
     }
   }

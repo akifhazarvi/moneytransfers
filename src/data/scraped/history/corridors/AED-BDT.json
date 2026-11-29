@@ -7581,10 +7581,10 @@
         "receiveAmount": 2853.26
       },
       "paysend": {
-        "rate": 33.5953,
+        "rate": 33.5493,
         "fee": 9,
-        "markup": 1.21,
-        "receiveAmount": 3057.17
+        "markup": 1.29,
+        "receiveAmount": 3052.99
       },
       "remitly": {
         "rate": 33.96,
@@ -7597,6 +7597,12 @@
         "fee": 0,
         "markup": -0.01,
         "receiveAmount": 3400
+      },
+      "skrill": {
+        "rate": 32.3852,
+        "fee": 0,
+        "markup": 4.71,
+        "receiveAmount": 3238.52
       }
     }
   }
