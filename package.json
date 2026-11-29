@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "prebuild": "npx tsx scripts/check-corridor-summary.ts && npx tsx scripts/check-swift-codes.ts && npx tsx scripts/check-claims.ts && npx tsx scripts/check-inline-script-hashes.ts && npx tsx scripts/build-corridor-leaders.ts && npx tsx scripts/build-corridor-uniqueness.ts && npx tsx scripts/build-corridor-render-manifest.ts && npx tsx scripts/check-assets.ts && npx tsx scripts/check-pwa.ts && npx tsx scripts/build-rate-insights.ts && npx tsx scripts/build-consistency-index.ts && npx tsx scripts/build-sendscore-summary.ts && npx tsx scripts/build-provider-names.ts && npx tsx scripts/build-site-coverage.ts && npx tsx scripts/build-llms-txt.ts && npx tsx scripts/build-google-eligible-routes.ts",
+    "prebuild": "npx tsx scripts/check-corridor-summary.ts && npx tsx scripts/check-swift-codes.ts && npx tsx scripts/check-claims.ts && npx tsx scripts/check-inline-script-hashes.ts && npx tsx scripts/build-corridor-leaders.ts && npx tsx scripts/build-corridor-uniqueness.ts && npx tsx scripts/build-corridor-render-manifest.ts && npx tsx scripts/check-assets.ts && npx tsx scripts/check-companies-hub-links.ts && npx tsx scripts/check-pwa.ts && npx tsx scripts/build-rate-insights.ts && npx tsx scripts/build-consistency-index.ts && npx tsx scripts/build-sendscore-summary.ts && npx tsx scripts/build-provider-names.ts && npx tsx scripts/build-site-coverage.ts && npx tsx scripts/build-llms-txt.ts && npx tsx scripts/build-google-eligible-routes.ts",
     "build": "node scripts/next-build.mjs",
     "start": "next start",
     "lint": "eslint",
@@ -45,6 +45,7 @@
     "social:post": "npx tsx scripts/social/post-daily.ts",
     "check:ranking": "npx tsx scripts/check-ranking-urls.ts",
     "check:assets": "npx tsx scripts/check-assets.ts",
+    "check:companies-hub-links": "npx tsx scripts/check-companies-hub-links.ts",
     "check:pwa": "npx tsx scripts/check-pwa.ts",
     "build:pwa-assets": "npx tsx scripts/generate-pwa-assets.ts",
     "test:e2e": "playwright test",
