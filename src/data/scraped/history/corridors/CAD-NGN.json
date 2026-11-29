@@ -8241,10 +8241,10 @@
     "date": "2026-11-29",
     "providers": {
       "lemfi": {
-        "rate": 1000,
+        "rate": 1001.1,
         "fee": 0,
-        "markup": -4.9,
-        "receiveAmount": 100000
+        "markup": -4.99,
+        "receiveAmount": 100110
       },
       "ria": {
         "rate": 990.959,
@@ -8259,22 +8259,22 @@
         "receiveAmount": 98200
       },
       "western-union": {
-        "rate": 960.948,
+        "rate": 963.248,
         "fee": 1.99,
-        "markup": -0.8,
-        "receiveAmount": 94182.55
+        "markup": -1.04,
+        "receiveAmount": 94407.95
       },
       "xoom": {
-        "rate": 942.705,
+        "rate": 942.686,
         "fee": 0,
-        "markup": 1.11,
-        "receiveAmount": 94270.5
+        "markup": 1.12,
+        "receiveAmount": 94268.63
       },
       "instarem": {
-        "rate": 947.995,
+        "rate": 950.333,
         "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 94799.49
+        "markup": 0.31,
+        "receiveAmount": 95033.32
       }
     }
   }

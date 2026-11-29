@@ -6920,28 +6920,28 @@
     "date": "2026-11-29",
     "providers": {
       "western-union": {
-        "rate": 22.0306,
+        "rate": 22.0064,
         "fee": 0.99,
-        "markup": 1.37,
-        "receiveAmount": 2181.25
+        "markup": 1.48,
+        "receiveAmount": 2178.86
       },
       "remitly": {
-        "rate": 22.19,
+        "rate": 22.1557,
         "fee": 1.99,
-        "markup": 0.65,
-        "receiveAmount": 2174.84
+        "markup": 0.81,
+        "receiveAmount": 2171.48
       },
       "xoom": {
-        "rate": 21.4495,
+        "rate": 21.426,
         "fee": 4.99,
-        "markup": 3.97,
-        "receiveAmount": 2037.92
+        "markup": 4.07,
+        "receiveAmount": 2035.68
       },
       "wise": {
-        "rate": 22.3333,
+        "rate": 22.3149,
         "fee": 1.85,
-        "markup": 0.01,
-        "receiveAmount": 2192.01
+        "markup": 0.09,
+        "receiveAmount": 2190.21
       }
     }
   }
