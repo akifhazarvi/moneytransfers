@@ -651,14 +651,20 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
                 <Chevron />
               </summary>
               <div className="px-5 pb-5 pt-1 grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {/* Inner elements are <span>s, not <div>s: EligibleLink renders
+                    a <span> wrapper when the corridor is not Google-eligible
+                    (rule 14), and a <div> inside a <span> is invalid HTML — the
+                    parser auto-closes the span, which a crawler reads as a
+                    mismatched closing tag (reported 2026-11-29). Block/flex
+                    utilities keep the two-line layout. */}
                 {popularCorridors.map((c) => (
                   <Link key={c.slug} href={`/send-money/${c.slug}`}
                     className="flex items-center gap-3 px-4 py-3 rounded-xl border border-[var(--color-outline)] hover:border-[var(--color-primary)] hover:bg-[var(--color-primary-surface)] transition-all group/c">
                     <span className="text-xl">{c.flag}</span>
-                    <div className="flex-1 min-w-0">
-                      <div className="text-sm font-medium text-[var(--color-on-surface)] group-hover/c:text-[var(--color-primary)]">{c.label}</div>
-                      <div className="text-xs text-[var(--color-on-surface-variant)]">{c.from} &rarr; {c.to}</div>
-                    </div>
+                    <span className="flex-1 min-w-0 flex flex-col">
+                      <span className="text-sm font-medium text-[var(--color-on-surface)] group-hover/c:text-[var(--color-primary)]">{c.label}</span>
+                      <span className="text-xs text-[var(--color-on-surface-variant)]">{c.from} &rarr; {c.to}</span>
+                    </span>
                   </Link>
                 ))}
               </div>
@@ -743,11 +749,15 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
 
             {/* Retro forex board */}
             <details className="group rounded-2xl border border-[var(--color-outline)] overflow-hidden bg-[var(--color-surface-dim)]">
+              {/* A <summary> permits only phrasing content: a <div>/<p> here made
+                  the parser auto-close the summary, which a crawler reads as a
+                  mismatched closing tag (reported 2026-11-29). Stacked <span>s
+                  keep the two-line layout and are valid. */}
               <summary className="flex items-center justify-between cursor-pointer px-5 py-4 select-none">
-                <div>
+                <span className="flex flex-col">
                   <span className="text-[15px] font-medium text-[var(--color-on-surface)]">Live forex trading board</span>
-                  <p className="text-[13px] text-[var(--color-on-surface-variant)] mt-0.5">Retro airport-style ticker — TT/CHQ/Note rates, refreshing every 60s.</p>
-                </div>
+                  <span className="text-[13px] text-[var(--color-on-surface-variant)] mt-0.5">Retro airport-style ticker — TT/CHQ/Note rates, refreshing every 60s.</span>
+                </span>
                 <Chevron />
               </summary>
               <div className="border-t border-[var(--color-outline)]">
