@@ -71,10 +71,27 @@ export function internalPagePath(href: string): string | null {
  * check:link-eligibility accepts exactly these pairs.
  */
 export const HUB_CHILD_LINKS: Readonly<Record<string, readonly string[]>> = {
+  // Every provider the /companies hub renders a card for (listableProviders()).
+  // The hub is Google-eligible but each review is Bing-only, so a card can only
+  // link its review through this Option-A allowlist. It listed 12 while the grid
+  // showed 53, so 41 cards rendered as dead plain text (reported 2026-11-29).
+  // Keep this in step with listableProviders() when a provider is added or
+  // hidden; check:companies-hub-links fails the build if they drift.
   "/companies": [
-    "/companies/remitly", "/companies/taptap-send", "/companies/xoom", "/companies/instarem",
-    "/companies/wise", "/companies/worldremit", "/companies/western-union", "/companies/moneygram",
-    "/companies/lemfi", "/companies/ofx", "/companies/xe", "/companies/ria",
+    "/companies/wise", "/companies/remitly", "/companies/ofx", "/companies/xe",
+    "/companies/western-union", "/companies/worldremit", "/companies/revolut", "/companies/paypal",
+    "/companies/moneygram", "/companies/xoom", "/companies/torfx", "/companies/instarem",
+    "/companies/taptap-send", "/companies/ace-money-transfer", "/companies/currencyfair", "/companies/skrill",
+    "/companies/currencies-direct", "/companies/monese", "/companies/chase", "/companies/bank-of-america",
+    "/companies/wells-fargo", "/companies/hsbc", "/companies/barclays", "/companies/lloyds",
+    "/companies/nationwide", "/companies/commonwealth-bank", "/companies/anz", "/companies/westpac",
+    "/companies/santander", "/companies/natwest", "/companies/td-bank", "/companies/ria",
+    "/companies/sendwave", "/companies/paysend", "/companies/transfergo", "/companies/moneycorp",
+    "/companies/panda-remit", "/companies/singx", "/companies/profee", "/companies/mukuru",
+    "/companies/dahabshiil", "/companies/boss-money", "/companies/koho", "/companies/fairfx",
+    "/companies/pnb-europe", "/companies/rbs", "/companies/deutsche-bank", "/companies/scotiabank",
+    "/companies/united-overseas-bank", "/companies/regencyfx", "/companies/lemfi", "/companies/skyremit",
+    "/companies/gme-remit",
   ],
   "/compare": [
     "/compare/western-union-vs-moneygram", "/compare/paypal-vs-revolut", "/compare/wise-vs-revolut",
