@@ -69,6 +69,10 @@ const SLUG_CORRIDOR_OVERRIDES: Record<string, InlineQuoteCorridor> = {
   // 2027 best-exchange-rate playbook: show the live field so readers can grade a
   // quote against the market as the guide recommends.
   "best-exchange-rate-money-transfer-2027": { from: "USD", to: "INR", amount: 1000, heading: "Find the best rate — live USD → INR providers" },
+  // 2027 best-apps ranking: show the live field on a top remittance route so
+  // readers can see which app wins their transfer today, as the guide advises.
+  // USD → PHP keeps it off USD → INR (used by the sibling 2027 guide).
+  "best-apps-to-send-money-abroad-2027": { from: "USD", to: "PHP", amount: 1000, heading: "Which app wins today? Live USD → PHP rates" },
   // "Is Wise the cheapest?" — the field on the route most of its readers send.
   // The widget shows the top rows only, so the heading must not promise Wise
   // is among them.
