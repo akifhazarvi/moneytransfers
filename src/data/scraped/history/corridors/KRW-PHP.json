@@ -1208,5 +1208,16 @@
         "receiveAmount": 4.55
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "skrill": {
+        "rate": 0.0455,
+        "fee": 0,
+        "markup": 4.7,
+        "receiveAmount": 4.55
+      }
+    }
   }
 ]

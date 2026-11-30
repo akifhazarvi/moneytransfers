@@ -20193,5 +20193,88 @@
         "receiveAmount": 141341.02
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "instarem": {
+        "rate": 1359.48,
+        "fee": 0,
+        "markup": 0.15,
+        "receiveAmount": 135947.77
+      },
+      "lemfi": {
+        "rate": 1426,
+        "fee": 0,
+        "markup": -4.4,
+        "receiveAmount": 142600
+      },
+      "moneygram": {
+        "rate": 1417.88,
+        "fee": 4,
+        "markup": -4.28,
+        "receiveAmount": 136116.6
+      },
+      "ria": {
+        "rate": 1416.43,
+        "fee": 3.9,
+        "markup": -3.7,
+        "receiveAmount": 136118.92
+      },
+      "boss-money": {
+        "rate": 1413.6,
+        "fee": 0,
+        "markup": -3.96,
+        "receiveAmount": 141359.93
+      },
+      "western-union": {
+        "rate": 1415.97,
+        "fee": 0.99,
+        "markup": -3.67,
+        "receiveAmount": 140194.81
+      },
+      "worldremit": {
+        "rate": 1416.06,
+        "fee": 0.99,
+        "markup": -4.14,
+        "receiveAmount": 140203.78
+      },
+      "paysend": {
+        "rate": 1418.56,
+        "fee": 1.99,
+        "markup": -4.33,
+        "receiveAmount": 139032.84
+      },
+      "sendwave": {
+        "rate": 1416.06,
+        "fee": 0,
+        "markup": -4.14,
+        "receiveAmount": 141605.67
+      },
+      "remitly": {
+        "rate": 1414.16,
+        "fee": 0,
+        "markup": -3.53,
+        "receiveAmount": 141416
+      },
+      "taptap-send": {
+        "rate": 1415,
+        "fee": 0,
+        "markup": -3.6,
+        "receiveAmount": 141500
+      },
+      "xoom": {
+        "rate": 1366.47,
+        "fee": 0,
+        "markup": -0.04,
+        "receiveAmount": 136647.05
+      },
+      "wise": {
+        "rate": 1437.58,
+        "fee": 1.71,
+        "markup": -5.25,
+        "receiveAmount": 141299.74
+      }
+    }
   }
 ]

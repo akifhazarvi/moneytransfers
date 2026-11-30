@@ -21675,5 +21675,94 @@
         "receiveAmount": 12390
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "instarem": {
+        "rate": 125.062,
+        "fee": 0,
+        "markup": 0.15,
+        "receiveAmount": 12506.21
+      },
+      "lemfi": {
+        "rate": 124.9,
+        "fee": 0,
+        "markup": 0.7,
+        "receiveAmount": 12490
+      },
+      "moneygram": {
+        "rate": 124.32,
+        "fee": 1.99,
+        "markup": 0.4,
+        "receiveAmount": 12184.6
+      },
+      "ria": {
+        "rate": 124.433,
+        "fee": 2,
+        "markup": 1.08,
+        "receiveAmount": 12194.46
+      },
+      "boss-money": {
+        "rate": 123.383,
+        "fee": 2.49,
+        "markup": 1.15,
+        "receiveAmount": 12031.04
+      },
+      "western-union": {
+        "rate": 123.869,
+        "fee": 0.99,
+        "markup": 1.52,
+        "receiveAmount": 12264.25
+      },
+      "xoom": {
+        "rate": 121.968,
+        "fee": 4.99,
+        "markup": 3.04,
+        "receiveAmount": 11588.15
+      },
+      "worldremit": {
+        "rate": 124.886,
+        "fee": 0.99,
+        "markup": -0.05,
+        "receiveAmount": 12365.01
+      },
+      "xe": {
+        "rate": 124.747,
+        "fee": 4,
+        "markup": 0.06,
+        "receiveAmount": 11975.71
+      },
+      "paysend": {
+        "rate": 123.685,
+        "fee": 1.99,
+        "markup": 0.91,
+        "receiveAmount": 12122.35
+      },
+      "sendwave": {
+        "rate": 124.886,
+        "fee": 0.99,
+        "markup": -0.05,
+        "receiveAmount": 12365.01
+      },
+      "remitly": {
+        "rate": 124.34,
+        "fee": 3.99,
+        "markup": 1.15,
+        "receiveAmount": 11937.88
+      },
+      "wise": {
+        "rate": 125.5,
+        "fee": 3.18,
+        "markup": 0.23,
+        "receiveAmount": 12150.91
+      },
+      "taptap-send": {
+        "rate": 123.9,
+        "fee": 0,
+        "markup": 1.5,
+        "receiveAmount": 12390
+      }
+    }
   }
 ]

@@ -6226,5 +6226,34 @@
         "receiveAmount": 418486
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "western-union": {
+        "rate": 4436.45,
+        "fee": 10,
+        "markup": 0.32,
+        "receiveAmount": 399280.08
+      },
+      "worldremit": {
+        "rate": 4380.35,
+        "fee": 7.5,
+        "markup": 1.58,
+        "receiveAmount": 405182.02
+      },
+      "instarem": {
+        "rate": 4428.83,
+        "fee": 0.95,
+        "markup": 0.49,
+        "receiveAmount": 438675.28
+      },
+      "wise": {
+        "rate": 4454.35,
+        "fee": 6.05,
+        "markup": -0.08,
+        "receiveAmount": 418486
+      }
+    }
   }
 ]

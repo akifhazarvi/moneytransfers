@@ -11482,5 +11482,46 @@
         "receiveAmount": 116.79
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "western-union": {
+        "rate": 1.1993,
+        "fee": 0.99,
+        "markup": 1.45,
+        "receiveAmount": 118.74
+      },
+      "xoom": {
+        "rate": 1.16443,
+        "fee": 0,
+        "markup": 4.31,
+        "receiveAmount": 116.44
+      },
+      "nab": {
+        "rate": 1.18533,
+        "fee": 0,
+        "markup": 2.6,
+        "receiveAmount": 118.53
+      },
+      "westpac": {
+        "rate": 1.21109,
+        "fee": 0,
+        "markup": 0.48,
+        "receiveAmount": 121.11
+      },
+      "anz": {
+        "rate": 1.18006,
+        "fee": 0,
+        "markup": 3.03,
+        "receiveAmount": 118.01
+      },
+      "commonwealth-bank": {
+        "rate": 1.17722,
+        "fee": 0,
+        "markup": 3.26,
+        "receiveAmount": 117.72
+      }
+    }
   }
 ]

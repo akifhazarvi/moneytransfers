@@ -26325,5 +26325,106 @@
         "receiveAmount": 84.33
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "instarem": {
+        "rate": 0.9145,
+        "fee": 0,
+        "markup": 0.15,
+        "receiveAmount": 91.45
+      },
+      "lemfi": {
+        "rate": 0.9004,
+        "fee": 0,
+        "markup": 1.71,
+        "receiveAmount": 90.04
+      },
+      "moneygram": {
+        "rate": 0.903,
+        "fee": 1.99,
+        "markup": 1.21,
+        "receiveAmount": 88.5
+      },
+      "boss-money": {
+        "rate": 0.8944,
+        "fee": 2.49,
+        "markup": 2.15,
+        "receiveAmount": 87.21
+      },
+      "xe": {
+        "rate": 0.8949,
+        "fee": 0,
+        "markup": 2.09,
+        "receiveAmount": 89.49
+      },
+      "western-union": {
+        "rate": 0.907217,
+        "fee": 0.99,
+        "markup": 0.96,
+        "receiveAmount": 89.82
+      },
+      "xoom": {
+        "rate": 0.8302,
+        "fee": 0,
+        "markup": 9.37,
+        "receiveAmount": 83.02
+      },
+      "currencyfair": {
+        "rate": 0.9093,
+        "fee": 3.3,
+        "markup": 0.52,
+        "receiveAmount": 87.93
+      },
+      "paysend": {
+        "rate": 0.900112,
+        "fee": 1.99,
+        "markup": 1.52,
+        "receiveAmount": 88.22
+      },
+      "remitly": {
+        "rate": 0.9094,
+        "fee": 2.99,
+        "markup": 0.73,
+        "receiveAmount": 88.22
+      },
+      "revolut": {
+        "rate": 0.912683,
+        "fee": 1.75,
+        "markup": 0.15,
+        "receiveAmount": 89.67
+      },
+      "wise": {
+        "rate": 0.915919,
+        "fee": 1.35,
+        "markup": 0.01,
+        "receiveAmount": 90.36
+      },
+      "ria": {
+        "rate": 0.894269,
+        "fee": 5,
+        "markup": 2.38,
+        "receiveAmount": 84.96
+      },
+      "taptap-send": {
+        "rate": 0.902,
+        "fee": 0,
+        "markup": 1.53,
+        "receiveAmount": 90.2
+      },
+      "wells-fargo": {
+        "rate": 0.888024,
+        "fee": 0,
+        "markup": 3.06,
+        "receiveAmount": 88.8
+      },
+      "chase": {
+        "rate": 0.889526,
+        "fee": 5,
+        "markup": 2.9,
+        "receiveAmount": 84.5
+      }
+    }
   }
 ]

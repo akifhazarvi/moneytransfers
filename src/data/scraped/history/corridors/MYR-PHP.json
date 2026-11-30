@@ -6286,5 +6286,40 @@
         "receiveAmount": 1472.51
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "skrill": {
+        "rate": 14.7251,
+        "fee": 0,
+        "markup": 4.73,
+        "receiveAmount": 1472.51
+      },
+      "western-union": {
+        "rate": 15.4193,
+        "fee": 10,
+        "markup": 0.24,
+        "receiveAmount": 1387.74
+      },
+      "worldremit": {
+        "rate": 15.2758,
+        "fee": 5,
+        "markup": 1.17,
+        "receiveAmount": 1451.2
+      },
+      "instarem": {
+        "rate": 15.424,
+        "fee": 0.65,
+        "markup": 0.21,
+        "receiveAmount": 1532.37
+      },
+      "wise": {
+        "rate": 15.471,
+        "fee": 5.19,
+        "markup": -0.1,
+        "receiveAmount": 1466.81
+      }
+    }
   }
 ]

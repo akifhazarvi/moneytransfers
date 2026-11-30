@@ -6944,5 +6944,34 @@
         "receiveAmount": 2190.21
       }
     }
+  },
+  {
+    "date": "2026-11-30",
+    "providers": {
+      "xoom": {
+        "rate": 21.496,
+        "fee": 4.99,
+        "markup": 3.9,
+        "receiveAmount": 2042.34
+      },
+      "western-union": {
+        "rate": 22.0243,
+        "fee": 0.99,
+        "markup": 1.54,
+        "receiveAmount": 2180.63
+      },
+      "remitly": {
+        "rate": 22.2195,
+        "fee": 1.99,
+        "markup": 0.66,
+        "receiveAmount": 2177.73
+      },
+      "wise": {
+        "rate": 22.3649,
+        "fee": 1.85,
+        "markup": 0.01,
+        "receiveAmount": 2195.11
+      }
+    }
   }
 ]
