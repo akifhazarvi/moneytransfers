@@ -988,5 +988,69 @@
         "requests": 104
       }
     }
+  },
+  {
+    "generatedAt": "2026-11-30T19:15:22.474Z",
+    "promptsRun": 104,
+    "chatgpt": {
+      "prompts": 104,
+      "usable": 0,
+      "errors": 104,
+      "citations": 0,
+      "citationRatePct": 0,
+      "inTopThree": 0,
+      "providerOutranksUs": 0,
+      "recommendationRoute": {
+        "us": 0,
+        "provider": 0,
+        "publisher": 0,
+        "unattributed": 0
+      },
+      "ourRecommendationSharePct": null,
+      "answersWithNoCitations": 0,
+      "meanCitations": 0,
+      "meanPosition": null,
+      "mentionedUnlinked": 0,
+      "targetHits": 0,
+      "targetsChecked": 0,
+      "baselineCitations": 0,
+      "baselinePrompts": 0
+    },
+    "perplexity": {
+      "prompts": 104,
+      "usable": 104,
+      "errors": 0,
+      "citations": 47,
+      "citationRatePct": 45.2,
+      "inTopThree": 39,
+      "providerOutranksUs": 46,
+      "recommendationRoute": {
+        "us": 17,
+        "provider": 9,
+        "publisher": 12,
+        "unattributed": 66
+      },
+      "ourRecommendationSharePct": 44.7,
+      "answersWithNoCitations": 0,
+      "meanCitations": 10,
+      "meanPosition": 2.1,
+      "mentionedUnlinked": 0,
+      "targetHits": 19,
+      "targetsChecked": 52,
+      "baselineCitations": 7,
+      "baselinePrompts": 10
+    },
+    "usage": {
+      "chatgpt": {
+        "promptTokens": 0,
+        "completionTokens": 0,
+        "requests": 0
+      },
+      "perplexity": {
+        "promptTokens": 1022,
+        "completionTokens": 28484,
+        "requests": 104
+      }
+    }
   }
 ]
