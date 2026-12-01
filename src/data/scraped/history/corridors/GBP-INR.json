@@ -44155,10 +44155,10 @@
         "receiveAmount": 11997.46
       },
       "moneygram": {
-        "rate": 120.467,
+        "rate": 120.69,
         "fee": 1.49,
-        "markup": 0.13,
-        "receiveAmount": 11867.17
+        "markup": -0.22,
+        "receiveAmount": 11889.21
       },
       "hsbc": {
         "rate": 119.148,
@@ -44185,40 +44185,40 @@
         "receiveAmount": 11750.95
       },
       "ofx": {
-        "rate": 115.546,
+        "rate": 115.088,
         "fee": 0,
-        "markup": 4.21,
-        "receiveAmount": 11554.64
+        "markup": 4.43,
+        "receiveAmount": 11508.81
       },
       "currencyfair": {
-        "rate": 119.759,
+        "rate": 119.557,
         "fee": 1,
         "markup": 0.72,
-        "receiveAmount": 11856.14
+        "receiveAmount": 11836.17
       },
       "transfergo": {
-        "rate": 120.442,
+        "rate": 120.238,
         "fee": 0,
-        "markup": 0.15,
-        "receiveAmount": 12044.25
+        "markup": 0.16,
+        "receiveAmount": 12023.85
       },
       "worldremit": {
-        "rate": 120.636,
+        "rate": 121.025,
         "fee": 0.99,
-        "markup": -0.01,
-        "receiveAmount": 11944.16
+        "markup": -0.5,
+        "receiveAmount": 11982.7
       },
       "mukuru": {
-        "rate": 116.67,
-        "fee": 0,
-        "markup": 3.28,
-        "receiveAmount": 11667
+        "rate": 116.57,
+        "fee": 2.99,
+        "markup": 3.2,
+        "receiveAmount": 11308.46
       },
       "paysend": {
-        "rate": 120.299,
+        "rate": 120.172,
         "fee": 0,
-        "markup": 0.27,
-        "receiveAmount": 12029.91
+        "markup": 0.21,
+        "receiveAmount": 12017.21
       },
       "remitly": {
         "rate": 120.13,
@@ -44227,16 +44227,16 @@
         "receiveAmount": 11773.94
       },
       "revolut": {
-        "rate": 120.086,
+        "rate": 119.813,
         "fee": 0.35,
-        "markup": 0.45,
-        "receiveAmount": 11966.61
+        "markup": 0.51,
+        "receiveAmount": 11939.32
       },
       "ria": {
-        "rate": 120.95,
+        "rate": 120.55,
         "fee": 1.5,
-        "markup": -0.54,
-        "receiveAmount": 11913.58
+        "markup": -0.2,
+        "receiveAmount": 11874.18
       },
       "lloyds": {
         "rate": 116.107,
