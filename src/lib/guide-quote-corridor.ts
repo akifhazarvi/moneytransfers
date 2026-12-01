@@ -73,6 +73,10 @@ const SLUG_CORRIDOR_OVERRIDES: Record<string, InlineQuoteCorridor> = {
   // readers can see which app wins their transfer today, as the guide advises.
   // USD → PHP keeps it off USD → INR (used by the sibling 2027 guide).
   "best-apps-to-send-money-abroad-2027": { from: "USD", to: "PHP", amount: 1000, heading: "Which app wins today? Live USD → PHP rates" },
+  // "How to choose the right app": a top US remittance route so readers can see
+  // who wins their transfer today. USD → MXN keeps it off the sibling guides'
+  // USD → INR / USD → PHP.
+  "how-to-choose-the-right-money-transfer-app": { from: "USD", to: "MXN", amount: 1000, heading: "Which app wins today? Live USD → MXN rates" },
   // "Is Wise the cheapest?" — the field on the route most of its readers send.
   // The widget shows the top rows only, so the heading must not promise Wise
   // is among them.
