@@ -12409,5 +12409,28 @@
         "receiveAmount": 240.03
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "instarem": {
+        "rate": 8.1318,
+        "fee": 0,
+        "markup": 0,
+        "receiveAmount": 813.18
+      },
+      "hsbc-hk": {
+        "rate": 8.00019,
+        "fee": 70,
+        "markup": 1.68,
+        "receiveAmount": 240.01
+      },
+      "wise": {
+        "rate": 8.13793,
+        "fee": 7.86,
+        "markup": -0.01,
+        "receiveAmount": 749.83
+      }
+    }
   }
 ]

@@ -2209,5 +2209,16 @@
         "receiveAmount": 1800000
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "taptap-send": {
+        "rate": 18000,
+        "fee": 0,
+        "markup": 0.45,
+        "receiveAmount": 1800000
+      }
+    }
   }
 ]

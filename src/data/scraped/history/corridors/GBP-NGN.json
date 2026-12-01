@@ -23144,5 +23144,94 @@
         "receiveAmount": 185844.9
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "instarem": {
+        "rate": 1769.97,
+        "fee": 0,
+        "markup": 0.35,
+        "receiveAmount": 176996.76
+      },
+      "lemfi": {
+        "rate": 1855,
+        "fee": 0,
+        "markup": -4.56,
+        "receiveAmount": 185500
+      },
+      "moneygram": {
+        "rate": 1881.93,
+        "fee": 0.99,
+        "markup": -5.48,
+        "receiveAmount": 186329.74
+      },
+      "western-union": {
+        "rate": 1828.05,
+        "fee": 1.99,
+        "markup": -3.04,
+        "receiveAmount": 179166.82
+      },
+      "transfergo": {
+        "rate": 1868.66,
+        "fee": 0,
+        "markup": -4.73,
+        "receiveAmount": 186866.18
+      },
+      "worldremit": {
+        "rate": 1836.38,
+        "fee": 0.99,
+        "markup": -2.92,
+        "receiveAmount": 181819.76
+      },
+      "mukuru": {
+        "rate": 1867.81,
+        "fee": 0.12,
+        "markup": -4.69,
+        "receiveAmount": 186556.86
+      },
+      "paysend": {
+        "rate": 1866.4,
+        "fee": 0,
+        "markup": -4.61,
+        "receiveAmount": 186640.5
+      },
+      "sendwave": {
+        "rate": 1836.38,
+        "fee": 0.99,
+        "markup": -2.92,
+        "receiveAmount": 181819.76
+      },
+      "remitly": {
+        "rate": 1872.94,
+        "fee": 0,
+        "markup": -5.57,
+        "receiveAmount": 187294
+      },
+      "ria": {
+        "rate": 1878.12,
+        "fee": 1.99,
+        "markup": -5.86,
+        "receiveAmount": 184074.13
+      },
+      "taptap-send": {
+        "rate": 1875,
+        "fee": 0,
+        "markup": -5.69,
+        "receiveAmount": 187500
+      },
+      "xoom": {
+        "rate": 1794.66,
+        "fee": 0.89,
+        "markup": -1.16,
+        "receiveAmount": 177868.28
+      },
+      "wise": {
+        "rate": 1883,
+        "fee": 1.16,
+        "markup": -6.14,
+        "receiveAmount": 186115.72
+      }
+    }
   }
 ]

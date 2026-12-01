@@ -28292,5 +28292,112 @@
         "receiveAmount": 4207.55
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "instarem": {
+        "rate": 42.133,
+        "fee": 0,
+        "markup": 0,
+        "receiveAmount": 4213.3
+      },
+      "lemfi": {
+        "rate": 41.99,
+        "fee": 0,
+        "markup": 0.43,
+        "receiveAmount": 4199
+      },
+      "moneygram": {
+        "rate": 41.8794,
+        "fee": 0.99,
+        "markup": 0.65,
+        "receiveAmount": 4146.48
+      },
+      "western-union": {
+        "rate": 41.5464,
+        "fee": 0.99,
+        "markup": 1.49,
+        "receiveAmount": 4113.51
+      },
+      "currencyfair": {
+        "rate": 41.915,
+        "fee": 1.91,
+        "markup": 0.56,
+        "receiveAmount": 4111.44
+      },
+      "xe": {
+        "rate": 42.0585,
+        "fee": 1.99,
+        "markup": 0.22,
+        "receiveAmount": 4122.15
+      },
+      "paysend": {
+        "rate": 41.7528,
+        "fee": 2.9,
+        "markup": 0.95,
+        "receiveAmount": 4054.2
+      },
+      "singx": {
+        "rate": 41.9774,
+        "fee": 6,
+        "markup": 0.42,
+        "receiveAmount": 3945.88
+      },
+      "remitly": {
+        "rate": 42.02,
+        "fee": 0,
+        "markup": 0.36,
+        "receiveAmount": 4202
+      },
+      "revolut": {
+        "rate": 41.932,
+        "fee": 0.41,
+        "markup": 0.52,
+        "receiveAmount": 4176.01
+      },
+      "wise": {
+        "rate": 42.1814,
+        "fee": 1.34,
+        "markup": -0.02,
+        "receiveAmount": 4161.62
+      },
+      "ria": {
+        "rate": 41.52,
+        "fee": 2.89,
+        "markup": 1.55,
+        "receiveAmount": 4032.01
+      },
+      "taptap-send": {
+        "rate": 42.3,
+        "fee": 0,
+        "markup": -0.3,
+        "receiveAmount": 4230
+      },
+      "anz": {
+        "rate": 40.3134,
+        "fee": 0,
+        "markup": 4.41,
+        "receiveAmount": 4031.34
+      },
+      "nab": {
+        "rate": 41.0311,
+        "fee": 0,
+        "markup": 2.71,
+        "receiveAmount": 4103.11
+      },
+      "commonwealth-bank": {
+        "rate": 40.3309,
+        "fee": 0,
+        "markup": 4.37,
+        "receiveAmount": 4033.09
+      },
+      "westpac": {
+        "rate": 41.9173,
+        "fee": 0,
+        "markup": 0.61,
+        "receiveAmount": 4191.73
+      }
+    }
   }
 ]

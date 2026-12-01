@@ -3182,5 +3182,22 @@
         "receiveAmount": 1744.41
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "pandaremit": {
+        "rate": 23.8778,
+        "fee": 80,
+        "markup": 0.46,
+        "receiveAmount": 477.56
+      },
+      "wise": {
+        "rate": 23.9871,
+        "fee": 27.29,
+        "markup": 0,
+        "receiveAmount": 1744.1
+      }
+    }
   }
 ]

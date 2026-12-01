@@ -18224,5 +18224,76 @@
         "receiveAmount": 174.15
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "rbs": {
+        "rate": 2.34571,
+        "fee": 10,
+        "markup": 2.33,
+        "receiveAmount": 211.11
+      },
+      "lloyds": {
+        "rate": 2.31428,
+        "fee": 9.5,
+        "markup": 3.64,
+        "receiveAmount": 209.44
+      },
+      "hsbc": {
+        "rate": 2.3759,
+        "fee": 0,
+        "markup": 1.07,
+        "receiveAmount": 237.59
+      },
+      "nationwide": {
+        "rate": 2.35463,
+        "fee": 15,
+        "markup": 1.95,
+        "receiveAmount": 200.14
+      },
+      "instarem": {
+        "rate": 2.38833,
+        "fee": 0,
+        "markup": 0.55,
+        "receiveAmount": 238.83
+      },
+      "natwest": {
+        "rate": 2.34571,
+        "fee": 10,
+        "markup": 2.33,
+        "receiveAmount": 211.11
+      },
+      "barclays": {
+        "rate": 2.33698,
+        "fee": 0,
+        "markup": 2.69,
+        "receiveAmount": 233.7
+      },
+      "remitly": {
+        "rate": 2.38512,
+        "fee": 1.99,
+        "markup": 0.68,
+        "receiveAmount": 233.77
+      },
+      "western-union": {
+        "rate": 2.36431,
+        "fee": 1.99,
+        "markup": 1.55,
+        "receiveAmount": 231.73
+      },
+      "santander": {
+        "rate": 2.32435,
+        "fee": 25,
+        "markup": 3.22,
+        "receiveAmount": 174.33
+      },
+      "xoom": {
+        "rate": 2.34947,
+        "fee": 1.99,
+        "markup": 2.17,
+        "receiveAmount": 230.27
+      }
+    }
   }
 ]

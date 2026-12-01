@@ -4434,5 +4434,22 @@
         "receiveAmount": 17761.85
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "lemfi": {
+        "rate": 182.48,
+        "fee": 0,
+        "markup": 0.2,
+        "receiveAmount": 18248
+      },
+      "ria": {
+        "rate": 184.35,
+        "fee": 2.89,
+        "markup": -0.82,
+        "receiveAmount": 17902.23
+      }
+    }
   }
 ]

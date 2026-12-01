@@ -3385,5 +3385,22 @@
         "receiveAmount": 455
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "pandaremit": {
+        "rate": 4.6418,
+        "fee": 8.99,
+        "markup": 0.35,
+        "receiveAmount": 422.45
+      },
+      "taptap-send": {
+        "rate": 4.55,
+        "fee": 0,
+        "markup": 2.32,
+        "receiveAmount": 455
+      }
+    }
   }
 ]

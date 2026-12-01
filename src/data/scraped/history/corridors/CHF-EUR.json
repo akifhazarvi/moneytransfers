@@ -9924,5 +9924,34 @@
         "receiveAmount": 107.62
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "zkb": {
+        "rate": 1.07808,
+        "fee": 0,
+        "markup": 1.23,
+        "receiveAmount": 107.81
+      },
+      "migros": {
+        "rate": 1.07296,
+        "fee": 0.3,
+        "markup": 1.7,
+        "receiveAmount": 106.97
+      },
+      "western-union": {
+        "rate": 1.02564,
+        "fee": 2.99,
+        "markup": 6.03,
+        "receiveAmount": 99.5
+      },
+      "wise": {
+        "rate": 1.09146,
+        "fee": 1.44,
+        "markup": 0,
+        "receiveAmount": 107.57
+      }
+    }
   }
 ]

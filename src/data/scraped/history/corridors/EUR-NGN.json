@@ -20852,5 +20852,94 @@
         "receiveAmount": 154253.41
       }
     }
+  },
+  {
+    "date": "2026-12-01",
+    "providers": {
+      "instarem": {
+        "rate": 1477.89,
+        "fee": 0,
+        "markup": 0.35,
+        "receiveAmount": 147788.92
+      },
+      "lemfi": {
+        "rate": 1560,
+        "fee": 0,
+        "markup": -5.33,
+        "receiveAmount": 156000
+      },
+      "moneygram": {
+        "rate": 1541.3,
+        "fee": 1.99,
+        "markup": -4.06,
+        "receiveAmount": 151062.44
+      },
+      "western-union": {
+        "rate": 1550.69,
+        "fee": 0.99,
+        "markup": -4.7,
+        "receiveAmount": 153533.68
+      },
+      "profee": {
+        "rate": 1568.49,
+        "fee": 2,
+        "markup": -5.03,
+        "receiveAmount": 153712.09
+      },
+      "worldremit": {
+        "rate": 1530.61,
+        "fee": 0.99,
+        "markup": -2.5,
+        "receiveAmount": 151546.15
+      },
+      "paysend": {
+        "rate": 1559.91,
+        "fee": 0,
+        "markup": -4.46,
+        "receiveAmount": 155990.73
+      },
+      "sendwave": {
+        "rate": 1530.61,
+        "fee": 0.99,
+        "markup": -2.5,
+        "receiveAmount": 151546.15
+      },
+      "remitly": {
+        "rate": 1545.06,
+        "fee": 0,
+        "markup": -4.32,
+        "receiveAmount": 154506
+      },
+      "ria": {
+        "rate": 1540.12,
+        "fee": 0.9,
+        "markup": -3.98,
+        "receiveAmount": 152626.32
+      },
+      "taptap-send": {
+        "rate": 1562,
+        "fee": 0,
+        "markup": -5.46,
+        "receiveAmount": 156200
+      },
+      "bnp": {
+        "rate": 1466.44,
+        "fee": 0,
+        "markup": 0.99,
+        "receiveAmount": 146644.39
+      },
+      "xoom": {
+        "rate": 1483.15,
+        "fee": 0.49,
+        "markup": -0.14,
+        "receiveAmount": 147588.74
+      },
+      "wise": {
+        "rate": 1572.25,
+        "fee": 1.72,
+        "markup": -6.15,
+        "receiveAmount": 154520.73
+      }
+    }
   }
 ]
