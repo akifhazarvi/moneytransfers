@@ -11,6 +11,7 @@ import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PageByline } from "@/components/PageByline";
+import MeasuredRankingTable from "@/components/MeasuredRankingTable";
 import { EDITORIAL_AUTHOR_SLUG, pageUpdated } from "@/lib/content-dates";
 import { MEASURED_MARKUPS } from "@/lib/remittance-cost-index";
 import { CONSISTENCY_ROWS } from "@/lib/consistency-index";
@@ -112,54 +113,6 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
         <PageByline authorSlug={EDITORIAL_AUTHOR_SLUG} updated={pageUpdated("/companies")} cadence={null} />
       </div>
 
-      <section aria-labelledby="companies-measured" className="mb-10">
-        <h2 id="companies-measured" className="text-lg font-medium text-[var(--color-on-surface)] mb-2">
-          Money transfer companies ranked by what we measured
-        </h2>
-        <p className="text-sm text-[var(--color-on-surface-variant)] mb-4 max-w-3xl leading-relaxed">
-          The major providers we review, ordered by how far their exchange rate sits from the mid-market rate. That margin
-          is a cost you do not see as a fee: on $1,000, each 0.1% of margin is $1 less for your recipient. The last column
-          shows how often a provider is the one paying out most, across the routes where several providers compete.
-        </p>
-        <div className="overflow-x-auto rounded-xl border border-[var(--color-outline)]">
-          <table className="w-full text-sm">
-            <thead>
-              <tr className="bg-[var(--color-surface-dim)] text-left text-[var(--color-on-surface-variant)]">
-                <th scope="col" className="px-4 py-2.5 font-medium">Provider</th>
-                <th scope="col" className="px-4 py-2.5 font-medium">Regulated by</th>
-                <th scope="col" className="px-4 py-2.5 font-medium text-right">Median rate margin</th>
-                <th scope="col" className="px-4 py-2.5 font-medium text-right">Margin on $1,000</th>
-                <th scope="col" className="px-4 py-2.5 font-medium text-right">Routes it pays most on</th>
-              </tr>
-            </thead>
-            <tbody>
-              {measuredRanking().map((row) => (
-                <tr key={row.href} className="border-t border-[var(--color-outline)]">
-                  <th scope="row" className="px-4 py-2.5 text-left font-normal">
-                    <Link href={row.href} hub="/companies" className="text-[var(--color-primary)] hover:underline">{row.name}</Link>
-                  </th>
-                  <td className="px-4 py-2.5 text-[var(--color-on-surface-variant)]">{row.regulators}</td>
-                  <td className="px-4 py-2.5 text-right tabular-nums">{`${row.medianPct.toFixed(2)}%`}</td>
-                  <td className="px-4 py-2.5 text-right tabular-nums">{`$${(row.medianPct * 10).toFixed(2)}`}</td>
-                  <td className="px-4 py-2.5 text-right tabular-nums">
-                    {row.leadPct === null ? row.led : `${row.led} (${row.leadPct.toFixed(1)}%)`}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 max-w-3xl leading-relaxed">
-          Median margin: the middle of every gap between the provider&rsquo;s rate and the mid-market rate across the
-          corridors we collect its quotes on, so one unusual route cannot skew it. Routes it pays most on: the corridors where
-          it most often delivered the most, out of the corridors where it competes with others (our{" "}
-          <Link href="/provider-consistency" className="text-[var(--color-primary)] hover:underline">consistency index</Link>).
-          Transfer fees are not in either figure, because each provider charges them in its own currency. How the quotes are
-          collected is set out in our{" "}
-          <Link href="/methodology" className="text-[var(--color-primary)] hover:underline">methodology</Link>.
-        </p>
-      </section>
-
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {sorted.map((provider) => (
           <Card key={provider.slug} href={`/companies/${provider.slug}`} hub="/companies" className="group">
@@ -195,6 +148,34 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
           </Card>
         ))}
       </div>
+
+      {/* Measured ranking — below the provider cards (owner request, Dec 2026)
+          so the companies keep top visibility. Top 5 rows show by default; the
+          rest expand client-side, with every row still in the server HTML. */}
+      <section aria-labelledby="companies-measured" className="mt-12">
+        <h2 id="companies-measured" className="text-lg font-medium text-[var(--color-on-surface)] mb-2">
+          Money transfer companies ranked by what we measured
+        </h2>
+        <p className="text-sm text-[var(--color-on-surface-variant)] mb-4 max-w-3xl leading-relaxed">
+          The major providers we review, ordered by how far their exchange rate sits from the mid-market rate. That margin
+          is a cost you do not see as a fee: on $1,000, each 0.1% of margin is $1 less for your recipient. The last column
+          shows how often a provider is the one paying out most, across the routes where several providers compete.
+        </p>
+        <MeasuredRankingTable
+          rows={measuredRanking().map(({ href, name, regulators, medianPct, led, leadPct }) => ({
+            href, name, regulators, medianPct, led, leadPct,
+          }))}
+        />
+        <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 max-w-3xl leading-relaxed">
+          Median margin: the middle of every gap between the provider&rsquo;s rate and the mid-market rate across the
+          corridors we collect its quotes on, so one unusual route cannot skew it. Routes it pays most on: the corridors where
+          it most often delivered the most, out of the corridors where it competes with others (our{" "}
+          <Link href="/provider-consistency" className="text-[var(--color-primary)] hover:underline">consistency index</Link>).
+          Transfer fees are not in either figure, because each provider charges them in its own currency. How the quotes are
+          collected is set out in our{" "}
+          <Link href="/methodology" className="text-[var(--color-primary)] hover:underline">methodology</Link>.
+        </p>
+      </section>
 
       {/* Editorial intro for SEO — moved below the grid so the companies get top visibility */}
       <div className="bg-[var(--color-surface-dim)] rounded-2xl border border-[var(--color-outline)] p-6 md:p-8 mt-12">
