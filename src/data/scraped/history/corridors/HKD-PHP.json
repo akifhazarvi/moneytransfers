@@ -12432,5 +12432,34 @@
         "receiveAmount": 749.83
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "providers": {
+      "instarem": {
+        "rate": 8.1562,
+        "fee": 0,
+        "markup": 0,
+        "receiveAmount": 815.62
+      },
+      "paypal": {
+        "rate": 7.79489,
+        "fee": 38.99,
+        "markup": 4.48,
+        "receiveAmount": 475.57
+      },
+      "hsbc-hk": {
+        "rate": 8.0376,
+        "fee": 70,
+        "markup": 1.51,
+        "receiveAmount": 241.13
+      },
+      "wise": {
+        "rate": 8.16191,
+        "fee": 7.86,
+        "markup": -0.01,
+        "receiveAmount": 752.04
+      }
+    }
   }
 ]

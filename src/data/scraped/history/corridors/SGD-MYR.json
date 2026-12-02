@@ -6818,5 +6818,28 @@
         "receiveAmount": 319.38
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "providers": {
+      "instarem": {
+        "rate": 3.2108,
+        "fee": 0,
+        "markup": 0,
+        "receiveAmount": 321.08
+      },
+      "paypal": {
+        "rate": 3.05297,
+        "fee": 6.45,
+        "markup": 4.95,
+        "receiveAmount": 285.61
+      },
+      "hsbc-sg": {
+        "rate": 3.20855,
+        "fee": 0,
+        "markup": 0.11,
+        "receiveAmount": 320.85
+      }
+    }
   }
 ]

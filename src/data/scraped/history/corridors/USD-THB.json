@@ -14730,5 +14730,70 @@
         "receiveAmount": 3294.65
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "providers": {
+      "remitly": {
+        "rate": 33.52,
+        "fee": 1.99,
+        "markup": 1.32,
+        "receiveAmount": 3285.3
+      },
+      "ria": {
+        "rate": 33.2832,
+        "fee": 1.5,
+        "markup": 2.02,
+        "receiveAmount": 3278.4
+      },
+      "taptap-send": {
+        "rate": 33.8,
+        "fee": 1.99,
+        "markup": 0.5,
+        "receiveAmount": 3312.74
+      },
+      "worldremit": {
+        "rate": 33.2913,
+        "fee": 1.99,
+        "markup": 2,
+        "receiveAmount": 3262.88
+      },
+      "instarem": {
+        "rate": 33.7054,
+        "fee": 0,
+        "markup": 0.78,
+        "receiveAmount": 3370.54
+      },
+      "wells-fargo": {
+        "rate": 32.8557,
+        "fee": 0,
+        "markup": 3.28,
+        "receiveAmount": 3285.57
+      },
+      "western-union": {
+        "rate": 33.2791,
+        "fee": 1.99,
+        "markup": 2.03,
+        "receiveAmount": 3261.68
+      },
+      "paypal": {
+        "rate": 32.42,
+        "fee": 4.99,
+        "markup": 4.56,
+        "receiveAmount": 3080.22
+      },
+      "xoom": {
+        "rate": 32.4502,
+        "fee": 4.99,
+        "markup": 4.47,
+        "receiveAmount": 3083.09
+      },
+      "wise": {
+        "rate": 33.9675,
+        "fee": 2.87,
+        "markup": 0.01,
+        "receiveAmount": 3299.26
+      }
+    }
   }
 ]

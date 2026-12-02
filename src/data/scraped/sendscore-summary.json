@@ -1,60 +1,60 @@
 {
-  "dataAsOf": "2026-12-01",
-  "corridorsScored": 192,
+  "dataAsOf": "2026-12-02",
+  "corridorsScored": 194,
   "corridorsWithAnyScore": 1065,
-  "singleProviderReadings": 873,
+  "singleProviderReadings": 871,
   "bands": {
-    "exceptional": 4,
-    "great": 62,
-    "good": 33,
+    "exceptional": 3,
+    "great": 61,
+    "good": 36,
     "typical": 33,
-    "poor": 60
+    "poor": 61
   },
   "goodOrBetterPct": 52,
   "confidence": {
-    "high": 192,
+    "high": 194,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 249,
+  "medianDaysObserved": 250,
   "example": {
     "pair": "USD-INR",
     "score": {
-      "score": 34,
+      "score": 37,
       "band": "poor",
       "headline": "Poor time to send",
-      "explanation": "Best rate -1.34% vs the 30-day average, near the 90-day low. Rates are falling — -0.35% week on week. Today's best beats the median provider by +2.04%.",
+      "explanation": "Best rate -1.01% vs the 30-day average, near the 90-day low. Rates are falling — -0.28% week on week. Today's best beats the median provider by +1.93%.",
       "components": [
         {
           "key": "range",
           "label": "Position in the 90-day range",
           "weight": 40,
-          "score": 1.5330214579077048,
+          "score": 6.720695789681843,
           "detail": "near the 90-day low"
         },
         {
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 27.7462571531793,
-          "detail": "-1.34% vs the 30-day average"
+          "score": 33.14516635434987,
+          "detail": "-1.01% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 100,
-          "detail": "today's best beats the median provider by +2.04%"
+          "score": 97.6243818004711,
+          "detail": "today's best beats the median provider by +1.93%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 41.26796102989185,
-          "detail": "falling — -0.35% week on week"
+          "score": 42.952391025618056,
+          "detail": "falling — -0.28% week on week"
         }
       ],
-      "daysObserved": 255,
+      "daysObserved": 256,
       "rangeWindowDays": 90,
       "confidence": "high"
     }

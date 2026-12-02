@@ -6973,5 +6973,40 @@
         "receiveAmount": 33415.55
       }
     }
+  },
+  {
+    "date": "2026-12-02",
+    "providers": {
+      "remitly": {
+        "rate": 335.946,
+        "fee": 0.99,
+        "markup": 1.15,
+        "receiveAmount": 33262
+      },
+      "paypal": {
+        "rate": 323.306,
+        "fee": 4.99,
+        "markup": 4.87,
+        "receiveAmount": 30717.31
+      },
+      "xoom": {
+        "rate": 326.522,
+        "fee": 4.99,
+        "markup": 3.92,
+        "receiveAmount": 31022.9
+      },
+      "western-union": {
+        "rate": 334.636,
+        "fee": 0.99,
+        "markup": 1.53,
+        "receiveAmount": 33132.3
+      },
+      "wise": {
+        "rate": 340.022,
+        "fee": 1.45,
+        "markup": -0.05,
+        "receiveAmount": 33509.17
+      }
+    }
   }
 ]
