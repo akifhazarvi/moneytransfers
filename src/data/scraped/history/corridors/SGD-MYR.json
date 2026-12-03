@@ -6846,22 +6846,22 @@
     "date": "2026-12-03",
     "providers": {
       "instarem": {
-        "rate": 3.2108,
-        "fee": 0,
-        "markup": 0,
-        "receiveAmount": 321.08
+        "rate": 3.22397,
+        "fee": 0.55,
+        "markup": -0.37,
+        "receiveAmount": 320.62
       },
       "paypal": {
-        "rate": 3.05297,
-        "fee": 6.45,
-        "markup": 4.95,
-        "receiveAmount": 285.61
+        "rate": 3.05096,
+        "fee": 6.46,
+        "markup": 5.01,
+        "receiveAmount": 285.39
       },
       "hsbc-sg": {
-        "rate": 3.20855,
+        "rate": 3.22235,
         "fee": 0,
-        "markup": 0.11,
-        "receiveAmount": 320.85
+        "markup": -0.32,
+        "receiveAmount": 322.24
       }
     }
   }

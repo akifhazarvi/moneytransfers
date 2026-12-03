@@ -12466,10 +12466,10 @@
     "date": "2026-12-03",
     "providers": {
       "instarem": {
-        "rate": 8.1562,
-        "fee": 0,
-        "markup": 0,
-        "receiveAmount": 815.62
+        "rate": 8.18378,
+        "fee": 0.59,
+        "markup": -0.28,
+        "receiveAmount": 813.55
       },
       "moneygram": {
         "rate": 8.0592,
@@ -12502,22 +12502,22 @@
         "receiveAmount": 654.15
       },
       "wise": {
-        "rate": 8.16191,
+        "rate": 8.18945,
         "fee": 7.86,
-        "markup": -0.01,
-        "receiveAmount": 752.04
+        "markup": -0.35,
+        "receiveAmount": 754.58
       },
       "paypal": {
-        "rate": 7.79489,
+        "rate": 7.81172,
         "fee": 38.99,
-        "markup": 4.48,
-        "receiveAmount": 475.57
+        "markup": 4.28,
+        "receiveAmount": 476.59
       },
       "hsbc-hk": {
-        "rate": 8.0376,
+        "rate": 8.03397,
         "fee": 70,
-        "markup": 1.51,
-        "receiveAmount": 241.13
+        "markup": 1.55,
+        "receiveAmount": 241.02
       }
     }
   }

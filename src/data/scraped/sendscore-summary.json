@@ -1,60 +1,60 @@
 {
-  "dataAsOf": "2026-12-02",
-  "corridorsScored": 194,
+  "dataAsOf": "2026-12-03",
+  "corridorsScored": 202,
   "corridorsWithAnyScore": 1065,
-  "singleProviderReadings": 871,
+  "singleProviderReadings": 863,
   "bands": {
-    "exceptional": 3,
-    "great": 61,
-    "good": 36,
-    "typical": 33,
-    "poor": 61
+    "exceptional": 4,
+    "great": 59,
+    "good": 46,
+    "typical": 34,
+    "poor": 59
   },
-  "goodOrBetterPct": 52,
+  "goodOrBetterPct": 54,
   "confidence": {
-    "high": 194,
+    "high": 202,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 250,
+  "medianDaysObserved": 251,
   "example": {
     "pair": "USD-INR",
     "score": {
-      "score": 37,
-      "band": "poor",
-      "headline": "Poor time to send",
-      "explanation": "Best rate -1.01% vs the 30-day average, near the 90-day low. Rates are falling — -0.28% week on week. Today's best beats the median provider by +1.93%.",
+      "score": 45,
+      "band": "typical",
+      "headline": "Typical time to send",
+      "explanation": "Best rate -0.43% vs the 30-day average, 17% up the 90-day range. Rates are flat over the past week. Today's best beats the median provider by +2.22%.",
       "components": [
         {
           "key": "range",
           "label": "Position in the 90-day range",
           "weight": 40,
-          "score": 6.720695789681843,
-          "detail": "near the 90-day low"
+          "score": 17.249785860182985,
+          "detail": "17% up the 90-day range"
         },
         {
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 33.14516635434987,
-          "detail": "-1.01% vs the 30-day average"
+          "score": 42.78356835222418,
+          "detail": "-0.43% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 97.6243818004711,
-          "detail": "today's best beats the median provider by +1.93%"
+          "score": 100,
+          "detail": "today's best beats the median provider by +2.22%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 42.952391025618056,
-          "detail": "falling — -0.28% week on week"
+          "score": 50.24785187330976,
+          "detail": "flat over the past week"
         }
       ],
-      "daysObserved": 256,
+      "daysObserved": 257,
       "rangeWindowDays": 90,
       "confidence": "high"
     }

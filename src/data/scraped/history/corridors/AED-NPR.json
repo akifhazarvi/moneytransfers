@@ -6714,16 +6714,16 @@
     "date": "2026-12-03",
     "providers": {
       "western-union": {
-        "rate": 40.0731,
+        "rate": 40.5114,
         "fee": 15,
-        "markup": 0.66,
-        "receiveAmount": 3406.21
+        "markup": -0.43,
+        "receiveAmount": 3443.47
       },
       "al-ansari-exchange": {
-        "rate": 39.965,
+        "rate": 40.425,
         "fee": 18.57,
-        "markup": 0.93,
-        "receiveAmount": 3254.35
+        "markup": -0.21,
+        "receiveAmount": 3291.81
       },
       "skrill": {
         "rate": 38.5697,
@@ -6738,10 +6738,10 @@
         "receiveAmount": 3615.91
       },
       "remitly": {
-        "rate": 40.1,
+        "rate": 40.28,
         "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 4010
+        "markup": 0.15,
+        "receiveAmount": 4028
       },
       "taptap-send": {
         "rate": 40.5,

@@ -19745,16 +19745,16 @@
     "date": "2026-12-03",
     "providers": {
       "lemfi": {
-        "rate": 12.986,
+        "rate": 12.979,
         "fee": 0,
-        "markup": -0.32,
-        "receiveAmount": 1298.6
+        "markup": -1.19,
+        "receiveAmount": 1297.9
       },
       "moneygram": {
-        "rate": 12.9007,
-        "fee": 3.99,
-        "markup": 0.34,
-        "receiveAmount": 1238.59
+        "rate": 12.9394,
+        "fee": 0,
+        "markup": 0.04,
+        "receiveAmount": 1293.94
       },
       "skrill": {
         "rate": 12.207,
@@ -19763,10 +19763,10 @@
         "receiveAmount": 1220.7
       },
       "western-union": {
-        "rate": 12.9799,
+        "rate": 12.9713,
         "fee": 0.99,
-        "markup": -0.28,
-        "receiveAmount": 1285.14
+        "markup": -0.21,
+        "receiveAmount": 1284.29
       },
       "profee": {
         "rate": 13.2492,
@@ -19799,10 +19799,10 @@
         "receiveAmount": 1297.9
       },
       "remitly": {
-        "rate": 12.85,
+        "rate": 12.682,
         "fee": 1.99,
-        "markup": 0.73,
-        "receiveAmount": 1259.43
+        "markup": 2.03,
+        "receiveAmount": 1242.96
       },
       "revolut": {
         "rate": 12.752,
@@ -19811,10 +19811,10 @@
         "receiveAmount": 1256.07
       },
       "wise": {
-        "rate": 12.9401,
-        "fee": 3.19,
-        "markup": 0.03,
-        "receiveAmount": 1252.73
+        "rate": 12.8237,
+        "fee": 2.98,
+        "markup": 0.46,
+        "receiveAmount": 1244.16
       },
       "ria": {
         "rate": 12.8503,
@@ -19829,16 +19829,16 @@
         "receiveAmount": 1293
       },
       "instarem": {
-        "rate": 12.5887,
+        "rate": 12.4242,
         "fee": 0,
-        "markup": 2.75,
-        "receiveAmount": 1258.87
+        "markup": 4.02,
+        "receiveAmount": 1242.42
       },
       "bnp": {
-        "rate": 12.6534,
+        "rate": 12.6056,
         "fee": 0,
-        "markup": 2.25,
-        "receiveAmount": 1265.34
+        "markup": 2.62,
+        "receiveAmount": 1260.56
       }
     }
   }

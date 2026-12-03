@@ -5411,10 +5411,10 @@
     "date": "2026-12-03",
     "providers": {
       "lemfi": {
-        "rate": 601,
+        "rate": 591,
         "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 60100
+        "markup": 2.47,
+        "receiveAmount": 59100
       },
       "ria": {
         "rate": 590.626,
@@ -5429,10 +5429,10 @@
         "receiveAmount": 59200
       },
       "western-union": {
-        "rate": 510.982,
+        "rate": 513.366,
         "fee": 3.99,
-        "markup": 15.46,
-        "receiveAmount": 49059.41
+        "markup": 15.06,
+        "receiveAmount": 49288.27
       }
     }
   }

@@ -3369,16 +3369,16 @@
     "date": "2026-12-03",
     "providers": {
       "pandaremit": {
-        "rate": 22.0246,
+        "rate": 22.143,
         "fee": 80,
-        "markup": 0.91,
-        "receiveAmount": 440.49
+        "markup": 0.37,
+        "receiveAmount": 442.86
       },
       "wise": {
-        "rate": 22.2137,
-        "fee": 27.67,
-        "markup": 0.06,
-        "receiveAmount": 1606.72
+        "rate": 22.3228,
+        "fee": 27.68,
+        "markup": -0.43,
+        "receiveAmount": 1614.38
       }
     }
   }

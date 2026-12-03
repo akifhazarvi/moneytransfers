@@ -8967,10 +8967,10 @@
     "date": "2026-12-03",
     "providers": {
       "instarem": {
-        "rate": 11.801,
+        "rate": 11.8673,
         "fee": 0.59,
-        "markup": 0,
-        "receiveAmount": 1173.14
+        "markup": -0.51,
+        "receiveAmount": 1179.73
       },
       "moneygram": {
         "rate": 11.7363,
@@ -9003,10 +9003,10 @@
         "receiveAmount": 1058.14
       },
       "wise": {
-        "rate": 11.8141,
-        "fee": 8.46,
-        "markup": -0.06,
-        "receiveAmount": 1081.46
+        "rate": 11.8666,
+        "fee": 8.45,
+        "markup": -0.5,
+        "receiveAmount": 1086.39
       }
     }
   }

@@ -9149,28 +9149,28 @@
     "date": "2026-12-03",
     "providers": {
       "paypal": {
-        "rate": 0.785435,
+        "rate": 0.783424,
         "fee": 6.99,
-        "markup": 4.2,
-        "receiveAmount": 73.05
+        "markup": 4.45,
+        "receiveAmount": 72.87
       },
       "bank-of-new-zealand-nz": {
-        "rate": 0.808216,
+        "rate": 0.802104,
         "fee": 0,
-        "markup": 1.42,
-        "receiveAmount": 80.82
+        "markup": 2.17,
+        "receiveAmount": 80.21
       },
       "kiwibank": {
-        "rate": 0.806113,
+        "rate": 0.800624,
         "fee": 20,
-        "markup": 1.68,
-        "receiveAmount": 64.49
+        "markup": 2.35,
+        "receiveAmount": 64.05
       },
       "westpac-nz": {
-        "rate": 0.805312,
+        "rate": 0.799939,
         "fee": 25,
-        "markup": 1.78,
-        "receiveAmount": 60.4
+        "markup": 2.43,
+        "receiveAmount": 60
       }
     }
   }

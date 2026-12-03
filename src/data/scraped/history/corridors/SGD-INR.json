@@ -16733,10 +16733,10 @@
     "date": "2026-12-03",
     "providers": {
       "instarem": {
-        "rate": 71.506,
-        "fee": 0,
-        "markup": 0,
-        "receiveAmount": 7150.6
+        "rate": 71.8159,
+        "fee": 0.55,
+        "markup": -0.38,
+        "receiveAmount": 7142.09
       },
       "moneygram": {
         "rate": 71.4786,
@@ -16781,22 +16781,22 @@
         "receiveAmount": 7180
       },
       "ocbc": {
-        "rate": 69.4787,
+        "rate": 69.5087,
         "fee": 0,
-        "markup": 2.88,
-        "receiveAmount": 6947.87
+        "markup": 2.84,
+        "receiveAmount": 6950.87
       },
       "hsbc-sg": {
-        "rate": 71.1404,
+        "rate": 71.3267,
         "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 7114.04
+        "markup": 0.3,
+        "receiveAmount": 7132.67
       },
       "wise": {
-        "rate": 71.5835,
+        "rate": 71.7909,
         "fee": 1.07,
-        "markup": -0.06,
-        "receiveAmount": 7081.76
+        "markup": -0.35,
+        "receiveAmount": 7102.27
       }
     }
   }

@@ -13942,10 +13942,10 @@
     "date": "2026-12-03",
     "providers": {
       "lemfi": {
-        "rate": 175.12,
+        "rate": 163,
         "fee": 0,
-        "markup": -8.23,
-        "receiveAmount": 17512
+        "markup": -0.41,
+        "receiveAmount": 16300
       },
       "moneygram": {
         "rate": 175.154,
@@ -13966,10 +13966,10 @@
         "receiveAmount": 16894.97
       },
       "western-union": {
-        "rate": 161.463,
+        "rate": 161.28,
         "fee": 0.99,
-        "markup": 0.21,
-        "receiveAmount": 15986.46
+        "markup": 0.32,
+        "receiveAmount": 15968.34
       },
       "worldremit": {
         "rate": 175.007,
@@ -13990,10 +13990,10 @@
         "receiveAmount": 15555.55
       },
       "wise": {
-        "rate": 161.478,
+        "rate": 161.58,
         "fee": 8.21,
-        "markup": 0.2,
-        "receiveAmount": 14822.07
+        "markup": 0.14,
+        "receiveAmount": 14831.43
       },
       "taptap-send": {
         "rate": 180.2,
@@ -14002,10 +14002,10 @@
         "receiveAmount": 18020
       },
       "xoom": {
-        "rate": 158.161,
+        "rate": 158.155,
         "fee": 2.99,
-        "markup": 2.25,
-        "receiveAmount": 15343.17
+        "markup": 2.26,
+        "receiveAmount": 15342.59
       }
     }
   }

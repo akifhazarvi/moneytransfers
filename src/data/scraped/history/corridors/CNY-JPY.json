@@ -3221,16 +3221,16 @@
     "date": "2026-12-03",
     "providers": {
       "pandaremit": {
-        "rate": 24.0082,
+        "rate": 24.0382,
         "fee": 80,
-        "markup": 0.5,
-        "receiveAmount": 480.16
+        "markup": 0.38,
+        "receiveAmount": 480.76
       },
       "wise": {
-        "rate": 24.13,
+        "rate": 24.1589,
         "fee": 27.29,
-        "markup": 0,
-        "receiveAmount": 1754.49
+        "markup": -0.12,
+        "receiveAmount": 1756.59
       }
     }
   }
