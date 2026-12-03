@@ -18630,5 +18630,82 @@
         "receiveAmount": 3415.43
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "providers": {
+      "moneygram": {
+        "rate": 33.8356,
+        "fee": 4.99,
+        "markup": 2.5,
+        "receiveAmount": 3214.72
+      },
+      "skrill": {
+        "rate": 33.0491,
+        "fee": 0,
+        "markup": 4.77,
+        "receiveAmount": 3304.91
+      },
+      "western-union": {
+        "rate": 34.2479,
+        "fee": 2.19,
+        "markup": 1.31,
+        "receiveAmount": 3349.79
+      },
+      "xe": {
+        "rate": 34.4976,
+        "fee": 1.99,
+        "markup": 0.59,
+        "receiveAmount": 3381.11
+      },
+      "remitly": {
+        "rate": 34.34,
+        "fee": 1.99,
+        "markup": 1.05,
+        "receiveAmount": 3365.66
+      },
+      "revolut": {
+        "rate": 34.5466,
+        "fee": 0.75,
+        "markup": 0.45,
+        "receiveAmount": 3428.75
+      },
+      "wise": {
+        "rate": 34.7167,
+        "fee": 1.62,
+        "markup": -0.01,
+        "receiveAmount": 3415.43
+      },
+      "ria": {
+        "rate": 34.3415,
+        "fee": 1.99,
+        "markup": 1.07,
+        "receiveAmount": 3365.81
+      },
+      "kiwibank": {
+        "rate": 33.9325,
+        "fee": 20,
+        "markup": 2.25,
+        "receiveAmount": 2714.6
+      },
+      "bank-of-new-zealand-nz": {
+        "rate": 34.1615,
+        "fee": 0,
+        "markup": 1.59,
+        "receiveAmount": 3416.15
+      },
+      "westpac-nz": {
+        "rate": 33.8785,
+        "fee": 25,
+        "markup": 2.41,
+        "receiveAmount": 2540.89
+      },
+      "paypal": {
+        "rate": 33.0558,
+        "fee": 6.99,
+        "markup": 4.78,
+        "receiveAmount": 3074.52
+      }
+    }
   }
 ]

@@ -8962,5 +8962,52 @@
         "receiveAmount": 1081.46
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "providers": {
+      "instarem": {
+        "rate": 11.801,
+        "fee": 0.59,
+        "markup": 0,
+        "receiveAmount": 1173.14
+      },
+      "moneygram": {
+        "rate": 11.7363,
+        "fee": 8,
+        "markup": 1.13,
+        "receiveAmount": 1079.74
+      },
+      "skrill": {
+        "rate": 11.3061,
+        "fee": 0,
+        "markup": 4.75,
+        "receiveAmount": 1130.61
+      },
+      "xe": {
+        "rate": 11.6883,
+        "fee": 30,
+        "markup": 1.53,
+        "receiveAmount": 818.18
+      },
+      "western-union": {
+        "rate": 11.8183,
+        "fee": 5,
+        "markup": 0.43,
+        "receiveAmount": 1122.74
+      },
+      "currencyfair": {
+        "rate": 11.782,
+        "fee": 10.19,
+        "markup": 0.74,
+        "receiveAmount": 1058.14
+      },
+      "wise": {
+        "rate": 11.8141,
+        "fee": 8.46,
+        "markup": -0.06,
+        "receiveAmount": 1081.46
+      }
+    }
   }
 ]

@@ -24090,5 +24090,100 @@
         "receiveAmount": 188.65
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "providers": {
+      "taptap-send": {
+        "rate": 1.95,
+        "fee": 0,
+        "markup": 0.8,
+        "receiveAmount": 195
+      },
+      "hsbc": {
+        "rate": 1.94532,
+        "fee": 0,
+        "markup": 1.04,
+        "receiveAmount": 194.53
+      },
+      "skrill": {
+        "rate": 1.92741,
+        "fee": 0,
+        "markup": 1.95,
+        "receiveAmount": 192.74
+      },
+      "remitly": {
+        "rate": 1.9424,
+        "fee": 0.99,
+        "markup": 1.19,
+        "receiveAmount": 192.32
+      },
+      "instarem": {
+        "rate": 1.95387,
+        "fee": 0,
+        "markup": 0.6,
+        "receiveAmount": 195.39
+      },
+      "natwest": {
+        "rate": 1.92123,
+        "fee": 10,
+        "markup": 2.26,
+        "receiveAmount": 172.91
+      },
+      "nationwide": {
+        "rate": 1.912,
+        "fee": 15,
+        "markup": 2.73,
+        "receiveAmount": 162.52
+      },
+      "lloyds": {
+        "rate": 1.89172,
+        "fee": 9.5,
+        "markup": 3.77,
+        "receiveAmount": 171.2
+      },
+      "barclays": {
+        "rate": 1.91067,
+        "fee": 0,
+        "markup": 2.8,
+        "receiveAmount": 191.07
+      },
+      "rbs": {
+        "rate": 1.92123,
+        "fee": 10,
+        "markup": 2.26,
+        "receiveAmount": 172.91
+      },
+      "xoom": {
+        "rate": 1.93975,
+        "fee": 0.99,
+        "markup": 1.32,
+        "receiveAmount": 192.05
+      },
+      "santander": {
+        "rate": 1.91174,
+        "fee": 25,
+        "markup": 2.75,
+        "receiveAmount": 143.38
+      },
+      "monese": {
+        "rate": 1.9657,
+        "fee": 3,
+        "markup": 0,
+        "receiveAmount": 190.67
+      },
+      "paypal": {
+        "rate": 1.88075,
+        "fee": 2.99,
+        "markup": 4.32,
+        "receiveAmount": 182.45
+      },
+      "western-union": {
+        "rate": 1.94461,
+        "fee": 2.99,
+        "markup": 1.07,
+        "receiveAmount": 188.65
+      }
+    }
   }
 ]

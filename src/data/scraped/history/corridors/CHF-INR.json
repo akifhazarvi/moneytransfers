@@ -12964,5 +12964,58 @@
         "receiveAmount": 10749.47
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "providers": {
+      "moneygram": {
+        "rate": 107.26,
+        "fee": 1.99,
+        "markup": 1.91,
+        "receiveAmount": 10512.55
+      },
+      "western-union": {
+        "rate": 105.269,
+        "fee": 2.99,
+        "markup": 3.62,
+        "receiveAmount": 10212.18
+      },
+      "currencyfair": {
+        "rate": 108.61,
+        "fee": 1.1,
+        "markup": 0.68,
+        "receiveAmount": 10741.53
+      },
+      "postfinance": {
+        "rate": 106.202,
+        "fee": 19.01,
+        "markup": 2.88,
+        "receiveAmount": 8601.32
+      },
+      "paysend": {
+        "rate": 108.113,
+        "fee": 2.9,
+        "markup": 1.13,
+        "receiveAmount": 10497.75
+      },
+      "revolut": {
+        "rate": 108.895,
+        "fee": 1.1,
+        "markup": 0.42,
+        "receiveAmount": 10769.7
+      },
+      "worldremit": {
+        "rate": 108.652,
+        "fee": 2.99,
+        "markup": 0.52,
+        "receiveAmount": 10540.38
+      },
+      "wise": {
+        "rate": 109.287,
+        "fee": 1.64,
+        "markup": -0.06,
+        "receiveAmount": 10749.47
+      }
+    }
   }
 ]

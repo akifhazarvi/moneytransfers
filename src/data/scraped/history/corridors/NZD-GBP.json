@@ -9062,5 +9062,34 @@
         "receiveAmount": 30.72
       }
     }
+  },
+  {
+    "date": "2026-12-03",
+    "providers": {
+      "kiwibank": {
+        "rate": 0.409879,
+        "fee": 20,
+        "markup": 1.73,
+        "receiveAmount": 32.79
+      },
+      "paypal": {
+        "rate": 0.396532,
+        "fee": 6.99,
+        "markup": 4.93,
+        "receiveAmount": 36.88
+      },
+      "bank-of-new-zealand-nz": {
+        "rate": 0.41098,
+        "fee": 0,
+        "markup": 1.46,
+        "receiveAmount": 41.1
+      },
+      "westpac-nz": {
+        "rate": 0.409578,
+        "fee": 25,
+        "markup": 1.8,
+        "receiveAmount": 30.72
+      }
+    }
   }
 ]
