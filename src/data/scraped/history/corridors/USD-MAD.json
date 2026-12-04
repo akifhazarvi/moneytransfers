@@ -9615,10 +9615,10 @@
     "date": "2026-12-04",
     "providers": {
       "lemfi": {
-        "rate": 10.1,
+        "rate": 10.13,
         "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 1010
+        "markup": 0.47,
+        "receiveAmount": 1013
       },
       "ria": {
         "rate": 10.035,
@@ -9633,28 +9633,28 @@
         "receiveAmount": 988
       },
       "remitly": {
-        "rate": 10.049,
+        "rate": 10.0449,
         "fee": 0,
-        "markup": 0.68,
-        "receiveAmount": 1004.9
+        "markup": 0.72,
+        "receiveAmount": 1004.49
       },
       "western-union": {
-        "rate": 10.0008,
+        "rate": 10.0339,
         "fee": 0.99,
-        "markup": 1.15,
-        "receiveAmount": 990.18
+        "markup": 0.82,
+        "receiveAmount": 993.46
       },
       "xoom": {
-        "rate": 9.78383,
+        "rate": 9.78104,
         "fee": 4.99,
-        "markup": 3.3,
-        "receiveAmount": 929.56
+        "markup": 3.32,
+        "receiveAmount": 929.3
       },
       "wise": {
-        "rate": 10.1808,
+        "rate": 10.172,
         "fee": 6.19,
-        "markup": -0.63,
-        "receiveAmount": 955.06
+        "markup": -0.54,
+        "receiveAmount": 954.24
       }
     }
   }

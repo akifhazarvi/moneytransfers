@@ -21192,7 +21192,7 @@
       "lemfi": {
         "rate": 129.2,
         "fee": 0,
-        "markup": 0.78,
+        "markup": 0.74,
         "receiveAmount": 12920
       },
       "moneygram": {
@@ -21214,10 +21214,10 @@
         "receiveAmount": 12809.29
       },
       "western-union": {
-        "rate": 127.527,
+        "rate": 127.547,
         "fee": 1.99,
-        "markup": 2.02,
-        "receiveAmount": 12498.96
+        "markup": 2,
+        "receiveAmount": 12500.88
       },
       "xoom": {
         "rate": 125.082,
@@ -21250,16 +21250,16 @@
         "receiveAmount": 12777.95
       },
       "remitly": {
-        "rate": 128.24,
+        "rate": 128.2,
         "fee": 0,
-        "markup": 1.47,
-        "receiveAmount": 12824
+        "markup": 1.5,
+        "receiveAmount": 12820
       },
       "wise": {
-        "rate": 130.25,
+        "rate": 130.15,
         "fee": 3.61,
-        "markup": -0.07,
-        "receiveAmount": 12554.8
+        "markup": 0,
+        "receiveAmount": 12545.16
       },
       "taptap-send": {
         "rate": 129.1,
@@ -21268,10 +21268,10 @@
         "receiveAmount": 12910
       },
       "instarem": {
-        "rate": 129.288,
+        "rate": 129.189,
         "fee": 0,
-        "markup": 0.66,
-        "receiveAmount": 12928.85
+        "markup": 0.74,
+        "receiveAmount": 12918.92
       }
     }
   }

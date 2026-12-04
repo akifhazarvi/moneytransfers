@@ -3429,10 +3429,10 @@
     "date": "2026-12-04",
     "providers": {
       "lemfi": {
-        "rate": 107.91,
+        "rate": 107.35,
         "fee": 0,
-        "markup": 0.14,
-        "receiveAmount": 10791
+        "markup": -0.01,
+        "receiveAmount": 10735
       },
       "taptap-send": {
         "rate": 126,

@@ -23646,7 +23646,7 @@
       "lemfi": {
         "rate": 140,
         "fee": 0,
-        "markup": 0.5,
+        "markup": 0.69,
         "receiveAmount": 14000
       },
       "moneygram": {
@@ -23656,16 +23656,16 @@
         "receiveAmount": 13751.27
       },
       "skrill": {
-        "rate": 133.93,
+        "rate": 134.269,
         "fee": 0,
-        "markup": 4.94,
-        "receiveAmount": 13393
+        "markup": 4.7,
+        "receiveAmount": 13426.88
       },
       "western-union": {
-        "rate": 134.109,
+        "rate": 133.53,
         "fee": 1.99,
-        "markup": 4.81,
-        "receiveAmount": 13144.03
+        "markup": 5.22,
+        "receiveAmount": 13087.27
       },
       "profee": {
         "rate": 140.044,
@@ -23692,10 +23692,10 @@
         "receiveAmount": 13874.8
       },
       "remitly": {
-        "rate": 137.49,
+        "rate": 137.73,
         "fee": 1.99,
-        "markup": 2.41,
-        "receiveAmount": 13475.39
+        "markup": 2.24,
+        "receiveAmount": 13498.92
       },
       "revolut": {
         "rate": 139.397,
@@ -23704,10 +23704,10 @@
         "receiveAmount": 13619.09
       },
       "wise": {
-        "rate": 140.735,
+        "rate": 140.965,
         "fee": 3.55,
-        "markup": 0.11,
-        "receiveAmount": 13573.89
+        "markup": -0.06,
+        "receiveAmount": 13596.07
       },
       "ria": {
         "rate": 138.674,
@@ -23722,40 +23722,40 @@
         "receiveAmount": 14200
       },
       "xoom": {
-        "rate": 134.244,
+        "rate": 134.483,
         "fee": 2.99,
-        "markup": 4.71,
-        "receiveAmount": 13023.02
+        "markup": 4.55,
+        "receiveAmount": 13046.16
       },
       "instarem": {
-        "rate": 137.703,
+        "rate": 137.948,
         "fee": 0,
-        "markup": 2.26,
-        "receiveAmount": 13770.34
+        "markup": 2.09,
+        "receiveAmount": 13794.81
       },
       "rabobank": {
-        "rate": 137.936,
+        "rate": 137.695,
         "fee": 16,
-        "markup": 2.09,
-        "receiveAmount": 11586.67
+        "markup": 2.27,
+        "receiveAmount": 11566.35
       },
       "abn-amro-bank": {
-        "rate": 138.355,
+        "rate": 138.615,
         "fee": 21,
-        "markup": 1.8,
-        "receiveAmount": 10930.04
+        "markup": 1.61,
+        "receiveAmount": 10950.55
       },
       "deutsche-bank": {
-        "rate": 138.229,
+        "rate": 138.494,
         "fee": 36.55,
-        "markup": 1.89,
-        "receiveAmount": 8770.6
+        "markup": 1.7,
+        "receiveAmount": 8787.43
       },
       "bnp": {
-        "rate": 136.956,
+        "rate": 137.219,
         "fee": 0,
-        "markup": 2.79,
-        "receiveAmount": 13695.58
+        "markup": 2.6,
+        "receiveAmount": 13721.95
       }
     }
   }

@@ -11,9 +11,9 @@
       "providerName": "TapTap Send",
       "corridorsLed": 77,
       "corridorsQuoted": 157,
-      "wins": 6344,
+      "wins": 6346,
       "quotedDays": 13606,
-      "winRate": 46.63,
+      "winRate": 46.64,
       "avgShortfallPct": 0.53,
       "leadRate": 49.04
     },
@@ -33,9 +33,9 @@
       "providerName": "LemFi",
       "corridorsLed": 34,
       "corridorsQuoted": 87,
-      "wins": 3062,
+      "wins": 3064,
       "quotedDays": 7781,
-      "winRate": 39.35,
+      "winRate": 39.38,
       "avgShortfallPct": 0.91,
       "leadRate": 39.08
     },
@@ -55,9 +55,9 @@
       "providerName": "Western Union",
       "corridorsLed": 12,
       "corridorsQuoted": 127,
-      "wins": 598,
+      "wins": 597,
       "quotedDays": 10615,
-      "winRate": 5.63,
+      "winRate": 5.62,
       "avgShortfallPct": 3.82,
       "leadRate": 9.45
     },
@@ -77,9 +77,9 @@
       "providerName": "Paysend",
       "corridorsLed": 5,
       "corridorsQuoted": 58,
-      "wins": 585,
+      "wins": 584,
       "quotedDays": 4922,
-      "winRate": 11.89,
+      "winRate": 11.87,
       "avgShortfallPct": 2.47,
       "leadRate": 8.62
     },
@@ -132,9 +132,9 @@
       "providerName": "Xoom (PayPal)",
       "corridorsLed": 2,
       "corridorsQuoted": 71,
-      "wins": 130,
+      "wins": 129,
       "quotedDays": 4629,
-      "winRate": 2.81,
+      "winRate": 2.79,
       "avgShortfallPct": 5.73,
       "leadRate": 2.82
     },
@@ -154,22 +154,11 @@
       "providerName": "HSBC",
       "corridorsLed": 1,
       "corridorsQuoted": 21,
-      "wins": 77,
+      "wins": 78,
       "quotedDays": 1867,
-      "winRate": 4.12,
+      "winRate": 4.18,
       "avgShortfallPct": 5.84,
       "leadRate": 4.76
-    },
-    {
-      "providerSlug": "boss-money",
-      "providerName": "BOSS Money",
-      "corridorsLed": 1,
-      "corridorsQuoted": 17,
-      "wins": 62,
-      "quotedDays": 1523,
-      "winRate": 4.07,
-      "avgShortfallPct": 3.15,
-      "leadRate": 5.88
     },
     {
       "providerSlug": "skrill",
@@ -183,6 +172,17 @@
       "leadRate": 1.67
     },
     {
+      "providerSlug": "boss-money",
+      "providerName": "BOSS Money",
+      "corridorsLed": 1,
+      "corridorsQuoted": 17,
+      "wins": 61,
+      "quotedDays": 1523,
+      "winRate": 4.01,
+      "avgShortfallPct": 3.15,
+      "leadRate": 5.88
+    },
+    {
       "providerSlug": "monese",
       "providerName": "Monese",
       "corridorsLed": 1,
@@ -190,7 +190,7 @@
       "wins": 37,
       "quotedDays": 1274,
       "winRate": 2.9,
-      "avgShortfallPct": 3.05,
+      "avgShortfallPct": 3.06,
       "leadRate": 7.14
     },
     {
@@ -198,9 +198,9 @@
       "providerName": "Ria Money Transfer",
       "corridorsLed": 1,
       "corridorsQuoted": 66,
-      "wins": 128,
+      "wins": 127,
       "quotedDays": 5994,
-      "winRate": 2.14,
+      "winRate": 2.12,
       "avgShortfallPct": 3.02,
       "leadRate": 1.52
     },
@@ -245,7 +245,7 @@
       "wins": 26,
       "quotedDays": 330,
       "winRate": 7.88,
-      "avgShortfallPct": 2.14,
+      "avgShortfallPct": 2.13,
       "leadRate": 0
     },
     {
@@ -399,7 +399,7 @@
       "wins": 0,
       "quotedDays": 1820,
       "winRate": 0,
-      "avgShortfallPct": 56.87,
+      "avgShortfallPct": 56.86,
       "leadRate": 0
     },
     {
@@ -410,7 +410,7 @@
       "wins": 0,
       "quotedDays": 819,
       "winRate": 0,
-      "avgShortfallPct": 3.53,
+      "avgShortfallPct": 3.54,
       "leadRate": 0
     },
     {
@@ -454,7 +454,7 @@
       "wins": 0,
       "quotedDays": 546,
       "winRate": 0,
-      "avgShortfallPct": 2.47,
+      "avgShortfallPct": 2.46,
       "leadRate": 0
     },
     {
@@ -487,7 +487,7 @@
       "wins": 0,
       "quotedDays": 178,
       "winRate": 0,
-      "avgShortfallPct": 1.26,
+      "avgShortfallPct": 1.27,
       "leadRate": 0
     },
     {
@@ -674,7 +674,7 @@
       "wins": 0,
       "quotedDays": 1001,
       "winRate": 0,
-      "avgShortfallPct": 2.83,
+      "avgShortfallPct": 2.82,
       "leadRate": 0
     },
     {
@@ -685,7 +685,7 @@
       "wins": 0,
       "quotedDays": 1001,
       "winRate": 0,
-      "avgShortfallPct": 2.83,
+      "avgShortfallPct": 2.82,
       "leadRate": 0
     },
     {
@@ -784,7 +784,7 @@
       "wins": 0,
       "quotedDays": 30,
       "winRate": 0,
-      "avgShortfallPct": 2.65,
+      "avgShortfallPct": 2.67,
       "leadRate": 0
     },
     {
@@ -810,6 +810,6 @@
       "leadRate": 0
     }
   ],
-  "rotatingCorridors": 61,
-  "stableCorridors": 153
+  "rotatingCorridors": 64,
+  "stableCorridors": 150
 }

@@ -14865,10 +14865,10 @@
     "date": "2026-12-04",
     "providers": {
       "remitly": {
-        "rate": 33.62,
+        "rate": 33.53,
         "fee": 1.99,
-        "markup": 0.95,
-        "receiveAmount": 3295.1
+        "markup": 1.21,
+        "receiveAmount": 3286.28
       },
       "ria": {
         "rate": 33.3915,
@@ -14883,16 +14883,16 @@
         "receiveAmount": 3312.74
       },
       "instarem": {
-        "rate": 33.8166,
+        "rate": 33.7317,
         "fee": 0,
-        "markup": 0.37,
-        "receiveAmount": 3381.66
+        "markup": 0.62,
+        "receiveAmount": 3373.17
       },
       "western-union": {
-        "rate": 33.1597,
+        "rate": 33.2551,
         "fee": 1.99,
-        "markup": 2.3,
-        "receiveAmount": 3249.98
+        "markup": 2.02,
+        "receiveAmount": 3259.33
       },
       "paypal": {
         "rate": 32.4355,
@@ -14907,22 +14907,22 @@
         "receiveAmount": 3080.91
       },
       "worldremit": {
-        "rate": 33.3868,
+        "rate": 33.2992,
         "fee": 1.99,
-        "markup": 1.63,
-        "receiveAmount": 3272.24
+        "markup": 1.89,
+        "receiveAmount": 3263.65
       },
       "wells-fargo": {
-        "rate": 32.9452,
+        "rate": 32.8874,
         "fee": 0,
-        "markup": 2.93,
-        "receiveAmount": 3294.52
+        "markup": 3.1,
+        "receiveAmount": 3288.74
       },
       "wise": {
-        "rate": 34.0575,
+        "rate": 33.9785,
         "fee": 2.87,
-        "markup": -0.34,
-        "receiveAmount": 3308
+        "markup": -0.11,
+        "receiveAmount": 3300.33
       }
     }
   }

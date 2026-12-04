@@ -3411,10 +3411,10 @@
     "date": "2026-12-04",
     "providers": {
       "lemfi": {
-        "rate": 82.19,
+        "rate": 82.25,
         "fee": 0,
-        "markup": 0.06,
-        "receiveAmount": 8219
+        "markup": -0.2,
+        "receiveAmount": 8225
       },
       "taptap-send": {
         "rate": 83.25,

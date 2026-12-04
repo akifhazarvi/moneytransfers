@@ -21556,10 +21556,10 @@
     "date": "2026-12-04",
     "providers": {
       "moneygram": {
-        "rate": 54.5361,
+        "rate": 54.7183,
         "fee": 1.49,
-        "markup": 0.98,
-        "receiveAmount": 5372.35
+        "markup": 0.65,
+        "receiveAmount": 5390.3
       },
       "xe": {
         "rate": 54.5376,
@@ -21568,10 +21568,10 @@
         "receiveAmount": 5235.61
       },
       "western-union": {
-        "rate": 54.2997,
+        "rate": 54.1813,
         "fee": 0.99,
-        "markup": 1.41,
-        "receiveAmount": 5376.21
+        "markup": 1.62,
+        "receiveAmount": 5364.49
       },
       "paysend": {
         "rate": 54.3839,
@@ -21580,10 +21580,10 @@
         "receiveAmount": 5438.39
       },
       "remitly": {
-        "rate": 54.21,
+        "rate": 54.39,
         "fee": 1.99,
-        "markup": 1.57,
-        "receiveAmount": 5313.12
+        "markup": 1.24,
+        "receiveAmount": 5330.76
       },
       "revolut": {
         "rate": 54.7644,
@@ -21592,10 +21592,10 @@
         "receiveAmount": 5421.68
       },
       "wise": {
-        "rate": 55.1031,
-        "fee": 2.98,
-        "markup": -0.05,
-        "receiveAmount": 5346.1
+        "rate": 55.2248,
+        "fee": 2.97,
+        "markup": -0.27,
+        "receiveAmount": 5358.46
       },
       "ria": {
         "rate": 54.1528,
@@ -21610,76 +21610,76 @@
         "receiveAmount": 5530
       },
       "lacaixa": {
-        "rate": 53.529,
+        "rate": 53.7075,
         "fee": 42,
-        "markup": 2.81,
-        "receiveAmount": 3104.68
+        "markup": 2.48,
+        "receiveAmount": 3115.04
       },
       "banco-santander-es": {
-        "rate": 53.0157,
+        "rate": 53.1205,
         "fee": 0,
-        "markup": 3.74,
-        "receiveAmount": 5301.57
+        "markup": 3.55,
+        "receiveAmount": 5312.05
       },
       "deutsche-bank": {
-        "rate": 55.0266,
+        "rate": 55.1,
         "fee": 36.55,
-        "markup": 0.09,
-        "receiveAmount": 3491.44
+        "markup": -0.05,
+        "receiveAmount": 3496.09
       },
       "abn-amro-bank": {
-        "rate": 54.591,
+        "rate": 54.6944,
         "fee": 25,
-        "markup": 0.88,
-        "receiveAmount": 4094.33
+        "markup": 0.69,
+        "receiveAmount": 4102.08
       },
       "ing-de": {
-        "rate": 54.0527,
+        "rate": 54.1546,
         "fee": 22,
-        "markup": 1.86,
-        "receiveAmount": 4216.11
+        "markup": 1.67,
+        "receiveAmount": 4224.06
       },
       "sabadell": {
-        "rate": 53.6608,
+        "rate": 53.6318,
         "fee": 22,
-        "markup": 2.57,
-        "receiveAmount": 4185.54
+        "markup": 2.62,
+        "receiveAmount": 4183.28
       },
       "bbva": {
-        "rate": 55.3971,
+        "rate": 55.5822,
         "fee": 6,
-        "markup": -0.59,
-        "receiveAmount": 5207.33
+        "markup": -0.92,
+        "receiveAmount": 5224.73
       },
       "sparkasse": {
-        "rate": 54.8978,
+        "rate": 55.4415,
         "fee": 42.5,
-        "markup": 0.32,
-        "receiveAmount": 3156.62
+        "markup": -0.67,
+        "receiveAmount": 3187.88
       },
       "rabobank": {
-        "rate": 54.9086,
+        "rate": 55.0044,
         "fee": 16,
-        "markup": 0.3,
-        "receiveAmount": 4612.32
+        "markup": 0.13,
+        "receiveAmount": 4620.37
       },
       "instarem": {
-        "rate": 54.6791,
+        "rate": 54.8617,
         "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 5467.91
+        "markup": 0.39,
+        "receiveAmount": 5486.17
       },
       "commerzbank": {
-        "rate": 53.3779,
+        "rate": 53.5941,
         "fee": 12.5,
-        "markup": 3.08,
-        "receiveAmount": 4670.57
+        "markup": 2.69,
+        "receiveAmount": 4689.48
       },
       "bnp": {
-        "rate": 54.2837,
+        "rate": 54.4979,
         "fee": 0,
-        "markup": 1.44,
-        "receiveAmount": 5428.37
+        "markup": 1.05,
+        "receiveAmount": 5449.79
       }
     }
   }
