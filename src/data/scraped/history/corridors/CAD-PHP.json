@@ -27743,5 +27743,118 @@
         "receiveAmount": 4396.36
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "providers": {
+      "lemfi": {
+        "rate": 44.3,
+        "fee": 0,
+        "markup": 1.49,
+        "receiveAmount": 4430
+      },
+      "moneygram": {
+        "rate": 44.5953,
+        "fee": 3.49,
+        "markup": 0.6,
+        "receiveAmount": 4303.89
+      },
+      "skrill": {
+        "rate": 42.738,
+        "fee": 0.5,
+        "markup": 4.74,
+        "receiveAmount": 4252.43
+      },
+      "western-union": {
+        "rate": 44.3842,
+        "fee": 0,
+        "markup": 1.3,
+        "receiveAmount": 4438.42
+      },
+      "worldremit": {
+        "rate": 44.4271,
+        "fee": 0,
+        "markup": 1.21,
+        "receiveAmount": 4442.71
+      },
+      "xe": {
+        "rate": 44.5484,
+        "fee": 5,
+        "markup": 0.7,
+        "receiveAmount": 4232.1
+      },
+      "paysend": {
+        "rate": 44.7548,
+        "fee": 3,
+        "markup": 0.24,
+        "receiveAmount": 4341.22
+      },
+      "koho": {
+        "rate": 44.82,
+        "fee": 1.64,
+        "markup": 0.1,
+        "receiveAmount": 4408.5
+      },
+      "sendwave": {
+        "rate": 44.429,
+        "fee": 0.99,
+        "markup": 0.97,
+        "receiveAmount": 4398.91
+      },
+      "remitly": {
+        "rate": 43.79,
+        "fee": 0,
+        "markup": 2.63,
+        "receiveAmount": 4379
+      },
+      "wise": {
+        "rate": 44.9767,
+        "fee": 2.51,
+        "markup": -0.01,
+        "receiveAmount": 4384.78
+      },
+      "ria": {
+        "rate": 44.2338,
+        "fee": 0.99,
+        "markup": 1.64,
+        "receiveAmount": 4379.59
+      },
+      "taptap-send": {
+        "rate": 44,
+        "fee": 0,
+        "markup": 2.16,
+        "receiveAmount": 4400
+      },
+      "rbc": {
+        "rate": 43.039,
+        "fee": 0,
+        "markup": 4.3,
+        "receiveAmount": 4303.9
+      },
+      "instarem": {
+        "rate": 44.592,
+        "fee": 0,
+        "markup": 0.84,
+        "receiveAmount": 4459.2
+      },
+      "bmo": {
+        "rate": 41.9187,
+        "fee": 0,
+        "markup": 6.79,
+        "receiveAmount": 4191.87
+      },
+      "xoom": {
+        "rate": 43.9636,
+        "fee": 0,
+        "markup": 2.24,
+        "receiveAmount": 4396.36
+      },
+      "paypal": {
+        "rate": 42.8682,
+        "fee": 4.99,
+        "markup": 4.68,
+        "receiveAmount": 4072.91
+      }
+    }
   }
 ]

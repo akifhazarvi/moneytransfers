@@ -4010,5 +4010,22 @@
         "receiveAmount": 3.25
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "providers": {
+      "worldremit": {
+        "rate": 0.04337,
+        "fee": 7.5,
+        "markup": 1.99,
+        "receiveAmount": 4.01
+      },
+      "mukuru": {
+        "rate": 0.043236,
+        "fee": 25,
+        "markup": 2.29,
+        "receiveAmount": 3.24
+      }
+    }
   }
 ]

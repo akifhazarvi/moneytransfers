@@ -2816,5 +2816,22 @@
         "receiveAmount": 1.5
       }
     }
+  },
+  {
+    "date": "2026-12-04",
+    "providers": {
+      "skrill": {
+        "rate": 0.0146,
+        "fee": 0,
+        "markup": 4.96,
+        "receiveAmount": 1.46
+      },
+      "western-union": {
+        "rate": 0.0150942,
+        "fee": 0,
+        "markup": 1.74,
+        "receiveAmount": 1.51
+      }
+    }
   }
 ]
