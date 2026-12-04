@@ -17123,10 +17123,10 @@
     "date": "2026-12-04",
     "providers": {
       "lemfi": {
-        "rate": 0.5365,
+        "rate": 0.5373,
         "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 53.65
+        "markup": 0.73,
+        "receiveAmount": 53.73
       },
       "taptap-send": {
         "rate": 0.527,
@@ -17135,58 +17135,58 @@
         "receiveAmount": 52.7
       },
       "western-union": {
-        "rate": 0.525414,
+        "rate": 0.525765,
         "fee": 1.99,
-        "markup": 2.8,
-        "receiveAmount": 51.5
+        "markup": 2.73,
+        "receiveAmount": 51.53
       },
       "bmo": {
-        "rate": 0.522311,
+        "rate": 0.522758,
         "fee": 0,
-        "markup": 3.37,
-        "receiveAmount": 52.23
+        "markup": 3.29,
+        "receiveAmount": 52.28
       },
       "worldremit": {
-        "rate": 0.527261,
+        "rate": 0.527708,
         "fee": 3.99,
-        "markup": 2.46,
-        "receiveAmount": 50.62
+        "markup": 2.38,
+        "receiveAmount": 50.67
       },
       "remitly": {
-        "rate": 0.537663,
+        "rate": 0.538007,
         "fee": 0,
-        "markup": 0.53,
-        "receiveAmount": 53.77
-      },
-      "td-bank": {
-        "rate": 0.525363,
-        "fee": 0,
-        "markup": 2.81,
-        "receiveAmount": 52.54
-      },
-      "xoom": {
-        "rate": 0.499628,
-        "fee": 2.99,
-        "markup": 7.57,
-        "receiveAmount": 48.47
-      },
-      "paypal": {
-        "rate": 0.515037,
-        "fee": 2.99,
-        "markup": 4.72,
-        "receiveAmount": 49.96
-      },
-      "instarem": {
-        "rate": 0.53795,
-        "fee": 0,
-        "markup": 0.48,
+        "markup": 0.47,
         "receiveAmount": 53.8
       },
-      "rbc": {
-        "rate": 0.524301,
+      "td-bank": {
+        "rate": 0.525766,
         "fee": 0,
-        "markup": 3.01,
-        "receiveAmount": 52.43
+        "markup": 2.73,
+        "receiveAmount": 52.58
+      },
+      "xoom": {
+        "rate": 0.499956,
+        "fee": 2.99,
+        "markup": 7.51,
+        "receiveAmount": 48.5
+      },
+      "paypal": {
+        "rate": 0.515881,
+        "fee": 2.99,
+        "markup": 4.56,
+        "receiveAmount": 50.05
+      },
+      "instarem": {
+        "rate": 0.538411,
+        "fee": 0,
+        "markup": 0.4,
+        "receiveAmount": 53.84
+      },
+      "rbc": {
+        "rate": 0.525188,
+        "fee": 0,
+        "markup": 2.84,
+        "receiveAmount": 52.52
       }
     }
   }

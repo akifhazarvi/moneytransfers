@@ -6755,16 +6755,16 @@
     "date": "2026-12-04",
     "providers": {
       "western-union": {
-        "rate": 40.5114,
+        "rate": 40.4684,
         "fee": 15,
-        "markup": 0.01,
-        "receiveAmount": 3443.47
+        "markup": 0.12,
+        "receiveAmount": 3439.81
       },
       "al-ansari-exchange": {
-        "rate": 40.425,
+        "rate": 40.375,
         "fee": 18.57,
-        "markup": 0.22,
-        "receiveAmount": 3291.81
+        "markup": 0.35,
+        "receiveAmount": 3287.74
       },
       "paysend": {
         "rate": 39.8463,
@@ -6773,10 +6773,10 @@
         "receiveAmount": 3626.01
       },
       "remitly": {
-        "rate": 40.28,
+        "rate": 40.29,
         "fee": 0,
-        "markup": 0.58,
-        "receiveAmount": 4028
+        "markup": 0.56,
+        "receiveAmount": 4029
       },
       "wise": {
         "rate": 40.448,

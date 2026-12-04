@@ -7077,34 +7077,34 @@
     "date": "2026-12-04",
     "providers": {
       "western-union": {
-        "rate": 22.1159,
+        "rate": 22.2077,
         "fee": 0.99,
-        "markup": 1.59,
-        "receiveAmount": 2189.69
+        "markup": 1.18,
+        "receiveAmount": 2198.79
       },
       "remitly": {
-        "rate": 22.3392,
+        "rate": 22.3884,
         "fee": 1.99,
-        "markup": 0.6,
-        "receiveAmount": 2189.47
+        "markup": 0.38,
+        "receiveAmount": 2194.29
       },
       "xoom": {
-        "rate": 21.5373,
+        "rate": 21.6245,
         "fee": 4.99,
-        "markup": 4.17,
-        "receiveAmount": 2046.26
+        "markup": 3.78,
+        "receiveAmount": 2054.54
       },
       "paypal": {
-        "rate": 21.4799,
+        "rate": 21.4985,
         "fee": 4.99,
-        "markup": 4.42,
-        "receiveAmount": 2040.81
+        "markup": 4.34,
+        "receiveAmount": 2042.57
       },
       "wise": {
-        "rate": 22.4736,
+        "rate": 22.5431,
         "fee": 1.85,
-        "markup": 0,
-        "receiveAmount": 2205.78
+        "markup": -0.31,
+        "receiveAmount": 2212.61
       }
     }
   }

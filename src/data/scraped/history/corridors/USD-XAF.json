@@ -3405,10 +3405,10 @@
     "date": "2026-12-04",
     "providers": {
       "lemfi": {
-        "rate": 595,
+        "rate": 600.5,
         "fee": 0,
-        "markup": 1.81,
-        "receiveAmount": 59500
+        "markup": 1.07,
+        "receiveAmount": 60050
       },
       "taptap-send": {
         "rate": 580,
@@ -3417,10 +3417,10 @@
         "receiveAmount": 58000
       },
       "wise": {
-        "rate": 606.024,
+        "rate": 607.073,
         "fee": 2.8,
-        "markup": -0.01,
-        "receiveAmount": 58905.53
+        "markup": -0.18,
+        "receiveAmount": 59007.5
       }
     }
   }

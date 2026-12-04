@@ -9178,28 +9178,34 @@
     "date": "2026-12-04",
     "providers": {
       "paypal": {
-        "rate": 0.783424,
+        "rate": 0.780459,
         "fee": 6.99,
-        "markup": 3.87,
-        "receiveAmount": 72.87
+        "markup": 4.23,
+        "receiveAmount": 72.59
       },
       "kiwibank": {
-        "rate": 0.800624,
+        "rate": 0.802305,
         "fee": 20,
-        "markup": 1.76,
-        "receiveAmount": 64.05
+        "markup": 1.55,
+        "receiveAmount": 64.18
       },
       "bank-of-new-zealand-nz": {
-        "rate": 0.802104,
+        "rate": 0.803938,
         "fee": 0,
-        "markup": 1.58,
-        "receiveAmount": 80.21
+        "markup": 1.35,
+        "receiveAmount": 80.39
       },
       "westpac-nz": {
-        "rate": 0.799939,
+        "rate": 0.799706,
         "fee": 25,
-        "markup": 1.84,
-        "receiveAmount": 60
+        "markup": 1.87,
+        "receiveAmount": 59.98
+      },
+      "auckland-savings-bank-nz": {
+        "rate": 0.803757,
+        "fee": 5,
+        "markup": 1.37,
+        "receiveAmount": 76.36
       }
     }
   }

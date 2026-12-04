@@ -6562,28 +6562,28 @@
     "date": "2026-12-04",
     "providers": {
       "hsbc-sg": {
-        "rate": 14129,
+        "rate": 14093.9,
         "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 1412903.2
+        "markup": 1.03,
+        "receiveAmount": 1409389.6
       },
       "western-union": {
-        "rate": 14206.1,
+        "rate": 14183.6,
         "fee": 3,
-        "markup": 0.24,
-        "receiveAmount": 1377989.08
+        "markup": 0.4,
+        "receiveAmount": 1375807.65
       },
       "instarem": {
-        "rate": 14231.9,
+        "rate": 14196.5,
         "fee": 0.62,
-        "markup": 0.06,
-        "receiveAmount": 1414366.92
+        "markup": 0.31,
+        "receiveAmount": 1410849.66
       },
       "ocbc": {
-        "rate": 13902.5,
+        "rate": 13865.4,
         "fee": 0,
-        "markup": 2.38,
-        "receiveAmount": 1390246.4
+        "markup": 2.64,
+        "receiveAmount": 1386535.6
       }
     }
   }

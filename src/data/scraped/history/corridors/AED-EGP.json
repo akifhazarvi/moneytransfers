@@ -6281,16 +6281,16 @@
     "date": "2026-12-04",
     "providers": {
       "western-union": {
-        "rate": 14.4325,
+        "rate": 14.4322,
         "fee": 15,
         "markup": 1.72,
-        "receiveAmount": 1226.76
+        "receiveAmount": 1226.74
       },
       "al-ansari-exchange": {
-        "rate": 14.55,
+        "rate": 14.5,
         "fee": 17.38,
-        "markup": 0.92,
-        "receiveAmount": 1202.12
+        "markup": 1.26,
+        "receiveAmount": 1197.99
       },
       "e-and-money": {
         "rate": 15.2606,
@@ -6305,10 +6305,10 @@
         "receiveAmount": 1443.42
       },
       "remitly": {
-        "rate": 14.63,
+        "rate": 14.62,
         "fee": 6,
-        "markup": 0.37,
-        "receiveAmount": 1375.22
+        "markup": 0.44,
+        "receiveAmount": 1374.28
       },
       "wise": {
         "rate": 14.6549,
