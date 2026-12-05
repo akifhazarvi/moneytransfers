@@ -5201,5 +5201,28 @@
         "receiveAmount": 37000
       }
     }
+  },
+  {
+    "date": "2026-12-05",
+    "providers": {
+      "paysend": {
+        "rate": 383.465,
+        "fee": 0,
+        "markup": -3.83,
+        "receiveAmount": 38346.51
+      },
+      "remitly": {
+        "rate": 388.11,
+        "fee": 5,
+        "markup": -5.01,
+        "receiveAmount": 36870.45
+      },
+      "taptap-send": {
+        "rate": 370,
+        "fee": 0,
+        "markup": -0.11,
+        "receiveAmount": 37000
+      }
+    }
   }
 ]

@@ -1,29 +1,29 @@
 {
-  "dataAsOf": "2026-12-04",
-  "corridorsScored": 203,
+  "dataAsOf": "2026-12-05",
+  "corridorsScored": 198,
   "corridorsWithAnyScore": 1065,
-  "singleProviderReadings": 862,
+  "singleProviderReadings": 867,
   "bands": {
-    "exceptional": 10,
-    "great": 54,
+    "exceptional": 8,
+    "great": 50,
     "good": 44,
-    "typical": 32,
+    "typical": 33,
     "poor": 63
   },
-  "goodOrBetterPct": 53,
+  "goodOrBetterPct": 52,
   "confidence": {
-    "high": 203,
+    "high": 198,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 252,
+  "medianDaysObserved": 253,
   "example": {
     "pair": "USD-INR",
     "score": {
-      "score": 44,
+      "score": 45,
       "band": "typical",
       "headline": "Typical time to send",
-      "explanation": "Best rate -0.48% vs the 30-day average, 15% up the 90-day range. Rates are improving — +0.20% week on week. Today's best beats the median provider by +1.86%.",
+      "explanation": "Best rate -0.42% vs the 30-day average, 15% up the 90-day range. Rates are improving — +0.14% week on week. Today's best beats the median provider by +2.11%.",
       "components": [
         {
           "key": "range",
@@ -36,25 +36,25 @@
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 41.95821573350598,
-          "detail": "-0.48% vs the 30-day average"
+          "score": 42.91684992570444,
+          "detail": "-0.42% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 95.17220707010823,
-          "detail": "today's best beats the median provider by +1.86%"
+          "score": 100,
+          "detail": "today's best beats the median provider by +2.11%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 55.080586658767444,
-          "detail": "improving — +0.20% week on week"
+          "score": 53.58098624814851,
+          "detail": "improving — +0.14% week on week"
         }
       ],
-      "daysObserved": 258,
+      "daysObserved": 259,
       "rangeWindowDays": 90,
       "confidence": "high"
     }

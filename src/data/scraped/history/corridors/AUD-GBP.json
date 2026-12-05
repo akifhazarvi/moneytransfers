@@ -18616,5 +18616,82 @@
         "receiveAmount": 49.35
       }
     }
+  },
+  {
+    "date": "2026-12-05",
+    "providers": {
+      "lemfi": {
+        "rate": 0.5031,
+        "fee": 0,
+        "markup": 0.74,
+        "receiveAmount": 50.31
+      },
+      "taptap-send": {
+        "rate": 0.509,
+        "fee": 0,
+        "markup": -0.42,
+        "receiveAmount": 50.9
+      },
+      "anz": {
+        "rate": 0.490729,
+        "fee": 0,
+        "markup": 3.18,
+        "receiveAmount": 49.07
+      },
+      "commonwealth-bank": {
+        "rate": 0.489351,
+        "fee": 0,
+        "markup": 3.45,
+        "receiveAmount": 48.94
+      },
+      "worldremit": {
+        "rate": 0.507,
+        "fee": 1.99,
+        "markup": -0.03,
+        "receiveAmount": 49.69
+      },
+      "hsbc": {
+        "rate": 0.4952,
+        "fee": 0,
+        "markup": 2.3,
+        "receiveAmount": 49.52
+      },
+      "nab": {
+        "rate": 0.4908,
+        "fee": 0,
+        "markup": 3.17,
+        "receiveAmount": 49.08
+      },
+      "remitly": {
+        "rate": 0.5054,
+        "fee": 0.89,
+        "markup": 0.29,
+        "receiveAmount": 50.09
+      },
+      "instarem": {
+        "rate": 0.507213,
+        "fee": 0.5,
+        "markup": -0.07,
+        "receiveAmount": 50.47
+      },
+      "western-union": {
+        "rate": 0.497372,
+        "fee": 0.99,
+        "markup": 1.87,
+        "receiveAmount": 49.24
+      },
+      "paypal": {
+        "rate": 0.485611,
+        "fee": 5,
+        "markup": 4.19,
+        "receiveAmount": 46.13
+      },
+      "xoom": {
+        "rate": 0.5069,
+        "fee": 0,
+        "markup": -0.01,
+        "receiveAmount": 50.69
+      }
+    }
   }
 ]
