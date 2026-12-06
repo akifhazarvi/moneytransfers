@@ -25444,20 +25444,20 @@
       "moneygram": {
         "rate": 0.7669,
         "fee": 1.99,
-        "markup": 0.35,
+        "markup": 0.4,
         "receiveAmount": 75.16
       },
       "boss-money": {
         "rate": 0.7503,
         "fee": 2.49,
-        "markup": 2.51,
+        "markup": 2.55,
         "receiveAmount": 73.16
       },
       "xe": {
-        "rate": 0.7645,
+        "rate": 0.7569,
         "fee": 0,
-        "markup": 0.66,
-        "receiveAmount": 76.45
+        "markup": 1.7,
+        "receiveAmount": 75.69
       },
       "western-union": {
         "rate": 0.7591,
@@ -25468,7 +25468,7 @@
       "currencyfair": {
         "rate": 0.7647,
         "fee": 3.27,
-        "markup": 0.64,
+        "markup": 0.68,
         "receiveAmount": 73.97
       },
       "worldremit": {
@@ -25480,7 +25480,7 @@
       "paysend": {
         "rate": 0.769105,
         "fee": 1.99,
-        "markup": 0.06,
+        "markup": 0.11,
         "receiveAmount": 75.38
       },
       "remitly": {
@@ -25490,10 +25490,10 @@
         "receiveAmount": 74.34
       },
       "revolut": {
-        "rate": 0.76851,
+        "rate": 0.770278,
         "fee": 1.75,
-        "markup": 0.14,
-        "receiveAmount": 75.51
+        "markup": -0.04,
+        "receiveAmount": 75.68
       },
       "wise": {
         "rate": 0.769971,
