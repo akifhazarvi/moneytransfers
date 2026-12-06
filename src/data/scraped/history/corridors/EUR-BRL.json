@@ -23397,5 +23397,88 @@
         "receiveAmount": 606.08
       }
     }
+  },
+  {
+    "date": "2026-12-06",
+    "providers": {
+      "lemfi": {
+        "rate": 6.16,
+        "fee": 0,
+        "markup": 0.03,
+        "receiveAmount": 616
+      },
+      "remitly": {
+        "rate": 6.1569,
+        "fee": 1.99,
+        "markup": 0.08,
+        "receiveAmount": 603.44
+      },
+      "ria": {
+        "rate": 6.11,
+        "fee": 0.9,
+        "markup": 0.84,
+        "receiveAmount": 605.5
+      },
+      "moneygram": {
+        "rate": 6.01,
+        "fee": 1.99,
+        "markup": 2.46,
+        "receiveAmount": 589.04
+      },
+      "western-union": {
+        "rate": 5.62584,
+        "fee": 0.99,
+        "markup": 8.7,
+        "receiveAmount": 557.01
+      },
+      "bnp": {
+        "rate": 5.9277,
+        "fee": 0,
+        "markup": 3.8,
+        "receiveAmount": 592.77
+      },
+      "sparkasse": {
+        "rate": 5.84314,
+        "fee": 42.5,
+        "markup": 5.17,
+        "receiveAmount": 335.98
+      },
+      "instarem": {
+        "rate": 6.12051,
+        "fee": 0,
+        "markup": 0.67,
+        "receiveAmount": 612.05
+      },
+      "la-banque-postale": {
+        "rate": 5.71729,
+        "fee": 37.9,
+        "markup": 7.22,
+        "receiveAmount": 355.04
+      },
+      "skrill": {
+        "rate": 5.9677,
+        "fee": 0,
+        "markup": 3.15,
+        "receiveAmount": 596.77
+      },
+      "paypal": {
+        "rate": 5.86093,
+        "fee": 3.99,
+        "markup": 4.88,
+        "receiveAmount": 562.71
+      },
+      "xoom": {
+        "rate": 5.9889,
+        "fee": 2.99,
+        "markup": 2.81,
+        "receiveAmount": 580.98
+      },
+      "wise": {
+        "rate": 6.17563,
+        "fee": 1.86,
+        "markup": -0.22,
+        "receiveAmount": 606.08
+      }
+    }
   }
 ]
