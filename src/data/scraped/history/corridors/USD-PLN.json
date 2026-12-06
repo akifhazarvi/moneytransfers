@@ -8329,10 +8329,10 @@
         "receiveAmount": 395.77
       },
       "remitly": {
-        "rate": 4.035,
+        "rate": 4.0323,
         "fee": 0.99,
-        "markup": 1.8,
-        "receiveAmount": 399.51
+        "markup": 1.86,
+        "receiveAmount": 399.24
       },
       "paypal": {
         "rate": 3.92555,
@@ -8341,22 +8341,22 @@
         "receiveAmount": 372.97
       },
       "xoom": {
-        "rate": 3.9436,
+        "rate": 3.94451,
         "fee": 4.99,
-        "markup": 4.02,
-        "receiveAmount": 374.68
+        "markup": 4,
+        "receiveAmount": 374.77
       },
       "western-union": {
-        "rate": 4.0339,
+        "rate": 4.03483,
         "fee": 0.99,
-        "markup": 1.83,
-        "receiveAmount": 399.4
+        "markup": 1.8,
+        "receiveAmount": 399.49
       },
       "wise": {
-        "rate": 4.10905,
+        "rate": 4.11,
         "fee": 1.71,
-        "markup": 0,
-        "receiveAmount": 403.88
+        "markup": -0.03,
+        "receiveAmount": 403.97
       }
     }
   }

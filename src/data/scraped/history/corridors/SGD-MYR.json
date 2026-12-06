@@ -6927,28 +6927,28 @@
     "date": "2026-12-06",
     "providers": {
       "instarem": {
-        "rate": 3.23328,
+        "rate": 3.23483,
         "fee": 0.55,
-        "markup": 0.01,
-        "receiveAmount": 321.55
+        "markup": -0.04,
+        "receiveAmount": 321.7
       },
       "hsbc-sg": {
-        "rate": 3.22931,
+        "rate": 3.23085,
         "fee": 0,
-        "markup": 0.13,
-        "receiveAmount": 322.93
+        "markup": 0.08,
+        "receiveAmount": 323.09
       },
       "paypal": {
-        "rate": 3.07526,
+        "rate": 3.07534,
         "fee": 6.46,
         "markup": 4.89,
-        "receiveAmount": 287.66
+        "receiveAmount": 287.67
       },
       "uob": {
-        "rate": 3.17755,
+        "rate": 3.17908,
         "fee": 30,
-        "markup": 1.73,
-        "receiveAmount": 222.43
+        "markup": 1.68,
+        "receiveAmount": 222.54
       }
     }
   }

@@ -26962,7 +26962,7 @@
       "lemfi": {
         "rate": 0.915,
         "fee": 0,
-        "markup": 0.9,
+        "markup": 0.95,
         "receiveAmount": 91.5
       },
       "moneygram": {
@@ -26984,10 +26984,10 @@
         "receiveAmount": 91.73
       },
       "western-union": {
-        "rate": 0.9162,
+        "rate": 0.916454,
         "fee": 0.99,
-        "markup": 0.77,
-        "receiveAmount": 90.71
+        "markup": 0.75,
+        "receiveAmount": 90.74
       },
       "xoom": {
         "rate": 0.8385,
@@ -27008,10 +27008,10 @@
         "receiveAmount": 90.41
       },
       "remitly": {
-        "rate": 0.9168,
+        "rate": 0.9169,
         "fee": 2.99,
-        "markup": 0.71,
-        "receiveAmount": 88.94
+        "markup": 0.7,
+        "receiveAmount": 88.95
       },
       "revolut": {
         "rate": 0.92524,
@@ -27020,10 +27020,10 @@
         "receiveAmount": 90.9
       },
       "wise": {
-        "rate": 0.923574,
+        "rate": 0.923873,
         "fee": 1.35,
-        "markup": -0.03,
-        "receiveAmount": 91.11
+        "markup": -0.06,
+        "receiveAmount": 91.14
       },
       "ria": {
         "rate": 0.903025,
@@ -27038,28 +27038,28 @@
         "receiveAmount": 90.2
       },
       "chase": {
-        "rate": 0.8965,
+        "rate": 0.896748,
         "fee": 5,
-        "markup": 2.91,
-        "receiveAmount": 85.17
+        "markup": 2.88,
+        "receiveAmount": 85.19
       },
       "paypal": {
-        "rate": 0.883825,
+        "rate": 0.883661,
         "fee": 4.99,
-        "markup": 4.28,
-        "receiveAmount": 83.97
+        "markup": 4.3,
+        "receiveAmount": 83.96
       },
       "instarem": {
-        "rate": 0.917213,
+        "rate": 0.917467,
         "fee": 0,
-        "markup": 0.66,
-        "receiveAmount": 91.72
+        "markup": 0.64,
+        "receiveAmount": 91.75
       },
       "wells-fargo": {
-        "rate": 0.895268,
+        "rate": 0.895516,
         "fee": 0,
-        "markup": 3.04,
-        "receiveAmount": 89.53
+        "markup": 3.01,
+        "receiveAmount": 89.55
       }
     }
   }

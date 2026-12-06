@@ -23404,14 +23404,14 @@
       "lemfi": {
         "rate": 6.16,
         "fee": 0,
-        "markup": 0.03,
+        "markup": 0.15,
         "receiveAmount": 616
       },
       "remitly": {
-        "rate": 6.1569,
+        "rate": 6.1506,
         "fee": 1.99,
-        "markup": 0.08,
-        "receiveAmount": 603.44
+        "markup": 0.18,
+        "receiveAmount": 602.82
       },
       "ria": {
         "rate": 6.15,
@@ -23420,46 +23420,46 @@
         "receiveAmount": 609.47
       },
       "moneygram": {
-        "rate": 6.01,
+        "rate": 6.0075,
         "fee": 1.99,
-        "markup": 2.46,
-        "receiveAmount": 589.04
+        "markup": 2.51,
+        "receiveAmount": 588.79
       },
       "western-union": {
-        "rate": 5.62584,
+        "rate": 5.6235,
         "fee": 0.99,
-        "markup": 8.7,
-        "receiveAmount": 557.01
+        "markup": 8.74,
+        "receiveAmount": 556.78
       },
       "bnp": {
-        "rate": 5.9277,
+        "rate": 5.92523,
         "fee": 0,
-        "markup": 3.8,
-        "receiveAmount": 592.77
+        "markup": 3.84,
+        "receiveAmount": 592.52
       },
       "sparkasse": {
-        "rate": 5.84314,
+        "rate": 5.8407,
         "fee": 42.5,
-        "markup": 5.17,
-        "receiveAmount": 335.98
+        "markup": 5.21,
+        "receiveAmount": 335.84
       },
       "instarem": {
-        "rate": 6.12051,
+        "rate": 6.11796,
         "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 612.05
+        "markup": 0.71,
+        "receiveAmount": 611.8
       },
       "la-banque-postale": {
-        "rate": 5.71729,
+        "rate": 5.71491,
         "fee": 37.9,
-        "markup": 7.22,
-        "receiveAmount": 355.04
+        "markup": 7.25,
+        "receiveAmount": 354.9
       },
       "skrill": {
-        "rate": 5.9677,
+        "rate": 5.9636,
         "fee": 0,
-        "markup": 3.15,
-        "receiveAmount": 596.77
+        "markup": 3.22,
+        "receiveAmount": 596.36
       },
       "paypal": {
         "rate": 5.86093,
@@ -23468,16 +23468,16 @@
         "receiveAmount": 562.71
       },
       "xoom": {
-        "rate": 5.9889,
+        "rate": 5.98835,
         "fee": 2.99,
-        "markup": 2.81,
-        "receiveAmount": 580.98
+        "markup": 2.82,
+        "receiveAmount": 580.93
       },
       "wise": {
-        "rate": 6.17563,
+        "rate": 6.17278,
         "fee": 1.86,
-        "markup": -0.22,
-        "receiveAmount": 606.08
+        "markup": -0.18,
+        "receiveAmount": 605.8
       }
     }
   }

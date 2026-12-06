@@ -17534,10 +17534,10 @@
     "date": "2026-12-06",
     "providers": {
       "remitly": {
-        "rate": 3778.09,
+        "rate": 3774.25,
         "fee": 2.99,
-        "markup": 0.72,
-        "receiveAmount": 366512.51
+        "markup": 0.82,
+        "receiveAmount": 366139.99
       },
       "ria": {
         "rate": 3787.67,
@@ -17552,34 +17552,34 @@
         "receiveAmount": 363000
       },
       "instarem": {
-        "rate": 3764.77,
+        "rate": 3753.85,
         "fee": 0,
-        "markup": 1.07,
-        "receiveAmount": 376476.64
+        "markup": 1.36,
+        "receiveAmount": 375384.58
       },
       "western-union": {
-        "rate": 3685.42,
+        "rate": 3674.73,
         "fee": 1.99,
-        "markup": 3.16,
-        "receiveAmount": 361207.64
+        "markup": 3.44,
+        "receiveAmount": 360159.87
       },
       "bnp": {
-        "rate": 3642.32,
+        "rate": 3631.75,
         "fee": 0,
-        "markup": 4.29,
-        "receiveAmount": 364232
+        "markup": 4.57,
+        "receiveAmount": 363175.45
       },
       "xoom": {
-        "rate": 3690.2,
+        "rate": 3697.24,
         "fee": 2.99,
-        "markup": 3.03,
-        "receiveAmount": 357986.21
+        "markup": 2.85,
+        "receiveAmount": 358669.19
       },
       "wise": {
-        "rate": 3792.12,
+        "rate": 3780.12,
         "fee": 3.26,
-        "markup": 0.35,
-        "receiveAmount": 366849.69
+        "markup": 0.67,
+        "receiveAmount": 365688.81
       }
     }
   }
