@@ -23744,5 +23744,106 @@
         "receiveAmount": 1034.71
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "providers": {
+      "lemfi": {
+        "rate": 10.97,
+        "fee": 0,
+        "markup": 0.2,
+        "receiveAmount": 1097
+      },
+      "remitly": {
+        "rate": 10.75,
+        "fee": 2.49,
+        "markup": 2.2,
+        "receiveAmount": 1048.23
+      },
+      "ria": {
+        "rate": 10.8428,
+        "fee": 0.49,
+        "markup": 1.36,
+        "receiveAmount": 1078.97
+      },
+      "taptap-send": {
+        "rate": 10.85,
+        "fee": 0,
+        "markup": 1.29,
+        "receiveAmount": 1085
+      },
+      "deutsche-bank": {
+        "rate": 10.7767,
+        "fee": 36.55,
+        "markup": 1.96,
+        "receiveAmount": 683.78
+      },
+      "abn-amro-bank": {
+        "rate": 10.8844,
+        "fee": 19,
+        "markup": 0.98,
+        "receiveAmount": 881.64
+      },
+      "bnp": {
+        "rate": 10.8446,
+        "fee": 0,
+        "markup": 1.34,
+        "receiveAmount": 1084.46
+      },
+      "rabobank": {
+        "rate": 10.8388,
+        "fee": 16,
+        "markup": 1.39,
+        "receiveAmount": 910.46
+      },
+      "moneygram": {
+        "rate": 10.8416,
+        "fee": 0,
+        "markup": 1.37,
+        "receiveAmount": 1084.16
+      },
+      "commerzbank": {
+        "rate": 10.6459,
+        "fee": 12.5,
+        "markup": 3.15,
+        "receiveAmount": 931.52
+      },
+      "western-union": {
+        "rate": 10.7588,
+        "fee": 0.99,
+        "markup": 2.12,
+        "receiveAmount": 1065.23
+      },
+      "la-banque-postale": {
+        "rate": 10.7247,
+        "fee": 37.9,
+        "markup": 2.43,
+        "receiveAmount": 666
+      },
+      "xoom": {
+        "rate": 10.669,
+        "fee": 1.49,
+        "markup": 2.94,
+        "receiveAmount": 1051
+      },
+      "lacaixa": {
+        "rate": 10.7101,
+        "fee": 42,
+        "markup": 2.56,
+        "receiveAmount": 621.19
+      },
+      "sabadell": {
+        "rate": 10.6612,
+        "fee": 22,
+        "markup": 3.01,
+        "receiveAmount": 831.57
+      },
+      "wise": {
+        "rate": 11.0085,
+        "fee": 6,
+        "markup": -0.15,
+        "receiveAmount": 1034.8
+      }
+    }
   }
 ]

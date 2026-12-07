@@ -1,29 +1,29 @@
 {
-  "dataAsOf": "2026-12-06",
+  "dataAsOf": "2026-12-07",
   "corridorsScored": 194,
   "corridorsWithAnyScore": 1065,
   "singleProviderReadings": 871,
   "bands": {
-    "exceptional": 7,
-    "great": 51,
-    "good": 40,
-    "typical": 31,
-    "poor": 65
+    "exceptional": 6,
+    "great": 47,
+    "good": 44,
+    "typical": 33,
+    "poor": 64
   },
-  "goodOrBetterPct": 51,
+  "goodOrBetterPct": 50,
   "confidence": {
     "high": 194,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 254,
+  "medianDaysObserved": 255,
   "example": {
     "pair": "USD-INR",
     "score": {
       "score": 46,
       "band": "typical",
       "headline": "Typical time to send",
-      "explanation": "Best rate -0.27% vs the 30-day average, 17% up the 90-day range. Rates are improving — +0.11% week on week. Today's best beats the median provider by +2.24%.",
+      "explanation": "Best rate -0.24% vs the 30-day average, 17% up the 90-day range. Rates are flat over the past week. Today's best beats the median provider by +2.24%.",
       "components": [
         {
           "key": "range",
@@ -36,8 +36,8 @@
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 45.48562861989255,
-          "detail": "-0.27% vs the 30-day average"
+          "score": 45.99648991196183,
+          "detail": "-0.24% vs the 30-day average"
         },
         {
           "key": "competitiveness",
@@ -50,11 +50,11 @@
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 52.75654786435566,
-          "detail": "improving — +0.11% week on week"
+          "score": 51.59624613338487,
+          "detail": "flat over the past week"
         }
       ],
-      "daysObserved": 260,
+      "daysObserved": 261,
       "rangeWindowDays": 90,
       "confidence": "high"
     }

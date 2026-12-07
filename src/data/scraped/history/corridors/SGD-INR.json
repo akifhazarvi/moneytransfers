@@ -16964,5 +16964,40 @@
         "receiveAmount": 7104.57
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "providers": {
+      "ria": {
+        "rate": 71.68,
+        "fee": 0,
+        "markup": 0.06,
+        "receiveAmount": 7168
+      },
+      "hsbc-sg": {
+        "rate": 71.0995,
+        "fee": 0,
+        "markup": 0.87,
+        "receiveAmount": 7109.95
+      },
+      "ocbc": {
+        "rate": 69.4231,
+        "fee": 0,
+        "markup": 3.21,
+        "receiveAmount": 6942.31
+      },
+      "instarem": {
+        "rate": 71.7436,
+        "fee": 0.55,
+        "markup": -0.03,
+        "receiveAmount": 7134.9
+      },
+      "wise": {
+        "rate": 71.7217,
+        "fee": 1.07,
+        "markup": 0,
+        "receiveAmount": 7095.43
+      }
+    }
   }
 ]

@@ -27740,5 +27740,112 @@
         "receiveAmount": 5819.84
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "providers": {
+      "lemfi": {
+        "rate": 63.4,
+        "fee": 0,
+        "markup": 1.24,
+        "receiveAmount": 6340
+      },
+      "moneygram": {
+        "rate": 63.5746,
+        "fee": 8,
+        "markup": 0.76,
+        "receiveAmount": 5848.86
+      },
+      "ria": {
+        "rate": 63.5746,
+        "fee": 1.9,
+        "markup": 0.97,
+        "receiveAmount": 6236.67
+      },
+      "boss-money": {
+        "rate": 63.5261,
+        "fee": 2.49,
+        "markup": 0.84,
+        "receiveAmount": 6194.43
+      },
+      "western-union": {
+        "rate": 62.2643,
+        "fee": 1.99,
+        "markup": 3.01,
+        "receiveAmount": 6102.52
+      },
+      "currencyfair": {
+        "rate": 63.64,
+        "fee": 1.26,
+        "markup": 0.66,
+        "receiveAmount": 6283.81
+      },
+      "worldremit": {
+        "rate": 62.9961,
+        "fee": 0.99,
+        "markup": 1.87,
+        "receiveAmount": 6237.24
+      },
+      "xe": {
+        "rate": 63.5745,
+        "fee": 0.99,
+        "markup": 0.76,
+        "receiveAmount": 6294.51
+      },
+      "paysend": {
+        "rate": 63.9153,
+        "fee": 0,
+        "markup": 0.23,
+        "receiveAmount": 6391.53
+      },
+      "sendwave": {
+        "rate": 63.0326,
+        "fee": 0.99,
+        "markup": 1.61,
+        "receiveAmount": 6240.86
+      },
+      "remitly": {
+        "rate": 62.05,
+        "fee": 0,
+        "markup": 3.34,
+        "receiveAmount": 6205
+      },
+      "revolut": {
+        "rate": 63.7138,
+        "fee": 1.75,
+        "markup": 0.55,
+        "receiveAmount": 6259.88
+      },
+      "wise": {
+        "rate": 64.2045,
+        "fee": 1.57,
+        "markup": -0.02,
+        "receiveAmount": 6319.65
+      },
+      "taptap-send": {
+        "rate": 63,
+        "fee": 0,
+        "markup": 1.86,
+        "receiveAmount": 6300
+      },
+      "wells-fargo": {
+        "rate": 62.1957,
+        "fee": 0,
+        "markup": 3.11,
+        "receiveAmount": 6219.57
+      },
+      "instarem": {
+        "rate": 63.0061,
+        "fee": 0,
+        "markup": 1.85,
+        "receiveAmount": 6300.61
+      },
+      "paypal": {
+        "rate": 61.2705,
+        "fee": 4.99,
+        "markup": 4.55,
+        "receiveAmount": 5821.31
+      }
+    }
   }
 ]

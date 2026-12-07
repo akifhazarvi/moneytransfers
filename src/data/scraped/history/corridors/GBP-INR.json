@@ -45068,5 +45068,106 @@
         "receiveAmount": 11951.8
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "providers": {
+      "remitly": {
+        "rate": 120.39,
+        "fee": 1.99,
+        "markup": 0.25,
+        "receiveAmount": 11799.42
+      },
+      "ria": {
+        "rate": 120.01,
+        "fee": 1.5,
+        "markup": 0.56,
+        "receiveAmount": 11820.99
+      },
+      "hsbc": {
+        "rate": 119.395,
+        "fee": 0,
+        "markup": 1.07,
+        "receiveAmount": 11939.52
+      },
+      "rbs": {
+        "rate": 117.863,
+        "fee": 10,
+        "markup": 2.34,
+        "receiveAmount": 10607.7
+      },
+      "western-union": {
+        "rate": 120.257,
+        "fee": 1.99,
+        "markup": 0.36,
+        "receiveAmount": 11786.35
+      },
+      "paypal": {
+        "rate": 115.298,
+        "fee": 2.99,
+        "markup": 4.47,
+        "receiveAmount": 11185.06
+      },
+      "monese": {
+        "rate": 120.396,
+        "fee": 3,
+        "markup": 0.24,
+        "receiveAmount": 11678.4
+      },
+      "santander": {
+        "rate": 117.262,
+        "fee": 25,
+        "markup": 2.84,
+        "receiveAmount": 8794.62
+      },
+      "natwest": {
+        "rate": 117.865,
+        "fee": 10,
+        "markup": 2.34,
+        "receiveAmount": 10607.88
+      },
+      "lloyds": {
+        "rate": 116.287,
+        "fee": 9.5,
+        "markup": 3.65,
+        "receiveAmount": 10523.98
+      },
+      "xoom": {
+        "rate": 119.411,
+        "fee": 1.99,
+        "markup": 1.06,
+        "receiveAmount": 11703.45
+      },
+      "worldremit": {
+        "rate": 120.679,
+        "fee": 0.99,
+        "markup": 0.01,
+        "receiveAmount": 11948.4
+      },
+      "nationwide": {
+        "rate": 118.338,
+        "fee": 15,
+        "markup": 1.95,
+        "receiveAmount": 10058.71
+      },
+      "skrill": {
+        "rate": 119.917,
+        "fee": 0,
+        "markup": 0.64,
+        "receiveAmount": 11991.73
+      },
+      "barclays": {
+        "rate": 117.357,
+        "fee": 0,
+        "markup": 2.76,
+        "receiveAmount": 11735.71
+      },
+      "wise": {
+        "rate": 120.691,
+        "fee": 1.04,
+        "markup": 0,
+        "receiveAmount": 11943.58
+      }
+    }
   }
 ]

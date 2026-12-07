@@ -12357,5 +12357,88 @@
         "receiveAmount": 430.14
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "providers": {
+      "commerzbank": {
+        "rate": 4.37814,
+        "fee": 12.5,
+        "markup": 1.56,
+        "receiveAmount": 383.09
+      },
+      "paypal": {
+        "rate": 4.23958,
+        "fee": 3.99,
+        "markup": 4.67,
+        "receiveAmount": 407.04
+      },
+      "rabobank": {
+        "rate": 4.3992,
+        "fee": 16,
+        "markup": 1.08,
+        "receiveAmount": 369.53
+      },
+      "western-union": {
+        "rate": 4.36893,
+        "fee": 2.99,
+        "markup": 1.76,
+        "receiveAmount": 423.83
+      },
+      "bnp": {
+        "rate": 4.38837,
+        "fee": 0,
+        "markup": 1.33,
+        "receiveAmount": 438.84
+      },
+      "lacaixa": {
+        "rate": 4.34121,
+        "fee": 42,
+        "markup": 2.39,
+        "receiveAmount": 251.79
+      },
+      "skrill": {
+        "rate": 4.23592,
+        "fee": 0,
+        "markup": 4.75,
+        "receiveAmount": 423.59
+      },
+      "deutsche-bank": {
+        "rate": 4.38138,
+        "fee": 36.55,
+        "markup": 1.48,
+        "receiveAmount": 278
+      },
+      "monese": {
+        "rate": 4.4465,
+        "fee": 3,
+        "markup": 0.02,
+        "receiveAmount": 431.31
+      },
+      "xoom": {
+        "rate": 4.35591,
+        "fee": 1.99,
+        "markup": 2.06,
+        "receiveAmount": 426.92
+      },
+      "sabadell": {
+        "rate": 4.31296,
+        "fee": 22,
+        "markup": 3.02,
+        "receiveAmount": 336.41
+      },
+      "moneygram": {
+        "rate": 4.35955,
+        "fee": 0,
+        "markup": 1.98,
+        "receiveAmount": 435.95
+      },
+      "remitly": {
+        "rate": 4.39758,
+        "fee": 1.99,
+        "markup": 1.12,
+        "receiveAmount": 431.01
+      }
+    }
   }
 ]

@@ -6644,5 +6644,34 @@
         "receiveAmount": 1375859.64
       }
     }
+  },
+  {
+    "date": "2026-12-07",
+    "providers": {
+      "instarem": {
+        "rate": 14211.8,
+        "fee": 0.62,
+        "markup": 0.05,
+        "receiveAmount": 1412369.78
+      },
+      "ocbc": {
+        "rate": 13909.7,
+        "fee": 0,
+        "markup": 2.17,
+        "receiveAmount": 1390973.2
+      },
+      "western-union": {
+        "rate": 14173.3,
+        "fee": 3,
+        "markup": 0.32,
+        "receiveAmount": 1374814.08
+      },
+      "hsbc-sg": {
+        "rate": 14105.3,
+        "fee": 0,
+        "markup": 0.8,
+        "receiveAmount": 1410528
+      }
+    }
   }
 ]
