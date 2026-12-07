@@ -16,6 +16,7 @@ import weekendMarkup from "@/data/scraped/weekend-markup.json";
 import pppIndex from "@/data/scraped/ppp-index.json";
 import { readerSavings, periodLabel } from "@/lib/reader-savings";
 import { DELIVERY_SPEED, DELIVERY_TESTS, speedStudyFinding } from "@/lib/delivery-speed";
+import { offerStudy } from "@/lib/first-transfer-offers";
 import { PageByline } from "@/components/PageByline";
 import { EDITORIAL_AUTHOR_SLUG, pageUpdated } from "@/lib/content-dates";
 
@@ -80,6 +81,14 @@ const DAILY = "Recomputed from the quote archive on every collection and publish
 const AT_PUBLISH = "Recomputed from the latest quotes each time the site is published, which is daily.";
 
 const STUDIES: Study[] = [
+  {
+    title: "First-transfer offers: value and payback",
+    href: "/guides/are-money-transfer-promotions-worth-it",
+    finding: `New-customer offers added a median ${offerStudy.headline.large.medianOfferPct.toFixed(2)}% of the amount sent at about $1,000, but in ${Math.round(offerStudy.headline.large.differentProviderPct)}% of comparisons the top offer came from a provider that paid less than the regular-price leader from the second transfer, and the head start was gone after a median ${offerStudy.headline.large.whenDifferent.medianPaybackTransfers} more transfers.`,
+    basis: `${nf(offerStudy.totals.quotes)} quotes from ${offerStudy.totals.providers} providers and banks on ${offerStudy.totals.routes} routes, as Monito's comparison pages displayed each provider's new-customer offer beside its standard price, archived daily from ${offerStudy.window.from} to ${offerStudy.window.to}. Checked against Ria's own first-transfer rates.`,
+    dataAsOf: offerStudy.generatedAt,
+    updates: "Built by hand from the quote archive; this edition does not change until the next one.",
+  },
   {
     title: "What comparing saved: reader choices, priced",
     href: "/guides/how-much-can-you-save-comparing-money-transfers",

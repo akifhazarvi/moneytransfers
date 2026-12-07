@@ -60,6 +60,7 @@ export function rateHistoryHref(pair: string | undefined | null): string | null 
  * entries in blogPosts. Keep in sync with that directory.
  */
 const STANDALONE_GUIDES = new Set([
+  "are-money-transfer-promotions-worth-it",
   "bank-vs-app-transfer-cost-2026",
   "best-apps-to-send-money-from-us-2026",
   "best-day-to-send-money-abroad",

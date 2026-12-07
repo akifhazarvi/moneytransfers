@@ -186,6 +186,7 @@ const PAGE_UPDATED = {
   "/guides/best-apps-to-send-money-from-us-2026": "2026-10-28",
   "/guides/best-day-to-send-money-abroad": "2026-10-28", // editorial dates (round-4 §2.1); its data range is printed beside it
   "/guides/fx-cost-vs-purchasing-power": "2026-10-28", // editorial dates (round-4 §2.1); its figures carry their own "as of" date
+  "/guides/are-money-transfer-promotions-worth-it": "2026-12-07", // published; its data window is printed beside it
 } as const;
 
 export type DatedPage = keyof typeof PAGE_UPDATED;

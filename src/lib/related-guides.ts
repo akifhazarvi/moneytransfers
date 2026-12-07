@@ -32,6 +32,7 @@ const guideHref = (slug: string) => `/guides/${slug}`;
  * and cannot be a donor (an extra given to it would never render).
  */
 const OWN_ROUTE = new Set([
+  "are-money-transfer-promotions-worth-it",
   "bank-vs-app-transfer-cost-2026",
   "best-apps-to-send-money-from-us-2026",
   "best-day-to-send-money-abroad",

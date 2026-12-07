@@ -12,6 +12,7 @@ import { computeBankVsAppIndex } from "@/lib/bank-vs-app-index";
 import { pppIndex } from "@/lib/ppp-index";
 import { weekendMarkup } from "@/lib/weekend-markup";
 import { readerSavings, periodLabel } from "@/lib/reader-savings";
+import { offerStudy } from "@/lib/first-transfer-offers";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -93,6 +94,7 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
 
   const researchCards = [
     { slug: "how-much-can-you-save-comparing-money-transfers", title: `Compare Money Transfer Rates: How Much You Save (${periodLabel()})`, excerpt: `We priced ${readerSavings.totals.pricedDecisions} real provider choices from ${periodLabel()} against that day's quotes, corridor by corridor. See what comparing was worth, and price your own transfer.`, category: "Research", readTime: "", publishedAt: "2026-10-03", updatedAt: readerSavings.generatedAt },
+    { slug: "are-money-transfer-promotions-worth-it", title: "Are Money Transfer Promotions Worth It?", excerpt: `We tracked every new-customer offer on ${offerStudy.totals.routes} routes for ${offerStudy.window.days} days: what a first-transfer deal adds, and how fast the provider that offers it gives the extra back.`, category: "Research", readTime: "", publishedAt: "2026-12-07", updatedAt: pageUpdated("/guides/are-money-transfer-promotions-worth-it") },
     { slug: "best-apps-to-send-money-from-us-2026", title: "Best Apps to Send Money Internationally from the US (2026)", excerpt: "Independent rankings of money transfer apps by real transfer cost, with provider comparisons for different routes and use cases.", category: "Guides", readTime: "", publishedAt: "2026-06-30", updatedAt: "2026-06-30" },
     { slug: "bank-vs-app-transfer-cost-2026", title: "Banks vs Apps: International Transfer Costs Compared", excerpt: "Compare what banks and specialist apps charge across our tracked corridors. Explore the data, methodology, and full cost breakdown.", category: "Research", readTime: "", publishedAt: "2026-06-21", updatedAt: bankVsApp.dataAsOf.slice(0, 10) },
     { slug: "best-day-to-send-money-abroad", title: "Is It Cheaper to Send Money on a Weekday?", excerpt: "We analysed millions of quotes to see how exchange rate markups change through the week, and which providers charge more at weekends.", category: "Research", readTime: "", publishedAt: "2026-08-14", updatedAt: weekendMarkup.generatedAt.slice(0, 10) },

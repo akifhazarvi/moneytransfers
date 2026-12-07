@@ -1,0 +1,2207 @@
+{
+  "generatedAt": "2026-12-07",
+  "source": "Monito comparison pages as archived by our quote collector (history/quotes-*.json.gz)",
+  "window": {
+    "from": "2026-05-14",
+    "to": "2026-12-06",
+    "days": 204
+  },
+  "buckets": [
+    {
+      "key": "small",
+      "label": "about $100",
+      "minUsd": 50,
+      "maxUsd": 200
+    },
+    {
+      "key": "large",
+      "label": "about $1,000",
+      "minUsd": 500,
+      "maxUsd": 1500
+    }
+  ],
+  "rules": {
+    "minProviders": 3,
+    "minProviderQuotes": 200,
+    "minRouteOffers": 100,
+    "yearOfTransfers": 12
+  },
+  "totals": {
+    "quotes": 244513,
+    "comparisons": 21479,
+    "providers": 40,
+    "routes": 58,
+    "excluded": {
+      "outsideWindow": 736,
+      "hiddenProvider": 403,
+      "suspended": 0,
+      "noMid": 0,
+      "outsideBuckets": 29709,
+      "quarantined": 929
+    }
+  },
+  "headline": {
+    "small": {
+      "quotes": 119314,
+      "offers": 54749,
+      "offerSharePct": 45.9,
+      "medianOfferPct": 2.74,
+      "p25OfferPct": 1.29,
+      "p75OfferPct": 4.3,
+      "offersAboveMidPct": 47.8,
+      "medianStandardCostPct": 2.59,
+      "medianFirstCostPct": 0.05,
+      "comparisons": 11059,
+      "providersPerComparison": 11,
+      "offersPerComparison": 5,
+      "bestFirstIsOfferPct": 94.3,
+      "bestStandardHasNoOfferPct": 64.9,
+      "differentProviderPct": 85.4,
+      "medianExtraOnFirstPct": 1.93,
+      "whenDifferent": {
+        "medianHeadStartPct": 1.8,
+        "medianShortfallPerTransferPct": 1.98,
+        "medianPaybackTransfers": 0.8,
+        "paybackWithin1Pct": 56.9,
+        "paybackWithin3Pct": 85.9,
+        "paybackWithin11Pct": 97.8,
+        "neverPaysBackPct": 0,
+        "aheadAfterYearPct": 2.2,
+        "medianStandardRank": 5,
+        "medianStandardRankPct": 54
+      }
+    },
+    "large": {
+      "quotes": 125199,
+      "offers": 54271,
+      "offerSharePct": 43.3,
+      "medianOfferPct": 0.99,
+      "p25OfferPct": 0.44,
+      "p75OfferPct": 2.12,
+      "offersAboveMidPct": 44.3,
+      "medianStandardCostPct": 1.05,
+      "medianFirstCostPct": 0.11,
+      "comparisons": 10420,
+      "providersPerComparison": 12,
+      "offersPerComparison": 5,
+      "bestFirstIsOfferPct": 91.3,
+      "bestStandardHasNoOfferPct": 72.9,
+      "differentProviderPct": 79.6,
+      "medianExtraOnFirstPct": 1.33,
+      "whenDifferent": {
+        "medianHeadStartPct": 1.32,
+        "medianShortfallPerTransferPct": 0.91,
+        "medianPaybackTransfers": 1.4,
+        "paybackWithin1Pct": 39.3,
+        "paybackWithin3Pct": 74.8,
+        "paybackWithin11Pct": 94,
+        "neverPaysBackPct": 0,
+        "aheadAfterYearPct": 6,
+        "medianStandardRank": 6,
+        "medianStandardRankPct": 50
+      }
+    }
+  },
+  "providers": {
+    "small": [
+      {
+        "slug": "ria",
+        "name": "Ria Money Transfer",
+        "quotes": 3478,
+        "offerSharePct": 100,
+        "medianOfferPct": 4.05,
+        "offersAboveMidPct": 65.7,
+        "medianStandardCostPct": 2.98,
+        "medianFirstCostPct": -0.63,
+        "bestFirstPct": 33.4,
+        "bestStandardPct": 6
+      },
+      {
+        "slug": "profee",
+        "name": "Profee",
+        "quotes": 2173,
+        "offerSharePct": 100,
+        "medianOfferPct": 2.07,
+        "offersAboveMidPct": 55.9,
+        "medianStandardCostPct": 1.79,
+        "medianFirstCostPct": -0.13,
+        "bestFirstPct": 17.7,
+        "bestStandardPct": 1.6
+      },
+      {
+        "slug": "remitly",
+        "name": "Remitly",
+        "quotes": 9358,
+        "offerSharePct": 97.9,
+        "medianOfferPct": 4.17,
+        "offersAboveMidPct": 66.3,
+        "medianStandardCostPct": 3.82,
+        "medianFirstCostPct": -0.43,
+        "bestFirstPct": 14.1,
+        "bestStandardPct": 1.8
+      },
+      {
+        "slug": "currencyfair",
+        "name": "CurrencyFair",
+        "quotes": 3898,
+        "offerSharePct": 95.1,
+        "medianOfferPct": 1.29,
+        "offersAboveMidPct": 0,
+        "medianStandardCostPct": 2.1,
+        "medianFirstCostPct": 0.69,
+        "bestFirstPct": 3.1,
+        "bestStandardPct": 1.5
+      },
+      {
+        "slug": "western-union",
+        "name": "Western Union",
+        "quotes": 10811,
+        "offerSharePct": 94.9,
+        "medianOfferPct": 2.99,
+        "offersAboveMidPct": 59.3,
+        "medianStandardCostPct": 2.62,
+        "medianFirstCostPct": -0.32,
+        "bestFirstPct": 12.4,
+        "bestStandardPct": 0.9
+      },
+      {
+        "slug": "boss-money",
+        "name": "BOSS Money",
+        "quotes": 3396,
+        "offerSharePct": 94.1,
+        "medianOfferPct": 4.33,
+        "offersAboveMidPct": 66.7,
+        "medianStandardCostPct": 3.52,
+        "medianFirstCostPct": -0.33,
+        "bestFirstPct": 23.1,
+        "bestStandardPct": 4.1
+      },
+      {
+        "slug": "moneygram",
+        "name": "MoneyGram",
+        "quotes": 10431,
+        "offerSharePct": 92,
+        "medianOfferPct": 3.41,
+        "offersAboveMidPct": 74.4,
+        "medianStandardCostPct": 2.74,
+        "medianFirstCostPct": -1.28,
+        "bestFirstPct": 43.2,
+        "bestStandardPct": 3.3
+      },
+      {
+        "slug": "dahabshiil",
+        "name": "Dahabshiil",
+        "quotes": 3527,
+        "offerSharePct": 83.2,
+        "medianOfferPct": 1.97,
+        "offersAboveMidPct": 18.1,
+        "medianStandardCostPct": 2.77,
+        "medianFirstCostPct": 0.98,
+        "bestFirstPct": 8,
+        "bestStandardPct": 12.2
+      },
+      {
+        "slug": "instarem",
+        "name": "Instarem",
+        "quotes": 7980,
+        "offerSharePct": 82.9,
+        "medianOfferPct": 0.55,
+        "offersAboveMidPct": 5.3,
+        "medianStandardCostPct": 0.73,
+        "medianFirstCostPct": 0.19,
+        "bestFirstPct": 6.6,
+        "bestStandardPct": 36.8
+      },
+      {
+        "slug": "sendwave",
+        "name": "Sendwave",
+        "quotes": 4956,
+        "offerSharePct": 47.4,
+        "medianOfferPct": 1.31,
+        "offersAboveMidPct": 20.1,
+        "medianStandardCostPct": 2.1,
+        "medianFirstCostPct": 0.9,
+        "bestFirstPct": 1.3,
+        "bestStandardPct": 1.3
+      },
+      {
+        "slug": "worldremit",
+        "name": "WorldRemit",
+        "quotes": 6631,
+        "offerSharePct": 19.3,
+        "medianOfferPct": 1.73,
+        "offersAboveMidPct": 20.9,
+        "medianStandardCostPct": 2.76,
+        "medianFirstCostPct": 0.87,
+        "bestFirstPct": 4.3,
+        "bestStandardPct": 3.9
+      },
+      {
+        "slug": "paysend",
+        "name": "Paysend",
+        "quotes": 9260,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.9,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 1.8,
+        "bestStandardPct": 27.3
+      },
+      {
+        "slug": "wise",
+        "name": "Wise",
+        "quotes": 7418,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 4.78,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 3
+      },
+      {
+        "slug": "taptap-send",
+        "name": "TapTap Send",
+        "quotes": 7309,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.01,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.6,
+        "bestStandardPct": 28.6
+      },
+      {
+        "slug": "revolut",
+        "name": "Revolut",
+        "quotes": 7217,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.68,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.2,
+        "bestStandardPct": 8.1
+      },
+      {
+        "slug": "xe",
+        "name": "XE Money Transfer",
+        "quotes": 6420,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 4.33,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0.3
+      },
+      {
+        "slug": "xoom",
+        "name": "Xoom",
+        "quotes": 2349,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 6.81,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.4,
+        "bestStandardPct": 13.2
+      },
+      {
+        "slug": "skrill",
+        "name": "Skrill",
+        "quotes": 2279,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 2.7,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 1.9,
+        "bestStandardPct": 8.5
+      },
+      {
+        "slug": "xe-money-transfer-fx",
+        "name": "XE Money Transfer FX",
+        "quotes": 1912,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 3.63,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.6,
+        "bestStandardPct": 2.3
+      },
+      {
+        "slug": "transfergo",
+        "name": "TransferGo",
+        "quotes": 1765,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.75,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.1,
+        "bestStandardPct": 12.4
+      },
+      {
+        "slug": "mukuru",
+        "name": "Mukuru",
+        "quotes": 1573,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 6.12,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.7,
+        "bestStandardPct": 1.5
+      },
+      {
+        "slug": "hsbc",
+        "name": "HSBC",
+        "quotes": 1185,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 22.71,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "ofx",
+        "name": "OFX",
+        "quotes": 995,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 6.63,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.5,
+        "bestStandardPct": 10.1
+      },
+      {
+        "slug": "singx",
+        "name": "SingX",
+        "quotes": 577,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 3.93,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "deutsche-bank",
+        "name": "Deutsche Bank",
+        "quotes": 503,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 29.7,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "koho",
+        "name": "KOHO",
+        "quotes": 390,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.61,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0.5
+      },
+      {
+        "slug": "postfinance",
+        "name": "PostFinance",
+        "quotes": 384,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 21.24,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "pnb-europe",
+        "name": "PNB Europe",
+        "quotes": 374,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 28.2,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "halifax",
+        "name": "Halifax",
+        "quotes": 278,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 26.86,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "currencies-direct",
+        "name": "Currencies Direct",
+        "quotes": 200,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.42,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      }
+    ],
+    "large": [
+      {
+        "slug": "currencyfair",
+        "name": "CurrencyFair",
+        "quotes": 3321,
+        "offerSharePct": 100,
+        "medianOfferPct": 0.16,
+        "offersAboveMidPct": 0,
+        "medianStandardCostPct": 0.84,
+        "medianFirstCostPct": 0.69,
+        "bestFirstPct": 1.2,
+        "bestStandardPct": 1.9
+      },
+      {
+        "slug": "ria",
+        "name": "Ria Money Transfer",
+        "quotes": 3350,
+        "offerSharePct": 99.9,
+        "medianOfferPct": 1.68,
+        "offersAboveMidPct": 62.9,
+        "medianStandardCostPct": 1.36,
+        "medianFirstCostPct": -0.41,
+        "bestFirstPct": 22.3,
+        "bestStandardPct": 2.6
+      },
+      {
+        "slug": "remitly",
+        "name": "Remitly",
+        "quotes": 9349,
+        "offerSharePct": 97.9,
+        "medianOfferPct": 1.69,
+        "offersAboveMidPct": 61.5,
+        "medianStandardCostPct": 1.49,
+        "medianFirstCostPct": -0.28,
+        "bestFirstPct": 10,
+        "bestStandardPct": 3.4
+      },
+      {
+        "slug": "profee",
+        "name": "Profee",
+        "quotes": 2166,
+        "offerSharePct": 96.2,
+        "medianOfferPct": 0.64,
+        "offersAboveMidPct": 42.6,
+        "medianStandardCostPct": 0.72,
+        "medianFirstCostPct": 0.04,
+        "bestFirstPct": 15.1,
+        "bestStandardPct": 25.4
+      },
+      {
+        "slug": "western-union",
+        "name": "Western Union",
+        "quotes": 10419,
+        "offerSharePct": 95.4,
+        "medianOfferPct": 0.79,
+        "offersAboveMidPct": 30.9,
+        "medianStandardCostPct": 1.37,
+        "medianFirstCostPct": 0.37,
+        "bestFirstPct": 6,
+        "bestStandardPct": 2.2
+      },
+      {
+        "slug": "instarem",
+        "name": "Instarem",
+        "quotes": 7600,
+        "offerSharePct": 94.8,
+        "medianOfferPct": 0.55,
+        "offersAboveMidPct": 4.3,
+        "medianStandardCostPct": 0.72,
+        "medianFirstCostPct": 0.21,
+        "bestFirstPct": 1.5,
+        "bestStandardPct": 5
+      },
+      {
+        "slug": "boss-money",
+        "name": "BOSS Money",
+        "quotes": 3395,
+        "offerSharePct": 94.1,
+        "medianOfferPct": 2.68,
+        "offersAboveMidPct": 73.3,
+        "medianStandardCostPct": 1.61,
+        "medianFirstCostPct": -0.54,
+        "bestFirstPct": 26,
+        "bestStandardPct": 1.8
+      },
+      {
+        "slug": "moneygram",
+        "name": "MoneyGram",
+        "quotes": 10079,
+        "offerSharePct": 93.2,
+        "medianOfferPct": 2.53,
+        "offersAboveMidPct": 79.4,
+        "medianStandardCostPct": 1.3,
+        "medianFirstCostPct": -1.32,
+        "bestFirstPct": 53.5,
+        "bestStandardPct": 8.1
+      },
+      {
+        "slug": "dahabshiil",
+        "name": "Dahabshiil",
+        "quotes": 3611,
+        "offerSharePct": 83.6,
+        "medianOfferPct": 0.72,
+        "offersAboveMidPct": 20.5,
+        "medianStandardCostPct": 1.46,
+        "medianFirstCostPct": 0.94,
+        "bestFirstPct": 9.6,
+        "bestStandardPct": 12.4
+      },
+      {
+        "slug": "sendwave",
+        "name": "Sendwave",
+        "quotes": 4952,
+        "offerSharePct": 47.4,
+        "medianOfferPct": 0.5,
+        "offersAboveMidPct": 38.8,
+        "medianStandardCostPct": 0.96,
+        "medianFirstCostPct": 0.36,
+        "bestFirstPct": 1.9,
+        "bestStandardPct": 6.6
+      },
+      {
+        "slug": "worldremit",
+        "name": "WorldRemit",
+        "quotes": 6047,
+        "offerSharePct": 21.1,
+        "medianOfferPct": 0.95,
+        "offersAboveMidPct": 71.5,
+        "medianStandardCostPct": 1.09,
+        "medianFirstCostPct": -0.23,
+        "bestFirstPct": 2.2,
+        "bestStandardPct": 5
+      },
+      {
+        "slug": "paysend",
+        "name": "Paysend",
+        "quotes": 9260,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.71,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 4.9,
+        "bestStandardPct": 26
+      },
+      {
+        "slug": "taptap-send",
+        "name": "TapTap Send",
+        "quotes": 7310,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.61,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 1.2,
+        "bestStandardPct": 27
+      },
+      {
+        "slug": "wise",
+        "name": "Wise",
+        "quotes": 7028,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.26,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 1.1,
+        "bestStandardPct": 5.2
+      },
+      {
+        "slug": "revolut",
+        "name": "Revolut",
+        "quotes": 6834,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.83,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 1.8,
+        "bestStandardPct": 16.3
+      },
+      {
+        "slug": "xe",
+        "name": "XE Money Transfer",
+        "quotes": 6417,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.81,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.1,
+        "bestStandardPct": 3.7
+      },
+      {
+        "slug": "ofx",
+        "name": "OFX",
+        "quotes": 5856,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 3.78,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 1.8
+      },
+      {
+        "slug": "xoom",
+        "name": "Xoom",
+        "quotes": 2179,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 2.56,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.6,
+        "bestStandardPct": 14.7
+      },
+      {
+        "slug": "moneycorp",
+        "name": "Moneycorp",
+        "quotes": 1990,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 4.28,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "skrill",
+        "name": "Skrill",
+        "quotes": 1963,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 2.64,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0.4
+      },
+      {
+        "slug": "xe-money-transfer-fx",
+        "name": "XE Money Transfer FX",
+        "quotes": 1829,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.76,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.3,
+        "bestStandardPct": 4.3
+      },
+      {
+        "slug": "transfergo",
+        "name": "TransferGo",
+        "quotes": 1765,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.64,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.8,
+        "bestStandardPct": 4.4
+      },
+      {
+        "slug": "hsbc",
+        "name": "HSBC",
+        "quotes": 1182,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 5.42,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "deutsche-bank",
+        "name": "Deutsche Bank",
+        "quotes": 1159,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 4.35,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "mukuru",
+        "name": "Mukuru",
+        "quotes": 998,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 3.94,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0.1,
+        "bestStandardPct": 0.3
+      },
+      {
+        "slug": "chase",
+        "name": "Chase",
+        "quotes": 762,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 8.88,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "currencies-direct",
+        "name": "Currencies Direct",
+        "quotes": 572,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.41,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "pnb-europe",
+        "name": "PNB Europe",
+        "quotes": 396,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 21.58,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "rbs",
+        "name": "Royal Bank of Scotland",
+        "quotes": 395,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 5,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "commonwealth-bank",
+        "name": "Commonwealth Bank",
+        "quotes": 392,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 7.1,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "koho",
+        "name": "KOHO",
+        "quotes": 391,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.42,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 36.6
+      },
+      {
+        "slug": "singx",
+        "name": "SingX",
+        "quotes": 386,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 0.9,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "united-overseas-bank",
+        "name": "United Overseas Bank (UOB)",
+        "quotes": 384,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 7.89,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "postfinance",
+        "name": "PostFinance",
+        "quotes": 383,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 5.44,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "halifax",
+        "name": "Halifax",
+        "quotes": 277,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 5.59,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "asb-bank",
+        "name": "ASB Bank",
+        "quotes": 252,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 6.75,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      },
+      {
+        "slug": "fairfx",
+        "name": "FairFX",
+        "quotes": 200,
+        "offerSharePct": 0,
+        "medianOfferPct": null,
+        "offersAboveMidPct": null,
+        "medianStandardCostPct": 1.2,
+        "medianFirstCostPct": null,
+        "bestFirstPct": 0,
+        "bestStandardPct": 0
+      }
+    ]
+  },
+  "byMonth": [
+    {
+      "month": "2026-05",
+      "days": 17,
+      "offerSharePct": 43.8,
+      "small": {
+        "medianOfferPct": 2.59,
+        "differentProviderPct": 86
+      },
+      "large": {
+        "medianOfferPct": 0.8,
+        "differentProviderPct": 79.3
+      }
+    },
+    {
+      "month": "2026-06",
+      "days": 30,
+      "offerSharePct": 43.8,
+      "small": {
+        "medianOfferPct": 2.59,
+        "differentProviderPct": 82.2
+      },
+      "large": {
+        "medianOfferPct": 0.79,
+        "differentProviderPct": 78.3
+      }
+    },
+    {
+      "month": "2026-07",
+      "days": 31,
+      "offerSharePct": 44.3,
+      "small": {
+        "medianOfferPct": 2.64,
+        "differentProviderPct": 85.1
+      },
+      "large": {
+        "medianOfferPct": 0.85,
+        "differentProviderPct": 84
+      }
+    },
+    {
+      "month": "2026-08",
+      "days": 31,
+      "offerSharePct": 44.9,
+      "small": {
+        "medianOfferPct": 2.84,
+        "differentProviderPct": 86.3
+      },
+      "large": {
+        "medianOfferPct": 1.01,
+        "differentProviderPct": 80.9
+      }
+    },
+    {
+      "month": "2026-09",
+      "days": 29,
+      "offerSharePct": 45.2,
+      "small": {
+        "medianOfferPct": 2.84,
+        "differentProviderPct": 86.8
+      },
+      "large": {
+        "medianOfferPct": 1.04,
+        "differentProviderPct": 80
+      }
+    },
+    {
+      "month": "2026-10",
+      "days": 31,
+      "offerSharePct": 44.5,
+      "small": {
+        "medianOfferPct": 2.85,
+        "differentProviderPct": 87.3
+      },
+      "large": {
+        "medianOfferPct": 1.15,
+        "differentProviderPct": 79.2
+      }
+    },
+    {
+      "month": "2026-11",
+      "days": 30,
+      "offerSharePct": 45.4,
+      "small": {
+        "medianOfferPct": 2.85,
+        "differentProviderPct": 84.4
+      },
+      "large": {
+        "medianOfferPct": 1.13,
+        "differentProviderPct": 75.5
+      }
+    },
+    {
+      "month": "2026-12",
+      "days": 5,
+      "offerSharePct": 44,
+      "small": {
+        "medianOfferPct": 3.16,
+        "differentProviderPct": 78.8
+      },
+      "large": {
+        "medianOfferPct": 1.33,
+        "differentProviderPct": 71.4
+      }
+    }
+  ],
+  "routes": {
+    "small": [
+      {
+        "route": "USD-UAH",
+        "from": "USD",
+        "to": "UAH",
+        "amount": 100,
+        "offers": 369,
+        "offerSharePct": 48.8,
+        "medianOfferPct": 10.73,
+        "differentProviderPct": 68.1
+      },
+      {
+        "route": "NZD-INR",
+        "from": "NZD",
+        "to": "INR",
+        "amount": 100,
+        "offers": 567,
+        "offerSharePct": 58.8,
+        "medianOfferPct": 7.88,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "NZD-PHP",
+        "from": "NZD",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 565,
+        "offerSharePct": 46.3,
+        "medianOfferPct": 7.01,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-COP",
+        "from": "USD",
+        "to": "COP",
+        "amount": 100,
+        "offers": 1180,
+        "offerSharePct": 50.1,
+        "medianOfferPct": 6.53,
+        "differentProviderPct": 98
+      },
+      {
+        "route": "GBP-JMD",
+        "from": "GBP",
+        "to": "JMD",
+        "amount": 100,
+        "offers": 559,
+        "offerSharePct": 30.1,
+        "medianOfferPct": 6.01,
+        "differentProviderPct": 92.1
+      },
+      {
+        "route": "CHF-PHP",
+        "from": "CHF",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 750,
+        "offerSharePct": 47.1,
+        "medianOfferPct": 5.57,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-MXN",
+        "from": "USD",
+        "to": "MXN",
+        "amount": 100,
+        "offers": 1595,
+        "offerSharePct": 50.7,
+        "medianOfferPct": 4.95,
+        "differentProviderPct": 98.5
+      },
+      {
+        "route": "USD-GTQ",
+        "from": "USD",
+        "to": "GTQ",
+        "amount": 100,
+        "offers": 1291,
+        "offerSharePct": 53.4,
+        "medianOfferPct": 4.9,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-ETB",
+        "from": "USD",
+        "to": "ETB",
+        "amount": 100,
+        "offers": 953,
+        "offerSharePct": 62.1,
+        "medianOfferPct": 4.5,
+        "differentProviderPct": 68.4
+      },
+      {
+        "route": "USD-HTG",
+        "from": "USD",
+        "to": "HTG",
+        "amount": 100,
+        "offers": 936,
+        "offerSharePct": 54.9,
+        "medianOfferPct": 4.49,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "EUR-BRL",
+        "from": "EUR",
+        "to": "BRL",
+        "amount": 100,
+        "offers": 986,
+        "offerSharePct": 48.3,
+        "medianOfferPct": 4.37,
+        "differentProviderPct": 98.5
+      },
+      {
+        "route": "USD-PHP",
+        "from": "USD",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 1795,
+        "offerSharePct": 59.6,
+        "medianOfferPct": 4.12,
+        "differentProviderPct": 96.6
+      },
+      {
+        "route": "AUD-PHP",
+        "from": "AUD",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 970,
+        "offerSharePct": 48.2,
+        "medianOfferPct": 3.97,
+        "differentProviderPct": 72.4
+      },
+      {
+        "route": "EUR-COP",
+        "from": "EUR",
+        "to": "COP",
+        "amount": 100,
+        "offers": 895,
+        "offerSharePct": 42.3,
+        "medianOfferPct": 3.91,
+        "differentProviderPct": 98.5
+      },
+      {
+        "route": "USD-DOP",
+        "from": "USD",
+        "to": "DOP",
+        "amount": 100,
+        "offers": 1135,
+        "offerSharePct": 61.1,
+        "medianOfferPct": 3.9,
+        "differentProviderPct": 99
+      },
+      {
+        "route": "USD-JMD",
+        "from": "USD",
+        "to": "JMD",
+        "amount": 100,
+        "offers": 939,
+        "offerSharePct": 51,
+        "medianOfferPct": 3.87,
+        "differentProviderPct": 94.3
+      },
+      {
+        "route": "EUR-TRY",
+        "from": "EUR",
+        "to": "TRY",
+        "amount": 100,
+        "offers": 958,
+        "offerSharePct": 41.4,
+        "medianOfferPct": 3.83,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "EUR-KES",
+        "from": "EUR",
+        "to": "KES",
+        "amount": 100,
+        "offers": 1165,
+        "offerSharePct": 45.5,
+        "medianOfferPct": 3.78,
+        "differentProviderPct": 81.4
+      },
+      {
+        "route": "CAD-INR",
+        "from": "CAD",
+        "to": "INR",
+        "amount": 100,
+        "offers": 894,
+        "offerSharePct": 57.3,
+        "medianOfferPct": 3.72,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "EUR-UAH",
+        "from": "EUR",
+        "to": "UAH",
+        "amount": 100,
+        "offers": 571,
+        "offerSharePct": 47.3,
+        "medianOfferPct": 3.48,
+        "differentProviderPct": 93.8
+      },
+      {
+        "route": "EUR-MAD",
+        "from": "EUR",
+        "to": "MAD",
+        "amount": 100,
+        "offers": 898,
+        "offerSharePct": 41,
+        "medianOfferPct": 3.37,
+        "differentProviderPct": 97
+      },
+      {
+        "route": "USD-BRL",
+        "from": "USD",
+        "to": "BRL",
+        "amount": 100,
+        "offers": 1375,
+        "offerSharePct": 58.9,
+        "medianOfferPct": 3.17,
+        "differentProviderPct": 95
+      },
+      {
+        "route": "GBP-INR",
+        "from": "GBP",
+        "to": "INR",
+        "amount": 100,
+        "offers": 1122,
+        "offerSharePct": 34.2,
+        "medianOfferPct": 2.99,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-HNL",
+        "from": "USD",
+        "to": "HNL",
+        "amount": 100,
+        "offers": 940,
+        "offerSharePct": 51.6,
+        "medianOfferPct": 2.99,
+        "differentProviderPct": 97.9
+      },
+      {
+        "route": "EUR-MXN",
+        "from": "EUR",
+        "to": "MXN",
+        "amount": 100,
+        "offers": 787,
+        "offerSharePct": 31.2,
+        "medianOfferPct": 2.97,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-KES",
+        "from": "USD",
+        "to": "KES",
+        "amount": 100,
+        "offers": 1582,
+        "offerSharePct": 64.7,
+        "medianOfferPct": 2.96,
+        "differentProviderPct": 98
+      },
+      {
+        "route": "USD-LKR",
+        "from": "USD",
+        "to": "LKR",
+        "amount": 100,
+        "offers": 945,
+        "offerSharePct": 42,
+        "medianOfferPct": 2.94,
+        "differentProviderPct": 97.9
+      },
+      {
+        "route": "USD-NGN",
+        "from": "USD",
+        "to": "NGN",
+        "amount": 100,
+        "offers": 1149,
+        "offerSharePct": 61.5,
+        "medianOfferPct": 2.74,
+        "differentProviderPct": 76.2
+      },
+      {
+        "route": "SGD-PHP",
+        "from": "SGD",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 765,
+        "offerSharePct": 47.6,
+        "medianOfferPct": 2.73,
+        "differentProviderPct": 93.8
+      },
+      {
+        "route": "USD-EUR",
+        "from": "USD",
+        "to": "EUR",
+        "amount": 100,
+        "offers": 1375,
+        "offerSharePct": 50.3,
+        "medianOfferPct": 2.61,
+        "differentProviderPct": 89.1
+      },
+      {
+        "route": "AUD-INR",
+        "from": "AUD",
+        "to": "INR",
+        "amount": 100,
+        "offers": 972,
+        "offerSharePct": 59.6,
+        "medianOfferPct": 2.59,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "GBP-EUR",
+        "from": "GBP",
+        "to": "EUR",
+        "amount": 100,
+        "offers": 1049,
+        "offerSharePct": 27.2,
+        "medianOfferPct": 2.56,
+        "differentProviderPct": 95
+      },
+      {
+        "route": "USD-PKR",
+        "from": "USD",
+        "to": "PKR",
+        "amount": 100,
+        "offers": 1377,
+        "offerSharePct": 58.8,
+        "medianOfferPct": 2.49,
+        "differentProviderPct": 97
+      },
+      {
+        "route": "GBP-LKR",
+        "from": "GBP",
+        "to": "LKR",
+        "amount": 100,
+        "offers": 753,
+        "offerSharePct": 27.1,
+        "medianOfferPct": 2.46,
+        "differentProviderPct": 98.4
+      },
+      {
+        "route": "EUR-GHS",
+        "from": "EUR",
+        "to": "GHS",
+        "amount": 100,
+        "offers": 1049,
+        "offerSharePct": 42.5,
+        "medianOfferPct": 2.44,
+        "differentProviderPct": 89.8
+      },
+      {
+        "route": "USD-NPR",
+        "from": "USD",
+        "to": "NPR",
+        "amount": 100,
+        "offers": 938,
+        "offerSharePct": 50,
+        "medianOfferPct": 2.27,
+        "differentProviderPct": 76.2
+      },
+      {
+        "route": "USD-BDT",
+        "from": "USD",
+        "to": "BDT",
+        "amount": 100,
+        "offers": 1173,
+        "offerSharePct": 46.7,
+        "medianOfferPct": 2.23,
+        "differentProviderPct": 72.1
+      },
+      {
+        "route": "EUR-NGN",
+        "from": "EUR",
+        "to": "NGN",
+        "amount": 100,
+        "offers": 1100,
+        "offerSharePct": 56.7,
+        "medianOfferPct": 2.14,
+        "differentProviderPct": 97.5
+      },
+      {
+        "route": "USD-INR",
+        "from": "USD",
+        "to": "INR",
+        "amount": 100,
+        "offers": 1193,
+        "offerSharePct": 48,
+        "medianOfferPct": 2.07,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "GBP-NGN",
+        "from": "GBP",
+        "to": "NGN",
+        "amount": 100,
+        "offers": 780,
+        "offerSharePct": 35.5,
+        "medianOfferPct": 2.03,
+        "differentProviderPct": 90.4
+      },
+      {
+        "route": "CHF-INR",
+        "from": "CHF",
+        "to": "INR",
+        "amount": 100,
+        "offers": 734,
+        "offerSharePct": 53.3,
+        "medianOfferPct": 2.02,
+        "differentProviderPct": 75.4
+      },
+      {
+        "route": "SGD-INR",
+        "from": "SGD",
+        "to": "INR",
+        "amount": 100,
+        "offers": 776,
+        "offerSharePct": 63.1,
+        "medianOfferPct": 1.99,
+        "differentProviderPct": 98.5
+      },
+      {
+        "route": "EUR-INR",
+        "from": "EUR",
+        "to": "INR",
+        "amount": 100,
+        "offers": 1373,
+        "offerSharePct": 55.6,
+        "medianOfferPct": 1.98,
+        "differentProviderPct": 99.5
+      },
+      {
+        "route": "EUR-PKR",
+        "from": "EUR",
+        "to": "PKR",
+        "amount": 100,
+        "offers": 1287,
+        "offerSharePct": 51.4,
+        "medianOfferPct": 1.98,
+        "differentProviderPct": 93.9
+      },
+      {
+        "route": "GBP-UAH",
+        "from": "GBP",
+        "to": "UAH",
+        "amount": 100,
+        "offers": 454,
+        "offerSharePct": 34.8,
+        "medianOfferPct": 1.97,
+        "differentProviderPct": 87.5
+      },
+      {
+        "route": "GBP-PHP",
+        "from": "GBP",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 1450,
+        "offerSharePct": 39.1,
+        "medianOfferPct": 1.8,
+        "differentProviderPct": 69.7
+      },
+      {
+        "route": "EUR-BDT",
+        "from": "EUR",
+        "to": "BDT",
+        "amount": 100,
+        "offers": 889,
+        "offerSharePct": 38.8,
+        "medianOfferPct": 1.78,
+        "differentProviderPct": 98
+      },
+      {
+        "route": "CAD-PHP",
+        "from": "CAD",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 1191,
+        "offerSharePct": 54.2,
+        "medianOfferPct": 1.73,
+        "differentProviderPct": 96.4
+      },
+      {
+        "route": "GBP-PKR",
+        "from": "GBP",
+        "to": "PKR",
+        "amount": 100,
+        "offers": 1104,
+        "offerSharePct": 36.7,
+        "medianOfferPct": 1.49,
+        "differentProviderPct": 99
+      },
+      {
+        "route": "EUR-PHP",
+        "from": "EUR",
+        "to": "PHP",
+        "amount": 100,
+        "offers": 1492,
+        "offerSharePct": 51.1,
+        "medianOfferPct": 1.29,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "GBP-NPR",
+        "from": "GBP",
+        "to": "NPR",
+        "amount": 100,
+        "offers": 946,
+        "offerSharePct": 41,
+        "medianOfferPct": 1.24,
+        "differentProviderPct": 31.8
+      },
+      {
+        "route": "USD-GBP",
+        "from": "USD",
+        "to": "GBP",
+        "amount": 100,
+        "offers": 1189,
+        "offerSharePct": 45.4,
+        "medianOfferPct": 1.12,
+        "differentProviderPct": 86.6
+      },
+      {
+        "route": "HKD-PHP",
+        "from": "HKD",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 379,
+        "offerSharePct": 31.4,
+        "medianOfferPct": 0.98,
+        "differentProviderPct": 4.7
+      },
+      {
+        "route": "USD-GHS",
+        "from": "USD",
+        "to": "GHS",
+        "amount": 100,
+        "offers": 711,
+        "offerSharePct": 27.8,
+        "medianOfferPct": 0.9,
+        "differentProviderPct": 24
+      },
+      {
+        "route": "HKD-INR",
+        "from": "HKD",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 379,
+        "offerSharePct": 40.8,
+        "medianOfferPct": 0.8,
+        "differentProviderPct": 9.8
+      }
+    ],
+    "large": [
+      {
+        "route": "NZD-INR",
+        "from": "NZD",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 571,
+        "offerSharePct": 44.6,
+        "medianOfferPct": 4.24,
+        "differentProviderPct": 98.4
+      },
+      {
+        "route": "NZD-PHP",
+        "from": "NZD",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 565,
+        "offerSharePct": 36.8,
+        "medianOfferPct": 3.72,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-COP",
+        "from": "USD",
+        "to": "COP",
+        "amount": 1000,
+        "offers": 1148,
+        "offerSharePct": 48.9,
+        "medianOfferPct": 3.3,
+        "differentProviderPct": 96.1
+      },
+      {
+        "route": "USD-PHP",
+        "from": "USD",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 1795,
+        "offerSharePct": 55.9,
+        "medianOfferPct": 2.84,
+        "differentProviderPct": 93.1
+      },
+      {
+        "route": "USD-ETB",
+        "from": "USD",
+        "to": "ETB",
+        "amount": 1000,
+        "offers": 944,
+        "offerSharePct": 61.9,
+        "medianOfferPct": 2.69,
+        "differentProviderPct": 74
+      },
+      {
+        "route": "USD-MXN",
+        "from": "USD",
+        "to": "MXN",
+        "amount": 1000,
+        "offers": 1588,
+        "offerSharePct": 45,
+        "medianOfferPct": 2.68,
+        "differentProviderPct": 98.5
+      },
+      {
+        "route": "USD-DOP",
+        "from": "USD",
+        "to": "DOP",
+        "amount": 1000,
+        "offers": 1133,
+        "offerSharePct": 60.8,
+        "medianOfferPct": 2.55,
+        "differentProviderPct": 99
+      },
+      {
+        "route": "USD-NGN",
+        "from": "USD",
+        "to": "NGN",
+        "amount": 1000,
+        "offers": 946,
+        "offerSharePct": 50.7,
+        "medianOfferPct": 2.48,
+        "differentProviderPct": 78.2
+      },
+      {
+        "route": "EUR-UAH",
+        "from": "EUR",
+        "to": "UAH",
+        "amount": 1000,
+        "offers": 568,
+        "offerSharePct": 55.8,
+        "medianOfferPct": 2.42,
+        "differentProviderPct": 98.4
+      },
+      {
+        "route": "USD-GTQ",
+        "from": "USD",
+        "to": "GTQ",
+        "amount": 1000,
+        "offers": 1275,
+        "offerSharePct": 53.1,
+        "medianOfferPct": 1.95,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "CAD-INR",
+        "from": "CAD",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 841,
+        "offerSharePct": 38.7,
+        "medianOfferPct": 1.77,
+        "differentProviderPct": 97.5
+      },
+      {
+        "route": "CAD-PHP",
+        "from": "CAD",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 1191,
+        "offerSharePct": 49.4,
+        "medianOfferPct": 1.75,
+        "differentProviderPct": 97.9
+      },
+      {
+        "route": "AUD-INR",
+        "from": "AUD",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 967,
+        "offerSharePct": 44.3,
+        "medianOfferPct": 1.7,
+        "differentProviderPct": 86.7
+      },
+      {
+        "route": "USD-BRL",
+        "from": "USD",
+        "to": "BRL",
+        "amount": 1000,
+        "offers": 1371,
+        "offerSharePct": 54.3,
+        "medianOfferPct": 1.68,
+        "differentProviderPct": 83.2
+      },
+      {
+        "route": "USD-KES",
+        "from": "USD",
+        "to": "KES",
+        "amount": 1000,
+        "offers": 1576,
+        "offerSharePct": 64.6,
+        "medianOfferPct": 1.6,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-HTG",
+        "from": "USD",
+        "to": "HTG",
+        "amount": 1000,
+        "offers": 936,
+        "offerSharePct": 54.9,
+        "medianOfferPct": 1.45,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "EUR-MXN",
+        "from": "EUR",
+        "to": "MXN",
+        "amount": 1000,
+        "offers": 785,
+        "offerSharePct": 27.8,
+        "medianOfferPct": 1.43,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "USD-JMD",
+        "from": "USD",
+        "to": "JMD",
+        "amount": 1000,
+        "offers": 946,
+        "offerSharePct": 51,
+        "medianOfferPct": 1.39,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "EUR-KES",
+        "from": "EUR",
+        "to": "KES",
+        "amount": 1000,
+        "offers": 959,
+        "offerSharePct": 33.6,
+        "medianOfferPct": 1.32,
+        "differentProviderPct": 69.2
+      },
+      {
+        "route": "USD-LKR",
+        "from": "USD",
+        "to": "LKR",
+        "amount": 1000,
+        "offers": 942,
+        "offerSharePct": 38.6,
+        "medianOfferPct": 1.32,
+        "differentProviderPct": 88.1
+      },
+      {
+        "route": "USD-UAH",
+        "from": "USD",
+        "to": "UAH",
+        "amount": 1000,
+        "offers": 368,
+        "offerSharePct": 48.7,
+        "medianOfferPct": 1.27,
+        "differentProviderPct": 2.6
+      },
+      {
+        "route": "EUR-COP",
+        "from": "EUR",
+        "to": "COP",
+        "amount": 1000,
+        "offers": 889,
+        "offerSharePct": 42.2,
+        "medianOfferPct": 1.26,
+        "differentProviderPct": 94.4
+      },
+      {
+        "route": "GBP-JMD",
+        "from": "GBP",
+        "to": "JMD",
+        "amount": 1000,
+        "offers": 561,
+        "offerSharePct": 30,
+        "medianOfferPct": 1.26,
+        "differentProviderPct": 77
+      },
+      {
+        "route": "USD-BDT",
+        "from": "USD",
+        "to": "BDT",
+        "amount": 1000,
+        "offers": 1178,
+        "offerSharePct": 46.7,
+        "medianOfferPct": 1.09,
+        "differentProviderPct": 100
+      },
+      {
+        "route": "EUR-MAD",
+        "from": "EUR",
+        "to": "MAD",
+        "amount": 1000,
+        "offers": 894,
+        "offerSharePct": 32.5,
+        "medianOfferPct": 1.08,
+        "differentProviderPct": 93.9
+      },
+      {
+        "route": "AUD-PHP",
+        "from": "AUD",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 967,
+        "offerSharePct": 40.3,
+        "medianOfferPct": 1,
+        "differentProviderPct": 97.4
+      },
+      {
+        "route": "USD-INR",
+        "from": "USD",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 1130,
+        "offerSharePct": 36.8,
+        "medianOfferPct": 0.98,
+        "differentProviderPct": 95.6
+      },
+      {
+        "route": "EUR-TRY",
+        "from": "EUR",
+        "to": "TRY",
+        "amount": 1000,
+        "offers": 953,
+        "offerSharePct": 35.4,
+        "medianOfferPct": 0.96,
+        "differentProviderPct": 99.5
+      },
+      {
+        "route": "EUR-BDT",
+        "from": "EUR",
+        "to": "BDT",
+        "amount": 1000,
+        "offers": 894,
+        "offerSharePct": 39,
+        "medianOfferPct": 0.89,
+        "differentProviderPct": 96.4
+      },
+      {
+        "route": "EUR-NGN",
+        "from": "EUR",
+        "to": "NGN",
+        "amount": 1000,
+        "offers": 1087,
+        "offerSharePct": 56.8,
+        "medianOfferPct": 0.81,
+        "differentProviderPct": 81.1
+      },
+      {
+        "route": "USD-NPR",
+        "from": "USD",
+        "to": "NPR",
+        "amount": 1000,
+        "offers": 899,
+        "offerSharePct": 49,
+        "medianOfferPct": 0.79,
+        "differentProviderPct": 66.3
+      },
+      {
+        "route": "GBP-EUR",
+        "from": "GBP",
+        "to": "EUR",
+        "amount": 1000,
+        "offers": 1236,
+        "offerSharePct": 30.7,
+        "medianOfferPct": 0.79,
+        "differentProviderPct": 93
+      },
+      {
+        "route": "EUR-BRL",
+        "from": "EUR",
+        "to": "BRL",
+        "amount": 1000,
+        "offers": 979,
+        "offerSharePct": 44,
+        "medianOfferPct": 0.72,
+        "differentProviderPct": 58.6
+      },
+      {
+        "route": "USD-PKR",
+        "from": "USD",
+        "to": "PKR",
+        "amount": 1000,
+        "offers": 1374,
+        "offerSharePct": 50.1,
+        "medianOfferPct": 0.7,
+        "differentProviderPct": 56.2
+      },
+      {
+        "route": "GBP-NPR",
+        "from": "GBP",
+        "to": "NPR",
+        "amount": 1000,
+        "offers": 1156,
+        "offerSharePct": 49.5,
+        "medianOfferPct": 0.7,
+        "differentProviderPct": 22.8
+      },
+      {
+        "route": "SGD-PHP",
+        "from": "SGD",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 767,
+        "offerSharePct": 39,
+        "medianOfferPct": 0.6,
+        "differentProviderPct": 97.9
+      },
+      {
+        "route": "USD-GBP",
+        "from": "USD",
+        "to": "GBP",
+        "amount": 1000,
+        "offers": 1187,
+        "offerSharePct": 37.2,
+        "medianOfferPct": 0.56,
+        "differentProviderPct": 94.5
+      },
+      {
+        "route": "USD-GHS",
+        "from": "USD",
+        "to": "GHS",
+        "amount": 1000,
+        "offers": 579,
+        "offerSharePct": 22.6,
+        "medianOfferPct": 0.55,
+        "differentProviderPct": 5
+      },
+      {
+        "route": "USD-EUR",
+        "from": "USD",
+        "to": "EUR",
+        "amount": 1000,
+        "offers": 1364,
+        "offerSharePct": 44,
+        "medianOfferPct": 0.55,
+        "differentProviderPct": 96.5
+      },
+      {
+        "route": "EUR-PHP",
+        "from": "EUR",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 1478,
+        "offerSharePct": 47.8,
+        "medianOfferPct": 0.55,
+        "differentProviderPct": 93.4
+      },
+      {
+        "route": "EUR-PKR",
+        "from": "EUR",
+        "to": "PKR",
+        "amount": 1000,
+        "offers": 1301,
+        "offerSharePct": 46.5,
+        "medianOfferPct": 0.55,
+        "differentProviderPct": 56.8
+      },
+      {
+        "route": "SGD-INR",
+        "from": "SGD",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 773,
+        "offerSharePct": 43.3,
+        "medianOfferPct": 0.55,
+        "differentProviderPct": 72.8
+      },
+      {
+        "route": "EUR-INR",
+        "from": "EUR",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 1368,
+        "offerSharePct": 46,
+        "medianOfferPct": 0.53,
+        "differentProviderPct": 95
+      },
+      {
+        "route": "GBP-PKR",
+        "from": "GBP",
+        "to": "PKR",
+        "amount": 1000,
+        "offers": 1239,
+        "offerSharePct": 40,
+        "medianOfferPct": 0.5,
+        "differentProviderPct": 74
+      },
+      {
+        "route": "GBP-PHP",
+        "from": "GBP",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 1632,
+        "offerSharePct": 44.2,
+        "medianOfferPct": 0.5,
+        "differentProviderPct": 61.3
+      },
+      {
+        "route": "GBP-UAH",
+        "from": "GBP",
+        "to": "UAH",
+        "amount": 1000,
+        "offers": 457,
+        "offerSharePct": 50,
+        "medianOfferPct": 0.5,
+        "differentProviderPct": 9.3
+      },
+      {
+        "route": "GBP-NGN",
+        "from": "GBP",
+        "to": "NGN",
+        "amount": 1000,
+        "offers": 973,
+        "offerSharePct": 44.2,
+        "medianOfferPct": 0.45,
+        "differentProviderPct": 46
+      },
+      {
+        "route": "GBP-LKR",
+        "from": "GBP",
+        "to": "LKR",
+        "amount": 1000,
+        "offers": 944,
+        "offerSharePct": 33.9,
+        "medianOfferPct": 0.42,
+        "differentProviderPct": 83.2
+      },
+      {
+        "route": "GBP-INR",
+        "from": "GBP",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 1313,
+        "offerSharePct": 35.9,
+        "medianOfferPct": 0.4,
+        "differentProviderPct": 70.6
+      },
+      {
+        "route": "CHF-INR",
+        "from": "CHF",
+        "to": "INR",
+        "amount": 1000,
+        "offers": 737,
+        "offerSharePct": 42.4,
+        "medianOfferPct": 0.39,
+        "differentProviderPct": 16.3
+      },
+      {
+        "route": "CHF-PHP",
+        "from": "CHF",
+        "to": "PHP",
+        "amount": 1000,
+        "offers": 744,
+        "offerSharePct": 42,
+        "medianOfferPct": 0.39,
+        "differentProviderPct": 96.9
+      },
+      {
+        "route": "EUR-GHS",
+        "from": "EUR",
+        "to": "GHS",
+        "amount": 1000,
+        "offers": 861,
+        "offerSharePct": 34.4,
+        "medianOfferPct": 0.3,
+        "differentProviderPct": 55.1
+      },
+      {
+        "route": "USD-HNL",
+        "from": "USD",
+        "to": "HNL",
+        "amount": 1000,
+        "offers": 942,
+        "offerSharePct": 51.6,
+        "medianOfferPct": 0.3,
+        "differentProviderPct": 98.4
+      }
+    ]
+  },
+  "example": {
+    "route": "USD-INR",
+    "amount": 1000,
+    "day": "2026-12-06",
+    "atMid": 93072,
+    "rows": [
+      {
+        "slug": "paysend",
+        "name": "Paysend",
+        "standard": 92872,
+        "first": null
+      },
+      {
+        "slug": "xoom",
+        "name": "Xoom",
+        "standard": 92776,
+        "first": null
+      },
+      {
+        "slug": "xe",
+        "name": "XE Money Transfer",
+        "standard": 92728,
+        "first": null
+      },
+      {
+        "slug": "moneygram",
+        "name": "MoneyGram",
+        "standard": 92690,
+        "first": 93753
+      },
+      {
+        "slug": "xe-money-transfer-fx",
+        "name": "XE Money Transfer FX",
+        "standard": 92681,
+        "first": null
+      },
+      {
+        "slug": "ria",
+        "name": "Ria Money Transfer",
+        "standard": 92608,
+        "first": 93658
+      },
+      {
+        "slug": "western-union",
+        "name": "Western Union",
+        "standard": 92442,
+        "first": 93490
+      },
+      {
+        "slug": "currencyfair",
+        "name": "CurrencyFair",
+        "standard": 92207,
+        "first": 92328
+      },
+      {
+        "slug": "revolut",
+        "name": "Revolut",
+        "standard": 91754,
+        "first": null
+      },
+      {
+        "slug": "remitly",
+        "name": "Remitly",
+        "standard": 91710,
+        "first": 93390
+      },
+      {
+        "slug": "ofx",
+        "name": "OFX",
+        "standard": 89155,
+        "first": null
+      },
+      {
+        "slug": "moneycorp",
+        "name": "Moneycorp",
+        "standard": 88903,
+        "first": null
+      },
+      {
+        "slug": "chase",
+        "name": "Chase",
+        "standard": 84652,
+        "first": null
+      }
+    ]
+  },
+  "firstPartyCheck": {
+    "ria": {
+      "days": 1711,
+      "monitoShowedOffer": 1711,
+      "medianDifferencePct": 0,
+      "within1PctShare": 100
+    },
+    "xoom": {
+      "days": 217,
+      "monitoShowedOffer": 0,
+      "medianDifferencePct": null,
+      "within1PctShare": null
+    }
+  }
+}

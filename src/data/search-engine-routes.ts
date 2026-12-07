@@ -636,6 +636,9 @@ export const GOOGLE_HIDDEN_ROUTES: ReadonlySet<string> = new Set<string>([
   "/guides/international-transfer-delayed-or-stuck",
   "/guides/send-money-from-india-lrs-tcs",
   "/guides/tax-on-money-sent-to-family-abroad",
+  // 2026-12-07 first-transfer offer study (scripts/build-first-transfer-offers.ts):
+  // open to Bing from launch, hidden from Google until a release batch lists it.
+  "/guides/are-money-transfer-promotions-worth-it",
   // 2026-12-07 news: Instarem suspension + TapTap Send outage. In SITEMAP_NEWS_SLUGS
   // (Bing); released to Google the same day in batch 5 (owner decision), which
   // outranks this entry — kept so the record shows where it started.

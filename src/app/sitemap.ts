@@ -223,6 +223,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // archive (scripts/build-reader-savings.ts). Inputs are frozen, so its
     // lastModified is the dataset date, not every scrape.
     entry("guides/how-much-can-you-save-comparing-money-transfers", readerSavings.generatedAt),
+    // First-transfer offer study (scripts/build-first-transfer-offers.ts, run
+    // by hand). Its content date, not the data date (rule 16).
+    entry("guides/are-money-transfer-promotions-worth-it", pageUpdated("/guides/are-money-transfer-promotions-worth-it")),
     // Dedicated guide: best apps to send money from the US — standalone page
     // with 4 schema types, OG image, and full FAQ (added 2026-06-30).
     entry("guides/best-apps-to-send-money-from-us-2026", pageUpdated("/guides/best-apps-to-send-money-from-us-2026")),
