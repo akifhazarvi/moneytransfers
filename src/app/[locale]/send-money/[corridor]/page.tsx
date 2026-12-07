@@ -236,7 +236,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "australia-to-india": {
     title: "Cheapest Way to Send Money Australia to India — AUD→INR Rates (2026)",
     description:
-      "AUD to INR rates from Wise, Instarem, Remitly & 10+ providers. PayID funding, IMPS instant delivery. Compare fees and total cost.",
+      "AUD to INR rates from Wise, Remitly & 10+ providers. PayID funding, IMPS instant delivery. Compare fees and total cost.",
     ogTitle: "Australia→India: Who Gives the Best AUD→INR Rate?",
     ogDescription:
       "Compare AUD to INR rates from 10+ providers. Find the cheapest way to send money from Australia to India with PayID funding.",
@@ -296,10 +296,10 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "australia-to-philippines": {
     title: "Cheapest Way to Send Money Australia to Philippines — AUD→PHP Rates (2026)",
     description:
-      "AUD to PHP rates from Instarem, Wise, Remitly & more. Direct GCash transfers available. Save A$50–A$80 per A$1,000 vs banks.",
+      "AUD to PHP rates from Wise, Remitly & more. Direct GCash transfers available. Save A$50–A$80 per A$1,000 vs banks.",
     ogTitle: "Australia→Philippines: Who Gives the Best AUD→PHP Rate?",
     ogDescription:
-      "Compare AUD to PHP rates from 10+ providers. Send to GCash in minutes. Instarem often beats global brands on this corridor.",
+      "Compare AUD to PHP rates from 10+ providers. Send to GCash in minutes, and see who pays the most pesos today.",
     keywords:
       "send money Australia to Philippines, AUD to PHP, cheapest way to send money to Philippines from Australia, GCash from Australia, Instarem AUD PHP, money transfer Philippines, AUD PHP exchange rate",
   },
@@ -326,7 +326,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "canada-to-philippines": {
     title: "Cheapest Way to Send Money Canada to Philippines — CAD→PHP Rates (2026)",
     description:
-      "CAD to PHP rates from Remitly, Wise, Instarem & more. GCash delivery via Interac e-Transfer. Save C$60–C$100 vs Canadian banks.",
+      "CAD to PHP rates from Remitly, Wise & more. GCash delivery via Interac e-Transfer. Save C$60–C$100 vs Canadian banks.",
     ogTitle: "Canada→Philippines: Who Gives the Best CAD→PHP Rate?",
     ogDescription:
       "Compare CAD to PHP rates from 10+ providers. Fund via Interac e-Transfer, send to GCash in minutes. Find the best rate today.",
@@ -426,7 +426,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "singapore-to-india": {
     title: "Cheapest Way to Send Money Singapore to India — SGD→INR Rates (2026)",
     description:
-      "SGD to INR rates from Instarem, Wise, Remitly. IMPS instant delivery. PayNow funding supported. Compare fees from 10+ providers.",
+      "SGD to INR rates from Wise, Remitly & more. IMPS instant delivery. PayNow funding supported. Compare fees from 10+ providers.",
     ogTitle: "Singapore→India: Who Gives the Best SGD→INR Rate?",
     ogDescription:
       "Compare SGD to INR rates from 10+ providers. IMPS instant delivery to Indian banks. Find the most rupees per Singapore dollar today.",
@@ -436,7 +436,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "singapore-to-philippines": {
     title: "Cheapest Way to Send Money Singapore to Philippines — SGD→PHP Rates (2026)",
     description:
-      "Compare the cheapest ways to send money from Singapore to the Philippines in 2026. SGD to PHP rates from Instarem, Remitly, Wise. Direct GCash delivery. PayNow funding accepted.",
+      "Compare the cheapest ways to send money from Singapore to the Philippines in 2026. SGD to PHP rates from Remitly, Wise & more. Direct GCash delivery. PayNow funding accepted.",
     ogTitle: "Singapore→Philippines: Who Gives the Best SGD→PHP Rate?",
     ogDescription:
       "Compare SGD to PHP rates from 10+ providers. Send to GCash in minutes from Singapore. Find the most pesos per Singapore dollar.",
@@ -446,7 +446,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "singapore-to-indonesia": {
     title: "Cheapest Way to Send Money Singapore to Indonesia — SGD→IDR Rates (2026)",
     description:
-      "SGD to IDR rates from Instarem, Wise, Remitly. Deposit to BCA, BRI, Mandiri. BI-FAST instant settlement. Compare fees today.",
+      "SGD to IDR rates from Wise, Remitly & more. Deposit to BCA, BRI, Mandiri. BI-FAST instant settlement. Compare fees today.",
     ogTitle: "Singapore→Indonesia: Who Gives the Best SGD→IDR Rate?",
     ogDescription:
       "Compare SGD to IDR rates from multiple providers. Fast delivery to BCA and BRI. Find the most rupiah per Singapore dollar today.",
@@ -456,7 +456,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "new-zealand-to-india": {
     title: "Cheapest Way to Send Money New Zealand to India — NZD→INR Rates (2026)",
     description:
-      "Compare the cheapest ways to send money from New Zealand to India in 2026. NZD to INR rates from Wise, Instarem, Remitly. IMPS instant delivery to Indian banks.",
+      "Compare the cheapest ways to send money from New Zealand to India in 2026. NZD to INR rates from Wise, Remitly & more. IMPS instant delivery to Indian banks.",
     ogTitle: "New Zealand→India: Who Gives the Best NZD→INR Rate?",
     ogDescription:
       "Compare NZD to INR rates from multiple providers. IMPS delivery to all Indian banks. Find the most rupees per NZ dollar today.",
@@ -496,7 +496,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "europe-to-india": {
     title: "Cheapest Way to Send Money Europe to India — EUR→INR Rates (2026)",
     description:
-      "EUR to INR rates from Wise, Remitly, Instarem & 18+ providers. SEPA funding, IMPS instant delivery. Compare fees and total cost.",
+      "EUR to INR rates from Wise, Remitly & 18+ providers. SEPA funding, IMPS instant delivery. Compare fees and total cost.",
     ogTitle: "Europe→India: Who Gives the Best EUR→INR Rate?",
     ogDescription:
       "Compare EUR to INR rates from 18+ providers. SEPA funding and IMPS delivery. Find the most rupees per euro today.",
@@ -636,7 +636,7 @@ const corridorSeoOverrides: Record<string, { title: string; description: string;
   "singapore-to-bangladesh": {
     title: "Cheapest Way to Send Money Singapore to Bangladesh — SGD→BDT Rates (2026)",
     description:
-      "SGD to BDT rates from Instarem, Wise, Remitly. bKash delivery. Recipients get Bangladesh's 2.5% government remittance bonus.",
+      "SGD to BDT rates from Wise, Remitly & more. bKash delivery. Recipients get Bangladesh's 2.5% government remittance bonus.",
     ogTitle: "Singapore→Bangladesh: Who Gives the Best SGD→BDT Rate?",
     ogDescription:
       "Compare SGD to BDT rates. Send to bKash from Singapore. Recipients earn Bangladesh's 2.5% remittance incentive.",

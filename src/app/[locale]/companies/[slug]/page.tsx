@@ -76,7 +76,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // Ladder, not one pattern: "United Overseas Bank (UOB) Review 2026 — Cheaper
   // Options on Your Route?" came to 71 chars, so the question — the part doing
   // the CTR work — was the part search engines cut.
+  // Per-page title tests (rule 18: one page at a time, so every other
+  // /companies page keeps the ladder and is the held-out group). 2026-12-07:
+  // Bing counts ~370 searches a week for "remitly money transfer" and showed
+  // none of our pages for it; /companies/remitly sat at position 9 for
+  // "remitly" alone. Judge on that query's impressions and clicks from about
+  // 2027-01-04.
+  const TITLE_TESTS: Record<string, string> = {
+    remitly: `Remitly Money Transfer Review ${year}${tp?.score ? `: ★${tp.score.toFixed(1)},` : ":"} Fees & Rates`,
+  };
   const title = review?.publishSections ? review.title : fitTitle([
+    TITLE_TESTS[slug],
     `${provider.name} Review ${year}${tp?.score ? `: ★${tp.score.toFixed(1)}` : ""} — Cheaper Options on Your Route?`,
     `${provider.name} Review ${year} — Cheaper Options on Your Route?`,
     `${provider.name} Review ${year}${tp?.score ? `: ★${tp.score.toFixed(1)}` : ""} — Fees & Rates`,
