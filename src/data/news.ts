@@ -1193,6 +1193,126 @@ export const newsItems: NewsItem[] = [
     sourceUrl: "https://www.brecorder.com/news/40410967",
     providerSlugs: ["wise", "remitly", "worldremit", "ria", "ace-money-transfer"],
   },
+  {
+    slug: "instarem-suspended-taptap-send-outage-2026",
+    title:
+      "Instarem Suspends All Services and TapTap Send Goes Down for Days: What Senders Need to Know",
+    metaTitle: "Instarem Suspended, TapTap Send Down: What Happened and What to Do",
+    excerpt:
+      "Instarem froze transfers and Amaze cards on 3–5 December after “irregular activity”. TapTap Send’s app was down for days in November. What we know, what to do.",
+    content: `<p><strong>In short:</strong> Instarem, the Singapore money transfer service owned by Nium, stopped transfers, account access and Amaze card payments between 3 and 5 December 2026 after it “identified irregular activity” in its systems. It says no customer funds were compromised, and on 7 December it had still not said when service would return. Two weeks earlier, from around 18 November, many TapTap Send customers could not open its app for about three days. TapTap Send has not published a cause, and nothing we found links that outage to an attack. On 3 December, Singapore’s financial regulator warned that attackers “enabled by AI tools” are striking “at greater scale and speed”. This article sets out what each company said, what customers reported, what the evidence on AI-driven attacks shows, and what to do if your money is caught up in it.</p>
+
+<h2>Instarem’s suspension, day by day</h2>
+<p>Instarem first called it maintenance. On the evening of 3 December it emailed customers that its website and app were unavailable for “essential maintenance work”, while assuring them Amaze cards could still be used as usual, <a href="https://sg.news.yahoo.com/instarem-suspends-services-freezes-amaze-102642532.html" target="_blank" rel="noopener noreferrer">The Straits Times reported</a>. By the next morning it had halted all Amaze services and told customers to rely on other payment methods. On 5 December it gave the reason.</p>
+<div class="table-wrapper"><table>
+<thead><tr><th>Date (Singapore)</th><th>What happened</th><th>Reported by</th></tr></thead>
+<tbody>
+<tr><td>3 December, evening</td><td>Email: website and app down for “essential maintenance work”; Amaze cards still working</td><td>The Straits Times</td></tr>
+<tr><td>4 December, morning</td><td>All Amaze services halted; customers told to use another payment method</td><td>The Straits Times, <a href="https://goodyfeed.com/instarem-discloses-unusual-system-activity-as-transfers-amaze-payments-remain-suspended/" target="_blank" rel="noopener noreferrer">Goody Feed</a></td></tr>
+<tr><td>5 December, morning</td><td>Email: services suspended as a precaution after “irregular activity”; “your funds have not been compromised”</td><td>The Straits Times</td></tr>
+<tr><td>5 December</td><td>The Monetary Authority of Singapore (MAS) says it is following up with Nium</td><td>The Straits Times</td></tr>
+<tr><td>7 December</td><td>Disruption in its fifth day; no date given for services to resume</td><td><a href="https://fintechnews.sg/143298/payments/instarem-disruption/" target="_blank" rel="noopener noreferrer">Fintech News Singapore</a></td></tr>
+</tbody>
+</table></div>
+<p>Instarem’s chief operating officer, Spencer Hanlon, gave the company’s account in a statement it sent to the Singapore blog <a href="https://suitesmile.com/blog/2026/12/04/amaze-instarem-services-suspended-dec-2026/" target="_blank" rel="noopener noreferrer">Suitesmile</a>, opening with the words he also gave to CNA:</p>
+<blockquote><p>“We identified irregular activity within our systems and immediately activated incident response protocols … we have taken the precautionary measure of temporarily suspending our services to safeguard customer funds. Following the immediate action taken, we can confirm that no customer funds have been compromised.”</p></blockquote>
+<p>MAS, which licenses Nium, told The Straits Times it “will require the company to conduct a thorough root-cause assessment and implement the necessary remedial measures”. That is a requirement the regulator has set, not a finding.</p>
+<p>What Instarem has not said, as of 7 December:</p>
+<ul>
+<li>what the irregular activity was, or whether any customer data was accessed;</li>
+<li>when transfers, accounts and Amaze cards will work again;</li>
+<li>what happens to transfers that were in progress when it stopped, and whether customers can withdraw Amaze wallet balances in the meantime. Suitesmile noted the company “hasn’t said” either.</li>
+</ul>
+
+<h2>TapTap Send’s November outage, in customers’ words</h2>
+<p>TapTap Send’s trouble came earlier and ended sooner. From around 18 November, customers in several countries could not open the app or send money. One customer in Canada quoted the message the app showed instead: “we are having technical problem and trying to fix”. By 21 November, reviewers were writing about the outage in the past tense.</p>
+<p>We read every App Store review TapTap Send received in Canada and France between 12 November and 4 December, from Apple’s public review feed. Of the Canadian reviews posted from 18 to 21 November, more than half said the app was down, would not open or showed a technical error. Quoted as written, with the date each was posted:</p>
+<ul>
+<li>“App down over 24hr with no official statement.” (Canada, 19 November)</li>
+<li>“App is down since yesterday, yet there is no outage report or apology email stating reason” (Canada, 19 November)</li>
+<li>“I was sending money back home when the app went down and now my money stuck.” (Canada, 20 November)</li>
+<li>“Can’t open tap tap for last few days … do they still exist or out of business?” (Canada, 20 November)</li>
+<li>“The app has been inaccessible for more than three days. I don’t recommend using the wallet and topping it up: the day the app doesn’t work, you’re stuck and can’t use your funds!” (France, 20 November, translated from French)</li>
+<li>“You cry when it doesn’t work, like all day yesterday.” (France, 21 November, translated from French)</li>
+</ul>
+<p>We found no public statement from TapTap Send explaining the outage, and the reviewers above said they had not received one. Its help centre says of outages at the banks and mobile-money services it pays into that “Your money is safe and will be delivered as soon as the service is restored” (<a href="https://support.taptapsend.com/en/recipient-help/why-hasnt-my-recipient-received-their-money" target="_blank" rel="nofollow noopener noreferrer">TapTap Send help centre</a>). That is general guidance, not a statement about this outage.</p>
+<p>The app coming back did not end every problem. Reviewers went on to describe transfers left “in progress” for days. “Three days ago, I sent money via bKash, but it is still showing as in progress. Customer service claims there is a server issue,” one wrote on 23 November. On <a href="https://www.trustpilot.com/review/www.taptapsend.com" target="_blank" rel="nofollow noopener noreferrer">Trustpilot</a> on 4 December, a customer wrote that money sent to Mexico had not been received; TapTap Send replied that its team would contact them.</p>
+<p>What is not known matters here. TapTap Send has not said what caused the outage, and no report we found describes it as a cyberattack or a data breach. An app outage can come from a failed software release, a cloud or vendor failure, or a company switching services off while it investigates something. Only TapTap Send can say which it was.</p>
+
+<h2>Two providers that often paid the most</h2>
+<p>Neither of these is a minor provider in our comparison. In our price history, TapTap Send is the usual top payout on {{LEADS:taptap-send}}, {{LEAD_RANK:taptap-send}}. Instarem is the usual top payout on {{LEADS:instarem}} (<a href="/provider-consistency">how we measure that</a>). When either is down, the next-best quote on those routes is usually lower, and a top quote you cannot complete is worth nothing.</p>
+<p>What we changed. On 7 December we took Instarem out of our comparisons until its service returns: the rate feeds we read kept quoting it, while its Send button led to a maintenance page. TapTap Send stays listed. Separately, our automated price collection from TapTap Send failed from 19 November, so until 7 December our pages showed its 18 November prices and did not rank it. Since 7 December its prices come from TapTap Send’s public rates and are current again.</p>
+
+<h2>Why Singapore’s regulator is pointing at AI</h2>
+<p>On 3 December, the day Instarem went quiet, MAS published a <a href="https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis" target="_blank" rel="noopener noreferrer">statement about cybersecurity incidents at two other firms</a>, Azalea Investment Management and the brokerage UOB Kay Hian. Intruders had gained “unauthorised access to their systems” and taken customers’ personal information, although both firms said customers’ assets were safe. MAS then described the wider picture:</p>
+<blockquote><p>“Cyber threat actors enabled by AI tools have been able to launch attacks at greater scale and speed, and against a larger number of targets. These cyber criminals will be persistent in their attacks. MAS has placed the financial sector on heightened alert and is working with FIs to strengthen their cyber resilience.”</p></blockquote>
+<p>The statement does not mention Instarem, and Instarem has not said whether AI played any part in what it found. It does explain why a payment company that sees something unusual in its systems this month may switch everything off first and explain later.</p>
+
+<h2>AI-run attacks on payment companies: the 2026 evidence</h2>
+<p>MAS is not alone. Through 2026, security researchers, a regulator and AI companies have described attacks in which AI tools did most of the work:</p>
+<ul>
+<li><strong>Attacks with no human in the loop.</strong> On 17 November, Google’s Threat Intelligence Group <a href="https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold" target="_blank" rel="noopener noreferrer">reported</a>: “In the past quarter, GTIG identified threat actors using LLM frameworks to fully automate vulnerability discovery and exploitation without a human in the loop for the first time.” It had seen open-source attack frameworks, CAIRN and PentAGI among them, used in real intrusions.</li>
+<li><strong>Payment processors breached by AI agents.</strong> Researchers at SOCRadar <a href="https://socradar.io/blog/ai-agents-compromised-payment-processors-737793-cards" target="_blank" rel="noopener noreferrer">found an exposed server</a> holding card data stolen from three payment processors: a UK payment gateway, a Spanish payment orchestration platform and a Russia-facing payment aggregator. It held 737,793 unique card numbers, 400,250 of them unexpired. The attackers used open-source AI agents, Strix and, SOCRadar assessed with medium confidence, Cairn. The attacker’s AI model account showed $230.03 of usage in total, a figure that covers everything the account was used for, not only these attacks. <a href="https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012" target="_blank" rel="noopener noreferrer">The Register reported</a> that cardholders in Spain and the UK were the most affected.</li>
+<li><strong>Hours, not days.</strong> India’s cyber agency, CERT-In, has issued advisories on agentic AI attacks this autumn. Its director general, Sanjay Bahl, said these frameworks are “compressing the time from initial access to impact from days to just a few hours” (<a href="https://www.medianama.com/2026/11/223-cert-in-agentic-ai-financial-cyberattacks-bfsi/" target="_blank" rel="noopener noreferrer">MediaNama</a>).</li>
+<li><strong>The first largely automated campaign.</strong> In November 2025, Anthropic <a href="https://www.anthropic.com/news/disrupting-AI-espionage" target="_blank" rel="noopener noreferrer">reported</a> that a state-sponsored group had used its AI to perform “80-90% of the campaign” against roughly thirty targets, financial institutions among them, calling it “the first documented case of a large-scale cyberattack executed without substantial human intervention”.</li>
+<li><strong>Central bank concern.</strong> The US Federal Reserve’s <a href="https://www.federalreserve.gov/publications/2026-may-financial-stability-report-near-term-risks.htm" target="_blank" rel="noopener noreferrer">May 2026 Financial Stability Report</a> said “recent advances in the ability of large language models and agentic AI systems to detect and exploit vulnerabilities” have “introduced new challenges in safeguarding system security for financial institutions, infrastructures, and third-party service providers”.</li>
+</ul>
+<p>In plain terms: AI makes it cheaper and faster to find a weak point, and a payment company can be hit through a supplier it relies on. For someone sending money, an incident tends to show up in two ways. The service stops while the company investigates, and any personal data that was taken can later make scam messages more convincing. That second risk is why the MAS statement ends with a warning about scams.</p>
+
+<h2>Not every outage is an attack, and not every attack is an outage</h2>
+<p>Instarem’s three-day slide from “maintenance” to suspension is not the only recent case of a financial app going dark, and the causes differ:</p>
+<ul>
+<li><strong>YouTrip, 19 October.</strong> Most of the multi-currency wallet’s services in Singapore and Thailand were down for several hours. YouTrip cited “technical difficulties” and said funds and accounts were safe; <a href="https://fintechnews.sg/139156/e-wallets/youtrip-outage-singapore-thailand/" target="_blank" rel="noopener noreferrer">Fintech News Singapore</a> reported the failure involved a third-party vendor. MAS required YouTrip to investigate the cause.</li>
+<li><strong>EasyEquities, from 25 November.</strong> The South African investment platform found suspicious activity and “unauthorised access to its cloud environment”, said it was not ransomware, and restored its core platforms on 2 December, <a href="https://thenational.co.za/news/2026-12-05-easyequities-cyber-incident-highlights-risks-of-digital-financial-platforms/" target="_blank" rel="noopener noreferrer">The National reported</a>.</li>
+<li><strong>Azalea and UOB Kay Hian.</strong> Personal data was taken, yet MAS said operations were “continuing normally”. A breach does not always stop a service.</li>
+</ul>
+<p>So an outage alone tells you little about whether your data or money is at risk. What the company says, and what its regulator requires of it, tells you more.</p>
+
+<h2>If your money is with Instarem or TapTap Send</h2>
+<p><strong>Instarem customers</strong></p>
+<ol>
+<li><strong>Keep your records.</strong> Save the transfer reference, your customer ID (Instarem calls it a CIN), receipts and every email Instarem has sent about the suspension.</li>
+<li><strong>You do not need to act yet.</strong> Instarem’s 5 December email said customers did not need to take any action and would get an email when services are back, according to Goody Feed and Suitesmile.</li>
+<li><strong>Treat unexpected contact as a scam until proven otherwise.</strong> MAS asks the public to “be wary of emails, text messages or phone calls that request for account credentials or for monies to be transferred”. Reach Instarem only through instarem.com or the address on its own emails, never through a number or link someone sends you about a refund.</li>
+<li><strong>Pay with something else for now.</strong> Instarem told Amaze cardholders to use another payment method until service returns.</li>
+</ol>
+<p><strong>TapTap Send customers</strong></p>
+<ol>
+<li><strong>A transfer still “in progress”:</strong> check the delivery date the app shows (TapTap Send labels it “Date Available”), then contact support in the app with your transfer reference number, as its help centre asks.</li>
+<li><strong>Money left in the app’s wallet:</strong> if the app goes down again, a wallet balance is out of reach until it returns. Funding each transfer from your bank account or card when you send avoids that.</li>
+</ol>
+<p><strong>Your rights if a transfer is late (US).</strong> Under the US Remittance Transfer Rule, a provider’s failure to make the money available by the date it disclosed is an error. You have 180 days after that date to report it; the provider must investigate within 90 days and, if it erred, refund you or resend the money at no extra cost, and refund its fees (<a href="https://www.consumerfinance.gov/rules-policy/regulations/1005/33/" target="_blank" rel="noopener noreferrer">12 CFR 1005.33</a>). UK and EU routes, tracing a payment and complaint deadlines are in our guide to an <a href="/guides/international-transfer-delayed-or-stuck">international transfer that is delayed or stuck</a>.</p>
+<p><strong>Is the money itself protected?</strong> Nothing reported suggests either company is insolvent; Instarem says customer funds were not compromised. Transfer companies are not banks, so deposit insurance does not cover the money you send through them. What protects it instead is safeguarding, explained country by country in <a href="/guides/money-transfer-company-goes-bust">what happens if a money transfer company goes bust</a>.</p>
+
+<h2>Set up a second provider before you need one</h2>
+<p>Several reviewers wrote that they were moving to another app. The time to set one up is before you need it:</p>
+<ul>
+<li><strong>Verify a second provider now.</strong> Identity checks can hold up a first transfer, and an outage is the worst time to start one.</li>
+<li><strong>Keep little or nothing in a transfer app’s wallet.</strong> Fund each transfer when you send it.</li>
+<li><strong>Compare on the day you send.</strong> The provider that paid the most last month may be unavailable today, and on {{ROTATION_RATE}} of the routes we compare, today’s top payout is not the provider that usually pays the most. Our <a href="/send-money">comparison</a> shows the providers we can price on your route right now, with Instarem removed while it is suspended.</li>
+</ul>
+
+<h2>Instarem and TapTap Send outages: your questions</h2>
+<h3>Is Instarem working now?</h3>
+<p>Not as of 7 December 2026. Transfers, account access and Amaze cards were suspended, and Instarem had not given a date for them to return. We will update this page when it does.</p>
+<h3>Is my money safe with Instarem?</h3>
+<p>Instarem says no customer funds have been compromised. That is the company’s own statement. MAS has required Nium to carry out a root-cause assessment, and Instarem has not said what happens to transfers that were in progress.</p>
+<h3>Was TapTap Send hacked?</h3>
+<p>We found no report that it was. TapTap Send has not explained its November outage, and no report we found describes a breach.</p>
+<h3>Is TapTap Send working now?</h3>
+<p>Reviewers said the app was working again by 21 November, and its public rates answered normally when we checked on 7 December. Some customers reported delayed transfers in the days after the outage.</p>
+<h3>Are the two outages connected?</h3>
+<p>Nothing published connects them. They are separate companies, the outages began about two weeks apart, and only Instarem has said it found irregular activity in its systems.</p>
+<h3>Was AI behind the Instarem incident?</h3>
+<p>That is not known. Instarem has not said what the irregular activity was. MAS’s warning about AI-enabled attackers came in a statement about two other firms, Azalea and UOB Kay Hian.</p>
+
+<p><em>We will update this article when Instarem restores service or publishes a cause, and if TapTap Send explains its outage. Customer reviews were read on 7 December 2026 from Apple’s public App Store review feed (Canada and France) and Trustpilot. We could not search Reddit for this article: it refuses automated access.</em></p>`,
+    category: "Provider Update",
+    publishedAt: "2026-12-07",
+    source: "The Straits Times / Monetary Authority of Singapore / App Store reviews",
+    sourceUrl: "https://www.mas.gov.sg/news/media-releases/2026/mas-statement-in-response-to-media-queries-regarding-cybersecurity-incidents-at-fis",
+    providerSlugs: ["instarem", "taptap-send"],
+  },
 ];
 
 export function getNewsItem(slug: string): NewsItem | undefined {

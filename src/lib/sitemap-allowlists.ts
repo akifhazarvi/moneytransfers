@@ -372,7 +372,11 @@ export const SITEMAP_NEWS_SLUGS = new Set<string>([
   "swift-75-percent-payments-ten-minutes-fsb-stablecoins-thunes-2026",
   // 2026-10-05: eu-instant-payments-mandate-2026 (301), april-2026-central-bank-calendar and
   // revolut-africa-14-corridors-airtel-mtn-orange-money-2026 (410) retired — see src/lib/gone-news.ts.
-]); // 11 URLs
+  // ── Added 2026-12-07 — Instarem suspension + TapTap Send outage, sourced reporting
+  //    (~2,600 words). Open to Bing from launch; Google-hidden in search-engine-routes.ts
+  //    until a release batch lists it (rule 17). ──
+  "instarem-suspended-taptap-send-outage-2026",
+]); // 12 URLs
 
 // The /exchange-rates/[pair] deep-dives, reduced to the two that earn.
 //

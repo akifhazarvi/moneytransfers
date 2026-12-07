@@ -620,6 +620,9 @@ export const GOOGLE_HIDDEN_ROUTES: ReadonlySet<string> = new Set<string>([
   "/guides/international-transfer-delayed-or-stuck",
   "/guides/send-money-from-india-lrs-tcs",
   "/guides/tax-on-money-sent-to-family-abroad",
+  // 2026-12-07 news: Instarem suspension + TapTap Send outage. In SITEMAP_NEWS_SLUGS
+  // (Bing); hidden from Google until a release batch lists it (rule 17).
+  "/news/instarem-suspended-taptap-send-outage-2026",
   // cash-out
   "/cash-out/brazil",
   "/cash-out/kenya",
