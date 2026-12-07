@@ -25,6 +25,7 @@
 import * as fs from "fs";
 import * as path from "path";
 import {
+  OUTPUT_DIR,
   writeOutput,
   type ProviderQuote,
 } from "./lib/browser";
@@ -46,7 +47,7 @@ try { (process as ProcessWithLoadEnvFile).loadEnvFile?.(".env.local"); } catch {
 import { sendCurrencies, currencies } from "../src/data/transfer-currencies";
 import countryCodes from "../src/data/scraped/country-codes.json";
 import currencyCodes from "../src/data/scraped/currency-codes.json";
-import { roundRate } from "./lib/scrape-budget";
+import { carryForward, roundRate } from "./lib/scrape-budget";
 
 // --- Which destination represents a currency? ---------------------------------
 // TapTap prices per DESTINATION COUNTRY, but our quotes are keyed by currency
@@ -135,12 +136,13 @@ interface TapTapApiConfig {
   url: string;
 }
 
-function getApiConfig(): TapTapApiConfig {
+function getApiConfig(forcePublic = false): TapTapApiConfig {
   const partnerApiKey = process.env.TAPTAP_PARTNER_API_KEY?.trim() || "";
-  const explicitUrl = process.env.TAPTAP_FX_RATES_URL?.trim() || "";
+  const explicitUrl = forcePublic ? "" : process.env.TAPTAP_FX_RATES_URL?.trim() || "";
   const isPartner =
-    explicitUrl.includes("/partners") ||
-    (!explicitUrl && partnerApiKey.length > 0);
+    !forcePublic &&
+    (explicitUrl.includes("/partners") ||
+      (!explicitUrl && partnerApiKey.length > 0));
   const url =
     explicitUrl ||
     (isPartner ? DEFAULT_PARTNER_FX_RATES_URL : DEFAULT_PUBLIC_FX_RATES_URL);
@@ -263,7 +265,7 @@ function getFeeForAmount(
 }
 
 async function main() {
-  const apiConfig = getApiConfig();
+  let apiConfig = getApiConfig();
 
   console.log("=== TapTap Send API Scraper ===");
   console.log(`Endpoint: ${apiConfig.url} (${apiConfig.isPartner ? "partner" : "public"})`);
@@ -274,7 +276,28 @@ async function main() {
   let successCount = 0;
   let failCount = 0;
 
-  const data = await fetchFxRates(apiConfig);
+  let data: FxRatesResponse;
+  let usedPublicFallback = false;
+  try {
+    data = await fetchFxRates(apiConfig);
+  } catch (err) {
+    // From 2026-11-19 the partner endpoint answered 503 with an empty body to
+    // every request (keyed or not) while the public endpoint, the one TapTap's
+    // own calculator reads, kept answering. With no fallback the scraper died
+    // on every run and TapTap's quotes went stale for 19 days, so every
+    // comparison showed our main partner unranked. Both endpoints return the
+    // same per-corridor fxRate and fee schedule; the public one lacks only
+    // payoutMethods, which nothing reads. Rows say which endpoint they came
+    // from (source), and the WARN line keeps the partner outage visible in CI.
+    if (!apiConfig.isPartner) throw err;
+    console.warn(
+      `WARN partner endpoint failed (${err instanceof Error ? err.message : String(err)}); using the public endpoint for this run`
+    );
+    apiConfig = getApiConfig(true);
+    usedPublicFallback = true;
+    console.log(`Endpoint: ${apiConfig.url} (public fallback)`);
+    data = await fetchFxRates(apiConfig);
+  }
   console.log(`Received data for ${data.availableCountries.length} origin countries\n`);
 
   // Dedupe origin currencies — multiple eurozone countries share EUR rates.
@@ -367,7 +390,27 @@ async function main() {
     console.warn(`\nWARN fee schedules with no tiers and no flatFee/feePercent, priced at $0:\n  ${unreadSchedules.join("\n  ")}`);
   }
   console.log(`\nTotal quotes: ${successCount} success, ${failCount} failed`);
-  writeOutput("TapTap Send", "taptapsend", allQuotes, startTime, successCount, failCount);
+
+  // The public endpoint does not yield every pair the partner one quotes: on
+  // 2026-12-07 a fallback run refreshed 5,550 rows and left 567 of the 6,068
+  // from the last partner run (Nov 18) unrefreshed, mostly payouts in KZT,
+  // CVE, HKD and KGS and sends to CAD. Writing only this run's rows would drop
+  // TapTap from those routes outright (owner rule: never drop a quote). So a fallback run keeps the previous rows for
+  // every pair it did not refresh, with their original dateCollected: the
+  // merge layer shows them as the stale rows they are. A partner run writes
+  // what it got, as before.
+  let rows = allQuotes;
+  if (usedPublicFallback) {
+    const kept = carryForward(
+      path.join(OUTPUT_DIR, "taptapsend-quotes.json"),
+      allQuotes,
+      (q) => `${q.sendCurrency}_${q.receiveCurrency}`,
+      Infinity
+    );
+    rows = kept.rows;
+    console.log(`Kept ${kept.carried} previous rows for pairs the public endpoint does not list.`);
+  }
+  writeOutput("TapTap Send", "taptapsend", rows, startTime, successCount, failCount);
   writeSendCurrencies(allQuotes);
 }
 
