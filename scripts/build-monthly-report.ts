@@ -80,10 +80,20 @@ for (const file of readdirSync(join(HISTORY, "corridors")).filter((f) => f.endsW
 // ── 2. Months shown and the route+provider panel ───────────────────────────
 // The first month in the archive is partial (collection began mid-month), so
 // it is left out; the current month is shown to date and labelled as such.
+//
+// The panel and the months shown are the last PANEL_MONTHS complete months
+// (owner decision 2026-12-07). Requiring every month since April made the
+// panel a hostage to the archive's worst month: once the history stopped
+// counting a dead scraper's copied rows as quotes (aggregate-history.ts, 72h
+// rule), the July–August API outage left most bank pairs short of 10 days and
+// the panel fell from 677 pairs to 175, with a bank median of 36.6% read off
+// what was left.
+const PANEL_MONTHS = 3;
 const allMonths = [...new Set([...byRoute.values()].flatMap((o) => o.map((x) => x.date.slice(0, 7))))].sort();
-const monthsShown = allMonths.slice(1);
 const today = new Date().toISOString().slice(0, 10);
 const currentMonth = today.slice(0, 7);
+const completeMonths = allMonths.slice(1).filter((month) => month < currentMonth).slice(-PANEL_MONTHS);
+const monthsShown = [...completeMonths, ...(allMonths.includes(currentMonth) ? [currentMonth] : [])];
 
 const daysPerPairMonth = new Map<string, Map<string, Set<string>>>(); // "route|slug" → month → dates
 for (const [route, obs] of byRoute) {
@@ -202,7 +212,7 @@ const report = {
   generatedAt: new Date().toISOString(),
   amountUnits: AMOUNT,
   method:
-    "Total cost = fee plus exchange-rate margin as a share of a 100-unit send, against that day's mid-market close, from the guarded daily history. Only route-and-provider pairs quoted on 10+ days in every month shown, so month-to-month changes are price changes, not coverage changes. Routes involving NGN, ARS, ETB and other parallel-rate currencies are excluded.",
+    "Total cost = fee plus exchange-rate margin as a share of a 100-unit send, against that day's mid-market close, from the guarded daily history. Only route-and-provider pairs quoted on 10+ days in each of the last three complete months, so month-to-month changes are price changes, not coverage changes; the current month is shown to date over the same pairs. Routes involving NGN, ARS, ETB and other parallel-rate currencies are excluded.",
   panel: { routes: panelRoutes.size, providerRoutePairs: panelPairs.size, minDaysPerMonth: MIN_DAYS },
   latestCompleteMonth: latest,
   previousMonth: previous,

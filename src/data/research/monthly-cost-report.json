@@ -1,168 +1,113 @@
 {
-  "generatedAt": "2026-12-07T09:08:57.948Z",
+  "generatedAt": "2026-12-07T10:05:24.378Z",
   "amountUnits": 100,
-  "method": "Total cost = fee plus exchange-rate margin as a share of a 100-unit send, against that day's mid-market close, from the guarded daily history. Only route-and-provider pairs quoted on 10+ days in every month shown, so month-to-month changes are price changes, not coverage changes. Routes involving NGN, ARS, ETB and other parallel-rate currencies are excluded.",
+  "method": "Total cost = fee plus exchange-rate margin as a share of a 100-unit send, against that day's mid-market close, from the guarded daily history. Only route-and-provider pairs quoted on 10+ days in each of the last three complete months, so month-to-month changes are price changes, not coverage changes; the current month is shown to date over the same pairs. Routes involving NGN, ARS, ETB and other parallel-rate currencies are excluded.",
   "panel": {
-    "routes": 98,
-    "providerRoutePairs": 677,
+    "routes": 632,
+    "providerRoutePairs": 1635,
     "minDaysPerMonth": 10
   },
   "latestCompleteMonth": "2026-11",
   "previousMonth": "2026-10",
   "months": [
     {
-      "month": "2026-04",
-      "toDate": null,
-      "contestedDays": 2564,
-      "specialistMedianPct": 2.51,
-      "bankMedianPct": 3.09,
-      "topPayoutMedianPct": 0.66,
-      "specialistQuotes": 13988,
-      "bankQuotes": 4666,
-      "rotationPct": 26.5
-    },
-    {
-      "month": "2026-05",
-      "toDate": null,
-      "contestedDays": 2697,
-      "specialistMedianPct": 2.49,
-      "bankMedianPct": 3.09,
-      "topPayoutMedianPct": 0.63,
-      "specialistQuotes": 15260,
-      "bankQuotes": 4584,
-      "rotationPct": 16.3
-    },
-    {
-      "month": "2026-06",
-      "toDate": null,
-      "contestedDays": 2650,
-      "specialistMedianPct": 2.2,
-      "bankMedianPct": 3.11,
-      "topPayoutMedianPct": 0.62,
-      "specialistQuotes": 14559,
-      "bankQuotes": 4489,
-      "rotationPct": 13.4
-    },
-    {
-      "month": "2026-07",
-      "toDate": null,
-      "contestedDays": 2759,
-      "specialistMedianPct": 2.43,
-      "bankMedianPct": 3.55,
-      "topPayoutMedianPct": 0.74,
-      "specialistQuotes": 15469,
-      "bankQuotes": 4954,
-      "rotationPct": 7.8
-    },
-    {
-      "month": "2026-08",
-      "toDate": null,
-      "contestedDays": 2745,
-      "specialistMedianPct": 2.44,
-      "bankMedianPct": 3.44,
-      "topPayoutMedianPct": 0.7,
-      "specialistQuotes": 15238,
-      "bankQuotes": 4809,
-      "rotationPct": 13.3
-    },
-    {
       "month": "2026-09",
       "toDate": null,
-      "contestedDays": 2669,
-      "specialistMedianPct": 2.46,
-      "bankMedianPct": 3.11,
-      "topPayoutMedianPct": 0.67,
-      "specialistQuotes": 15094,
-      "bankQuotes": 4749,
-      "rotationPct": 11.2
+      "contestedDays": 4494,
+      "specialistMedianPct": 2.39,
+      "bankMedianPct": 3.28,
+      "topPayoutMedianPct": 0.65,
+      "specialistQuotes": 28454,
+      "bankQuotes": 5690,
+      "rotationPct": 19.7
     },
     {
       "month": "2026-10",
       "toDate": null,
-      "contestedDays": 2758,
-      "specialistMedianPct": 2.49,
-      "bankMedianPct": 3.07,
-      "topPayoutMedianPct": 0.59,
-      "specialistQuotes": 15683,
-      "bankQuotes": 4948,
-      "rotationPct": 10
+      "contestedDays": 4645,
+      "specialistMedianPct": 2.41,
+      "bankMedianPct": 3.2,
+      "topPayoutMedianPct": 0.56,
+      "specialistQuotes": 29551,
+      "bankQuotes": 5929,
+      "rotationPct": 19.8
     },
     {
       "month": "2026-11",
       "toDate": null,
-      "contestedDays": 2670,
-      "specialistMedianPct": 2.43,
-      "bankMedianPct": 3.19,
-      "topPayoutMedianPct": 0.61,
-      "specialistQuotes": 14823,
-      "bankQuotes": 4783,
-      "rotationPct": 9
+      "contestedDays": 4092,
+      "specialistMedianPct": 2.41,
+      "bankMedianPct": 3.25,
+      "topPayoutMedianPct": 0.54,
+      "specialistQuotes": 26277,
+      "bankQuotes": 5699,
+      "rotationPct": 22.5
     },
     {
       "month": "2026-12",
       "toDate": "2026-12-07",
-      "contestedDays": 623,
-      "specialistMedianPct": 2.4,
-      "bankMedianPct": 4.21,
-      "topPayoutMedianPct": 0.67,
-      "specialistQuotes": 3196,
-      "bankQuotes": 1108,
-      "rotationPct": 9.3
+      "contestedDays": 727,
+      "specialistMedianPct": 2.46,
+      "bankMedianPct": 3.98,
+      "topPayoutMedianPct": 0.65,
+      "specialistQuotes": 4646,
+      "bankQuotes": 1303,
+      "rotationPct": 16.6
     }
   ],
   "movers": {
     "cheaper": [
       {
-        "route": "EUR → COP",
+        "route": "AED → LKR",
         "providers": 3,
+        "changePts": -1.13
+      },
+      {
+        "route": "AED → NPR",
+        "providers": 3,
+        "changePts": -1
+      },
+      {
+        "route": "USD → UAH",
+        "providers": 5,
+        "changePts": -0.55
+      },
+      {
+        "route": "GBP → BDT",
+        "providers": 7,
         "changePts": -0.15
       },
       {
-        "route": "AED → PKR",
-        "providers": 3,
-        "changePts": -0.11
-      },
-      {
-        "route": "GBP → AUD",
-        "providers": 13,
-        "changePts": -0.1
-      },
-      {
-        "route": "EUR → BRL",
-        "providers": 5,
-        "changePts": -0.08
-      },
-      {
-        "route": "EUR → PHP",
-        "providers": 17,
-        "changePts": -0.08
+        "route": "USD → XOF",
+        "providers": 4,
+        "changePts": -0.14
       }
     ],
     "dearer": [
       {
-        "route": "AUD → INR",
-        "providers": 12,
-        "changePts": 0.18
+        "route": "AUD → PKR",
+        "providers": 3,
+        "changePts": 0.37
       },
       {
-        "route": "AUD → VND",
-        "providers": 4,
+        "route": "USD → PEN",
+        "providers": 5,
+        "changePts": 0.2
+      },
+      {
+        "route": "AUD → INR",
+        "providers": 17,
         "changePts": 0.17
       },
       {
-        "route": "NZD → INR",
-        "providers": 6,
+        "route": "AUD → VND",
+        "providers": 5,
         "changePts": 0.16
       },
       {
         "route": "AUD → EUR",
-        "providers": 7,
+        "providers": 11,
         "changePts": 0.16
-      },
-      {
-        "route": "GBP → KES",
-        "providers": 7,
-        "changePts": 0.13
       }
     ]
   }

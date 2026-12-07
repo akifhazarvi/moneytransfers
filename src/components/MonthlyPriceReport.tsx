@@ -121,7 +121,7 @@ export default function MonthlyPriceReport() {
         <div className="mt-6 space-y-2 text-sm text-[var(--color-on-surface-variant)] leading-relaxed">
           <p>
             <strong className="text-[var(--color-on-surface)]">How this report is built.</strong>{" "}
-            {`From the daily quote history, using only the ${r.panel.providerRoutePairs} provider-and-route pairs (${r.panel.routes} routes) quoted on at least ${r.panel.minDaysPerMonth} days in every month shown. A change from one month to the next is therefore the same providers on the same routes charging differently, not new coverage. A route's change is the median of its providers' changes, and only routes with three or more providers are listed. Routes involving currencies with a parallel exchange rate, such as the naira, are left out because the mid-market benchmark is unreliable there.`}
+            {`From the daily quote history, using only the ${r.panel.providerRoutePairs} provider-and-route pairs (${r.panel.routes} routes) quoted on at least ${r.panel.minDaysPerMonth} days in each complete month shown (the current month is shown to date over the same pairs). A change from one month to the next is therefore the same providers on the same routes charging differently, not new coverage. A route's change is the median of its providers' changes, and only routes with three or more providers are listed. Routes involving currencies with a parallel exchange rate, such as the naira, are left out because the mid-market benchmark is unreliable there.`}
           </p>
           <p>
             <strong className="text-[var(--color-on-surface)]">Data.</strong>{" "}
