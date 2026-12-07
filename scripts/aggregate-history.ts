@@ -206,6 +206,8 @@ interface Candidate extends ProviderEntry {
   consistent: boolean;
 }
 
+const STALE_AFTER_MS = 72 * 3600_000;
+
 function aggregateCorridors(files: string[]): void {
   fs.mkdirSync(CORRIDORS_DIR, { recursive: true });
   const midByDate = loadMidMarketByDate();
@@ -226,9 +228,26 @@ function aggregateCorridors(files: string[]): void {
     // corridor → provider → every row this snapshot holds for it
     const candidates = new Map<string, Map<string, Candidate[]>>();
 
+    // The live stale rule (unified-quotes.ts): a row more than 72h behind the
+    // freshest row of its snapshot is a scraper that stopped, not a quote of
+    // that day. Snapshots copy a dead scraper's file run after run, so without
+    // this the series showed TapTap quoting at its 2026-11-18 prices on every
+    // day to 12-07, and leaders, the consistency index and the monthly report
+    // counted those days. Owner approved 2026-12-07. A row with no date is
+    // kept, as the live rule keeps it.
+    let freshestMs = 0;
+    for (const q of quotes as Quote[]) {
+      const t = Date.parse(q.dateCollected ?? "");
+      if (t > freshestMs) freshestMs = t;
+    }
+
     for (const q of quotes as (Quote & { source?: string })[]) {
       // Only keep the $100 reference amount
       if (q.sendAmount !== 100) continue;
+      if (q.dateCollected && freshestMs - Date.parse(q.dateCollected) > STALE_AFTER_MS) {
+        dropped.stale = (dropped.stale ?? 0) + 1;
+        continue;
+      }
       const tier = sourceTier(q.source);
       if (tier == null) {
         dropped.retiredSource = (dropped.retiredSource ?? 0) + 1;
