@@ -283,22 +283,28 @@ export function trackToolCTA(tool: string, params?: EventParams) {
 }
 
 // ═════════════════════════════════════════════════════════════════
-// Data API (/developers) — demand for the paid API while it is on a waitlist.
+// Data API (/developers) — free keys since 2026-12-07; paid plans on a waitlist.
+// Events renamed that day from api_waitlist_* (one start and no joins in Nov 15–Dec 7).
 // ═════════════════════════════════════════════════════════════════
 
-/** A reader joined the Data API waitlist. `plan` and `use_case` are the form's ids, never the email. */
-export function trackApiWaitlistJoined(plan: string, useCase: string) {
-  dual("api_waitlist_joined", { plan, use_case: useCase });
+/** A reader got a free Data API key. `plan` is the paid plan they picked ("free" = none), never the email. */
+export function trackApiKeyCreated(plan: string, useCase: string, emailed: boolean) {
+  dual("api_key_created", { plan, use_case: useCase, emailed });
 }
 
-/** First interaction with the waitlist form — started vs joined is the form's drop-off. */
-export function trackApiWaitlistStarted() {
-  dual("api_waitlist_started");
+/** First interaction with the key form — started vs created is the form's drop-off. */
+export function trackApiKeyStarted() {
+  dual("api_key_started");
 }
 
-/** The save failed and the reader was offered the email fallback (`clicked` once they open it). */
-export function trackApiWaitlistFallback(clicked: boolean) {
-  dual("api_waitlist_fallback", { clicked });
+/** The reader copied their new key (`what`: key | curl). */
+export function trackApiKeyCopied(what: string) {
+  dual("api_key_copied", { what });
+}
+
+/** Saving failed and the reader was offered the email fallback (`clicked` once they open it). */
+export function trackApiKeyFallback(clicked: boolean) {
+  dual("api_key_fallback", { clicked });
 }
 
 /** A reader ran the live demo on /developers. `status` is the HTTP status the demo got back. */

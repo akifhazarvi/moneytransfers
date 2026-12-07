@@ -3,7 +3,7 @@ import styles from "./developers.module.css";
 import Link from "@/components/EligibleLink";
 import Container from "@/components/Container";
 import ApiPlayground from "@/components/ApiPlayground";
-import ApiWaitlistForm from "@/components/ApiWaitlistForm";
+import ApiKeyForm from "@/components/ApiKeyForm";
 import { PageByline } from "@/components/PageByline";
 import { API_PLANS, API_USE_CASES } from "@/data/api-plans";
 import { currencies, sendCurrencies } from "@/data/providers";
@@ -17,7 +17,7 @@ import { COVERAGE } from "@/lib/site-stats";
 
 const SITE_URL = "https://sendmoneycompare.com";
 const PATH = "/developers";
-const DESCRIPTION = `Money transfer quotes and mid-market rate history as clean JSON: ${COVERAGE.providers} across ${COVERAGE.corridors}. Free endpoints today; paid plans on a waitlist.`;
+const DESCRIPTION = `Money transfer quotes and mid-market rate history as clean JSON: ${COVERAGE.providers} across ${COVERAGE.corridors}. Free endpoints and free keys today; paid plans on a waitlist.`;
 
 export const metadata: Metadata = {
   title: "Money Transfer Data API: Quotes and Rate History",
@@ -59,7 +59,7 @@ const CLEAN_STEPS = [
 const FAQ = [
   {
     q: "Is the Data API free?",
-    a: `The two v1 endpoints and the CSV datasets are free, with no key and no signup, under ${API_LICENCE.name}: use them commercially or not, as long as you credit SendMoneyCompare with a link. The paid plans add API keys, higher volume, longer history, bulk exports and support.`,
+    a: `The two v1 endpoints and the CSV datasets are free under ${API_LICENCE.name}: use them commercially or not, as long as you credit SendMoneyCompare with a link. No key is required. A free key costs one email and is issued at once; add it to a request as the key parameter and we can tell you before anything in v1 changes. The paid plans add higher volume, longer history, bulk exports and support.`,
   },
   {
     q: "How fresh is the data?",
@@ -71,11 +71,11 @@ const FAQ = [
   },
   {
     q: "Are there limits on the free endpoints?",
-    a: `Yes: ${API_REQUESTS_PER_MINUTE} requests a minute per IP address. Past that the API answers 429 with a Retry-After header until the minute is up. Responses are cached for up to an hour, so cache on your side too; sustained heavy use needs a key, which the paid plans add.`,
+    a: `Yes: ${API_REQUESTS_PER_MINUTE} requests a minute per IP address, with or without a free key. Past that the API answers 429 with a Retry-After header until the minute is up. Responses are cached for up to an hour, so cache on your side too; sustained heavy use needs a paid plan.`,
   },
   {
     q: "When do the paid plans launch, and can the prices change?",
-    a: "The prices shown are planned and may change before launch. The waitlist hears first: we email it when keys open, before the public launch. Tell us the routes, amounts and fields you need in the form; that is what decides what ships first.",
+    a: "The prices shown are planned and may change before launch. Pick a paid plan when you get your free key and you hear first: we email you when that plan opens, before the public launch. Tell us the routes, amounts and fields you need in the form; that is what decides what ships first.",
   },
 ];
 
@@ -111,18 +111,18 @@ export default function DevelopersPage() {
             </h1>
             <p className="mt-4 text-lg text-[var(--color-on-surface-variant)]">
               The quotes our comparison ranks, from {COVERAGE.providers} across {COVERAGE.corridors}, and daily
-              mid-market history for every pair. Free to call today, no key needed. Paid plans with keys, history and
-              exports are coming: join the waitlist to hear first.
+              mid-market history for every pair. Free to call today, with or without a key. A free key takes one email
+              and lets us tell you before anything changes; paid plans with history and exports are coming.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#demo" className="rounded-full bg-[var(--color-cta)] px-5 py-3 text-sm font-medium text-[var(--color-cta-text)] hover:opacity-90">
                 Try the live demo
               </a>
               <a
-                href="#waitlist"
+                href="#key"
                 className="rounded-full border border-[var(--color-outline)] bg-[var(--color-surface)] px-5 py-2.5 text-sm font-medium text-[var(--color-primary)] hover:bg-[var(--color-primary-surface)]"
               >
-                Join the waitlist
+                Get a free API key
               </a>
             </div>
             <div className="mt-6">
@@ -138,7 +138,7 @@ export default function DevelopersPage() {
           <a href="#endpoints">Endpoints & datasets</a>
           <a href="#quality">Data quality</a>
           <a href="#pricing">Pricing</a>
-          <a href="#waitlist">Get early access</a>
+          <a href="#key">Free API key</a>
           <a href="#faq">FAQ</a>
         </nav>
         <div className="py-10 sm:py-14 space-y-14 sm:space-y-20">
@@ -194,7 +194,7 @@ export default function DevelopersPage() {
               </table>
             </div>
             <p className="mt-4 text-sm text-[var(--color-on-surface-variant)]">
-              {`JSON, CORS open, no cookies, ${API_REQUESTS_PER_MINUTE} requests a minute per IP. Licence ${API_LICENCE.name}: credit “${API_LICENCE.attribution}” with a link. Machine-readable description:`}{" "}
+              {`JSON, CORS open, no cookies, ${API_REQUESTS_PER_MINUTE} requests a minute per IP. Optional free key: add &key=… to any request. Licence ${API_LICENCE.name}: credit “${API_LICENCE.attribution}” with a link. Machine-readable description:`}{" "}
               <a href="/openapi.json" className="text-[var(--color-primary)] hover:underline">
                 openapi.json
               </a>
@@ -261,33 +261,36 @@ export default function DevelopersPage() {
                     ))}
                   </ul>
                   <a
-                    href={p.available ? "#demo" : `#join-${p.id}`}
+                    href={p.available ? "#key" : `#join-${p.id}`}
                     className={`mt-5 min-h-11 rounded-full px-4 py-2 text-center text-sm font-medium ${
                       p.id === "developer"
                         ? "bg-[var(--color-cta)] text-[var(--color-cta-text)] hover:bg-[var(--color-cta-hover)]"
                         : "border border-[var(--color-outline)] text-[var(--color-primary)] hover:bg-[var(--color-primary-surface)]"
                     }`}
                   >
-                    {p.available ? "Start now" : p.monthlyUsd === null ? "Talk to us" : "Join the waitlist"}
+                    {p.available ? "Get a free key" : p.monthlyUsd === null ? "Talk to us" : "Join the waitlist"}
                   </a>
                 </div>
               ))}
             </div>
           </section>
 
-          <section id="waitlist" className={styles.waitlist}>
+          <section id="key" className={styles.waitlist}>
             <div>
+              {/* Older links to the waitlist land here. */}
+              <span id="waitlist" aria-hidden="true" className="block scroll-mt-24" />
               <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[var(--color-primary)]">Build with us</p>
-              <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-2">Join the Data API waitlist</h2>
+              <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-2">Get a free Data API key</h2>
               <p className="text-[var(--color-on-surface-variant)] mb-5">
-                Tell us what you would build. We read every answer, and the routes and fields people ask for decide what
-                ships first.
+                One email and the key is yours at once, on this page and in your inbox. Calls without a key keep
+                working; with one, we can tell you before anything in v1 changes. Tell us what you are building: the
+                routes and fields people ask for decide what the paid plans ship first.
               </p>
             </div>
-            <ApiWaitlistForm
+            <ApiKeyForm
               plans={API_PLANS.map((p) => ({
                 id: p.id,
-                label: p.monthlyUsd === null ? `${p.name} (custom)` : p.monthlyUsd === 0 ? `${p.name} (keep me posted)` : `${p.name} ($${p.monthlyUsd}/month)`,
+                label: p.monthlyUsd === null ? `${p.name} (custom)` : p.monthlyUsd === 0 ? "No, the free key is enough" : `${p.name} ($${p.monthlyUsd}/month, planned)`,
               }))}
               useCases={API_USE_CASES.map((u) => ({ id: u.id, label: u.label }))}
             />

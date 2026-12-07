@@ -6,14 +6,18 @@ import { test, expect } from "./fixtures";
  * against each production deploy, like the extension's v1.
  *
  * Nothing here writes: the waitlist is only sent an invalid email, so CI never
- * adds a row to the real list. Rate limits are not exercised here (a burst from
- * the CI runner would spend its own minute of quota and prove nothing new).
+ * adds a row to the real list or issues a key, and every API request carries
+ * TEST_HEADERS, so none of them is counted as usage (api-keys.ts). Rate limits
+ * are not exercised here (a burst from the CI runner would spend its own
+ * minute of quota and prove nothing new).
  */
+
+const TEST_HEADERS = { "x-smc-test": "1" };
 
 // Runs in the desktop-chrome project only (playwright.config.ts).
 test.describe("public Data API v1", () => {
   test("quotes: the comparison's rows as clean JSON", async ({ request }) => {
-    const res = await request.get("/api/v1/quotes?from=USD&to=INR&amount=1000");
+    const res = await request.get("/api/v1/quotes?from=USD&to=INR&amount=1000", { headers: TEST_HEADERS });
     expect(res.status()).toBe(200);
     expect(res.headers()["access-control-allow-origin"]).toBe("*");
     // Cacheable (Vercel's CDN consumes s-maxage and forwards max-age; local builds show both).
@@ -27,6 +31,9 @@ test.describe("public Data API v1", () => {
     expect(q.compareUrl).toMatch(/^https:\/\/sendmoneycompare\.com\/send-money#from=USD&to=INR/);
     expect(q.licence).toMatchObject({ name: "CC BY 4.0" });
     expect(q.docs).toBe("https://sendmoneycompare.com/developers");
+    // Added 2026-12-07: keyless callers are told where to get a free key.
+    expect(q.access).toMatchObject({ key: null, getKey: "https://sendmoneycompare.com/developers#key" });
+    expect(q.access.note).toMatch(/free key/i);
     expect(q.quotes.length).toBeGreaterThan(2);
 
     let expectedRank = 1;
@@ -48,18 +55,30 @@ test.describe("public Data API v1", () => {
   });
 
   test("history: daily mid-market rates, oldest first", async ({ request }) => {
-    const res = await request.get("/api/v1/history?from=GBP&to=PKR");
+    const res = await request.get("/api/v1/history?from=GBP&to=PKR", { headers: TEST_HEADERS });
     expect(res.status()).toBe(200);
     const h = await res.json();
     expect(h.pair).toEqual({ from: "GBP", to: "PKR" });
     expect(h.points.length).toBeGreaterThan(30);
     for (let i = 1; i < h.points.length; i++) expect(h.points[i].date > h.points[i - 1].date).toBe(true);
     for (const p of h.points.slice(-5)) expect(p.rate).toBeGreaterThan(0);
+    expect(h.access.key).toBeNull();
+  });
+
+  test("a key is optional and never refused", async ({ request }) => {
+    for (const key of ["smc_e2eNotARealKeyAAAAAAAAAA", "not-a-key"]) {
+      const res = await request.get(`/api/v1/quotes?from=USD&to=INR&amount=1000&key=${key}`, { headers: TEST_HEADERS });
+      expect(res.status(), key).toBe(200);
+      const q = await res.json();
+      // A key-shaped one is looked up: "unchecked" when the store is slow (always, from a laptop behind Zscaler).
+      expect(key.startsWith("smc_") ? ["unknown", "unchecked"] : ["unknown"], key).toContain(q.access.key);
+      expect(q.quotes.length).toBeGreaterThan(2);
+    }
   });
 
   test("bad input is a 400 that points at the docs", async ({ request }) => {
     for (const path of ["/api/v1/quotes?from=USD&to=USD", "/api/v1/quotes?from=USD&to=INR&amount=-5", "/api/v1/history?from=US&to=INR"]) {
-      const res = await request.get(path);
+      const res = await request.get(path, { headers: TEST_HEADERS });
       expect(res.status(), path).toBe(400);
       expect((await res.json()).docs).toBe("https://sendmoneycompare.com/developers");
     }
@@ -89,6 +108,7 @@ test.describe("public Data API v1", () => {
 
 test.describe("/developers", () => {
   test("the live demo sends a real request and shows the answer", async ({ page }) => {
+    await page.route("**/api/v1/**", (route) => route.continue({ headers: { ...route.request().headers(), ...TEST_HEADERS } }));
     await page.goto("/developers");
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Money transfer prices");
     await page.selectOption("#pg-from", "GBP");
@@ -100,7 +120,7 @@ test.describe("/developers", () => {
     await expect(page.locator("#demo pre")).toContainText('"from": "GBP"');
   });
 
-  test("the waitlist form asks for a valid email before sending", async ({ page }) => {
+  test("the key form asks for a valid email before sending", async ({ page }) => {
     await page.goto("/developers#join-business");
     await expect(page.locator("#wl-plan")).toHaveValue("business");
     let posted = false;
@@ -108,8 +128,8 @@ test.describe("/developers", () => {
       if (r.url().includes("/api/waitlist")) posted = true;
     });
     await page.fill("#wl-email", "nope");
-    await page.getByRole("button", { name: "Join the waitlist" }).click();
-    await expect(page.locator("#waitlist")).toContainText("Enter a valid email address.");
+    await page.getByRole("button", { name: "Get my free key" }).click();
+    await expect(page.locator("#key")).toContainText("Enter a valid email address.");
     expect(posted).toBe(false);
   });
 });

@@ -29,8 +29,9 @@ export const API_PLANS: readonly ApiPlan[] = [
     id: "free",
     name: "Free",
     monthlyUsd: 0,
-    tagline: "Available now, no key",
+    tagline: "Available now, key optional",
     features: [
+      "Free key in one step: we tell you before v1 changes",
       "Quotes for any route and amount the comparison prices",
       "Daily mid-market history per currency pair",
       "Research datasets as CSV",
@@ -45,7 +46,7 @@ export const API_PLANS: readonly ApiPlan[] = [
     monthlyUsd: 29,
     tagline: "For apps, widgets and side projects",
     features: [
-      "API key and 10,000 requests a month",
+      "10,000 requests a month on your key",
       "Quote history for every route, 90 days",
       "Provider metadata: coverage, limits, payout methods",
       "Email support",

@@ -1,4 +1,5 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
+import { countApiCall, lookupKey, type KeyStatus } from "@/lib/api-keys";
 import { buildExtensionComparison, buildExtensionHistory, EXT_SITE } from "@/lib/extension-api";
 import { clientIp, createRateLimiter } from "@/lib/rate-limit";
 
@@ -36,7 +37,7 @@ export function rateLimitResponse(request: Request): NextResponse | null {
   const { allowed, retryAfterSeconds } = limiter(clientIp(request));
   if (allowed) return null;
   return NextResponse.json(
-    { error: `Too many requests: the free API allows ${API_REQUESTS_PER_MINUTE} a minute per IP. Cache responses on your side, or join the waitlist for a key.`, docs: API_DOCS_URL },
+    { error: `Too many requests: the free API allows ${API_REQUESTS_PER_MINUTE} a minute per IP. Cache responses on your side; paid plans with higher limits are on the waitlist.`, docs: API_DOCS_URL },
     {
       status: 429,
       headers: {
@@ -52,6 +53,47 @@ export const API_LICENCE = {
   url: "https://creativecommons.org/licenses/by/4.0/",
   attribution: "Data: SendMoneyCompare (https://sendmoneycompare.com)",
 } as const;
+
+export const API_KEY_URL = `${API_DOCS_URL}#key`;
+
+/**
+ * Who is calling, as far as the API knows (added 2026-12-07; api-keys.ts).
+ * A key is optional and never refused: every status is served the same data.
+ */
+export interface PublicAccess {
+  /** null: no key sent. "valid": a key we issued. "unknown": not one of ours. "unchecked": we could not check it just now. */
+  key: KeyStatus;
+  /** Where to get a free key. */
+  getKey: string;
+  note: string;
+}
+
+const ACCESS_NOTES: Record<string, string> = {
+  none: `Keyless calls keep working. Get a free key (email only, issued at once) at ${API_KEY_URL} and add it as &key=… so we can tell you before anything in v1 changes.`,
+  valid: "Key recognised. We will email its owner before anything in v1 changes.",
+  unknown: `We do not recognise this key; the request is served all the same. Get a free key at ${API_KEY_URL}.`,
+  unchecked: "We could not check this key just now; the request is served all the same.",
+};
+
+export function publicAccess(key: KeyStatus = null): PublicAccess {
+  return { key, getKey: API_KEY_URL, note: ACCESS_NOTES[key ?? "none"] };
+}
+
+/**
+ * Read the request's optional `key`, look it up, and count the request once
+ * the response has gone (so counting never delays it). Call after the rate
+ * limit, before validating the query, so a 400 is counted too. Our e2e runs
+ * send `x-smc-test: 1` and are not counted.
+ */
+export async function resolveAccess(request: Request): Promise<PublicAccess> {
+  const raw = new URL(request.url).searchParams.get("key")?.trim() || null;
+  const status = await lookupKey(raw);
+  if (request.headers.get("x-smc-test") !== "1") {
+    const userAgent = request.headers.get("user-agent") || "";
+    after(() => countApiCall(status, raw, userAgent));
+  }
+  return publicAccess(status);
+}
 
 export interface PublicQuote {
   /**
@@ -90,9 +132,10 @@ export interface PublicQuotes {
   compareUrl: string;
   licence: typeof API_LICENCE;
   docs: string;
+  access: PublicAccess;
 }
 
-export function buildPublicQuotes(from: string, to: string, amount: number): PublicQuotes {
+export function buildPublicQuotes(from: string, to: string, amount: number, access: PublicAccess = publicAccess()): PublicQuotes {
   const c = buildExtensionComparison(from, to, amount);
   let rank = 0;
   return {
@@ -115,6 +158,7 @@ export function buildPublicQuotes(from: string, to: string, amount: number): Pub
     compareUrl: c.compareUrl,
     licence: API_LICENCE,
     docs: API_DOCS_URL,
+    access,
   };
 }
 
@@ -124,14 +168,16 @@ export interface PublicHistory {
   points: { date: string; rate: number }[];
   licence: typeof API_LICENCE;
   docs: string;
+  access: PublicAccess;
 }
 
-export function buildPublicHistory(from: string, to: string): PublicHistory {
+export function buildPublicHistory(from: string, to: string, access: PublicAccess = publicAccess()): PublicHistory {
   const h = buildExtensionHistory(from, to);
   return {
     pair: { from: h.from, to: h.to },
     points: h.points.map(([date, rate]) => ({ date, rate })),
     licence: API_LICENCE,
     docs: API_DOCS_URL,
+    access,
   };
 }

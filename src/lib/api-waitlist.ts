@@ -1,21 +1,27 @@
 import { API_PLANS, WAITLIST_PLAN_IDS, WAITLIST_USE_CASE_IDS, type ApiPlanId } from "@/data/api-plans";
+import { storeKeyCommand } from "@/lib/api-keys";
 
 /**
- * The Data API waitlist (/developers → POST /api/waitlist).
+ * Data API signups (/developers → POST /api/waitlist): a free key for
+ * everyone, and a place on the waitlist for those who pick a paid plan.
+ * Since 2026-12-07 every signup gets a key (api-keys.ts), shown at once and
+ * emailed; "free" is the default plan and means "the key is enough".
  *
  * Every lead is kept, in two places, so one failing never loses it:
  *   1. Upstash Redis — the store the live activity strip already uses (REST
  *      only; see activity-store.ts for the plan and its command budget):
- *        wl:api          hash, email → JSON {plan, useCase, company, note, country, at}
- *                        (a repeat signup replaces the answers)
+ *        wl:api          hash, email → JSON {plan, useCase, company, note, country, at, key}
+ *                        (a repeat signup replaces the answers; its new key
+ *                        joins api:keys beside the old one, which keeps working)
  *        wl:api:first    hash, email → when that email first joined
  *        wl:api:suspect  hash, the same shape, for signups that looked automated
  *                        (honeypot filled, crawler user agent, over the per-IP
  *                        rate) — kept for review, never emailed, never deleted
  *        wl:rl:<ip>      signups from one IP in the last hour
  *   2. Resend — an email to WAITLIST_NOTIFY_TO for every lead (not suspects),
- *      and, when RESEND_WAITLIST_AUDIENCE_ID is set, a contact in that
- *      audience so the launch email can go out as one broadcast.
+ *      and, when RESEND_WAITLIST_AUDIENCE_ID is set and a paid plan was
+ *      picked, a contact in that audience so the launch email can go out as
+ *      one broadcast. A free-key signup asked for a key, not for launch news.
  * If both fail the route logs the lead to the runtime log, the last copy.
  * Export: `node --env-file=.env.local scripts/export-waitlist.mjs`.
  */
@@ -53,8 +59,8 @@ const text = (v: unknown, max: number) => (typeof v === "string" ? v.replace(/\s
 
 /**
  * Validate a signup. Only the email is required: a missing or unknown plan
- * becomes "developer", an unknown use case is left blank, so no answer the
- * form might send can cost us the lead. A filled honeypot marks it suspect.
+ * becomes "free", an unknown use case is left blank, so no answer the form
+ * might send can cost us the lead. A filled honeypot marks it suspect.
  */
 export function parseSignup(body: Record<string, unknown>): ParseResult {
   const email = text(body.email, 254).toLowerCase();
@@ -65,7 +71,7 @@ export function parseSignup(body: Record<string, unknown>): ParseResult {
     ok: true,
     entry: {
       email,
-      plan: WAITLIST_PLAN_IDS.includes(planIn) ? planIn : "developer",
+      plan: WAITLIST_PLAN_IDS.includes(planIn) ? planIn : "free",
       useCase: WAITLIST_USE_CASE_IDS.includes(useCaseIn) ? useCaseIn : "",
       company: text(body.company, 100),
       note: text(body.note, 500),
@@ -103,16 +109,17 @@ export function overRate(count: number): boolean {
   return count > SIGNUPS_PER_IP_HOUR;
 }
 
-/** Keep the lead in Redis. True when stored. */
-export async function storeSignup(entry: WaitlistEntry, country: string, at: string): Promise<boolean> {
+/** Keep the lead and its key in Redis, in one round trip. True when stored. */
+export async function storeSignup(entry: WaitlistEntry, country: string, at: string, key: string): Promise<boolean> {
   if (!storeEnabled) return false;
   const { email, suspect, ...answers } = entry;
-  const record = JSON.stringify({ ...answers, country, at, ...(suspect ? { suspect } : {}) });
+  const record = JSON.stringify({ ...answers, country, at, key, ...(suspect ? { suspect } : {}) });
+  const keyCommand = storeKeyCommand(key, email, at, suspect);
   try {
     await pipeline(
       suspect
-        ? [["HSET", SUSPECT_KEY, email, record]]
-        : [["HSET", LIST_KEY, email, record], ["HSETNX", FIRST_KEY, email, at]],
+        ? [["HSET", SUSPECT_KEY, email, record], keyCommand]
+        : [["HSET", LIST_KEY, email, record], ["HSETNX", FIRST_KEY, email, at], keyCommand],
     );
     return true;
   } catch {
@@ -123,7 +130,7 @@ export async function storeSignup(entry: WaitlistEntry, country: string, at: str
 const planName = (id: string) => API_PLANS.find((p) => p.id === id)?.name ?? id;
 
 /** Email the lead to the team (and add it to the launch audience). True when the email was accepted. */
-export async function notifySignup(entry: WaitlistEntry, country: string, at: string, stored: boolean): Promise<boolean> {
+export async function notifySignup(entry: WaitlistEntry, country: string, at: string, stored: boolean, key: string): Promise<boolean> {
   if (!notifyEnabled || entry.suspect) return false;
   const headers = { authorization: `Bearer ${RESEND_KEY}`, "content-type": "application/json" };
   const lines = [
@@ -134,8 +141,11 @@ export async function notifySignup(entry: WaitlistEntry, country: string, at: st
     `Needs: ${entry.note || "(not given)"}`,
     `Country: ${country || "(unknown)"}`,
     `Joined: ${at}`,
+    `Key: ${key}`,
     "",
-    stored ? "Also stored in Redis (wl:api)." : "NOT stored in Redis — this email is the only copy. Add it by hand.",
+    stored
+      ? "Also stored in Redis (wl:api, api:keys)."
+      : "NOT stored in Redis — this email is the only copy. Add the lead to wl:api and the key to api:keys by hand.",
   ];
   const sends: Promise<Response>[] = [
     fetch("https://api.resend.com/emails", {
@@ -145,13 +155,13 @@ export async function notifySignup(entry: WaitlistEntry, country: string, at: st
         from: RESEND_FROM,
         to: [NOTIFY_TO],
         reply_to: entry.email,
-        subject: `Data API waitlist: ${planName(entry.plan)} — ${entry.email}`,
+        subject: `Data API ${entry.plan === "free" ? "free key" : `key + ${planName(entry.plan)} waitlist`} — ${entry.email}`,
         text: lines.join("\n"),
       }),
       cache: "no-store",
     }),
   ];
-  if (RESEND_AUDIENCE) {
+  if (RESEND_AUDIENCE && entry.plan !== "free") {
     sends.push(
       fetch(`https://api.resend.com/audiences/${RESEND_AUDIENCE}/contacts`, {
         method: "POST",

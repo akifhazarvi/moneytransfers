@@ -24,7 +24,7 @@
       "get": {
         "operationId": "getQuotesV1",
         "summary": "Clean quotes for a route and amount",
-        "description": "Every provider the SendMoneyCompare comparison shows for the route, in the comparison's order (by payout; near-ties within 0.1% ordered by rating), restated to what the recipient gets for a total outlay of `amount`. Quotes are collected every 6 hours. Free, no key, CC BY 4.0. Docs and live demo: https://sendmoneycompare.com/developers",
+        "description": "Every provider the SendMoneyCompare comparison shows for the route, in the comparison's order (by payout; near-ties within 0.1% ordered by rating), restated to what the recipient gets for a total outlay of `amount`. Quotes are collected every 6 hours. Free, CC BY 4.0; the `key` parameter is optional. Docs and live demo: https://sendmoneycompare.com/developers",
         "parameters": [
           {
             "name": "from",
@@ -58,6 +58,16 @@
               "default": 1000
             },
             "description": "Total outlay in the sending currency."
+          },
+          {
+            "name": "key",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^smc_[A-Za-z0-9_-]{24}$"
+            },
+            "description": "Optional free API key from https://sendmoneycompare.com/developers#key. Never required and never refused: an unknown key is served the same data, and `access.key` says how it was read."
           }
         ],
         "responses": {
@@ -199,6 +209,31 @@
                     },
                     "docs": {
                       "type": "string"
+                    },
+                    "access": {
+                      "type": "object",
+                      "description": "Added 2026-12-07. How the request's optional key was read, and where to get one.",
+                      "properties": {
+                        "key": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "enum": [
+                            "valid",
+                            "unknown",
+                            "unchecked",
+                            null
+                          ],
+                          "description": "null: no key sent. valid: a key we issued. unknown: not one of ours (served all the same). unchecked: we could not check it just now."
+                        },
+                        "getKey": {
+                          "type": "string"
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      }
                     }
                   }
                 }
@@ -218,7 +253,7 @@
       "get": {
         "operationId": "getRateHistoryV1",
         "summary": "Daily mid-market rates for a currency pair",
-        "description": "Daily mid-market rates for the pair, oldest first. Free, no key, CC BY 4.0. Docs: https://sendmoneycompare.com/developers",
+        "description": "Daily mid-market rates for the pair, oldest first. Free, CC BY 4.0; the `key` parameter is optional. Docs: https://sendmoneycompare.com/developers",
         "parameters": [
           {
             "name": "from",
@@ -239,6 +274,16 @@
               "pattern": "^[A-Z]{3}$"
             },
             "description": "Receiving currency, ISO 4217 (e.g. INR)."
+          },
+          {
+            "name": "key",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "pattern": "^smc_[A-Za-z0-9_-]{24}$"
+            },
+            "description": "Optional free API key from https://sendmoneycompare.com/developers#key. Never required and never refused: an unknown key is served the same data, and `access.key` says how it was read."
           }
         ],
         "responses": {
@@ -291,6 +336,31 @@
                     },
                     "docs": {
                       "type": "string"
+                    },
+                    "access": {
+                      "type": "object",
+                      "description": "Added 2026-12-07. How the request's optional key was read, and where to get one.",
+                      "properties": {
+                        "key": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "enum": [
+                            "valid",
+                            "unknown",
+                            "unchecked",
+                            null
+                          ],
+                          "description": "null: no key sent. valid: a key we issued. unknown: not one of ours (served all the same). unchecked: we could not check it just now."
+                        },
+                        "getKey": {
+                          "type": "string"
+                        },
+                        "note": {
+                          "type": "string"
+                        }
+                      }
                     }
                   }
                 }

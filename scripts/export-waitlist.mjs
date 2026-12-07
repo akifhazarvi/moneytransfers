@@ -57,7 +57,7 @@ if (args.has("--summary")) {
   process.exit(0);
 }
 
-const cols = ["email", "firstJoined", "lastJoined", "plan", "useCase", "company", "note", "country", "suspect"];
+const cols = ["email", "firstJoined", "lastJoined", "plan", "useCase", "company", "note", "country", "key", "suspect"];
 const esc = (v) => {
   const s = v == null ? "" : String(v);
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
@@ -65,6 +65,6 @@ const esc = (v) => {
 console.log(cols.join(","));
 for (const r of rows) {
   console.log(
-    [r.email, first.get(r.email) ?? "", r.at, r.plan, r.useCase, r.company, r.note, r.country, r.suspect].map(esc).join(","),
+    [r.email, first.get(r.email) ?? "", r.at, r.plan, r.useCase, r.company, r.note, r.country, r.key, r.suspect].map(esc).join(","),
   );
 }

@@ -177,8 +177,8 @@ const PAGE_UPDATED = {
   "/methodology": "2026-10-29",              // related list links the head-to-head comparisons (/compare)
   "/how-we-review": "2026-10-18",            // referral fees and sponsored placement; quotes shown but not ranked
   "/editorial-policy": "2026-10-29",         // quotes "collected", not "refreshed", every 6 hours
-  "/privacy-policy": "2026-11-15",           // Data API waitlist section (what is kept, where, for how long); 2026-10-20: consent where required, Clarity, browser extension
-  "/developers": "2026-11-15",               // published: Data API docs, live demo, planned pricing, waitlist
+  "/privacy-policy": "2026-12-07",           // Data API keys: what is kept, usage counts (120 days), key email; 2026-11-15: waitlist section; 2026-10-20: consent where required, Clarity, browser extension
+  "/developers": "2026-12-07",               // free API keys (form, FAQ, access field); 2026-11-15 published: docs, live demo, planned pricing, waitlist
   "/terms": "2026-09-20",
   "/corrections": "2026-10-18",              // log brought up to date: September–October corrections
   "/disclaimer": "2026-10-17",               // what we are and are not; regulator check; data caveats as prose
