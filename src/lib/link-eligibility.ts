@@ -80,7 +80,9 @@ export const HUB_CHILD_LINKS: Readonly<Record<string, readonly string[]>> = {
   "/companies": [
     "/companies/wise", "/companies/remitly", "/companies/ofx", "/companies/xe",
     "/companies/western-union", "/companies/worldremit", "/companies/revolut", "/companies/paypal",
-    "/companies/moneygram", "/companies/xoom", "/companies/torfx", "/companies/instarem",
+    "/companies/moneygram", "/companies/xoom", "/companies/torfx",
+    // "/companies/instarem" returns with "instarem" leaving HIDDEN_PROVIDER_SLUGS
+    // (hidden 2026-12-07 while Instarem's service is suspended).
     "/companies/taptap-send", "/companies/ace-money-transfer", "/companies/currencyfair", "/companies/skrill",
     "/companies/currencies-direct", "/companies/monese", "/companies/chase", "/companies/bank-of-america",
     "/companies/wells-fargo", "/companies/hsbc", "/companies/barclays", "/companies/lloyds",

@@ -898,6 +898,14 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   2026-11-07 while home connections still got all 8 corridors, and Unplex has been
   hidden from every listing and comparison since 2026-09-04
   (`HIDDEN_PROVIDER_SLUGS`). `unplex-quotes.json` stays `[]`.
+- **Instarem is hidden while its service is suspended** (2026-12-07). Instarem
+  stopped all services on 2026-12-03 ("irregular activity"), but the Wise
+  comparison and RemitRoutes feeds kept quoting it, so it ranked first on 36
+  corridors with a Send button that led to a maintenance page. `scrape-instarem`
+  still runs; `check-scrape-health` treats its file as a known outage (a warning,
+  not a failure) until 2027-01-07 (`KNOWN_OUTAGES`), and warns the first run it
+  returns rows. To restore it: drop `"instarem"` from `HIDDEN_PROVIDER_SLUGS`,
+  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry.
 - **Playwright** (`scrape-browsers.yml`, daily): `scrape-monito` (4 shards),
   `scrape-xoom`, `scrape-ria` (browser auth, then API); `scrape-reviews` +
   `scrape-app-ratings` in `scrape-reviews.yml`

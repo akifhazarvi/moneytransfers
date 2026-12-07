@@ -85,6 +85,15 @@ export const HIDDEN_PROVIDER_SLUGS = new Set<string>([
   "state-bank-of-india",
   "sbi-remit",
   "sbi-california",
+  // Instarem, hidden 2026-12-07 until it trades again. On 2026-12-03 it
+  // suspended every service after "irregular activity" (Straits Times, AsiaOne):
+  // instarem.com and its quote API serve a "We'll be back soon" page. Its own
+  // scraper stopped that day, but the Wise comparison and RemitRoutes feeds kept
+  // quoting it, so it still ranked — first on 36 of 196 corridors — with a Send
+  // button that led to the maintenance page. Every feed uses this one slug.
+  // Remove this line when instarem.com quotes again; check-scrape-health warns
+  // the first run instarem-quotes.json comes back with rows (KNOWN_OUTAGES).
+  "instarem",
 ]);
 
 /** The `providers` array minus anything withheld from lists. */

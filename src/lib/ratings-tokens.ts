@@ -1140,7 +1140,22 @@ export function renderDataTokens(html: string): string {
     (match, from: string, to: string, amt: string) => {
       const allowed = new Set<string>(BUSINESS_FX_SLUGS);
       const rows = quotesFor(from, to, Number(amt)).filter((q) => allowed.has(q.providerSlug));
-      if (rows.length < 2) return match;
+      if (rows.length < 2) {
+        // The {{QUOTE_TABLE}} thin-route answer, which this token missed: on
+        // 2026-12-07 hiding Instarem left CAD->USD at C$5,000 with OFX alone and
+        // the unresolved token failed check:assets. One provider is not a
+        // comparison, so say why there is no table and link the live route. An
+        // unknown pair still stays unresolved so the build catches a typo.
+        if (!knownPair(from, to)) return match;
+        if (!unpricedLogged.has(match)) {
+          unpricedLogged.add(match);
+          console.warn(`[ratings-tokens] ${from}→${to} has ${rows.length} business-FX quote(s), fewer than 2, for ${match}; a note replaces the table this build`);
+        }
+        return (
+          `<p>Fewer than two of the business-FX providers we track are quoting ${from} to ${to} at this amount in our latest data, ` +
+          `so we don't rank them here. <a href="${compareHashHref(from, to, Number(amt))}">See the current quotes for this route</a>.</p>`
+        );
+      }
       const body = rows
         .map((q, i) => {
           const label = providerLink(q.providerSlug);
