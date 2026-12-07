@@ -320,7 +320,13 @@ what enforces it. Where a rule is not automated, it says how to check it.
     the named queries' Bing clicks): `/compare/western-union-vs-moneygram`
     (`TITLE_TESTS` in the compare route; "moneygram western union") and
     `/banks` ("international transfer fees", "comparing wire transfer fees
-    among major banks"). Every other page in each family is the held-out group. *Enforced:* `check:assets` (`titleKeepsHeadline`,
+    among major banks"); from 2026-12-07 evening, judge from ~2027-01-04:
+    `/iban` ("iban checker" ~9,700 Bing searches/week, "iban validator",
+    "check iban": the checker was there, the title said "Lookup"),
+    `/swift-codes` ("swift code checker", with the new `SwiftChecker` +
+    `/api/swift-lookup`) and `/companies/remitly` ("remitly money transfer",
+    `TITLE_TESTS` in the companies route). Every other page in each family is
+    the held-out group. *Enforced:* `check:assets` (`titleKeepsHeadline`,
     prebuild).
 
 ## Editor & TypeScript load

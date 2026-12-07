@@ -6,6 +6,7 @@ import Card from "@/components/Card";
 import SectionHeader from "@/components/SectionHeader";
 import PrimaryButton from "@/components/PrimaryButton";
 import CircleFlag from "@/components/CircleFlag";
+import SwiftChecker, { type SwiftCheckerCountry } from "@/components/SwiftChecker";
 import { getSwiftCountries, type SwiftBranch } from "@/data/swift-codes";
 import { GONE_SWIFT_SLUGS } from "@/lib/gone-swift";
 import { INDEXED_SWIFT_SLUGS, robotsFor } from "@/lib/seo-indexing";
@@ -17,17 +18,26 @@ import { EDITORIAL_AUTHOR_SLUG, pageUpdated } from "@/lib/content-dates";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "swiftCodes" });
+  // Counts from the directory the hub prints, not typed: the title said
+  // "11,000+ banks" and the description "100+ countries" while the hub listed
+  // 15,222 banks in 50 countries (2026-12-07).
+  const { countries, totalBanks } = hubDirectory();
+  const counts = { banks: (Math.floor(totalBanks / 1000) * 1000).toLocaleString("en-US"), countries: countries.length };
   return {
-    title: t("metaTitle"),
-    description: seoDescription(t("metaDescription")),
+    // One-page title test (rule 18; every /swift-codes/<country> page keeps its
+    // template and is the held-out group). Bing, 2026-12-07: "swift code
+    // checker" ~1,100 searches a week, 0 impressions for us. Judge it on that
+    // query's impressions and clicks from about 2027-01-04.
+    title: t("metaTitle", counts),
+    description: seoDescription(t("metaDescription", counts)),
     keywords: t("metaKeywords"),
     alternates: getAlternates("swift-codes", locale),
     // 2026-09-20: indexability is measured — robotsFor() consults the
     // duplication-derived allowlist. See scripts/build-indexable-routes.ts.
     robots: robotsFor("/swift-codes"),
     openGraph: {
-      title: t("metaTitle"),
-      description: t("metaDescription"),
+      title: t("metaTitle", counts),
+      description: t("metaDescription", counts),
       url: "https://sendmoneycompare.com/swift-codes",
       images: DEFAULT_OG_IMAGES,
     },
@@ -56,6 +66,14 @@ const EXAMPLE_KEYS: readonly { country: string; bank: string; branch?: string; e
   { country: "germany", bank: "deutsche-bank-ag", eight: true, note: "The 8-character form names the bank's primary office; it is the same as adding XXX." },
 ];
 
+/** The hub's scope: every directory country whose page renders (not retired). */
+function hubDirectory() {
+  const countries = getSwiftCountries()
+    .filter((c) => !GONE_SWIFT_SLUGS.has(c.slug))
+    .sort((a, b) => a.name.localeCompare(b.name));
+  return { countries, totalBanks: countries.reduce((s, c) => s + c.bankCount, 0) };
+}
+
 function swiftExamples(countries: ReturnType<typeof getSwiftCountries>) {
   return EXAMPLE_KEYS.flatMap((k) => {
     const branches = countries.find((c) => c.slug === k.country)?.branches ?? [];
@@ -72,9 +90,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
   const t = await getTranslations({ locale, namespace: "swiftCodes" });
   // Retired slugs are excluded so the hub never links to a 410 (see
   // src/lib/gone-swift.ts).
-  const countries = getSwiftCountries()
-    .filter((c) => !GONE_SWIFT_SLUGS.has(c.slug))
-    .sort((a, b) => a.name.localeCompare(b.name));
+  const { countries } = hubDirectory();
   // Split into indexed (index-worthy, surfaced prominently) vs the long tail
   // (noindex pages, collapsed). Keeps every link crawlable but stops the hub
   // from flooding 100+ equal-weight links to mostly-noindexed country pages.
@@ -83,6 +99,16 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
   const totalBanks = countries.reduce((s, c) => s + c.bankCount, 0);
   const totalBranches = countries.reduce((s, c) => s + c.branches.length, 0);
   const examples = swiftExamples(countries);
+  const checkerCountries: SwiftCheckerCountry[] = countries.map((c) => ({
+    code: c.countryCode.toUpperCase(),
+    name: c.name,
+    pageHref: `/swift-codes/${c.slug}`,
+  }));
+  // The input's example codes come from the directory too (rule 8), and only
+  // 11-character ones: the checker finds those exactly, while an 8-character
+  // example (DEUTDEFF) has no XXX row and would answer "bank listed, code not".
+  const placeholderCodes = examples.filter((e) => e.parts.branch).map((e) => e.code).slice(0, 2);
+  const checkerPlaceholder = placeholderCodes.length ? `e.g. ${placeholderCodes.join(" or ")}` : "8 or 11 characters";
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -96,7 +122,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
   const webPageSchema = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "SWIFT/BIC Code Lookup — Find Codes for Banks in 100+ Countries",
+    name: `SWIFT Code Checker and BIC Lookup — Banks in ${countries.length} Countries`,
     description: `SWIFT/BIC codes for ${totalBanks.toLocaleString()} banks across ${countries.length} countries, from a directory as of ${asOfLabel}.`,
     url: "https://sendmoneycompare.com/swift-codes",
     dateModified: pageUpdated("/swift-codes"),
@@ -146,6 +172,15 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
                 {item}
               </span>
             ))}
+          </div>
+        </Container>
+      </section>
+
+      {/* SWIFT code checker — format in the browser, bank from our directory. */}
+      <section className="pt-10">
+        <Container>
+          <div className="max-w-3xl mx-auto">
+            <SwiftChecker countries={checkerCountries} source="swift_hub" placeholder={checkerPlaceholder} />
           </div>
         </Container>
       </section>

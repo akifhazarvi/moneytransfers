@@ -78,9 +78,10 @@ export default function IbanChecker({ countries, source }: { countries: IbanChec
       aria-label="IBAN checker"
       className="bg-[var(--color-surface)] border border-[var(--color-outline)] rounded-2xl p-5 sm:p-6 shadow-sm scroll-mt-24"
     >
-      <p className="text-base font-medium text-[var(--color-on-surface)]">Check an IBAN number</p>
+      <p className="text-base font-medium text-[var(--color-on-surface)]">IBAN checker</p>
       <p className="text-2sm text-[var(--color-on-surface-variant)] mt-1">
-        Checks the country code, the length and the two check digits. It runs in your browser: the IBAN is not sent anywhere.
+        Validates an IBAN number’s country code, length and two check digits. It runs in your browser: the IBAN is
+        not sent anywhere.
       </p>
       <form
         className="mt-4 flex flex-col sm:flex-row gap-3"

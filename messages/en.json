@@ -514,11 +514,11 @@
     "disclaimerFull": "Exchange rates shown are mid-market rates aggregated from multiple independent sources for informational purposes only. Actual rates offered by money transfer providers, banks, and currency exchange services will differ. These rates do not constitute financial advice and should not be relied upon for trading decisions. Last updated in real-time from 4 independent data feeds."
   },
   "iban": {
-    "metaTitle": "IBAN Lookup by Country & Bank: Bank Codes and Example IBANs",
-    "metaDescription": "IBAN details by country and bank: bank and branch codes, an example IBAN per country, and SEPA membership for Europe, the Middle East, Asia and Latin America.",
+    "metaTitle": "IBAN Checker & Lookup: Validate an IBAN, Bank Codes by Country",
+    "metaDescription": "Free IBAN checker: validate the country code, length and check digits in your browser. Plus bank codes, an example IBAN and SEPA membership by country.",
     "metaKeywords": "IBAN, IBAN number, international bank account number, IBAN format, IBAN structure, SEPA, BBAN, bank codes, IBAN by country, IBAN example, IBAN length",
     "title": "IBAN codes by country",
-    "heading": "<highlight>IBAN</highlight> lookup by country and bank",
+    "heading": "<highlight>IBAN</highlight> checker and lookup by country and bank",
     "countries": "countries",
     "sepaMembers": "SEPA members",
     "banksListed": "banks listed",
@@ -568,9 +568,9 @@
     "fallbackKeywords": "{name} IBAN, IBAN {name}, {code} IBAN format, {name} IBAN number, IBAN {code}, {name} IBAN example, {name} bank code, {name} BBAN, {currency} IBAN"
   },
   "swiftCodes": {
-    "heading": "<highlight>SWIFT/BIC</highlight> code lookup by country",
-    "metaTitle": "SWIFT/BIC Code Lookup — 11,000+ Banks (2026)",
-    "metaDescription": "Free SWIFT/BIC code finder for 11,000+ banks in 100+ countries. Search by bank name or country — verified codes with branch details. Find the exact code you need for international wire transfers.",
+    "heading": "<highlight>SWIFT/BIC</highlight> code checker and lookup by country",
+    "metaTitle": "SWIFT Code Checker & BIC Lookup: {banks}+ Banks",
+    "metaDescription": "Check a SWIFT/BIC code’s format and find its bank in our directory of {banks}+ banks in {countries} countries, with branch codes for international wire transfers.",
     "metaKeywords": "SWIFT code, BIC code, SWIFT code lookup, bank SWIFT code, bank identifier code, international wire transfer, SWIFT/BIC finder, what is SWIFT code, find SWIFT code",
     "title": "SWIFT/BIC codes",
     "howSwiftCodesWork": "How SWIFT/BIC codes work",
