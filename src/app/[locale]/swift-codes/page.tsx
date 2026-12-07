@@ -202,6 +202,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
               <Card
                 key={country.slug}
                 href={`/swift-codes/${country.slug}`}
+                hub="/swift-codes"
                 className="!p-3 flex items-center gap-3"
               >
                 <CircleFlag code={country.countryCode} size={20} />
@@ -228,7 +229,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
               <ul className="flex flex-wrap gap-x-5 gap-y-2 pt-4">
                 {otherCountries.map((country) => (
                   <li key={country.slug}>
-                    <Link href={`/swift-codes/${country.slug}`} className="text-2sm text-[var(--color-on-surface-variant)] hover:text-[var(--color-primary)] transition-colors">
+                    <Link href={`/swift-codes/${country.slug}`} hub="/swift-codes" className="text-2sm text-[var(--color-on-surface-variant)] hover:text-[var(--color-primary)] transition-colors">
                       {country.name}
                     </Link>
                   </li>
@@ -289,7 +290,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
                 {countries.map((c) => (
                   <tr key={c.slug} className="border-t border-[var(--color-outline)]">
                     <td className="px-4 py-2">
-                      <Link href={`/swift-codes/${c.slug}`} className="text-[var(--color-primary)] hover:underline">{c.name}</Link>
+                      <Link href={`/swift-codes/${c.slug}`} hub="/swift-codes" className="text-[var(--color-primary)] hover:underline">{c.name}</Link>
                     </td>
                     <td className="px-4 py-2 text-[var(--color-on-surface-variant)]">{c.currencyCode}</td>
                     <td className="px-4 py-2 text-right tabular-nums">{c.bankCount.toLocaleString()}</td>

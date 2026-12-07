@@ -209,7 +209,13 @@ what enforces it. Where a rule is not automated, it says how to check it.
     ceiling — the 162 pages rendering that day plus one curated route — and
     `corridorPageRenders()`, the route's `generateStaticParams` and
     `build-corridor-uniqueness.ts` all require it, so data can remove a page but
-    not add one. A new page is a deliberate edit to that file. *Enforced:* the
+    not add one. A new page is a deliberate edit to that file. A dip in data
+    does not remove one either (owner, 2026-12-07): a route's provider count
+    is the larger of today's and the most that quoted it with a fresh quote in
+    any snapshot of the last 14 days (`corridor-recent-providers.json`, built
+    in prebuild by `build-corridor-recent-providers.ts`), so a scraper outage
+    no longer turns pages into 404s overnight — TapTap's and Instarem's did to
+    27 pages from Nov 21. *Enforced:* the
     allowlist itself; `check:links` and `check:indexing` see only what it lets
     render.
 
@@ -252,7 +258,11 @@ what enforces it. Where a rule is not automated, it says how to check it.
     hubs link their major reviews and comparisons even while Google is not
     shown them — `HUB_CHILD_LINKS` in `link-eligibility.ts`, rendered through
     the `hub` prop of EligibleLink/Card, accepted by the checker for exactly
-    those hub → child pairs. *Enforced:*
+    those hub → child pairs. Owner decision 2026-12-07 (Bing readout) adds the
+    `/iban` and `/swift-codes` hubs: each links every country page it lists
+    (`HUB_CHILD_PREFIXES`, one path segment under the hub; IBAN and SWIFT
+    pages were Bing's earners and 50 of them showed as plain text on their
+    hubs). *Enforced:*
     `check:link-eligibility` (postbuild; built HTML: links to non-eligible
     pages, /go rel, and §5.3 — every eligible page has in-content links from
     3+ other eligible pages; `--hubs` prints unique links per page).
@@ -306,7 +316,11 @@ what enforces it. Where a rule is not automated, it says how to check it.
     title that keeps under 60% of its headline's content words fails the
     build: write a `metaTitle` (guides, news) or `BankMeta.metaTitle`. Never
     ship a site-wide title or robots change without a held-out group to
-    measure it against. *Enforced:* `check:assets` (`titleKeepsHeadline`,
+    measure it against. Live per-page tests (2026-12-07, judge from ~12-28 on
+    the named queries' Bing clicks): `/compare/western-union-vs-moneygram`
+    (`TITLE_TESTS` in the compare route; "moneygram western union") and
+    `/banks` ("international transfer fees", "comparing wire transfer fees
+    among major banks"). Every other page in each family is the held-out group. *Enforced:* `check:assets` (`titleKeepsHeadline`,
     prebuild).
 
 ## Editor & TypeScript load

@@ -43,7 +43,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // "International" (rule 18): it is the query this Bing earner answers, and
     // 67 chars is inside Bing's ~85. A 2026-10-15 cut to "Bank Transfer Fees"
     // was reverted.
-    title: `Bank International Transfer Fees Compared (${year}) | SendMoneyCompare`,
+    // 2026-12-07 per-page test (rule 18; every other hub keeps its title): Bing
+    // shows this page for "comparing wire transfer fees among major banks" (64
+    // impressions, position 2.0, 1 click), "international transfer fees" (81,
+    // 7.3) and "compare fees for international wire transfers" (49, 3.0). The
+    // title now leads with that phrase and names wire costs at major banks.
+    // Judge on those queries' clicks from about 2026-12-28.
+    title: `International Transfer Fees at Major Banks: Wire Costs Compared (${year})`,
     description: seoDescription(`How much do major banks really charge for international transfers? Live data showing what HSBC, Wells Fargo, Chase, Lloyds and Barclays customers pay vs Wise, Remitly and specialist providers on the same corridor and amount.`),
     alternates: getAlternates("banks", locale),
     // 2026-09-20: indexability is measured — robotsFor() consults the

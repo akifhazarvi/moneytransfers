@@ -10,7 +10,8 @@
  * the corridor page metadata (which corridors get noindex).
  */
 
-import { quotesByCorridor } from "@/lib/unified-quotes";
+import { quotesByCorridor, unrankedByCorridor } from "@/lib/unified-quotes";
+import recentProviders from "@/data/corridor-recent-providers.json";
 import { SITEMAP_CORRIDOR_SLUGS } from "@/lib/sitemap-allowlists";
 import { HEAD_CORRIDOR_SLUGS } from "@/lib/head-corridors";
 import { RANKING_CORRIDOR_SLUGS } from "@/lib/ranking-corridors";
@@ -73,14 +74,33 @@ const WAVE3_NOINDEX_SLUGS = new Set<string>([
 ]);
 
 /**
- * Count unique providers with real scraped data for a currency pair.
+ * Count the providers quoting a currency pair: the larger of the providers in
+ * the current snapshot and the most that quoted it on any day of the last 14
+ * (corridor-recent-providers.json, built in prebuild from the guarded history).
+ *
+ * Owner decision 2026-12-07: counting the snapshot alone made a page's tier —
+ * and with it whether the page renders, is indexed and is in the sitemap —
+ * fall the day one scraper failed. TapTap's partner API and Instarem's
+ * maintenance took 27 corridor pages to 404 at once, and Bing drops a page that
+ * 404s. A genuine loss still takes the page away, 14 days later. The history
+ * keeps only the 100-unit send, so it can undercount (OFX, SkyRemit, ₹100
+ * routes); taking the larger of the two never lowers a count.
+ *
+ * Only while the route still shows at least one row, ranked or labelled
+ * (stale, above-market, implausible): the page's soft-404 guard answers a route
+ * with no rows at all with notFound(), so counting it as alive would put a 404
+ * in the sitemap (three INR routes on 2026-12-07, after Instarem's old writer
+ * emptied its file). A scraper that fails now keeps its last file, so its rows
+ * stay on the page as stale and the route keeps its count.
  */
 function getProviderCount(fromCurrency: string, toCurrency: string): number {
   const key = `${fromCurrency}_${toCurrency}`;
   const quotes = quotesByCorridor[key];
-  if (!quotes || quotes.length === 0) return 0;
-  const uniqueProviders = new Set(quotes.map((q) => q.providerSlug));
-  return uniqueProviders.size;
+  const current = quotes && quotes.length > 0 ? new Set(quotes.map((q) => q.providerSlug)).size : 0;
+  const hasRows = current > 0 || (unrankedByCorridor[key]?.length ?? 0) > 0;
+  if (!hasRows) return 0;
+  const recent = (recentProviders.pairs as Record<string, number>)[key] ?? 0;
+  return Math.max(current, recent);
 }
 
 /**

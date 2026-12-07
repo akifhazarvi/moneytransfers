@@ -223,7 +223,7 @@ export default async function IbanPage({ params }: { params: Promise<{ locale: s
                   <tr key={row.code} className="border-t border-[var(--color-outline)]">
                     <td className="px-4 py-2">
                       {row.href ? (
-                        <Link href={row.href} className="text-[var(--color-primary)] hover:underline">{row.name}</Link>
+                        <Link href={row.href} hub="/iban" className="text-[var(--color-primary)] hover:underline">{row.name}</Link>
                       ) : (
                         row.name
                       )}
@@ -267,7 +267,7 @@ export default async function IbanPage({ params }: { params: Promise<{ locale: s
                 const name = getCountryName(country.countryCode, country.slug);
                 return (
                   <li key={country.countryCode}>
-                    <Link href={`/iban/${country.slug}`} className="text-2sm text-[var(--color-on-surface-variant)] hover:text-[var(--color-primary)] transition-colors">
+                    <Link href={`/iban/${country.slug}`} hub="/iban" className="text-2sm text-[var(--color-on-surface-variant)] hover:text-[var(--color-primary)] transition-colors">
                       {name}
                     </Link>
                   </li>
@@ -299,6 +299,7 @@ export default async function IbanPage({ params }: { params: Promise<{ locale: s
                         <Card
                           key={country.countryCode}
                           href={`/iban/${country.slug}`}
+                          hub="/iban"
                           className="!p-3 flex items-center gap-3"
                         >
                           <CircleFlag code={country.countryCode} size={20} />
@@ -336,6 +337,7 @@ export default async function IbanPage({ params }: { params: Promise<{ locale: s
                   <Link
                     key={country.countryCode}
                     href={`/iban/${country.slug}`}
+                    hub="/iban"
                     className="flex items-center gap-2 p-2.5 rounded-lg border border-[var(--color-outline)] bg-[var(--color-surface)] hover:shadow-[0_1px_6px_rgba(32,33,36,0.18)] transition-shadow text-2sm"
                   >
                     <CircleFlag code={country.countryCode} size={16} />

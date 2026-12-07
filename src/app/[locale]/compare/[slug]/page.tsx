@@ -89,11 +89,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // description shape as paysend-vs-xoom, the page Google validated. Per-slug
   // custom titles and editorial article meta were removed when the category
   // was unified on the auto-generated template.
-  const title = `${a.name} vs ${b.name} — Fees & Rates (${year})`;
+  // Per-page title tests (rule 18: one page at a time, so every other /compare
+  // page keeps the template and is the held-out group), keyed by canonical slug.
+  // 2026-12-07: Bing showed this page for "moneygram western union" 148 times at
+  // position 8.3 with 0 clicks (Oct 30 – Dec 6); the template led with Western
+  // Union. Judge it on that query's clicks from about 2026-12-28.
+  const TITLE_TESTS: Record<string, string> = {
+    "western-union-vs-moneygram": `MoneyGram vs Western Union: Fees, Rates and Speed (${year})`,
+  };
+  const title = TITLE_TESTS[getCompareCanonicalSlug(slug)] ?? `${a.name} vs ${b.name} — Fees & Rates (${year})`;
   // Kept under 160 chars so the SERP shows the whole line. The previous wording
   // ran 168-180 depending on provider names, so every compare page was truncated
   // mid-sentence — 33 of 32 indexable pages flagged over-length.
-  const desc = `Compare ${a.name} vs ${b.name} on fees, rate and speed. We tested real transfers across 6 corridors — see which delivers more in ${year}.`;
+  // 2026-12-07: said "We tested real transfers across 6 corridors". We compare
+  // collected quotes on the routes both serve (the page says how many); we have
+  // timed real transfers only with TapTap Send and Wise (rule 5).
+  const desc = `Compare ${a.name} vs ${b.name} on fees, exchange rates and speed, from live quotes on the routes both serve. See which delivers more in ${year}.`;
 
   // Comparison pages emit a canonical pointing at the editorial/GSC-winning
   // direction for the pair (or alphabetical if no signal yet). Without this,
@@ -138,7 +149,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     robots: robotsFor(`/compare/${slug}`),
     openGraph: {
       title: `${a.name} vs ${b.name}: Which Gives You More Money?`,
-      description: `We tested ${a.name} and ${b.name} side by side across 6 corridors. See which delivers more in ${year}.`,
+      description: `${a.name} and ${b.name} compared side by side on live quotes for the routes both serve. See which delivers more in ${year}.`,
       // og:url must match the canonical, not the request slug. Bing and AI
       // crawlers treat og:url as a secondary canonical hint; mismatching it
       // with <link rel="canonical"> weakens both signals.

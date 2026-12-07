@@ -102,10 +102,30 @@ export const HUB_CHILD_LINKS: Readonly<Record<string, readonly string[]>> = {
   ],
 };
 
+/**
+ * Owner decision 2026-12-07 (Bing readout): the /iban and /swift-codes hubs link
+ * every country page they list, the Bing-only ones included. Those families
+ * were Bing's earners (IBAN clicks 299 → 62, Aug–Nov) and since 2026-10-08 the
+ * hubs, both Google-eligible, showed 39 of 69 IBAN and 11 of 50 SWIFT countries
+ * as plain text. Their children are many and come from data, so the allowance
+ * is "one path segment under the hub" rather than a hand list: the hubs build
+ * these links from the same lists that render the pages, and check:links still
+ * fails any link to a page the build did not render.
+ */
+const HUB_CHILD_PREFIXES: Readonly<Record<string, string>> = {
+  "/iban": "/iban/",
+  "/swift-codes": "/swift-codes/",
+};
+
 /** True when `hub` may link `href` under Option A above. */
 export function hubChildLinkAllowed(hub: string | null | undefined, href: string): boolean {
   const path = internalPagePath(href);
-  return Boolean(hub && path && HUB_CHILD_LINKS[hub]?.includes(path));
+  if (!hub || !path) return false;
+  if (HUB_CHILD_LINKS[hub]?.includes(path)) return true;
+  const prefix = HUB_CHILD_PREFIXES[hub];
+  if (!prefix || !path.startsWith(prefix)) return false;
+  const child = path.slice(prefix.length);
+  return child.length > 0 && !child.includes("/");
 }
 
 /** Called by a page route before it renders: is this page Bing-only? */
