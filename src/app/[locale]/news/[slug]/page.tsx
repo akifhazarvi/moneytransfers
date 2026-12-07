@@ -1,7 +1,7 @@
 import Breadcrumb from "@/components/Breadcrumb";
 import { notFound } from "next/navigation";
 import Link from "@/components/EligibleLink";
-import { isLinkEligible, setLinkSource } from "@/lib/link-eligibility";
+import { isLinkEligible, isLinkEligibleFrom, setLinkSource } from "@/lib/link-eligibility";
 import Image from "next/image";
 import Container from "@/components/Container";
 import { newsItems, getNewsItem } from "@/data/news";
@@ -29,6 +29,9 @@ import { generateQuotes } from "@/lib/quotes-engine";
  * three quoting providers falls through rather than render a thin table.
  */
 const NEWS_DESTINATIONS: [RegExp, string, string][] = [
+  // Instarem is a Singapore service and was the usual top payout on SGD → IDR;
+  // no other page prints a quote table for that route.
+  [/instarem/i, "SGD", "IDR"],
   [/south africa|\bzar\b/i, "GBP", "ZAR"],
   [/rwanda|\brwf\b/i, "USD", "RWF"],
   [/\bmtn\b|airtel|orange money|\bafrica/i, "GBP", "KES"],
@@ -356,9 +359,21 @@ export default async function NewsArticlePage({ params }: Props) {
                 and no run of anchors repeats across pages; anchors are the
                 headline's first words, not the headline (rule 3). A styled
                 label, not a heading (rule 4). */}
+            {/* A Bing-only story draws from its Bing-only peers (rule 14 lets them
+                link each other). Drawing from every linkable story put it on a
+                different rotation from the Google-eligible stories, so its last
+                pick could match an eligible story's last pick, and the two pages
+                then ended on the same ten words (2026-12-07: revolut-files-us-
+                bank-charter and stripe-paypal-acquisition-talks). With fewer than
+                two peers it keeps the shared pool. */}
             {(() => {
+              const googleEligible = (path: string) => isLinkEligibleFrom("/", path);
+              const peers = googleEligible(`/news/${slug}`)
+                ? []
+                : newsItems.filter((n) => n.slug !== slug && !googleEligible(`/news/${n.slug}`) && isLinkEligible(`/news/${n.slug}`));
+              const usePeers = peers.length >= 2;
               const pool = [...newsItems]
-                .filter((n) => isLinkEligible(`/news/${n.slug}`) || n.slug === slug)
+                .filter((n) => n.slug === slug || (usePeers ? peers.includes(n) : isLinkEligible(`/news/${n.slug}`)))
                 .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug));
               const others = pool.filter((n) => n.slug !== slug);
               if (others.length === 0) return null;

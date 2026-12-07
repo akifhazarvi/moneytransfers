@@ -456,6 +456,22 @@ export const GOOGLE_RELEASE_BATCHES: readonly { readonly released: string; reado
       "/developers",
     ],
   },
+  {
+    // Batch 5 — owner decision 2026-12-07 ("release it to google too"), outside
+    // the round-4 waves: a news story on a live outage loses its value by the
+    // time a checkpoint would pass. QA (worksheet-12 items) on the build of
+    // 2026-12-07: 200 live; self-canonical; <title> (66 chars) differs from the
+    // H1; description 159; dated (published 2026-12-07); own data ({{LEADS}},
+    // {{LEAD_RANK}}, {{ROTATION_RATE}} and our App Store review count); every
+    // quote and figure checked against its source the same day; NewsArticle
+    // JSON-LD; rule-3 duplication measured against a same-commit baseline
+    // without the article; in-content links from /news and two stories'
+    // "Earlier coverage". Bing demand: new page, none yet.
+    released: "2026-12-07",
+    routes: [
+      "/news/instarem-suspended-taptap-send-outage-2026",
+    ],
+  },
 ];
 
 /**
@@ -621,7 +637,8 @@ export const GOOGLE_HIDDEN_ROUTES: ReadonlySet<string> = new Set<string>([
   "/guides/send-money-from-india-lrs-tcs",
   "/guides/tax-on-money-sent-to-family-abroad",
   // 2026-12-07 news: Instarem suspension + TapTap Send outage. In SITEMAP_NEWS_SLUGS
-  // (Bing); hidden from Google until a release batch lists it (rule 17).
+  // (Bing); released to Google the same day in batch 5 (owner decision), which
+  // outranks this entry — kept so the record shows where it started.
   "/news/instarem-suspended-taptap-send-outage-2026",
   // cash-out
   "/cash-out/brazil",
