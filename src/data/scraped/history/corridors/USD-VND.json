@@ -379,17 +379,17 @@
   {
     "date": "2026-04-04",
     "providers": {
-      "remitly": {
-        "rate": 26677.9,
-        "fee": 1.99,
-        "markup": -0.99,
-        "receiveAmount": 2614701.96
-      },
       "xoom": {
         "rate": 25564.8,
         "fee": 2.99,
         "markup": 3.22,
         "receiveAmount": 2480045.34
+      },
+      "remitly": {
+        "rate": 26049.2,
+        "fee": 1.99,
+        "markup": 1.39,
+        "receiveAmount": 2553079.61
       },
       "instarem": {
         "rate": 26133.8,
@@ -1671,12 +1671,6 @@
         "markup": 1.07,
         "receiveAmount": 2554700.24
       },
-      "ria": {
-        "rate": 26000.2,
-        "fee": 1.9,
-        "markup": 1.32,
-        "receiveAmount": 2550618.64
-      },
       "taptap-send": {
         "rate": 26050,
         "fee": 0,
@@ -1712,12 +1706,6 @@
         "markup": 0.99,
         "receiveAmount": 2556252.72
       },
-      "ria": {
-        "rate": 26004.1,
-        "fee": 1.9,
-        "markup": 1.28,
-        "receiveAmount": 2551006.13
-      },
       "taptap-send": {
         "rate": 26000,
         "fee": 0,
@@ -1741,6 +1729,12 @@
         "fee": 2.51,
         "markup": -0.1,
         "receiveAmount": 2570616.32
+      },
+      "ria": {
+        "rate": 26004.1,
+        "fee": 1.9,
+        "markup": 1.28,
+        "receiveAmount": 2551006.13
       }
     }
   },
@@ -3272,12 +3266,6 @@
   {
     "date": "2026-07-02",
     "providers": {
-      "ria": {
-        "rate": 25972.7,
-        "fee": 1.9,
-        "markup": 1.31,
-        "receiveAmount": 2547919.91
-      },
       "taptap-send": {
         "rate": 26200,
         "fee": 0,
@@ -3313,12 +3301,6 @@
   {
     "date": "2026-07-03",
     "providers": {
-      "ria": {
-        "rate": 25972.7,
-        "fee": 1.9,
-        "markup": 1.22,
-        "receiveAmount": 2547919.91
-      },
       "taptap-send": {
         "rate": 26200,
         "fee": 0,
@@ -3354,12 +3336,6 @@
   {
     "date": "2026-07-04",
     "providers": {
-      "ria": {
-        "rate": 25972.7,
-        "fee": 1.9,
-        "markup": 1.18,
-        "receiveAmount": 2547919.91
-      },
       "taptap-send": {
         "rate": 26200,
         "fee": 0,
@@ -3395,12 +3371,6 @@
   {
     "date": "2026-07-05",
     "providers": {
-      "ria": {
-        "rate": 25972.7,
-        "fee": 1.9,
-        "markup": 1.23,
-        "receiveAmount": 2547919.91
-      },
       "taptap-send": {
         "rate": 26200,
         "fee": 0,
@@ -3436,607 +3406,187 @@
   {
     "date": "2026-07-06",
     "providers": {
-      "ria": {
-        "rate": 25972.7,
-        "fee": 1.9,
-        "markup": 1.25,
-        "receiveAmount": 2547919.91
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.38,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25497,
         "fee": 2.99,
         "markup": 3.05,
         "receiveAmount": 2473466.47
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.04,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.03,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-07",
     "providers": {
-      "ria": {
-        "rate": 25972.7,
-        "fee": 1.9,
-        "markup": 1.25,
-        "receiveAmount": 2547919.91
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.39,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25499.9,
         "fee": 2.99,
         "markup": 3.05,
         "receiveAmount": 2473748.63
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.04,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.04,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-08",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.36,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25502.6,
         "fee": 2.99,
         "markup": 3.01,
         "receiveAmount": 2474011.92
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.02,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.01,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-09",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.37,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25504.8,
         "fee": 2.99,
         "markup": 3.02,
         "receiveAmount": 2474223.62
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.74,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.03,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.02,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-10",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.33,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25493.9,
         "fee": 2.99,
         "markup": 3.02,
         "receiveAmount": 2473165.12
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.69,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.99,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.02,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-11",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.16,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25477.4,
         "fee": 2.99,
         "markup": 2.92,
         "receiveAmount": 2471565.61
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.53,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.82,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.19,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-12",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25477.4,
         "fee": 2.99,
         "markup": 3.01,
         "receiveAmount": 2471565.61
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.62,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.92,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.09,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-13",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25475,
         "fee": 2.99,
         "markup": 3.02,
         "receiveAmount": 2471330.39
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.62,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.92,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.09,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-14",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.2,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25461.2,
         "fee": 2.99,
         "markup": 3.01,
         "receiveAmount": 2469989.63
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.86,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.15,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-15",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.18,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25470.6,
         "fee": 2.99,
         "markup": 2.96,
         "receiveAmount": 2470906.99
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.54,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.84,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.17,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-16",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.23,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25469.2,
         "fee": 2.99,
         "markup": 3.01,
         "receiveAmount": 2470765.86
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.89,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.12,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-17",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.1,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25481.8,
         "fee": 2.99,
         "markup": 2.84,
         "receiveAmount": 2471989.01
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.47,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.76,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.25,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-18",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.24,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25498,
         "fee": 2.99,
         "markup": 2.91,
         "receiveAmount": 2473565
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.6,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.89,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.12,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-19",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.33,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25498.3,
         "fee": 2.99,
         "markup": 3,
         "receiveAmount": 2473588.52
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.99,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.02,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-20",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.22,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25498.3,
         "fee": 2.99,
         "markup": 2.89,
         "receiveAmount": 2473588.52
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.58,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.87,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.14,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-21",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.33,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25500.7,
         "fee": 2.99,
         "markup": 2.99,
         "receiveAmount": 2473823.74
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.69,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.99,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.02,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-22",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25531.5,
         "fee": 2.99,
         "markup": 3,
         "receiveAmount": 2476811.05
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.82,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.11,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.11,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4049,35 +3599,11 @@
         "markup": 0.78,
         "receiveAmount": 2560795.53
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.41,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25518.9,
         "fee": 2.99,
         "markup": 3,
         "receiveAmount": 2475587.9
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.07,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.06,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4090,35 +3616,11 @@
         "markup": 0.86,
         "receiveAmount": 2559629.12
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.45,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25522.8,
         "fee": 2.99,
         "markup": 3.03,
         "receiveAmount": 2475964.26
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.82,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.11,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.1,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4131,35 +3633,11 @@
         "markup": 0.9,
         "receiveAmount": 2559629.12
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.49,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25532,
         "fee": 2.99,
         "markup": 3.02,
         "receiveAmount": 2476858.1
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.85,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.14,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.14,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4172,386 +3650,110 @@
         "markup": 0.83,
         "receiveAmount": 2559629.12
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.42,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25531.3,
         "fee": 2.99,
         "markup": 2.96,
         "receiveAmount": 2476787.53
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.07,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.07,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-27",
     "providers": {
-      "ria": {
-        "rate": 26092,
-        "fee": 1.9,
-        "markup": 0.83,
-        "receiveAmount": 2559629.12
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.42,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25531.3,
         "fee": 2.99,
         "markup": 2.96,
         "receiveAmount": 2476787.53
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.08,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.07,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-28",
     "providers": {
-      "ria": {
-        "rate": 26092,
-        "fee": 1.9,
-        "markup": 0.96,
-        "receiveAmount": 2559629.12
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.55,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25523,
         "fee": 2.99,
         "markup": 3.12,
         "receiveAmount": 2475987.77
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.92,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.21,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.2,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-29",
     "providers": {
-      "ria": {
-        "rate": 26092,
-        "fee": 1.9,
-        "markup": 0.92,
-        "receiveAmount": 2559629.12
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.51,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25543.4,
         "fee": 2.99,
         "markup": 3,
         "receiveAmount": 2477963.63
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.87,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.17,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.16,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-30",
     "providers": {
-      "ria": {
-        "rate": 26092,
-        "fee": 1.9,
-        "markup": 0.83,
-        "receiveAmount": 2559629.12
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.42,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25528.8,
         "fee": 2.99,
         "markup": 2.97,
         "receiveAmount": 2476552.31
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.08,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0.07,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-07-31",
     "providers": {
-      "ria": {
-        "rate": 26092,
-        "fee": 1.9,
-        "markup": 0.59,
-        "receiveAmount": 2559629.12
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.18,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25489.6,
         "fee": 2.99,
         "markup": 2.89,
         "receiveAmount": 2472741.72
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.55,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.84,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.17,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-08-01",
     "providers": {
-      "ria": {
-        "rate": 26092,
-        "fee": 1.9,
-        "markup": 0.61,
-        "receiveAmount": 2559629.12
-      },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.2,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25503.1,
         "fee": 2.99,
         "markup": 2.85,
         "receiveAmount": 2474058.96
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.86,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.15,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-08-02",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.35,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25504.1,
         "fee": 2.99,
         "markup": 3,
         "receiveAmount": 2474153.05
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 1.01,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": 0,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-08-03",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.34,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25504.1,
         "fee": 2.99,
         "markup": 2.98,
         "receiveAmount": 2474153.05
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.99,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.01,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-08-04",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.3,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25488.6,
         "fee": 2.99,
         "markup": 3.01,
         "receiveAmount": 2472647.63
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.66,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.96,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.05,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4564,35 +3766,11 @@
         "markup": 0.87,
         "receiveAmount": 2554379.79
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.25,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25479.9,
         "fee": 2.99,
         "markup": 2.99,
         "receiveAmount": 2471800.84
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.62,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.91,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.1,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4605,35 +3783,11 @@
         "markup": 0.83,
         "receiveAmount": 2554379.79
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.22,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25456.3,
         "fee": 2.99,
         "markup": 3.05,
         "receiveAmount": 2469520.32
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.58,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.87,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.14,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4646,70 +3800,22 @@
         "markup": 0.74,
         "receiveAmount": 2554379.79
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.12,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25454.4,
         "fee": 2.99,
         "markup": 2.97,
         "receiveAmount": 2469332.1
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.49,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.78,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.23,
-        "receiveAmount": 2563236.33
       }
     }
   },
   {
     "date": "2026-08-08",
     "providers": {
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.05,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25418.5,
         "fee": 2.99,
         "markup": 3.03,
         "receiveAmount": 2465850.12
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.41,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.71,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.3,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4722,35 +3828,11 @@
         "markup": 1.09,
         "receiveAmount": 2548643.89
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25420.5,
         "fee": 2.99,
         "markup": 3.23,
         "receiveAmount": 2466038.34
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.62,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.92,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.09,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4763,35 +3845,11 @@
         "markup": 0.81,
         "receiveAmount": 2548643.89
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": -0.03,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25420.5,
         "fee": 2.99,
         "markup": 2.95,
         "receiveAmount": 2466038.34
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.34,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.63,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.38,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4804,35 +3862,11 @@
         "markup": 0.91,
         "receiveAmount": 2541157.88
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": -0.22,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25377.8,
         "fee": 2.99,
         "markup": 2.92,
         "receiveAmount": 2461897.61
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.14,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.44,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.58,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4845,35 +3879,11 @@
         "markup": 0.9,
         "receiveAmount": 2541157.88
       },
-      "taptap-send": {
-        "rate": 26200,
-        "fee": 0,
-        "markup": -0.23,
-        "receiveAmount": 2620000
-      },
       "xoom": {
         "rate": 25351.6,
         "fee": 2.99,
         "markup": 3.01,
         "receiveAmount": 2459356.71
-      },
-      "instarem": {
-        "rate": 26104.1,
-        "fee": 0,
-        "markup": 0.13,
-        "receiveAmount": 2610408.28
-      },
-      "remitly": {
-        "rate": 26027.2,
-        "fee": 1.99,
-        "markup": 0.43,
-        "receiveAmount": 2550925.74
-      },
-      "wise": {
-        "rate": 26292.3,
-        "fee": 2.51,
-        "markup": -0.59,
-        "receiveAmount": 2563236.33
       }
     }
   },
@@ -4886,29 +3896,29 @@
         "markup": 0.69,
         "receiveAmount": 2541157.88
       },
-      "taptap-send": {
-        "rate": 25800,
-        "fee": 0,
-        "markup": 1.09,
-        "receiveAmount": 2580000
-      },
       "xoom": {
         "rate": 25302.1,
         "fee": 2.99,
         "markup": 2.99,
         "receiveAmount": 2454557.24
       },
-      "instarem": {
-        "rate": 25887.5,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 2588751
-      },
       "remitly": {
         "rate": 25887.5,
         "fee": 1.99,
         "markup": 0.75,
         "receiveAmount": 2537234.86
+      },
+      "taptap-send": {
+        "rate": 25800,
+        "fee": 0,
+        "markup": 1.09,
+        "receiveAmount": 2580000
+      },
+      "instarem": {
+        "rate": 25887.5,
+        "fee": 0,
+        "markup": 0.75,
+        "receiveAmount": 2588751
       },
       "wise": {
         "rate": 26125,
@@ -4968,12 +3978,6 @@
         "markup": 1.32,
         "receiveAmount": 2537040.8
       },
-      "ria": {
-        "rate": 25903.8,
-        "fee": 1.9,
-        "markup": 1.25,
-        "receiveAmount": 2541157.88
-      },
       "taptap-send": {
         "rate": 25850,
         "fee": 0,
@@ -5008,12 +4012,6 @@
         "fee": 1.99,
         "markup": 0.99,
         "receiveAmount": 2537040.8
-      },
-      "ria": {
-        "rate": 25903.8,
-        "fee": 1.9,
-        "markup": 0.92,
-        "receiveAmount": 2541157.88
       },
       "taptap-send": {
         "rate": 25900,
@@ -5050,12 +4048,6 @@
         "markup": 1.03,
         "receiveAmount": 2537040.8
       },
-      "ria": {
-        "rate": 25903.8,
-        "fee": 1.9,
-        "markup": 0.96,
-        "receiveAmount": 2541157.88
-      },
       "taptap-send": {
         "rate": 25900,
         "fee": 0,
@@ -5090,12 +4082,6 @@
         "fee": 1.99,
         "markup": 1.02,
         "receiveAmount": 2542183.38
-      },
-      "ria": {
-        "rate": 25903.8,
-        "fee": 1.9,
-        "markup": 1.15,
-        "receiveAmount": 2541157.88
       },
       "taptap-send": {
         "rate": 26000,
@@ -9549,12 +8535,6 @@
         "markup": 0.75,
         "receiveAmount": 2510826.34
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.54,
-        "receiveAmount": 2565000
-      },
       "xoom": {
         "rate": 25039.3,
         "fee": 2.99,
@@ -9595,12 +8575,6 @@
         "fee": 1.9,
         "markup": 1.05,
         "receiveAmount": 2511604.27
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.87,
-        "receiveAmount": 2565000
       },
       "instarem": {
         "rate": 25635.8,
@@ -9643,12 +8617,6 @@
         "markup": 0.64,
         "receiveAmount": 2511604.27
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 2565000
-      },
       "western-union": {
         "rate": 25393.1,
         "fee": 0.99,
@@ -9689,12 +8657,6 @@
         "fee": 1.9,
         "markup": 0.68,
         "receiveAmount": 2511604.27
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.5,
-        "receiveAmount": 2565000
       },
       "xoom": {
         "rate": 25041.7,
@@ -9737,12 +8699,6 @@
         "markup": 0.89,
         "receiveAmount": 2512867.8
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 2565000
-      },
       "instarem": {
         "rate": 25644.2,
         "fee": 0,
@@ -9783,12 +8739,6 @@
         "fee": 1.9,
         "markup": 1.14,
         "receiveAmount": 2511604.27
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.96,
-        "receiveAmount": 2565000
       },
       "western-union": {
         "rate": 25473.3,
@@ -9831,12 +8781,6 @@
         "markup": 1.36,
         "receiveAmount": 2511604.27
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 1.17,
-        "receiveAmount": 2565000
-      },
       "western-union": {
         "rate": 25470.4,
         "fee": 0.99,
@@ -9877,12 +8821,6 @@
         "fee": 1.9,
         "markup": 0.96,
         "receiveAmount": 2511604.27
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 2565000
       },
       "western-union": {
         "rate": 25530.8,
@@ -9925,12 +8863,6 @@
         "markup": 0.71,
         "receiveAmount": 2517728.65
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.76,
-        "receiveAmount": 2565000
-      },
       "western-union": {
         "rate": 25473.3,
         "fee": 0.99,
@@ -9971,12 +8903,6 @@
         "fee": 1.9,
         "markup": 0.37,
         "receiveAmount": 2524242.49
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.69,
-        "receiveAmount": 2565000
       },
       "xoom": {
         "rate": 25171.8,
@@ -10019,12 +8945,6 @@
         "markup": 0.63,
         "receiveAmount": 2524242.49
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.95,
-        "receiveAmount": 2565000
-      },
       "western-union": {
         "rate": 25512,
         "fee": 0.99,
@@ -10065,12 +8985,6 @@
         "fee": 1.9,
         "markup": -0.3,
         "receiveAmount": 2548060.19
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 0.95,
-        "receiveAmount": 2565000
       },
       "western-union": {
         "rate": 25855.8,
@@ -10113,12 +9027,6 @@
         "markup": 0.74,
         "receiveAmount": 2559726.24
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 2.43,
-        "receiveAmount": 2565000
-      },
       "instarem": {
         "rate": 25874.2,
         "fee": 0,
@@ -10159,12 +9067,6 @@
         "fee": 1.9,
         "markup": 0.6,
         "receiveAmount": 2550976.7
-      },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 1.95,
-        "receiveAmount": 2565000
       },
       "instarem": {
         "rate": 25874.2,
@@ -10207,12 +9109,6 @@
         "markup": 0.78,
         "receiveAmount": 2550976.7
       },
-      "taptap-send": {
-        "rate": 25650,
-        "fee": 0,
-        "markup": 2.13,
-        "receiveAmount": 2565000
-      },
       "instarem": {
         "rate": 25894.4,
         "fee": 0,
@@ -10249,16 +9145,10 @@
         "receiveAmount": 2523262.55
       },
       "ria": {
-        "rate": 26003.8,
+        "rate": 25926.4,
         "fee": 1.9,
-        "markup": 0.06,
-        "receiveAmount": 2550976.7
-      },
-      "taptap-send": {
-        "rate": 26000,
-        "fee": 0,
-        "markup": 0.08,
-        "receiveAmount": 2600000
+        "markup": 0.36,
+        "receiveAmount": 2543382.78
       },
       "instarem": {
         "rate": 25798.7,
@@ -10267,10 +9157,10 @@
         "receiveAmount": 2579871.8
       },
       "xoom": {
-        "rate": 25361.9,
+        "rate": 25267.3,
         "fee": 2.99,
-        "markup": 2.53,
-        "receiveAmount": 2460356.17
+        "markup": 2.89,
+        "receiveAmount": 2451179.78
       },
       "western-union": {
         "rate": 25770.1,
@@ -10283,6 +9173,12 @@
         "fee": 2.51,
         "markup": 0.01,
         "receiveAmount": 2536494.82
+      },
+      "taptap-send": {
+        "rate": 26000,
+        "fee": 0,
+        "markup": 0.08,
+        "receiveAmount": 2600000
       }
     }
   }

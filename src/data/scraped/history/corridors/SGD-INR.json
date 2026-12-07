@@ -144,10 +144,10 @@
         "receiveAmount": 6851.53
       },
       "hsbc-sg": {
-        "rate": 71.6346,
+        "rate": 71.4892,
         "fee": 0,
         "markup": 0.82,
-        "receiveAmount": 7163.46
+        "receiveAmount": 7148.92
       },
       "wise": {
         "rate": 72.2445,
@@ -195,12 +195,6 @@
         "fee": 30,
         "markup": 1.46,
         "receiveAmount": 4982.25
-      },
-      "hsbc-sg": {
-        "rate": 71.6376,
-        "fee": 0,
-        "markup": 0.82,
-        "receiveAmount": 7163.76
       }
     }
   },
@@ -248,54 +242,6 @@
   {
     "date": "2026-03-28",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 73.4105,
-        "fee": 0.55,
-        "markup": 0.05,
-        "receiveAmount": 7300.67
-      },
-      "remitly": {
-        "rate": 72.514,
-        "fee": 3.99,
-        "markup": 1.27,
-        "receiveAmount": 6962.07
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.11,
-        "receiveAmount": 7263
-      },
       "uob": {
         "rate": 71.3677,
         "fee": 40,
@@ -308,11 +254,23 @@
         "markup": 0.97,
         "receiveAmount": 7273.48
       },
+      "remitly": {
+        "rate": 72.514,
+        "fee": 3.99,
+        "markup": 1.27,
+        "receiveAmount": 6962.07
+      },
       "ocbc": {
         "rate": 72.1931,
         "fee": 30,
         "markup": 1.71,
         "receiveAmount": 5053.52
+      },
+      "instarem": {
+        "rate": 73.4105,
+        "fee": 0.55,
+        "markup": 0.05,
+        "receiveAmount": 7300.67
       },
       "wise": {
         "rate": 73.4875,
@@ -325,53 +283,17 @@
   {
     "date": "2026-03-29",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 73.4256,
-        "fee": 0.55,
-        "markup": 0.13,
-        "receiveAmount": 7302.18
-      },
       "remitly": {
         "rate": 72.5746,
         "fee": 3.99,
         "markup": 1.29,
         "receiveAmount": 6967.89
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.21,
-        "receiveAmount": 7263
+      "instarem": {
+        "rate": 73.4256,
+        "fee": 0.55,
+        "markup": 0.13,
+        "receiveAmount": 7302.18
       },
       "hsbc-sg": {
         "rate": 72.7214,
@@ -402,29 +324,11 @@
   {
     "date": "2026-03-30",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
+      "ocbc": {
+        "rate": 72.0651,
+        "fee": 30,
+        "markup": 1.41,
+        "receiveAmount": 5044.56
       },
       "instarem": {
         "rate": 73.0611,
@@ -432,35 +336,17 @@
         "markup": 0.05,
         "receiveAmount": 7265.93
       },
-      "remitly": {
-        "rate": 72.2041,
-        "fee": 3.99,
-        "markup": 1.22,
-        "receiveAmount": 6932.32
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.64,
-        "receiveAmount": 7263
-      },
-      "ocbc": {
-        "rate": 72.0651,
-        "fee": 30,
-        "markup": 1.41,
-        "receiveAmount": 5044.56
-      },
       "uob": {
         "rate": 71.3367,
         "fee": 40,
         "markup": 2.41,
         "receiveAmount": 4280.2
+      },
+      "remitly": {
+        "rate": 72.2041,
+        "fee": 3.99,
+        "markup": 1.22,
+        "receiveAmount": 6932.32
       },
       "hsbc-sg": {
         "rate": 72.3678,
@@ -479,54 +365,6 @@
   {
     "date": "2026-03-31",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.7818,
-        "fee": 0.55,
-        "markup": 0.33,
-        "receiveAmount": 7238.15
-      },
-      "remitly": {
-        "rate": 71.8872,
-        "fee": 3.99,
-        "markup": 1.56,
-        "receiveAmount": 6901.89
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.54,
-        "receiveAmount": 7263
-      },
       "uob": {
         "rate": 70.6397,
         "fee": 40,
@@ -539,11 +377,23 @@
         "markup": 1.16,
         "receiveAmount": 7217.87
       },
+      "instarem": {
+        "rate": 72.7818,
+        "fee": 0.55,
+        "markup": 0.33,
+        "receiveAmount": 7238.15
+      },
       "ocbc": {
         "rate": 72.0189,
         "fee": 30,
         "markup": 1.38,
         "receiveAmount": 5041.32
+      },
+      "remitly": {
+        "rate": 71.8872,
+        "fee": 3.99,
+        "markup": 1.56,
+        "receiveAmount": 6901.89
       },
       "wise": {
         "rate": 72.7432,
@@ -556,54 +406,6 @@
   {
     "date": "2026-04-01",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.2382,
-        "fee": 0.55,
-        "markup": 0.59,
-        "receiveAmount": 7184.09
-      },
-      "remitly": {
-        "rate": 71.3466,
-        "fee": 3.99,
-        "markup": 1.82,
-        "receiveAmount": 6849.99
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.05,
-        "receiveAmount": 7263
-      },
       "ocbc": {
         "rate": 72.4263,
         "fee": 30,
@@ -616,11 +418,23 @@
         "markup": 3.14,
         "receiveAmount": 4223.02
       },
+      "remitly": {
+        "rate": 71.3466,
+        "fee": 3.99,
+        "markup": 1.82,
+        "receiveAmount": 6849.99
+      },
       "hsbc-sg": {
         "rate": 71.7315,
         "fee": 0,
         "markup": 1.29,
         "receiveAmount": 7173.15
+      },
+      "instarem": {
+        "rate": 72.2382,
+        "fee": 0.55,
+        "markup": 0.59,
+        "receiveAmount": 7184.09
       },
       "wise": {
         "rate": 72.1908,
@@ -633,35 +447,11 @@
   {
     "date": "2026-04-02",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.3018,
-        "fee": 0.55,
-        "markup": -0.27,
-        "receiveAmount": 7190.41
+      "uob": {
+        "rate": 70.4751,
+        "fee": 40,
+        "markup": 2.26,
+        "receiveAmount": 4228.51
       },
       "remitly": {
         "rate": 71.3654,
@@ -669,29 +459,17 @@
         "markup": 1.02,
         "receiveAmount": 6851.79
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.73,
-        "receiveAmount": 7263
-      },
-      "uob": {
-        "rate": 70.4751,
-        "fee": 40,
-        "markup": 2.26,
-        "receiveAmount": 4228.51
-      },
       "hsbc-sg": {
         "rate": 71.7366,
         "fee": 0,
         "markup": 0.51,
         "receiveAmount": 7173.66
+      },
+      "instarem": {
+        "rate": 72.3018,
+        "fee": 0.55,
+        "markup": -0.27,
+        "receiveAmount": 7190.41
       },
       "ocbc": {
         "rate": 71.4732,
@@ -710,53 +488,17 @@
   {
     "date": "2026-04-03",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 71.9695,
-        "fee": 0.55,
-        "markup": 0.43,
-        "receiveAmount": 7157.37
-      },
       "remitly": {
         "rate": 71.0786,
         "fee": 3.99,
         "markup": 1.66,
         "receiveAmount": 6824.26
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.49,
-        "receiveAmount": 7263
+      "instarem": {
+        "rate": 71.9695,
+        "fee": 0.55,
+        "markup": 0.43,
+        "receiveAmount": 7157.37
       },
       "hsbc-sg": {
         "rate": 71.3982,
@@ -787,54 +529,6 @@
   {
     "date": "2026-04-04",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 71.956,
-        "fee": 0.55,
-        "markup": 0.11,
-        "receiveAmount": 7156.02
-      },
-      "remitly": {
-        "rate": 71.0869,
-        "fee": 3.99,
-        "markup": 1.32,
-        "receiveAmount": 6825.05
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.83,
-        "receiveAmount": 7263
-      },
       "uob": {
         "rate": 70.2,
         "fee": 40,
@@ -846,6 +540,18 @@
         "fee": 0,
         "markup": 0.87,
         "receiveAmount": 7140.65
+      },
+      "remitly": {
+        "rate": 71.0869,
+        "fee": 3.99,
+        "markup": 1.32,
+        "receiveAmount": 6825.05
+      },
+      "instarem": {
+        "rate": 71.956,
+        "fee": 0.55,
+        "markup": 0.11,
+        "receiveAmount": 7156.02
       },
       "ocbc": {
         "rate": 71.1943,
@@ -864,54 +570,6 @@
   {
     "date": "2026-04-05",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 71.956,
-        "fee": 0.55,
-        "markup": 0.26,
-        "receiveAmount": 7156.02
-      },
-      "remitly": {
-        "rate": 71.0869,
-        "fee": 3.99,
-        "markup": 1.47,
-        "receiveAmount": 6825.05
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.67,
-        "receiveAmount": 7263
-      },
       "hsbc-sg": {
         "rate": 71.4065,
         "fee": 0,
@@ -924,11 +582,23 @@
         "markup": 2.7,
         "receiveAmount": 4212
       },
+      "remitly": {
+        "rate": 71.0869,
+        "fee": 3.99,
+        "markup": 1.47,
+        "receiveAmount": 6825.05
+      },
       "ocbc": {
         "rate": 71.1943,
         "fee": 30,
         "markup": 1.32,
         "receiveAmount": 4983.6
+      },
+      "instarem": {
+        "rate": 71.956,
+        "fee": 0.55,
+        "markup": 0.26,
+        "receiveAmount": 7156.02
       },
       "wise": {
         "rate": 72.0357,
@@ -941,54 +611,6 @@
   {
     "date": "2026-04-06",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.449,
-        "fee": 0.55,
-        "markup": -0.55,
-        "receiveAmount": 7205.05
-      },
-      "remitly": {
-        "rate": 71.5175,
-        "fee": 3.99,
-        "markup": 0.75,
-        "receiveAmount": 6866.4
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.8,
-        "receiveAmount": 7263
-      },
       "hsbc-sg": {
         "rate": 71.8391,
         "fee": 0,
@@ -1001,11 +623,23 @@
         "markup": 2.31,
         "receiveAmount": 4223.65
       },
+      "remitly": {
+        "rate": 71.5175,
+        "fee": 3.99,
+        "markup": 0.75,
+        "receiveAmount": 6866.4
+      },
       "ocbc": {
         "rate": 71.4241,
         "fee": 30,
         "markup": 0.88,
         "receiveAmount": 4999.69
+      },
+      "instarem": {
+        "rate": 72.449,
+        "fee": 0.55,
+        "markup": -0.55,
+        "receiveAmount": 7205.05
       },
       "wise": {
         "rate": 72.4918,
@@ -1018,59 +652,17 @@
   {
     "date": "2026-04-07",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 71.6056,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.4216,
-        "fee": 0.55,
-        "markup": -0.24,
-        "receiveAmount": 7202.33
+        "markup": 0.89,
+        "receiveAmount": 7160.56
       },
       "remitly": {
         "rate": 71.285,
         "fee": 3.99,
         "markup": 1.33,
         "receiveAmount": 6844.07
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.53,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 71.6056,
-        "fee": 0,
-        "markup": 0.89,
-        "receiveAmount": 7160.56
       },
       "uob": {
         "rate": 70.3828,
@@ -1084,6 +676,12 @@
         "markup": 1.46,
         "receiveAmount": 4983.43
       },
+      "instarem": {
+        "rate": 72.4216,
+        "fee": 0.55,
+        "markup": -0.24,
+        "receiveAmount": 7202.33
+      },
       "wise": {
         "rate": 72.2088,
         "fee": 1.52,
@@ -1095,53 +693,11 @@
   {
     "date": "2026-04-08",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
       "instarem": {
         "rate": 72.4904,
         "fee": 0.55,
         "markup": 0.08,
         "receiveAmount": 7209.17
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.11,
-        "receiveAmount": 7263
       },
       "ocbc": {
         "rate": 71.5895,
@@ -1172,54 +728,6 @@
   {
     "date": "2026-04-09",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.5529,
-        "fee": 0.55,
-        "markup": 0.05,
-        "receiveAmount": 7215.39
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": -0.06,
-        "receiveAmount": 7263
-      },
       "hsbc-sg": {
         "rate": 71.838,
         "fee": 0,
@@ -1231,6 +739,12 @@
         "fee": 40,
         "markup": 2.87,
         "receiveAmount": 4230.33
+      },
+      "instarem": {
+        "rate": 72.5529,
+        "fee": 0.55,
+        "markup": 0.05,
+        "receiveAmount": 7215.39
       },
       "ocbc": {
         "rate": 71.5545,
@@ -1249,59 +763,17 @@
   {
     "date": "2026-04-10",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
+      "ocbc": {
+        "rate": 71.8713,
+        "fee": 30,
+        "markup": 1.1,
+        "receiveAmount": 5030.99
       },
       "instarem": {
         "rate": 72.5609,
         "fee": 0.55,
         "markup": 0.15,
         "receiveAmount": 7216.18
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.05,
-        "receiveAmount": 7263
-      },
-      "ocbc": {
-        "rate": 71.8713,
-        "fee": 30,
-        "markup": 1.1,
-        "receiveAmount": 5030.99
       },
       "hsbc-sg": {
         "rate": 71.9362,
@@ -1326,59 +798,17 @@
   {
     "date": "2026-04-11",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
+      "ocbc": {
+        "rate": 72.0558,
+        "fee": 30,
+        "markup": 1.35,
+        "receiveAmount": 5043.91
       },
       "instarem": {
         "rate": 72.9885,
         "fee": 0.55,
         "markup": 0.07,
         "receiveAmount": 7258.71
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 7263
-      },
-      "ocbc": {
-        "rate": 72.0558,
-        "fee": 30,
-        "markup": 1.35,
-        "receiveAmount": 5043.91
       },
       "hsbc-sg": {
         "rate": 72.3826,
@@ -1403,54 +833,6 @@
   {
     "date": "2026-04-12",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9885,
-        "fee": 0.55,
-        "markup": 0.03,
-        "receiveAmount": 7258.71
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 7263
-      },
       "ocbc": {
         "rate": 72.0558,
         "fee": 30,
@@ -1469,6 +851,12 @@
         "markup": 0.86,
         "receiveAmount": 7238.26
       },
+      "instarem": {
+        "rate": 72.9885,
+        "fee": 0.55,
+        "markup": 0.03,
+        "receiveAmount": 7258.71
+      },
       "wise": {
         "rate": 73.0761,
         "fee": 1.52,
@@ -1480,54 +868,6 @@
   {
     "date": "2026-04-13",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 71.8237,
-        "fee": 0.55,
-        "markup": 2.65,
-        "receiveAmount": 7142.87
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.56,
-        "receiveAmount": 7263
-      },
       "ocbc": {
         "rate": 70.513,
         "fee": 30,
@@ -1546,6 +886,12 @@
         "markup": 1.93,
         "receiveAmount": 7235.33
       },
+      "instarem": {
+        "rate": 71.8237,
+        "fee": 0.55,
+        "markup": 2.65,
+        "receiveAmount": 7142.87
+      },
       "wise": {
         "rate": 72.9718,
         "fee": 1.52,
@@ -1557,59 +903,17 @@
   {
     "date": "2026-04-14",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
+      "uob": {
+        "rate": 71.1007,
+        "fee": 40,
+        "markup": 2.93,
+        "receiveAmount": 4266.04
       },
       "instarem": {
         "rate": 73.1681,
         "fee": 0.55,
         "markup": 0.11,
         "receiveAmount": 7276.57
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.84,
-        "receiveAmount": 7263
-      },
-      "uob": {
-        "rate": 71.1007,
-        "fee": 40,
-        "markup": 2.93,
-        "receiveAmount": 4266.04
       },
       "hsbc-sg": {
         "rate": 72.4982,
@@ -1634,59 +938,17 @@
   {
     "date": "2026-04-15",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
+      "uob": {
+        "rate": 71.0519,
+        "fee": 40,
+        "markup": 2.99,
+        "receiveAmount": 4263.11
       },
       "instarem": {
         "rate": 73.2345,
         "fee": 0.55,
         "markup": 0.01,
         "receiveAmount": 7283.17
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.83,
-        "receiveAmount": 7263
-      },
-      "uob": {
-        "rate": 71.0519,
-        "fee": 40,
-        "markup": 2.99,
-        "receiveAmount": 4263.11
       },
       "hsbc-sg": {
         "rate": 72.6142,
@@ -1711,53 +973,11 @@
   {
     "date": "2026-04-16",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
       "instarem": {
         "rate": 73.3705,
         "fee": 0.55,
         "markup": 0.13,
         "receiveAmount": 7296.7
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.14,
-        "receiveAmount": 7263
       },
       "uob": {
         "rate": 71.4385,
@@ -1788,30 +1008,6 @@
   {
     "date": "2026-04-17",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
       "instarem": {
         "rate": 72.9368,
         "fee": 0.55,
@@ -1823,18 +1019,6 @@
         "fee": 3.99,
         "markup": 1.21,
         "receiveAmount": 6929.14
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 7263
       },
       "uob": {
         "rate": 71.0889,
@@ -1865,35 +1049,11 @@
   {
     "date": "2026-04-18",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 72.1614,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.7773,
-        "fee": 0.55,
-        "markup": 0.25,
-        "receiveAmount": 7237.7
+        "markup": 1.1,
+        "receiveAmount": 7216.14
       },
       "remitly": {
         "rate": 72,
@@ -1901,23 +1061,11 @@
         "markup": 1.32,
         "receiveAmount": 6912.72
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 72.1614,
-        "fee": 0,
-        "markup": 1.1,
-        "receiveAmount": 7216.14
+      "instarem": {
+        "rate": 72.7773,
+        "fee": 0.55,
+        "markup": 0.25,
+        "receiveAmount": 7237.7
       },
       "ocbc": {
         "rate": 71.2611,
@@ -1942,35 +1090,11 @@
   {
     "date": "2026-04-19",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 72.1614,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.7773,
-        "fee": 0.55,
-        "markup": 0.31,
-        "receiveAmount": 7237.7
+        "markup": 1.15,
+        "receiveAmount": 7216.14
       },
       "remitly": {
         "rate": 72,
@@ -1978,23 +1102,11 @@
         "markup": 1.37,
         "receiveAmount": 6912.72
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.51,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 72.1614,
-        "fee": 0,
-        "markup": 1.15,
-        "receiveAmount": 7216.14
+      "instarem": {
+        "rate": 72.7773,
+        "fee": 0.55,
+        "markup": 0.31,
+        "receiveAmount": 7237.7
       },
       "ocbc": {
         "rate": 71.2611,
@@ -2019,54 +1131,6 @@
   {
     "date": "2026-04-20",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.7574,
-        "fee": 0.55,
-        "markup": 0.14,
-        "receiveAmount": 7235.72
-      },
-      "remitly": {
-        "rate": 71.7758,
-        "fee": 3.99,
-        "markup": 1.49,
-        "receiveAmount": 6891.19
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.32,
-        "receiveAmount": 7263
-      },
       "ocbc": {
         "rate": 71.5333,
         "fee": 30,
@@ -2078,6 +1142,18 @@
         "fee": 0,
         "markup": 0.99,
         "receiveAmount": 7214.17
+      },
+      "remitly": {
+        "rate": 71.7758,
+        "fee": 3.99,
+        "markup": 1.49,
+        "receiveAmount": 6891.19
+      },
+      "instarem": {
+        "rate": 72.7574,
+        "fee": 0.55,
+        "markup": 0.14,
+        "receiveAmount": 7235.72
       },
       "uob": {
         "rate": 70.7235,
@@ -2096,30 +1172,6 @@
   {
     "date": "2026-04-21",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
       "instarem": {
         "rate": 73.1512,
         "fee": 0.55,
@@ -2131,18 +1183,6 @@
         "fee": 3.99,
         "markup": 1.23,
         "receiveAmount": 6948.44
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 0.88,
-        "receiveAmount": 7263
       },
       "uob": {
         "rate": 71.1672,
@@ -2173,59 +1213,17 @@
   {
     "date": "2026-04-22",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 72.8957,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
+        "markup": 0.84,
+        "receiveAmount": 7289.57
       },
       "remitly": {
         "rate": 72.5429,
         "fee": 3.99,
         "markup": 1.32,
         "receiveAmount": 6964.84
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.2,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 72.8957,
-        "fee": 0,
-        "markup": 0.84,
-        "receiveAmount": 7289.57
       },
       "uob": {
         "rate": 71.3498,
@@ -2250,53 +1248,11 @@
   {
     "date": "2026-04-23",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
       "remitly": {
         "rate": 72.6367,
         "fee": 3.99,
         "markup": 1.29,
         "receiveAmount": 6973.85
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.3,
-        "receiveAmount": 7263
       },
       "uob": {
         "rate": 71.4306,
@@ -2327,59 +1283,17 @@
   {
     "date": "2026-04-24",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
+      "ocbc": {
+        "rate": 72.4087,
+        "fee": 30,
+        "markup": 1.79,
+        "receiveAmount": 5068.61
       },
       "remitly": {
         "rate": 72.77,
         "fee": 3.99,
         "markup": 1.3,
         "receiveAmount": 6986.65
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.49,
-        "receiveAmount": 7263
-      },
-      "ocbc": {
-        "rate": 72.4087,
-        "fee": 30,
-        "markup": 1.79,
-        "receiveAmount": 5068.61
       },
       "uob": {
         "rate": 71.5624,
@@ -2404,59 +1318,17 @@
   {
     "date": "2026-04-25",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 73.0957,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
+        "markup": 0.87,
+        "receiveAmount": 7309.57
       },
       "remitly": {
         "rate": 72.95,
         "fee": 3.99,
         "markup": 1.07,
         "receiveAmount": 7003.93
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.5,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 73.0957,
-        "fee": 0,
-        "markup": 0.87,
-        "receiveAmount": 7309.57
       },
       "uob": {
         "rate": 71.6125,
@@ -2481,53 +1353,11 @@
   {
     "date": "2026-04-26",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
       "remitly": {
         "rate": 72.95,
         "fee": 3.99,
         "markup": 1.08,
         "receiveAmount": 7003.93
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.52,
-        "receiveAmount": 7263
       },
       "ocbc": {
         "rate": 72.3798,
@@ -2558,53 +1388,11 @@
   {
     "date": "2026-04-27",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
       "remitly": {
         "rate": 72.9985,
         "fee": 3.99,
         "markup": 1.1,
         "receiveAmount": 7008.59
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.59,
-        "receiveAmount": 7263
       },
       "ocbc": {
         "rate": 72.4092,
@@ -2635,54 +1423,6 @@
   {
     "date": "2026-04-28",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
-      "remitly": {
-        "rate": 73.0447,
-        "fee": 3.99,
-        "markup": 1.21,
-        "receiveAmount": 7013.02
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 1.77,
-        "receiveAmount": 7263
-      },
       "uob": {
         "rate": 71.8104,
         "fee": 40,
@@ -2694,6 +1434,12 @@
         "fee": 30,
         "markup": 1.92,
         "receiveAmount": 5076.27
+      },
+      "remitly": {
+        "rate": 73.0447,
+        "fee": 3.99,
+        "markup": 1.21,
+        "receiveAmount": 7013.02
       },
       "hsbc-sg": {
         "rate": 73.3064,
@@ -2712,54 +1458,6 @@
   {
     "date": "2026-04-29",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
-      "remitly": {
-        "rate": 73.1443,
-        "fee": 3.99,
-        "markup": 1.32,
-        "receiveAmount": 7022.58
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.02,
-        "receiveAmount": 7263
-      },
       "hsbc-sg": {
         "rate": 73.4093,
         "fee": 0,
@@ -2771,6 +1469,12 @@
         "fee": 40,
         "markup": 3.01,
         "receiveAmount": 4313.67
+      },
+      "remitly": {
+        "rate": 73.1443,
+        "fee": 3.99,
+        "markup": 1.32,
+        "receiveAmount": 7022.58
       },
       "ocbc": {
         "rate": 72.5989,
@@ -2789,53 +1493,11 @@
   {
     "date": "2026-04-30",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
       "remitly": {
         "rate": 73.158,
         "fee": 3.99,
         "markup": 1.32,
         "receiveAmount": 7023.9
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.03,
-        "receiveAmount": 7263
       },
       "hsbc-sg": {
         "rate": 73.4475,
@@ -2866,59 +1528,23 @@
   {
     "date": "2026-05-01",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.5216,
-        "fee": 0.55,
-        "markup": -0.01,
-        "receiveAmount": 7411.17
-      },
       "remitly": {
         "rate": 73.6344,
         "fee": 3.99,
         "markup": 1.18,
         "receiveAmount": 7069.64
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.53,
-        "receiveAmount": 7263
-      },
       "ocbc": {
         "rate": 73.4156,
         "fee": 30,
         "markup": 1.47,
         "receiveAmount": 5139.09
+      },
+      "instarem": {
+        "rate": 74.5216,
+        "fee": 0.55,
+        "markup": -0.01,
+        "receiveAmount": 7411.17
       },
       "hsbc-sg": {
         "rate": 73.8252,
@@ -2943,53 +1569,17 @@
   {
     "date": "2026-05-02",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.4508,
-        "fee": 0.55,
-        "markup": 0.07,
-        "receiveAmount": 7404.13
-      },
       "remitly": {
         "rate": 74.1,
         "fee": 3.99,
         "markup": 0.54,
         "receiveAmount": 7114.34
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.51,
-        "receiveAmount": 7263
+      "instarem": {
+        "rate": 74.4508,
+        "fee": 0.55,
+        "markup": 0.07,
+        "receiveAmount": 7404.13
       },
       "uob": {
         "rate": 72.2363,
@@ -3020,35 +1610,11 @@
   {
     "date": "2026-05-03",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 73.7625,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.4508,
-        "fee": 0.55,
-        "markup": 0.1,
-        "receiveAmount": 7404.13
+        "markup": 1.02,
+        "receiveAmount": 7376.25
       },
       "remitly": {
         "rate": 74.1,
@@ -3056,23 +1622,11 @@
         "markup": 0.57,
         "receiveAmount": 7114.34
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.54,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 73.7625,
-        "fee": 0,
-        "markup": 1.02,
-        "receiveAmount": 7376.25
+      "instarem": {
+        "rate": 74.4508,
+        "fee": 0.55,
+        "markup": 0.1,
+        "receiveAmount": 7404.13
       },
       "uob": {
         "rate": 72.2363,
@@ -3095,90 +1649,13 @@
     }
   },
   {
-    "date": "2026-05-04",
-    "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 72.9675,
-        "fee": 0.55,
-        "markup": 0.36,
-        "receiveAmount": 7256.62
-      },
-      "remitly": {
-        "rate": 72.13,
-        "fee": 3.99,
-        "markup": 1.5,
-        "receiveAmount": 6925.2
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.47,
-        "receiveAmount": 7263
-      }
-    }
-  },
-  {
     "date": "2026-05-05",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 73.9132,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
         "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.3572,
-        "fee": 0.55,
-        "markup": 0.29,
-        "receiveAmount": 7394.82
+        "receiveAmount": 7391.32
       },
       "remitly": {
         "rate": 73.9606,
@@ -3186,23 +1663,11 @@
         "markup": 0.82,
         "receiveAmount": 7100.96
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.61,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 73.9132,
-        "fee": 0,
-        "markup": 0.88,
-        "receiveAmount": 7391.32
+      "instarem": {
+        "rate": 74.3572,
+        "fee": 0.55,
+        "markup": 0.29,
+        "receiveAmount": 7394.82
       },
       "uob": {
         "rate": 72.2179,
@@ -3227,53 +1692,17 @@
   {
     "date": "2026-05-06",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.7287,
-        "fee": 0.55,
-        "markup": -0.11,
-        "receiveAmount": 7431.77
-      },
       "remitly": {
         "rate": 74.3268,
         "fee": 3.99,
         "markup": 0.43,
         "receiveAmount": 7136.12
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.7,
-        "receiveAmount": 7263
+      "instarem": {
+        "rate": 74.7287,
+        "fee": 0.55,
+        "markup": -0.11,
+        "receiveAmount": 7431.77
       },
       "uob": {
         "rate": 72.5366,
@@ -3304,53 +1733,11 @@
   {
     "date": "2026-05-07",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
       "instarem": {
         "rate": 74.7251,
         "fee": 0.55,
         "markup": -0.13,
         "receiveAmount": 7431.41
-      },
-      "remitly": {
-        "rate": 74.3296,
-        "fee": 3.99,
-        "markup": 0.4,
-        "receiveAmount": 7136.38
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.68,
-        "receiveAmount": 7263
       },
       "ocbc": {
         "rate": 73.2136,
@@ -3363,6 +1750,12 @@
         "fee": 40,
         "markup": 2.82,
         "receiveAmount": 4351.77
+      },
+      "remitly": {
+        "rate": 74.3296,
+        "fee": 3.99,
+        "markup": 0.4,
+        "receiveAmount": 7136.38
       },
       "hsbc-sg": {
         "rate": 74.0571,
@@ -3381,29 +1774,11 @@
   {
     "date": "2026-05-08",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
+      "ocbc": {
+        "rate": 72.8093,
+        "fee": 30,
+        "markup": 2.19,
+        "receiveAmount": 5096.65
       },
       "instarem": {
         "rate": 74.3181,
@@ -3416,24 +1791,6 @@
         "fee": 3.99,
         "markup": 0.7,
         "receiveAmount": 7096.57
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.43,
-        "receiveAmount": 7263
-      },
-      "ocbc": {
-        "rate": 72.8093,
-        "fee": 30,
-        "markup": 2.19,
-        "receiveAmount": 5096.65
       },
       "hsbc-sg": {
         "rate": 73.66,
@@ -3458,54 +1815,6 @@
   {
     "date": "2026-05-09",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.4398,
-        "fee": 0.55,
-        "markup": 0.17,
-        "receiveAmount": 7403.04
-      },
-      "remitly": {
-        "rate": 74.09,
-        "fee": 3.99,
-        "markup": 0.64,
-        "receiveAmount": 7113.38
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.6,
-        "receiveAmount": 7263
-      },
       "uob": {
         "rate": 72.377,
         "fee": 40,
@@ -3518,11 +1827,23 @@
         "markup": 1.64,
         "receiveAmount": 5134.26
       },
+      "instarem": {
+        "rate": 74.4398,
+        "fee": 0.55,
+        "markup": 0.17,
+        "receiveAmount": 7403.04
+      },
       "hsbc-sg": {
         "rate": 73.9835,
         "fee": 0,
         "markup": 0.78,
         "receiveAmount": 7398.35
+      },
+      "remitly": {
+        "rate": 74.09,
+        "fee": 3.99,
+        "markup": 0.64,
+        "receiveAmount": 7113.38
       },
       "wise": {
         "rate": 74.5363,
@@ -3535,53 +1856,17 @@
   {
     "date": "2026-05-10",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.4398,
-        "fee": 0.55,
-        "markup": 0.18,
-        "receiveAmount": 7403.04
-      },
       "remitly": {
         "rate": 74.09,
         "fee": 3.99,
         "markup": 0.65,
         "receiveAmount": 7113.38
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.61,
-        "receiveAmount": 7263
+      "instarem": {
+        "rate": 74.4398,
+        "fee": 0.55,
+        "markup": 0.18,
+        "receiveAmount": 7403.04
       },
       "hsbc-sg": {
         "rate": 73.9835,
@@ -3612,54 +1897,6 @@
   {
     "date": "2026-05-11",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.3604,
-        "fee": 0.55,
-        "markup": 0.21,
-        "receiveAmount": 7395.14
-      },
-      "remitly": {
-        "rate": 73.9617,
-        "fee": 3.99,
-        "markup": 0.75,
-        "receiveAmount": 7101.06
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 2.53,
-        "receiveAmount": 7263
-      },
       "hsbc-sg": {
         "rate": 73.8814,
         "fee": 0,
@@ -3671,6 +1908,18 @@
         "fee": 30,
         "markup": 2.03,
         "receiveAmount": 5110.69
+      },
+      "remitly": {
+        "rate": 73.9617,
+        "fee": 3.99,
+        "markup": 0.75,
+        "receiveAmount": 7101.06
+      },
+      "instarem": {
+        "rate": 74.3604,
+        "fee": 0.55,
+        "markup": 0.21,
+        "receiveAmount": 7395.14
       },
       "uob": {
         "rate": 72.2772,
@@ -3689,35 +1938,11 @@
   {
     "date": "2026-05-12",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
-        "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 74.9645,
-        "fee": 0.55,
-        "markup": 0.25,
-        "receiveAmount": 7455.22
+      "ocbc": {
+        "rate": 73.5221,
+        "fee": 30,
+        "markup": 2.17,
+        "receiveAmount": 5146.55
       },
       "remitly": {
         "rate": 74.0409,
@@ -3725,23 +1950,11 @@
         "markup": 1.48,
         "receiveAmount": 7108.67
       },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 3.36,
-        "receiveAmount": 7263
-      },
-      "ocbc": {
-        "rate": 73.5221,
-        "fee": 30,
-        "markup": 2.17,
-        "receiveAmount": 5146.55
+      "instarem": {
+        "rate": 74.9645,
+        "fee": 0.55,
+        "markup": 0.25,
+        "receiveAmount": 7455.22
       },
       "uob": {
         "rate": 72.7974,
@@ -3766,59 +1979,17 @@
   {
     "date": "2026-05-13",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
-      },
-      "skrill": {
-        "rate": 70.9562,
+      "hsbc-sg": {
+        "rate": 74.6149,
         "fee": 0,
-        "markup": 3.1,
-        "receiveAmount": 7095.62
-      },
-      "western-union": {
-        "rate": 72.5236,
-        "fee": 1.5,
-        "markup": 0.96,
-        "receiveAmount": 7143.58
-      },
-      "currencyfair": {
-        "rate": 72.5865,
-        "fee": 1.65,
-        "markup": 0.88,
-        "receiveAmount": 7138.88
-      },
-      "instarem": {
-        "rate": 75.1897,
-        "fee": 0.55,
-        "markup": -0.06,
-        "receiveAmount": 7477.62
+        "markup": 0.7,
+        "receiveAmount": 7461.49
       },
       "remitly": {
         "rate": 74.2845,
         "fee": 3.99,
         "markup": 1.14,
         "receiveAmount": 7132.05
-      },
-      "revolut": {
-        "rate": 72.9266,
-        "fee": 1.9,
-        "markup": 0.41,
-        "receiveAmount": 7154.1
-      },
-      "ria": {
-        "rate": 72.63,
-        "fee": 0,
-        "markup": 3.34,
-        "receiveAmount": 7263
-      },
-      "hsbc-sg": {
-        "rate": 74.6149,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 7461.49
       },
       "uob": {
         "rate": 72.9537,
@@ -3832,6 +2003,12 @@
         "markup": 1.89,
         "receiveAmount": 5160.59
       },
+      "instarem": {
+        "rate": 75.1897,
+        "fee": 0.55,
+        "markup": -0.06,
+        "receiveAmount": 7477.62
+      },
       "wise": {
         "rate": 75.1759,
         "fee": 1.05,
@@ -3843,11 +2020,47 @@
   {
     "date": "2026-05-14",
     "providers": {
-      "singx": {
-        "rate": 72.9881,
-        "fee": 2,
-        "markup": 0.33,
-        "receiveAmount": 7152.83
+      "hsbc-sg": {
+        "rate": 74.6011,
+        "fee": 0,
+        "markup": 0.77,
+        "receiveAmount": 7460.11
+      },
+      "uob": {
+        "rate": 72.934,
+        "fee": 40,
+        "markup": 2.99,
+        "receiveAmount": 4376.04
+      },
+      "remitly": {
+        "rate": 74.2471,
+        "fee": 3.99,
+        "markup": 1.24,
+        "receiveAmount": 7128.46
+      },
+      "ocbc": {
+        "rate": 73.7142,
+        "fee": 30,
+        "markup": 1.95,
+        "receiveAmount": 5159.99
+      },
+      "instarem": {
+        "rate": 75.1581,
+        "fee": 0.55,
+        "markup": 0.03,
+        "receiveAmount": 7474.47
+      },
+      "wise": {
+        "rate": 75.1737,
+        "fee": 1.05,
+        "markup": 0.01,
+        "receiveAmount": 7438.44
+      },
+      "moneygram": {
+        "rate": 74.8227,
+        "fee": 6,
+        "markup": 0.4,
+        "receiveAmount": 7033.33
       },
       "skrill": {
         "rate": 72.9521,
@@ -3867,18 +2080,6 @@
         "markup": 0.72,
         "receiveAmount": 7337.88
       },
-      "instarem": {
-        "rate": 75.1581,
-        "fee": 0.55,
-        "markup": 0.03,
-        "receiveAmount": 7474.47
-      },
-      "remitly": {
-        "rate": 74.2471,
-        "fee": 3.99,
-        "markup": 1.24,
-        "receiveAmount": 7128.46
-      },
       "revolut": {
         "rate": 75.0569,
         "fee": 0.9,
@@ -3890,36 +2091,6 @@
         "fee": 0,
         "markup": 0.05,
         "receiveAmount": 7514
-      },
-      "hsbc-sg": {
-        "rate": 74.6011,
-        "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 7460.11
-      },
-      "uob": {
-        "rate": 72.934,
-        "fee": 40,
-        "markup": 2.99,
-        "receiveAmount": 4376.04
-      },
-      "ocbc": {
-        "rate": 73.7142,
-        "fee": 30,
-        "markup": 1.95,
-        "receiveAmount": 5159.99
-      },
-      "wise": {
-        "rate": 75.1737,
-        "fee": 1.05,
-        "markup": 0.01,
-        "receiveAmount": 7438.44
-      },
-      "moneygram": {
-        "rate": 74.8227,
-        "fee": 6,
-        "markup": 0.4,
-        "receiveAmount": 7033.33
       }
     }
   },
@@ -5299,12 +3470,6 @@
         "markup": 0.11,
         "receiveAmount": 7399.92
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": 0.12,
-        "receiveAmount": 7464
-      },
       "uob": {
         "rate": 72.4496,
         "fee": 40,
@@ -5334,6 +3499,12 @@
         "fee": 0,
         "markup": 2.91,
         "receiveAmount": 7258.36
+      },
+      "ria": {
+        "rate": 74.64,
+        "fee": 0,
+        "markup": 0.12,
+        "receiveAmount": 7464
       }
     }
   },
@@ -5654,12 +3825,6 @@
         "markup": 0.12,
         "receiveAmount": 7308
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.95,
-        "receiveAmount": 7464
-      },
       "ocbc": {
         "rate": 72.0724,
         "fee": 30,
@@ -5718,12 +3883,6 @@
         "fee": 0.9,
         "markup": 0.13,
         "receiveAmount": 7351.57
-      },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.56,
-        "receiveAmount": 7464
       },
       "ocbc": {
         "rate": 72.8952,
@@ -5784,12 +3943,6 @@
         "markup": 0.12,
         "receiveAmount": 7338.33
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.28,
-        "receiveAmount": 7464
-      },
       "ocbc": {
         "rate": 72.5606,
         "fee": 30,
@@ -5848,12 +4001,6 @@
         "fee": 0.9,
         "markup": 0.08,
         "receiveAmount": 7357.43
-      },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.28,
-        "receiveAmount": 7464
       },
       "ocbc": {
         "rate": 72.5606,
@@ -5914,12 +4061,6 @@
         "markup": 0.09,
         "receiveAmount": 7342.97
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.28,
-        "receiveAmount": 7464
-      },
       "hsbc-sg": {
         "rate": 73.4646,
         "fee": 0,
@@ -5978,12 +4119,6 @@
         "fee": 1.9,
         "markup": 0.16,
         "receiveAmount": 7254.98
-      },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.72,
-        "receiveAmount": 7464
       },
       "hsbc-sg": {
         "rate": 73.4646,
@@ -6044,12 +4179,6 @@
         "markup": 0.23,
         "receiveAmount": 7254.98
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.72,
-        "receiveAmount": 7464
-      },
       "hsbc-sg": {
         "rate": 73.4646,
         "fee": 0,
@@ -6109,12 +4238,6 @@
         "markup": 0.19,
         "receiveAmount": 7301.51
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.6,
-        "receiveAmount": 7464
-      },
       "ocbc": {
         "rate": 72.6125,
         "fee": 30,
@@ -6168,12 +4291,6 @@
         "markup": 0.15,
         "receiveAmount": 7297.82
       },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.6,
-        "receiveAmount": 7464
-      },
       "ocbc": {
         "rate": 72.6125,
         "fee": 30,
@@ -6226,12 +4343,6 @@
         "fee": 0.9,
         "markup": 0.16,
         "receiveAmount": 7282.17
-      },
-      "ria": {
-        "rate": 74.64,
-        "fee": 0,
-        "markup": -0.6,
-        "receiveAmount": 7464
       },
       "ocbc": {
         "rate": 72.6125,
@@ -7391,40 +5502,22 @@
         "receiveAmount": 7204.82
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.769,
         "fee": 0.55,
-        "markup": -0.29,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7336.33
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.88,
         "fee": 3.99,
-        "markup": 0.91,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 6997.21
       },
       "revolut": {
         "rate": 73.7349,
         "fee": 0.9,
         "markup": 0.08,
         "receiveAmount": 7307.13
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.14,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.01,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7450,40 +5543,22 @@
         "receiveAmount": 7200.59
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.722,
         "fee": 0.55,
-        "markup": -0.17,
-        "receiveAmount": 7351.87
+        "markup": 0,
+        "receiveAmount": 7331.65
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.81,
         "fee": 3.99,
-        "markup": 1.02,
-        "receiveAmount": 7012.74
+        "markup": 1.24,
+        "receiveAmount": 6990.49
       },
       "revolut": {
         "rate": 73.6611,
         "fee": 0.9,
         "markup": 0.08,
         "receiveAmount": 7299.82
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 0.91,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.25,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.12,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7515,40 +5590,22 @@
         "receiveAmount": 7195.28
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.621,
         "fee": 0.55,
-        "markup": -0.36,
-        "receiveAmount": 7351.87
+        "markup": 0.05,
+        "receiveAmount": 7321.61
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.73,
         "fee": 3.99,
-        "markup": 0.84,
-        "receiveAmount": 7012.74
+        "markup": 1.26,
+        "receiveAmount": 6982.81
       },
       "revolut": {
         "rate": 73.5702,
         "fee": 0.9,
         "markup": 0.12,
         "receiveAmount": 7290.81
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.07,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": -0.06,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7580,16 +5637,16 @@
         "receiveAmount": 7208.02
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.808,
         "fee": 0.55,
-        "markup": -0.09,
-        "receiveAmount": 7351.87
+        "markup": 0,
+        "receiveAmount": 7340.21
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.92,
         "fee": 3.99,
-        "markup": 1.1,
-        "receiveAmount": 7012.74
+        "markup": 1.2,
+        "receiveAmount": 7001.05
       },
       "revolut": {
         "rate": 73.7496,
@@ -7602,24 +5659,6 @@
         "fee": 0,
         "markup": 0.14,
         "receiveAmount": 7375
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 0.99,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.33,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.2,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7645,16 +5684,16 @@
         "receiveAmount": 7216.53
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.865,
         "fee": 0.55,
-        "markup": -0.06,
-        "receiveAmount": 7351.87
+        "markup": 0.04,
+        "receiveAmount": 7345.87
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.98,
         "fee": 3.99,
-        "markup": 1.13,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 7006.81
       },
       "revolut": {
         "rate": 73.8285,
@@ -7667,24 +5706,6 @@
         "fee": 0,
         "markup": 0.16,
         "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.02,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.36,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.23,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7710,16 +5731,16 @@
         "receiveAmount": 7211.21
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.7341,
         "fee": 0.55,
-        "markup": 0.02,
-        "receiveAmount": 7351.87
+        "markup": 0.25,
+        "receiveAmount": 7332.86
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.89,
         "fee": 3.99,
-        "markup": 1.22,
-        "receiveAmount": 7012.74
+        "markup": 1.39,
+        "receiveAmount": 6998.17
       },
       "revolut": {
         "rate": 73.7049,
@@ -7732,24 +5753,6 @@
         "fee": 0,
         "markup": 0.25,
         "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.1,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.44,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.32,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7781,16 +5784,16 @@
         "receiveAmount": 7211.21
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 73.7341,
         "fee": 0.55,
-        "markup": -0.02,
-        "receiveAmount": 7351.87
+        "markup": 0.22,
+        "receiveAmount": 7332.86
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 72.89,
         "fee": 3.99,
-        "markup": 1.18,
-        "receiveAmount": 7012.74
+        "markup": 1.37,
+        "receiveAmount": 6998.17
       },
       "revolut": {
         "rate": 73.7049,
@@ -7803,24 +5806,6 @@
         "fee": 0,
         "markup": 0.2,
         "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.06,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.4,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.27,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7846,16 +5831,16 @@
         "receiveAmount": 7232.21
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.013,
         "fee": 0.55,
-        "markup": -0.04,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7360.59
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.1,
         "fee": 3.99,
-        "markup": 1.16,
-        "receiveAmount": 7012.74
+        "markup": 1.27,
+        "receiveAmount": 7018.33
       },
       "revolut": {
         "rate": 73.988,
@@ -7868,24 +5853,6 @@
         "fee": 0,
         "markup": 0.19,
         "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.04,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.38,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.26,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7917,46 +5884,22 @@
         "receiveAmount": 7256.9
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.316,
         "fee": 0.55,
-        "markup": 0.19,
-        "receiveAmount": 7351.87
+        "markup": 0,
+        "receiveAmount": 7390.73
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.41,
         "fee": 3.99,
-        "markup": 1.38,
-        "receiveAmount": 7012.74
+        "markup": 1.22,
+        "receiveAmount": 7048.09
       },
       "revolut": {
         "rate": 74.209,
         "fee": 0.9,
         "markup": 0.14,
         "receiveAmount": 7354.12
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 0.41,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.26,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.6,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.48,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -7982,46 +5925,22 @@
         "receiveAmount": 7280.32
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.514,
         "fee": 0.55,
-        "markup": 0.91,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7410.42
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.61,
         "fee": 3.99,
-        "markup": 2.1,
-        "receiveAmount": 7012.74
+        "markup": 1.25,
+        "receiveAmount": 7067.3
       },
       "revolut": {
         "rate": 74.4502,
         "fee": 0.9,
         "markup": 0.12,
         "receiveAmount": 7378.01
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.13,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.98,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.3,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.2,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8053,46 +5972,22 @@
         "receiveAmount": 7303.19
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.74,
         "fee": 0.55,
-        "markup": 1.13,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7432.89
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.85,
         "fee": 3.99,
-        "markup": 2.31,
-        "receiveAmount": 7012.74
+        "markup": 1.22,
+        "receiveAmount": 7090.34
       },
       "revolut": {
         "rate": 74.6555,
         "fee": 0.9,
         "markup": 0.14,
         "receiveAmount": 7398.36
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.35,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.19,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.51,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.41,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8124,46 +6019,22 @@
         "receiveAmount": 7291.19
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.646,
         "fee": 0.55,
-        "markup": 0.99,
-        "receiveAmount": 7351.87
+        "markup": 0.01,
+        "receiveAmount": 7423.54
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.75,
         "fee": 3.99,
-        "markup": 2.17,
-        "receiveAmount": 7012.74
+        "markup": 1.21,
+        "receiveAmount": 7080.74
       },
       "revolut": {
         "rate": 74.5617,
         "fee": 0.9,
         "markup": 0.13,
         "receiveAmount": 7389.07
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.21,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.06,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.38,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.28,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8189,46 +6060,22 @@
         "receiveAmount": 7292.27
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.4767,
         "fee": 0.55,
-        "markup": 1.22,
-        "receiveAmount": 7351.87
+        "markup": 0.46,
+        "receiveAmount": 7406.71
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.62,
         "fee": 3.99,
-        "markup": 2.4,
-        "receiveAmount": 7012.74
+        "markup": 1.6,
+        "receiveAmount": 7068.26
       },
       "revolut": {
         "rate": 74.5201,
         "fee": 1.9,
         "markup": 0.4,
         "receiveAmount": 7310.42
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.44,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.28,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.6,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.51,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8260,46 +6107,22 @@
         "receiveAmount": 7292.26
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.4767,
         "fee": 0.55,
-        "markup": 0.95,
-        "receiveAmount": 7351.87
+        "markup": 0.21,
+        "receiveAmount": 7406.71
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.62,
         "fee": 3.99,
-        "markup": 2.13,
-        "receiveAmount": 7012.74
+        "markup": 1.36,
+        "receiveAmount": 7068.26
       },
       "revolut": {
         "rate": 74.4169,
         "fee": 1.9,
         "markup": 0.29,
         "receiveAmount": 7300.3
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.17,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.02,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.34,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.24,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8325,46 +6148,22 @@
         "receiveAmount": 7302.06
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.721,
         "fee": 0.55,
-        "markup": 1.04,
-        "receiveAmount": 7351.87
+        "markup": 0.02,
+        "receiveAmount": 7431
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.81,
         "fee": 3.99,
-        "markup": 2.23,
-        "receiveAmount": 7012.74
+        "markup": 1.24,
+        "receiveAmount": 7086.5
       },
       "revolut": {
         "rate": 74.602,
         "fee": 0.9,
         "markup": 0.18,
         "receiveAmount": 7393.06
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.27,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.11,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.43,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.33,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8396,46 +6195,22 @@
         "receiveAmount": 7292.27
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.655,
         "fee": 0.55,
-        "markup": 1.05,
-        "receiveAmount": 7351.87
+        "markup": 0.01,
+        "receiveAmount": 7424.44
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.74,
         "fee": 3.99,
-        "markup": 2.23,
-        "receiveAmount": 7012.74
+        "markup": 1.24,
+        "receiveAmount": 7079.78
       },
       "revolut": {
         "rate": 74.5385,
         "fee": 0.9,
         "markup": 0.17,
         "receiveAmount": 7386.77
-      },
-      "ria": {
-        "rate": 73.76,
-        "fee": 0,
-        "markup": 1.27,
-        "receiveAmount": 7376
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.12,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.44,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.34,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8461,16 +6236,16 @@
         "receiveAmount": 7285.78
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.543,
         "fee": 0.55,
-        "markup": 0.88,
-        "receiveAmount": 7351.87
+        "markup": 0.06,
+        "receiveAmount": 7413.3
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.66,
         "fee": 3.99,
-        "markup": 2.06,
-        "receiveAmount": 7012.74
+        "markup": 1.24,
+        "receiveAmount": 7072.1
       },
       "revolut": {
         "rate": 74.4971,
@@ -8483,24 +6258,6 @@
         "fee": 0,
         "markup": 0.08,
         "receiveAmount": 7452
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.94,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.27,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.17,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8526,16 +6283,16 @@
         "receiveAmount": 7314.85
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.849,
         "fee": 0.55,
-        "markup": 1.24,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7443.73
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.93,
         "fee": 3.99,
-        "markup": 2.42,
-        "receiveAmount": 7012.74
+        "markup": 1.25,
+        "receiveAmount": 7098.02
       },
       "revolut": {
         "rate": 74.7795,
@@ -8548,24 +6305,6 @@
         "fee": 0,
         "markup": 0.2,
         "receiveAmount": 7470
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.3,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.62,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.53,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8597,16 +6336,16 @@
         "receiveAmount": 7295.52
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.687,
         "fee": 0.55,
-        "markup": 1.3,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7427.62
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.76,
         "fee": 3.99,
-        "markup": 2.48,
-        "receiveAmount": 7012.74
+        "markup": 1.28,
+        "receiveAmount": 7081.7
       },
       "revolut": {
         "rate": 74.6044,
@@ -8619,24 +6358,6 @@
         "fee": 0,
         "markup": 0.36,
         "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.36,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.68,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.59,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8668,16 +6389,16 @@
         "receiveAmount": 7293.35
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.7476,
         "fee": 0.55,
-        "markup": 1.13,
-        "receiveAmount": 7351.87
+        "markup": 0.04,
+        "receiveAmount": 7433.65
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.89,
         "fee": 3.99,
-        "markup": 2.31,
-        "receiveAmount": 7012.74
+        "markup": 1.18,
+        "receiveAmount": 7094.18
       },
       "revolut": {
         "rate": 74.6028,
@@ -8690,24 +6411,6 @@
         "fee": 0,
         "markup": 0.18,
         "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.19,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.51,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.42,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8733,16 +6436,16 @@
         "receiveAmount": 7293.34
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.7476,
         "fee": 0.55,
-        "markup": 1.16,
-        "receiveAmount": 7351.87
+        "markup": 0.06,
+        "receiveAmount": 7433.65
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.89,
         "fee": 3.99,
-        "markup": 2.34,
-        "receiveAmount": 7012.74
+        "markup": 1.21,
+        "receiveAmount": 7094.18
       },
       "revolut": {
         "rate": 74.681,
@@ -8755,24 +6458,6 @@
         "fee": 0,
         "markup": 0.21,
         "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 2.22,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.54,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.44,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8804,46 +6489,22 @@
         "receiveAmount": 7289.01
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.591,
         "fee": 0.55,
-        "markup": 0.86,
-        "receiveAmount": 7351.87
+        "markup": 0.05,
+        "receiveAmount": 7418.07
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.71,
         "fee": 3.99,
-        "markup": 2.04,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 7076.9
       },
       "revolut": {
         "rate": 74.501,
         "fee": 0.9,
         "markup": 0.17,
         "receiveAmount": 7383.05
-      },
-      "ria": {
-        "rate": 74.63,
-        "fee": 0,
-        "markup": -0.09,
-        "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.92,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.25,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.14,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8869,46 +6530,22 @@
         "receiveAmount": 7232.21
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.013,
         "fee": 0.55,
-        "markup": 0.28,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7360.59
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.14,
         "fee": 3.99,
-        "markup": 1.47,
-        "receiveAmount": 7012.74
+        "markup": 1.21,
+        "receiveAmount": 7022.17
       },
       "revolut": {
         "rate": 73.9393,
         "fee": 0.9,
         "markup": 0.13,
         "receiveAmount": 7327.38
-      },
-      "ria": {
-        "rate": 74.63,
-        "fee": 0,
-        "markup": -0.67,
-        "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.35,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.69,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.57,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -8940,46 +6577,22 @@
         "receiveAmount": 7235.41
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.099,
         "fee": 0.55,
-        "markup": 0.17,
-        "receiveAmount": 7351.87
+        "markup": 0,
+        "receiveAmount": 7369.15
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.23,
         "fee": 3.99,
-        "markup": 1.37,
-        "receiveAmount": 7012.74
+        "markup": 1.17,
+        "receiveAmount": 7030.81
       },
       "revolut": {
         "rate": 73.9957,
         "fee": 0.9,
         "markup": 0.14,
         "receiveAmount": 7332.97
-      },
-      "ria": {
-        "rate": 74.63,
-        "fee": 0,
-        "markup": -0.78,
-        "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.25,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.59,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.47,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9011,46 +6624,22 @@
         "receiveAmount": 7239.69
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.111,
         "fee": 0.55,
-        "markup": 0.35,
-        "receiveAmount": 7351.87
+        "markup": 0.01,
+        "receiveAmount": 7370.34
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.22,
         "fee": 3.99,
-        "markup": 1.54,
-        "receiveAmount": 7012.74
+        "markup": 1.22,
+        "receiveAmount": 7029.85
       },
       "revolut": {
         "rate": 74.0334,
         "fee": 0.9,
         "markup": 0.12,
         "receiveAmount": 7336.71
-      },
-      "ria": {
-        "rate": 74.63,
-        "fee": 0,
-        "markup": -0.6,
-        "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.42,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.76,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.64,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9076,46 +6665,22 @@
         "receiveAmount": 7249.38
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.246,
         "fee": 0.55,
-        "markup": 0.54,
-        "receiveAmount": 7351.87
+        "markup": 0,
+        "receiveAmount": 7383.76
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.31,
         "fee": 3.99,
-        "markup": 1.73,
-        "receiveAmount": 7012.74
+        "markup": 1.26,
+        "receiveAmount": 7038.49
       },
       "revolut": {
         "rate": 74.1556,
         "fee": 0.9,
         "markup": 0.13,
         "receiveAmount": 7348.82
-      },
-      "ria": {
-        "rate": 74.63,
-        "fee": 0,
-        "markup": -0.41,
-        "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.61,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.94,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.83,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9141,46 +6706,22 @@
         "receiveAmount": 7272.74
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.3218,
         "fee": 0.55,
-        "markup": 0.67,
-        "receiveAmount": 7351.87
+        "markup": 0.12,
+        "receiveAmount": 7391.3
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.47,
         "fee": 3.99,
-        "markup": 1.86,
-        "receiveAmount": 7012.74
+        "markup": 1.26,
+        "receiveAmount": 7053.85
       },
       "revolut": {
         "rate": 74.3202,
         "fee": 1.9,
         "markup": 0.12,
         "receiveAmount": 7290.81
-      },
-      "ria": {
-        "rate": 74.63,
-        "fee": 0,
-        "markup": -0.27,
-        "receiveAmount": 7463
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.74,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.07,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.96,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9212,16 +6753,16 @@
         "receiveAmount": 7272.74
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.3218,
         "fee": 0.55,
-        "markup": 0.69,
-        "receiveAmount": 7351.87
+        "markup": 0.13,
+        "receiveAmount": 7391.3
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.47,
         "fee": 3.99,
-        "markup": 1.88,
-        "receiveAmount": 7012.74
+        "markup": 1.28,
+        "receiveAmount": 7053.85
       },
       "revolut": {
         "rate": 74.2898,
@@ -9234,24 +6775,6 @@
         "fee": 0,
         "markup": 0.79,
         "receiveAmount": 7385
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.76,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.09,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.98,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9277,16 +6800,16 @@
         "receiveAmount": 7252.56
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.236,
         "fee": 0.55,
-        "markup": 0.45,
-        "receiveAmount": 7351.87
+        "markup": 0.01,
+        "receiveAmount": 7382.77
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.33,
         "fee": 3.99,
-        "markup": 1.63,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 7040.41
       },
       "revolut": {
         "rate": 74.134,
@@ -9299,24 +6822,6 @@
         "fee": 0,
         "markup": 0.55,
         "receiveAmount": 7385
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.52,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.85,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.74,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9342,16 +6847,16 @@
         "receiveAmount": 7255.81
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.295,
         "fee": 0.55,
-        "markup": 0.6,
-        "receiveAmount": 7351.87
+        "markup": 0.02,
+        "receiveAmount": 7388.64
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.4,
         "fee": 3.99,
-        "markup": 1.79,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 7047.13
       },
       "revolut": {
         "rate": 74.2103,
@@ -9364,24 +6869,6 @@
         "fee": 0,
         "markup": 0.7,
         "receiveAmount": 7385
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.67,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.89,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9407,16 +6894,16 @@
         "receiveAmount": 7244.02
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.173,
         "fee": 0.55,
-        "markup": 0.23,
-        "receiveAmount": 7351.87
+        "markup": 0.01,
+        "receiveAmount": 7376.5
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.27,
         "fee": 3.99,
-        "markup": 1.43,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 7034.65
       },
       "revolut": {
         "rate": 74.0776,
@@ -9429,24 +6916,6 @@
         "fee": 0,
         "markup": 0,
         "receiveAmount": 7410
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.31,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.65,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.53,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9472,16 +6941,16 @@
         "receiveAmount": 7254.74
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.27,
         "fee": 0.55,
-        "markup": 0.42,
-        "receiveAmount": 7351.87
+        "markup": 0.02,
+        "receiveAmount": 7386.15
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.37,
         "fee": 3.99,
-        "markup": 1.61,
-        "receiveAmount": 7012.74
+        "markup": 1.23,
+        "receiveAmount": 7044.25
       },
       "revolut": {
         "rate": 74.1921,
@@ -9494,24 +6963,6 @@
         "fee": 0,
         "markup": 0.19,
         "receiveAmount": 7410
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.49,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.83,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.71,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9537,16 +6988,16 @@
         "receiveAmount": 7255.81
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.265,
         "fee": 0.55,
-        "markup": 0.59,
-        "receiveAmount": 7351.87
+        "markup": 0.02,
+        "receiveAmount": 7385.65
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.38,
         "fee": 3.99,
-        "markup": 1.78,
-        "receiveAmount": 7012.74
+        "markup": 1.21,
+        "receiveAmount": 7045.21
       },
       "revolut": {
         "rate": 74.1686,
@@ -9559,24 +7010,6 @@
         "fee": 0,
         "markup": 0.36,
         "receiveAmount": 7410
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.66,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.99,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.88,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9602,40 +7035,22 @@
         "receiveAmount": 7272.74
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.4018,
         "fee": 0.55,
-        "markup": 0.56,
-        "receiveAmount": 7351.87
+        "markup": -0.08,
+        "receiveAmount": 7399.26
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.56,
         "fee": 3.99,
-        "markup": 1.75,
-        "receiveAmount": 7012.74
+        "markup": 1.05,
+        "receiveAmount": 7062.5
       },
       "revolut": {
         "rate": 74.3227,
         "fee": 1.9,
         "markup": 0.02,
         "receiveAmount": 7291.06
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.63,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.96,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.85,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9661,16 +7076,16 @@
         "receiveAmount": 7272.74
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.4018,
         "fee": 0.55,
-        "markup": 0.66,
-        "receiveAmount": 7351.87
+        "markup": 0.03,
+        "receiveAmount": 7399.26
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.56,
         "fee": 3.99,
-        "markup": 1.85,
-        "receiveAmount": 7012.74
+        "markup": 1.16,
+        "receiveAmount": 7062.5
       },
       "revolut": {
         "rate": 74.3227,
@@ -9683,24 +7098,6 @@
         "fee": 0,
         "markup": 0,
         "receiveAmount": 7442
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.73,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.06,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.95,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9726,16 +7123,16 @@
         "receiveAmount": 7269.49
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.414,
         "fee": 0.55,
-        "markup": 0.59,
-        "receiveAmount": 7351.87
+        "markup": 0.01,
+        "receiveAmount": 7400.47
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.54,
         "fee": 3.99,
-        "markup": 1.78,
-        "receiveAmount": 7012.74
+        "markup": 1.19,
+        "receiveAmount": 7060.58
       },
       "revolut": {
         "rate": 74.3,
@@ -9748,24 +7145,6 @@
         "fee": 0,
         "markup": -0.08,
         "receiveAmount": 7442
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.66,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 3.99,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 0.88,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9791,40 +7170,22 @@
         "receiveAmount": 7280.32
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.522,
         "fee": 0.55,
-        "markup": 0.82,
-        "receiveAmount": 7351.87
+        "markup": -0.01,
+        "receiveAmount": 7411.21
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.61,
         "fee": 3.99,
-        "markup": 2.01,
-        "receiveAmount": 7012.74
+        "markup": 1.22,
+        "receiveAmount": 7067.3
       },
       "revolut": {
         "rate": 74.4222,
         "fee": 0.9,
         "markup": 0.13,
         "receiveAmount": 7375.24
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.89,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.21,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.11,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9856,40 +7217,22 @@
         "receiveAmount": 7277.07
       },
       "instarem": {
-        "rate": 73.9253,
+        "rate": 74.467,
         "fee": 0.55,
-        "markup": 0.8,
-        "receiveAmount": 7351.87
+        "markup": 0.04,
+        "receiveAmount": 7405.74
       },
       "remitly": {
-        "rate": 73.0418,
+        "rate": 73.59,
         "fee": 3.99,
-        "markup": 1.99,
-        "receiveAmount": 7012.74
+        "markup": 1.22,
+        "receiveAmount": 7065.38
       },
       "revolut": {
         "rate": 74.4001,
         "fee": 0.9,
         "markup": 0.13,
         "receiveAmount": 7373.05
-      },
-      "hsbc-sg": {
-        "rate": 73.1289,
-        "fee": 0,
-        "markup": 1.87,
-        "receiveAmount": 7312.89
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.2,
-        "receiveAmount": 4997.79
-      },
-      "wise": {
-        "rate": 73.7092,
-        "fee": 1.06,
-        "markup": 1.09,
-        "receiveAmount": 7292.79
       }
     }
   },
@@ -9937,12 +7280,6 @@
         "fee": 0,
         "markup": 0.86,
         "receiveAmount": 7385.11
-      },
-      "ocbc": {
-        "rate": 71.397,
-        "fee": 30,
-        "markup": 4.16,
-        "receiveAmount": 4997.79
       },
       "wise": {
         "rate": 74.5394,
@@ -16969,10 +14306,10 @@
     "date": "2026-12-07",
     "providers": {
       "ria": {
-        "rate": 71.68,
+        "rate": 71.5,
         "fee": 0,
-        "markup": 0.06,
-        "receiveAmount": 7168
+        "markup": 0.31,
+        "receiveAmount": 7150
       },
       "hsbc-sg": {
         "rate": 71.1148,

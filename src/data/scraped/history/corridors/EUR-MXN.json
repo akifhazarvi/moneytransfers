@@ -5500,12 +5500,6 @@
         "markup": 0,
         "receiveAmount": 1979.66
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 2.73,
-        "receiveAmount": 1941.37
-      },
       "commerzbank": {
         "rate": 19.8427,
         "fee": 12.5,
@@ -5613,12 +5607,6 @@
         "markup": 0.02,
         "receiveAmount": 1976.17
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 2.58,
-        "receiveAmount": 1941.37
-      },
       "commerzbank": {
         "rate": 19.8228,
         "fee": 12.5,
@@ -5719,12 +5707,6 @@
         "fee": 1.71,
         "markup": 0,
         "receiveAmount": 1979.51
-      },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 2.73,
-        "receiveAmount": 1941.37
       },
       "monese": {
         "rate": 20.1318,
@@ -5832,12 +5814,6 @@
         "fee": 1.71,
         "markup": 0,
         "receiveAmount": 1978.95
-      },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 2.7,
-        "receiveAmount": 1941.37
       },
       "monese": {
         "rate": 20.1142,
@@ -5952,12 +5928,6 @@
         "markup": 0,
         "receiveAmount": 1978.95
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 2.7,
-        "receiveAmount": 1941.37
-      },
       "monese": {
         "rate": 20.1142,
         "fee": 3,
@@ -6065,12 +6035,6 @@
         "markup": 0.19,
         "receiveAmount": 1957.98
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.85,
-        "receiveAmount": 1941.37
-      },
       "commerzbank": {
         "rate": 19.2899,
         "fee": 12.5,
@@ -6171,12 +6135,6 @@
         "fee": 1.71,
         "markup": 0.05,
         "receiveAmount": 1957.98
-      },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.71,
-        "receiveAmount": 1941.37
       },
       "paypal": {
         "rate": 19.0163,
@@ -6291,12 +6249,6 @@
         "markup": 0.05,
         "receiveAmount": 1957.98
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.71,
-        "receiveAmount": 1941.37
-      },
       "paypal": {
         "rate": 19.0163,
         "fee": 3.99,
@@ -6404,12 +6356,6 @@
         "markup": 0.01,
         "receiveAmount": 1957.98
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.67,
-        "receiveAmount": 1941.37
-      },
       "monese": {
         "rate": 19.9165,
         "fee": 4,
@@ -6510,12 +6456,6 @@
         "fee": 1.71,
         "markup": 0.01,
         "receiveAmount": 1957.98
-      },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.67,
-        "receiveAmount": 1941.37
       },
       "monese": {
         "rate": 19.9165,
@@ -6630,12 +6570,6 @@
         "markup": 0.01,
         "receiveAmount": 1957.98
       },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.67,
-        "receiveAmount": 1941.37
-      },
       "monese": {
         "rate": 19.9165,
         "fee": 4,
@@ -6742,12 +6676,6 @@
         "fee": 1.71,
         "markup": 0,
         "receiveAmount": 1955.55
-      },
-      "ria": {
-        "rate": 19.59,
-        "fee": 0.9,
-        "markup": 1.53,
-        "receiveAmount": 1941.37
       },
       "paypal": {
         "rate": 18.9053,
@@ -8592,10 +8520,10 @@
     "date": "2026-07-06",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5577,
         "fee": 1.99,
-        "markup": 2.44,
-        "receiveAmount": 1910.87
+        "markup": 2.04,
+        "receiveAmount": 1916.85
       },
       "skrill": {
         "rate": 19.7955,
@@ -8606,14 +8534,14 @@
       "taptap-send": {
         "rate": 19.79,
         "fee": 0,
-        "markup": 0.97,
+        "markup": 0.88,
         "receiveAmount": 1979
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.78,
-        "receiveAmount": 1245.38
+        "rate": 19.6842,
+        "fee": 29.06,
+        "markup": 1.41,
+        "receiveAmount": 1396.4
       },
       "xe": {
         "rate": 19.7252,
@@ -8654,7 +8582,7 @@
       "remitly": {
         "rate": 19.82,
         "fee": 1.99,
-        "markup": 0.82,
+        "markup": 0.72,
         "receiveAmount": 1942.56
       },
       "revolut": {
@@ -8664,34 +8592,10 @@
         "receiveAmount": 1975.9
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9639,
         "fee": 1.71,
-        "markup": 0.14,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.82,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.31,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.18,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.24,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1962.25
       }
     }
   },
@@ -8699,10 +8603,10 @@
     "date": "2026-07-07",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.557,
         "fee": 1.99,
-        "markup": 2,
-        "receiveAmount": 1910.87
+        "markup": 1.66,
+        "receiveAmount": 1916.78
       },
       "skrill": {
         "rate": 19.719,
@@ -8711,16 +8615,16 @@
         "receiveAmount": 1971.9
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.71,
         "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 1979
+        "markup": 0.89,
+        "receiveAmount": 1971
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.34,
-        "receiveAmount": 1245.38
+        "rate": 19.6326,
+        "fee": 29.05,
+        "markup": 1.28,
+        "receiveAmount": 1392.93
       },
       "xe": {
         "rate": 19.6446,
@@ -8759,10 +8663,10 @@
         "receiveAmount": 1937.79
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.75,
         "fee": 1.99,
-        "markup": 0.37,
-        "receiveAmount": 1942.56
+        "markup": 0.69,
+        "receiveAmount": 1935.7
       },
       "revolut": {
         "rate": 19.7795,
@@ -8771,34 +8675,10 @@
         "receiveAmount": 1968.06
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8884,
         "fee": 1.71,
-        "markup": -0.31,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.39,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.87,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.27,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.81,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1954.83
       }
     }
   },
@@ -8806,22 +8686,22 @@
     "date": "2026-07-08",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.535,
         "fee": 1.99,
-        "markup": 2.36,
-        "receiveAmount": 1910.87
+        "markup": 2.22,
+        "receiveAmount": 1914.63
       },
       "taptap-send": {
         "rate": 19.79,
         "fee": 0,
-        "markup": 0.9,
+        "markup": 0.94,
         "receiveAmount": 1979
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.71,
-        "receiveAmount": 1245.38
+        "rate": 19.6874,
+        "fee": 29.07,
+        "markup": 1.45,
+        "receiveAmount": 1396.43
       },
       "xe": {
         "rate": 19.7456,
@@ -8862,7 +8742,7 @@
       "remitly": {
         "rate": 19.82,
         "fee": 1.99,
-        "markup": 0.74,
+        "markup": 0.79,
         "receiveAmount": 1942.56
       },
       "revolut": {
@@ -8872,34 +8752,10 @@
         "receiveAmount": 1980.7
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.977,
         "fee": 1.71,
-        "markup": 0.06,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.75,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.24,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.1,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.17,
-        "receiveAmount": 1691.84
+        "markup": 0.01,
+        "receiveAmount": 1963.54
       }
     }
   },
@@ -8907,10 +8763,10 @@
     "date": "2026-07-09",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6524,
         "fee": 1.99,
-        "markup": 2.82,
-        "receiveAmount": 1910.87
+        "markup": 2.1,
+        "receiveAmount": 1926.13
       },
       "skrill": {
         "rate": 19.9034,
@@ -8919,16 +8775,16 @@
         "receiveAmount": 1990.34
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.89,
         "fee": 0,
-        "markup": 1.36,
-        "receiveAmount": 1979
+        "markup": 0.92,
+        "receiveAmount": 1989
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 2.17,
-        "receiveAmount": 1245.38
+        "rate": 19.7853,
+        "fee": 29.02,
+        "markup": 1.44,
+        "receiveAmount": 1404.36
       },
       "xe": {
         "rate": 19.8229,
@@ -8967,10 +8823,10 @@
         "receiveAmount": 1954.16
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.92,
         "fee": 1.99,
-        "markup": 1.21,
-        "receiveAmount": 1942.56
+        "markup": 0.77,
+        "receiveAmount": 1952.36
       },
       "revolut": {
         "rate": 19.9661,
@@ -8979,34 +8835,10 @@
         "receiveAmount": 1990.62
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 20.0732,
         "fee": 1.71,
-        "markup": 0.53,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 5.19,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.69,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.57,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.62,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1972.99
       }
     }
   },
@@ -9014,22 +8846,22 @@
     "date": "2026-07-10",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6698,
         "fee": 1.99,
-        "markup": 2.74,
-        "receiveAmount": 1910.87
+        "markup": 1.84,
+        "receiveAmount": 1927.84
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.86,
         "fee": 0,
-        "markup": 1.28,
-        "receiveAmount": 1979
+        "markup": 0.89,
+        "receiveAmount": 1986
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 2.09,
-        "receiveAmount": 1245.38
+        "rate": 19.756,
+        "fee": 29.03,
+        "markup": 1.41,
+        "receiveAmount": 1402.08
       },
       "xe": {
         "rate": 19.7756,
@@ -9068,10 +8900,10 @@
         "receiveAmount": 1952.35
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.89,
         "fee": 1.99,
-        "markup": 1.13,
-        "receiveAmount": 1942.56
+        "markup": 0.74,
+        "receiveAmount": 1949.42
       },
       "revolut": {
         "rate": 19.9296,
@@ -9080,34 +8912,10 @@
         "receiveAmount": 1986.99
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 20.0378,
         "fee": 1.71,
-        "markup": 0.45,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 5.12,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.62,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.49,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.55,
-        "receiveAmount": 1691.84
+        "markup": 0.01,
+        "receiveAmount": 1969.52
       }
     }
   },
@@ -9121,16 +8929,16 @@
         "receiveAmount": 1977.61
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.77,
         "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 1979
+        "markup": 0.85,
+        "receiveAmount": 1977
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.55,
-        "receiveAmount": 1245.38
+        "rate": 19.6896,
+        "fee": 29.08,
+        "markup": 1.26,
+        "receiveAmount": 1396.39
       },
       "xe": {
         "rate": 19.4922,
@@ -9169,10 +8977,10 @@
         "receiveAmount": 1943.24
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.79,
         "fee": 1.99,
-        "markup": 0.58,
-        "receiveAmount": 1942.56
+        "markup": 0.75,
+        "receiveAmount": 1939.62
       },
       "revolut": {
         "rate": 19.7943,
@@ -9181,40 +8989,10 @@
         "receiveAmount": 1953.7
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9431,
         "fee": 1.71,
-        "markup": -0.1,
-        "receiveAmount": 1961.5
-      },
-      "moneygram": {
-        "rate": 19.4967,
-        "fee": 1.99,
-        "markup": 2.21,
-        "receiveAmount": 1910.87
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.6,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.08,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.06,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.02,
-        "receiveAmount": 1691.84
+        "markup": -0.02,
+        "receiveAmount": 1960.21
       }
     }
   },
@@ -9222,10 +9000,10 @@
     "date": "2026-07-12",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6085,
         "fee": 1.99,
-        "markup": 2.25,
-        "receiveAmount": 1910.87
+        "markup": 1.7,
+        "receiveAmount": 1921.83
       },
       "skrill": {
         "rate": 19.7762,
@@ -9234,16 +9012,16 @@
         "receiveAmount": 1977.62
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.76,
         "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 1979
+        "markup": 0.94,
+        "receiveAmount": 1976
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.6,
-        "receiveAmount": 1245.38
+        "rate": 19.6896,
+        "fee": 29.07,
+        "markup": 1.29,
+        "receiveAmount": 1396.58
       },
       "xe": {
         "rate": 19.4356,
@@ -9282,10 +9060,10 @@
         "receiveAmount": 1943.24
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.79,
         "fee": 1.99,
-        "markup": 0.63,
-        "receiveAmount": 1942.56
+        "markup": 0.79,
+        "receiveAmount": 1939.62
       },
       "revolut": {
         "rate": 19.7943,
@@ -9294,34 +9072,10 @@
         "receiveAmount": 1953.7
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9431,
         "fee": 1.71,
-        "markup": -0.05,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.64,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.12,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.01,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.06,
-        "receiveAmount": 1691.84
+        "markup": 0.02,
+        "receiveAmount": 1960.21
       }
     }
   },
@@ -9329,22 +9083,22 @@
     "date": "2026-07-13",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6085,
         "fee": 1.99,
-        "markup": 2.36,
-        "receiveAmount": 1910.87
+        "markup": 1.87,
+        "receiveAmount": 1921.83
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.8,
         "fee": 0,
-        "markup": 0.89,
-        "receiveAmount": 1979
+        "markup": 0.91,
+        "receiveAmount": 1980
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.7,
-        "receiveAmount": 1245.38
+        "rate": 19.6896,
+        "fee": 29.09,
+        "markup": 1.46,
+        "receiveAmount": 1396.19
       },
       "xe": {
         "rate": 19.7474,
@@ -9383,10 +9137,10 @@
         "receiveAmount": 1945.99
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.81,
         "fee": 1.99,
-        "markup": 0.74,
-        "receiveAmount": 1942.56
+        "markup": 0.86,
+        "receiveAmount": 1941.58
       },
       "revolut": {
         "rate": 19.8703,
@@ -9395,34 +9149,10 @@
         "receiveAmount": 1981.07
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9784,
         "fee": 1.71,
-        "markup": 0.06,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.75,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.23,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.1,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.17,
-        "receiveAmount": 1691.84
+        "markup": 0.02,
+        "receiveAmount": 1963.68
       }
     }
   },
@@ -9430,22 +9160,22 @@
     "date": "2026-07-14",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5689,
         "fee": 1.99,
-        "markup": 2.25,
-        "receiveAmount": 1910.87
+        "markup": 1.78,
+        "receiveAmount": 1917.95
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.77,
         "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 1979
+        "markup": 0.77,
+        "receiveAmount": 1977
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.6,
-        "receiveAmount": 1245.38
+        "rate": 19.6472,
+        "fee": 29.1,
+        "markup": 1.39,
+        "receiveAmount": 1392.99
       },
       "xe": {
         "rate": 19.6928,
@@ -9484,10 +9214,10 @@
         "receiveAmount": 1941.6
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.8,
         "fee": 1.99,
-        "markup": 0.63,
-        "receiveAmount": 1942.56
+        "markup": 0.62,
+        "receiveAmount": 1940.6
       },
       "revolut": {
         "rate": 19.8155,
@@ -9496,34 +9226,10 @@
         "receiveAmount": 1975.6
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9248,
         "fee": 1.71,
-        "markup": -0.05,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.64,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.13,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.01,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.06,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1958.41
       }
     }
   },
@@ -9531,10 +9237,10 @@
     "date": "2026-07-15",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4701,
         "fee": 1.99,
-        "markup": 2.13,
-        "receiveAmount": 1910.87
+        "markup": 2.27,
+        "receiveAmount": 1908.26
       },
       "skrill": {
         "rate": 19.7545,
@@ -9543,16 +9249,16 @@
         "receiveAmount": 1975.45
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.74,
         "fee": 0,
-        "markup": 0.65,
-        "receiveAmount": 1979
+        "markup": 0.92,
+        "receiveAmount": 1974
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.47,
-        "receiveAmount": 1245.38
+        "rate": 19.618,
+        "fee": 29.04,
+        "markup": 1.53,
+        "receiveAmount": 1392.09
       },
       "xe": {
         "rate": 19.6907,
@@ -9591,10 +9297,10 @@
         "receiveAmount": 1940.38
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.76,
         "fee": 1.99,
-        "markup": 0.5,
-        "receiveAmount": 1942.56
+        "markup": 0.82,
+        "receiveAmount": 1936.68
       },
       "revolut": {
         "rate": 19.8131,
@@ -9603,34 +9309,10 @@
         "receiveAmount": 1975.37
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9231,
         "fee": 1.71,
-        "markup": -0.18,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.52,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.14,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.94,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1958.24
       }
     }
   },
@@ -9638,22 +9320,22 @@
     "date": "2026-07-16",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4544,
         "fee": 1.99,
-        "markup": 2.25,
-        "receiveAmount": 1910.87
+        "markup": 2.46,
+        "receiveAmount": 1906.73
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.77,
         "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 1979
+        "markup": 0.88,
+        "receiveAmount": 1977
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.59,
-        "receiveAmount": 1245.38
+        "rate": 19.5837,
+        "fee": 28.99,
+        "markup": 1.81,
+        "receiveAmount": 1390.64
       },
       "xe": {
         "rate": 19.6983,
@@ -9692,10 +9374,10 @@
         "receiveAmount": 1942.97
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.78,
         "fee": 1.99,
-        "markup": 0.63,
-        "receiveAmount": 1942.56
+        "markup": 0.83,
+        "receiveAmount": 1938.64
       },
       "revolut": {
         "rate": 19.8339,
@@ -9704,34 +9386,10 @@
         "receiveAmount": 1973.48
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9418,
         "fee": 1.71,
-        "markup": -0.06,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.64,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.12,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.02,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.06,
-        "receiveAmount": 1691.84
+        "markup": 0.02,
+        "receiveAmount": 1960.08
       }
     }
   },
@@ -9739,10 +9397,10 @@
     "date": "2026-07-17",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6128,
         "fee": 1.99,
-        "markup": 2.26,
-        "receiveAmount": 1910.87
+        "markup": 1.74,
+        "receiveAmount": 1922.25
       },
       "skrill": {
         "rate": 19.7906,
@@ -9751,16 +9409,16 @@
         "receiveAmount": 1979.06
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.77,
         "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 1979
+        "markup": 0.95,
+        "receiveAmount": 1977
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.6,
-        "receiveAmount": 1245.38
+        "rate": 19.6509,
+        "fee": 29.03,
+        "markup": 1.55,
+        "receiveAmount": 1394.62
       },
       "xe": {
         "rate": 19.7137,
@@ -9799,10 +9457,10 @@
         "receiveAmount": 1943.9
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.8,
         "fee": 1.99,
-        "markup": 0.64,
-        "receiveAmount": 1942.56
+        "markup": 0.8,
+        "receiveAmount": 1940.6
       },
       "revolut": {
         "rate": 19.8494,
@@ -9811,34 +9469,10 @@
         "receiveAmount": 1975.01
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9616,
         "fee": 1.71,
-        "markup": -0.05,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.65,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.13,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.07,
-        "receiveAmount": 1691.84
+        "markup": -0.01,
+        "receiveAmount": 1962.03
       }
     }
   },
@@ -9846,10 +9480,10 @@
     "date": "2026-07-18",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6572,
         "fee": 1.99,
-        "markup": 2.84,
-        "receiveAmount": 1910.87
+        "markup": 2.03,
+        "receiveAmount": 1926.6
       },
       "skrill": {
         "rate": 19.8802,
@@ -9858,16 +9492,16 @@
         "receiveAmount": 1988.02
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.88,
         "fee": 0,
-        "markup": 1.38,
-        "receiveAmount": 1979
+        "markup": 0.92,
+        "receiveAmount": 1988
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 2.19,
-        "receiveAmount": 1245.38
+        "rate": 19.7365,
+        "fee": 29.04,
+        "markup": 1.63,
+        "receiveAmount": 1400.5
       },
       "xe": {
         "rate": 19.5196,
@@ -9906,10 +9540,10 @@
         "receiveAmount": 1990.82
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.9,
         "fee": 1.99,
-        "markup": 1.23,
-        "receiveAmount": 1942.56
+        "markup": 0.82,
+        "receiveAmount": 1950.4
       },
       "revolut": {
         "rate": 19.9051,
@@ -9918,34 +9552,10 @@
         "receiveAmount": 1960.65
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 20.0654,
         "fee": 1.71,
-        "markup": 0.55,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 5.21,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.71,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.59,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.65,
-        "receiveAmount": 1691.84
+        "markup": -0.01,
+        "receiveAmount": 1972.23
       }
     }
   },
@@ -9953,22 +9563,22 @@
     "date": "2026-07-19",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6572,
         "fee": 1.99,
-        "markup": 2.79,
-        "receiveAmount": 1910.87
+        "markup": 2.01,
+        "receiveAmount": 1926.6
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.88,
         "fee": 0,
-        "markup": 1.33,
-        "receiveAmount": 1979
+        "markup": 0.9,
+        "receiveAmount": 1988
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 2.14,
-        "receiveAmount": 1245.38
+        "rate": 19.7365,
+        "fee": 29.03,
+        "markup": 1.62,
+        "receiveAmount": 1400.7
       },
       "xe": {
         "rate": 19.5374,
@@ -10007,10 +9617,10 @@
         "receiveAmount": 1990.82
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.91,
         "fee": 1.99,
-        "markup": 1.18,
-        "receiveAmount": 1942.56
+        "markup": 0.75,
+        "receiveAmount": 1951.38
       },
       "revolut": {
         "rate": 19.9051,
@@ -10019,34 +9629,10 @@
         "receiveAmount": 1960.65
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 20.0654,
         "fee": 1.71,
-        "markup": 0.5,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 5.17,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.67,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.54,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.6,
-        "receiveAmount": 1691.84
+        "markup": -0.02,
+        "receiveAmount": 1972.23
       }
     }
   },
@@ -10054,10 +9640,10 @@
     "date": "2026-07-20",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.6572,
         "fee": 1.99,
-        "markup": 2.68,
-        "receiveAmount": 1910.87
+        "markup": 1.91,
+        "receiveAmount": 1926.6
       },
       "skrill": {
         "rate": 19.8672,
@@ -10066,16 +9652,16 @@
         "receiveAmount": 1986.72
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.86,
         "fee": 0,
-        "markup": 1.22,
-        "receiveAmount": 1979
+        "markup": 0.9,
+        "receiveAmount": 1986
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 2.03,
-        "receiveAmount": 1245.38
+        "rate": 19.7365,
+        "fee": 29.03,
+        "markup": 1.51,
+        "receiveAmount": 1400.7
       },
       "xe": {
         "rate": 19.8063,
@@ -10114,10 +9700,10 @@
         "receiveAmount": 1991.17
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.9,
         "fee": 1.99,
-        "markup": 1.07,
-        "receiveAmount": 1942.56
+        "markup": 0.7,
+        "receiveAmount": 1950.4
       },
       "revolut": {
         "rate": 19.8999,
@@ -10126,34 +9712,10 @@
         "receiveAmount": 1980.04
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 20.039,
         "fee": 1.71,
-        "markup": 0.39,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 5.06,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.55,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.43,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.49,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1969.63
       }
     }
   },
@@ -10161,22 +9723,22 @@
     "date": "2026-07-21",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5826,
         "fee": 1.99,
-        "markup": 1.89,
-        "receiveAmount": 1910.87
+        "markup": 1.44,
+        "receiveAmount": 1919.29
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.69,
         "fee": 0,
-        "markup": 0.41,
-        "receiveAmount": 1979
+        "markup": 0.9,
+        "receiveAmount": 1969
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.23,
-        "receiveAmount": 1245.38
+        "rate": 19.6002,
+        "fee": 29.07,
+        "markup": 1.35,
+        "receiveAmount": 1390.24
       },
       "xe": {
         "rate": 19.6366,
@@ -10215,10 +9777,10 @@
         "receiveAmount": 1935.78
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.74,
         "fee": 1.99,
-        "markup": 0.26,
-        "receiveAmount": 1942.56
+        "markup": 0.64,
+        "receiveAmount": 1934.72
       },
       "revolut": {
         "rate": 19.7578,
@@ -10227,34 +9789,10 @@
         "receiveAmount": 1965.91
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8675,
         "fee": 1.71,
-        "markup": -0.43,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.28,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.76,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.39,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.7,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1952.78
       }
     }
   },
@@ -10262,22 +9800,22 @@
     "date": "2026-07-22",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4667,
         "fee": 1.99,
-        "markup": 1.75,
-        "receiveAmount": 1910.87
+        "markup": 1.91,
+        "receiveAmount": 1907.93
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.67,
         "fee": 0,
-        "markup": 0.27,
-        "receiveAmount": 1979
+        "markup": 0.88,
+        "receiveAmount": 1967
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.09,
-        "receiveAmount": 1245.38
+        "rate": 19.5385,
+        "fee": 29.08,
+        "markup": 1.55,
+        "receiveAmount": 1385.67
       },
       "xe": {
         "rate": 19.6141,
@@ -10316,10 +9854,10 @@
         "receiveAmount": 1933.05
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.7,
         "fee": 1.99,
-        "markup": 0.12,
-        "receiveAmount": 1942.56
+        "markup": 0.73,
+        "receiveAmount": 1930.8
       },
       "revolut": {
         "rate": 19.7355,
@@ -10328,34 +9866,10 @@
         "receiveAmount": 1963.68
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8471,
         "fee": 1.71,
-        "markup": -0.56,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.15,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.62,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.52,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.57,
-        "receiveAmount": 1691.84
+        "markup": -0.01,
+        "receiveAmount": 1950.77
       }
     }
   },
@@ -10363,22 +9877,22 @@
     "date": "2026-07-23",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4642,
         "fee": 1.99,
-        "markup": 1.87,
-        "receiveAmount": 1910.87
+        "markup": 2.04,
+        "receiveAmount": 1907.69
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.68,
         "fee": 0,
-        "markup": 0.39,
-        "receiveAmount": 1979
+        "markup": 0.95,
+        "receiveAmount": 1968
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.21,
-        "receiveAmount": 1245.38
+        "rate": 19.5481,
+        "fee": 29.05,
+        "markup": 1.62,
+        "receiveAmount": 1386.94
       },
       "xe": {
         "rate": 19.6236,
@@ -10417,10 +9931,10 @@
         "receiveAmount": 1935.46
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.71,
         "fee": 1.99,
-        "markup": 0.24,
-        "receiveAmount": 1942.56
+        "markup": 0.8,
+        "receiveAmount": 1931.78
       },
       "revolut": {
         "rate": 19.759,
@@ -10429,34 +9943,10 @@
         "receiveAmount": 1966.02
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8704,
         "fee": 1.71,
-        "markup": -0.44,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.27,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.74,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.4,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.68,
-        "receiveAmount": 1691.84
+        "markup": -0.01,
+        "receiveAmount": 1953.06
       }
     }
   },
@@ -10464,22 +9954,22 @@
     "date": "2026-07-24",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5551,
         "fee": 1.99,
-        "markup": 2.2,
-        "receiveAmount": 1910.87
+        "markup": 1.91,
+        "receiveAmount": 1916.6
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.76,
         "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 1979
+        "markup": 0.88,
+        "receiveAmount": 1976
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.54,
-        "receiveAmount": 1245.38
+        "rate": 19.6268,
+        "fee": 29.13,
+        "markup": 1.55,
+        "receiveAmount": 1390.95
       },
       "xe": {
         "rate": 19.6894,
@@ -10518,10 +10008,10 @@
         "receiveAmount": 1942.66
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.79,
         "fee": 1.99,
-        "markup": 0.58,
-        "receiveAmount": 1942.56
+        "markup": 0.73,
+        "receiveAmount": 1939.62
       },
       "revolut": {
         "rate": 19.8256,
@@ -10530,34 +10020,10 @@
         "receiveAmount": 1972.65
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9338,
         "fee": 1.71,
-        "markup": -0.11,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.59,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.07,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.07,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.01,
-        "receiveAmount": 1691.84
+        "markup": 0.01,
+        "receiveAmount": 1959.29
       }
     }
   },
@@ -10565,22 +10031,22 @@
     "date": "2026-07-25",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5103,
         "fee": 1.99,
-        "markup": 1.94,
-        "receiveAmount": 1910.87
+        "markup": 1.88,
+        "receiveAmount": 1912.2
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.71,
         "fee": 0,
-        "markup": 0.47,
-        "receiveAmount": 1979
+        "markup": 0.88,
+        "receiveAmount": 1971
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.28,
-        "receiveAmount": 1245.38
+        "rate": 19.5726,
+        "fee": 29.13,
+        "markup": 1.57,
+        "receiveAmount": 1387.11
       },
       "xe": {
         "rate": 19.4088,
@@ -10619,10 +10085,10 @@
         "receiveAmount": 1937.74
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.74,
         "fee": 1.99,
-        "markup": 0.32,
-        "receiveAmount": 1942.56
+        "markup": 0.72,
+        "receiveAmount": 1934.72
       },
       "revolut": {
         "rate": 19.7318,
@@ -10631,34 +10097,10 @@
         "receiveAmount": 1943.58
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8739,
         "fee": 1.71,
-        "markup": -0.37,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.34,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.82,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.33,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.76,
-        "receiveAmount": 1691.84
+        "markup": 0.05,
+        "receiveAmount": 1953.41
       }
     }
   },
@@ -10666,22 +10108,22 @@
     "date": "2026-07-26",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5103,
         "fee": 1.99,
-        "markup": 1.95,
-        "receiveAmount": 1910.87
+        "markup": 1.89,
+        "receiveAmount": 1912.2
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.71,
         "fee": 0,
-        "markup": 0.48,
-        "receiveAmount": 1979
+        "markup": 0.88,
+        "receiveAmount": 1971
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.3,
-        "receiveAmount": 1245.38
+        "rate": 19.5726,
+        "fee": 29.13,
+        "markup": 1.57,
+        "receiveAmount": 1387.11
       },
       "xe": {
         "rate": 19.3689,
@@ -10720,10 +10162,10 @@
         "receiveAmount": 1937.74
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.74,
         "fee": 1.99,
-        "markup": 0.33,
-        "receiveAmount": 1942.56
+        "markup": 0.73,
+        "receiveAmount": 1934.72
       },
       "revolut": {
         "rate": 19.7318,
@@ -10732,34 +10174,10 @@
         "receiveAmount": 1943.58
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8739,
         "fee": 1.71,
-        "markup": -0.36,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.35,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.83,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.31,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.77,
-        "receiveAmount": 1691.84
+        "markup": 0.06,
+        "receiveAmount": 1953.41
       }
     }
   },
@@ -10767,10 +10185,10 @@
     "date": "2026-07-27",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5103,
         "fee": 1.99,
-        "markup": 1.96,
-        "receiveAmount": 1910.87
+        "markup": 1.89,
+        "receiveAmount": 1912.2
       },
       "skrill": {
         "rate": 19.7196,
@@ -10779,16 +10197,16 @@
         "receiveAmount": 1971.96
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.71,
         "fee": 0,
-        "markup": 0.49,
-        "receiveAmount": 1979
+        "markup": 0.89,
+        "receiveAmount": 1971
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.3,
-        "receiveAmount": 1245.38
+        "rate": 19.5726,
+        "fee": 29.09,
+        "markup": 1.58,
+        "receiveAmount": 1387.89
       },
       "xe": {
         "rate": 19.6563,
@@ -10827,10 +10245,10 @@
         "receiveAmount": 1937.83
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.75,
         "fee": 1.99,
-        "markup": 0.34,
-        "receiveAmount": 1942.56
+        "markup": 0.69,
+        "receiveAmount": 1935.7
       },
       "revolut": {
         "rate": 19.7492,
@@ -10839,34 +10257,10 @@
         "receiveAmount": 1965.05
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8888,
         "fee": 1.71,
-        "markup": -0.35,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.36,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.83,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.31,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.77,
-        "receiveAmount": 1691.84
+        "markup": -0.01,
+        "receiveAmount": 1954.87
       }
     }
   },
@@ -10874,10 +10268,10 @@
     "date": "2026-07-28",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5039,
         "fee": 1.99,
-        "markup": 1.86,
-        "receiveAmount": 1910.87
+        "markup": 1.8,
+        "receiveAmount": 1911.58
       },
       "skrill": {
         "rate": 19.6894,
@@ -10886,16 +10280,16 @@
         "receiveAmount": 1968.94
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.68,
         "fee": 0,
-        "markup": 0.38,
-        "receiveAmount": 1979
+        "markup": 0.91,
+        "receiveAmount": 1968
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.2,
-        "receiveAmount": 1245.38
+        "rate": 19.5426,
+        "fee": 29.14,
+        "markup": 1.61,
+        "receiveAmount": 1384.79
       },
       "xe": {
         "rate": 19.6301,
@@ -10934,10 +10328,10 @@
         "receiveAmount": 1935.19
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.72,
         "fee": 1.99,
-        "markup": 0.23,
-        "receiveAmount": 1942.56
+        "markup": 0.71,
+        "receiveAmount": 1932.76
       },
       "revolut": {
         "rate": 19.7524,
@@ -10946,34 +10340,10 @@
         "receiveAmount": 1965.37
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.861,
         "fee": 1.71,
-        "markup": -0.45,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.26,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.73,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.41,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.67,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1952.14
       }
     }
   },
@@ -10981,10 +10351,10 @@
     "date": "2026-07-29",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4406,
         "fee": 1.99,
-        "markup": 1.93,
-        "receiveAmount": 1910.87
+        "markup": 2.26,
+        "receiveAmount": 1905.37
       },
       "skrill": {
         "rate": 19.718,
@@ -10993,16 +10363,16 @@
         "receiveAmount": 1971.8
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.69,
         "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 1979
+        "markup": 1.01,
+        "receiveAmount": 1969
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.27,
-        "receiveAmount": 1245.38
+        "rate": 19.5633,
+        "fee": 29.1,
+        "markup": 1.65,
+        "receiveAmount": 1387.04
       },
       "xe": {
         "rate": 19.6602,
@@ -11041,10 +10411,10 @@
         "receiveAmount": 1936.57
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.75,
         "fee": 1.99,
-        "markup": 0.31,
-        "receiveAmount": 1942.56
+        "markup": 0.71,
+        "receiveAmount": 1935.7
       },
       "revolut": {
         "rate": 19.7812,
@@ -11053,34 +10423,10 @@
         "receiveAmount": 1968.23
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8911,
         "fee": 1.71,
-        "markup": -0.38,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.33,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.8,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.34,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.74,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1955.1
       }
     }
   },
@@ -11088,22 +10434,22 @@
     "date": "2026-07-30",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5218,
         "fee": 1.99,
-        "markup": 2.41,
-        "receiveAmount": 1910.87
+        "markup": 2.33,
+        "receiveAmount": 1913.33
       },
       "taptap-send": {
         "rate": 19.79,
         "fee": 0,
-        "markup": 0.94,
+        "markup": 0.98,
         "receiveAmount": 1979
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.75,
-        "receiveAmount": 1245.38
+        "rate": 19.6401,
+        "fee": 29.02,
+        "markup": 1.73,
+        "receiveAmount": 1394.05
       },
       "xe": {
         "rate": 19.7395,
@@ -11142,10 +10488,10 @@
         "receiveAmount": 1946.49
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.84,
         "fee": 1.99,
-        "markup": 0.79,
-        "receiveAmount": 1942.56
+        "markup": 0.73,
+        "receiveAmount": 1944.52
       },
       "revolut": {
         "rate": 19.8763,
@@ -11154,34 +10500,10 @@
         "receiveAmount": 1977.7
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9872,
         "fee": 1.71,
-        "markup": 0.11,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.79,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.28,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.15,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.22,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1964.54
       }
     }
   },
@@ -11189,22 +10511,22 @@
     "date": "2026-07-31",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5485,
         "fee": 1.99,
-        "markup": 2.33,
-        "receiveAmount": 1910.87
+        "markup": 2.09,
+        "receiveAmount": 1915.95
       },
       "taptap-send": {
         "rate": 19.79,
         "fee": 0,
-        "markup": 0.86,
+        "markup": 0.88,
         "receiveAmount": 1979
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.67,
-        "receiveAmount": 1245.38
+        "rate": 19.6809,
+        "fee": 28.92,
+        "markup": 1.43,
+        "receiveAmount": 1398.92
       },
       "xe": {
         "rate": 19.7203,
@@ -11243,10 +10565,10 @@
         "receiveAmount": 1944.82
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.83,
         "fee": 1.99,
-        "markup": 0.71,
-        "receiveAmount": 1942.56
+        "markup": 0.68,
+        "receiveAmount": 1943.54
       },
       "revolut": {
         "rate": 19.8558,
@@ -11255,34 +10577,10 @@
         "receiveAmount": 1975.65
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9662,
         "fee": 1.71,
-        "markup": 0.03,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.72,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.2,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.07,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.14,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1962.48
       }
     }
   },
@@ -11290,22 +10588,22 @@
     "date": "2026-08-01",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5679,
         "fee": 1.99,
-        "markup": 2.5,
-        "receiveAmount": 1910.87
+        "markup": 2.14,
+        "receiveAmount": 1917.85
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.83,
         "fee": 0,
-        "markup": 1.04,
-        "receiveAmount": 1979
+        "markup": 0.83,
+        "receiveAmount": 1983
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.85,
-        "receiveAmount": 1245.38
+        "rate": 19.6532,
+        "fee": 28.9,
+        "markup": 1.72,
+        "receiveAmount": 1397.34
       },
       "xe": {
         "rate": 19.6398,
@@ -11344,10 +10642,10 @@
         "receiveAmount": 1947.85
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.83,
         "fee": 1.99,
-        "markup": 0.89,
-        "receiveAmount": 1942.56
+        "markup": 0.83,
+        "receiveAmount": 1943.54
       },
       "revolut": {
         "rate": 19.8329,
@@ -11356,34 +10654,10 @@
         "receiveAmount": 1953.54
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9786,
         "fee": 1.71,
-        "markup": 0.2,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.88,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.37,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.25,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.31,
-        "receiveAmount": 1691.84
+        "markup": 0.09,
+        "receiveAmount": 1963.7
       }
     }
   },
@@ -11391,22 +10665,22 @@
     "date": "2026-08-02",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5679,
         "fee": 1.99,
-        "markup": 2.55,
-        "receiveAmount": 1910.87
+        "markup": 2.2,
+        "receiveAmount": 1917.85
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.83,
         "fee": 0,
-        "markup": 1.08,
-        "receiveAmount": 1979
+        "markup": 0.89,
+        "receiveAmount": 1983
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.89,
-        "receiveAmount": 1245.38
+        "rate": 19.6532,
+        "fee": 28.89,
+        "markup": 1.78,
+        "receiveAmount": 1397.54
       },
       "xe": {
         "rate": 19.6153,
@@ -11445,10 +10719,10 @@
         "receiveAmount": 1947.85
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.84,
         "fee": 1.99,
-        "markup": 0.93,
-        "receiveAmount": 1942.56
+        "markup": 0.84,
+        "receiveAmount": 1944.52
       },
       "revolut": {
         "rate": 19.8329,
@@ -11457,40 +10731,16 @@
         "receiveAmount": 1953.54
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9786,
         "fee": 1.71,
-        "markup": 0.25,
-        "receiveAmount": 1961.5
+        "markup": 0.15,
+        "receiveAmount": 1963.7
       },
       "ria": {
         "rate": 19.49,
         "fee": 0.9,
         "markup": 2.58,
         "receiveAmount": 1931.46
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.93,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.42,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.29,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.35,
-        "receiveAmount": 1691.84
       }
     }
   },
@@ -11498,22 +10748,22 @@
     "date": "2026-08-03",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5679,
         "fee": 1.99,
-        "markup": 2.36,
-        "receiveAmount": 1910.87
+        "markup": 2.02,
+        "receiveAmount": 1917.85
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.8,
         "fee": 0,
-        "markup": 0.89,
-        "receiveAmount": 1979
+        "markup": 0.86,
+        "receiveAmount": 1980
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.7,
-        "receiveAmount": 1245.38
+        "rate": 19.6532,
+        "fee": 28.89,
+        "markup": 1.59,
+        "receiveAmount": 1397.54
       },
       "xe": {
         "rate": 19.7391,
@@ -11552,10 +10802,10 @@
         "receiveAmount": 1945.19
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.83,
         "fee": 1.99,
-        "markup": 0.74,
-        "receiveAmount": 1942.56
+        "markup": 0.71,
+        "receiveAmount": 1943.54
       },
       "revolut": {
         "rate": 19.832,
@@ -11564,40 +10814,16 @@
         "receiveAmount": 1973.28
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9707,
         "fee": 1.71,
-        "markup": 0.06,
-        "receiveAmount": 1961.5
+        "markup": 0,
+        "receiveAmount": 1962.92
       },
       "ria": {
         "rate": 19.49,
         "fee": 0.9,
         "markup": 2.39,
         "receiveAmount": 1931.46
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.75,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.23,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": 0.1,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 3.17,
-        "receiveAmount": 1691.84
       }
     }
   },
@@ -11605,22 +10831,22 @@
     "date": "2026-08-04",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.5483,
         "fee": 1.99,
-        "markup": 2.15,
-        "receiveAmount": 1910.87
+        "markup": 1.86,
+        "receiveAmount": 1915.93
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.74,
         "fee": 0,
-        "markup": 0.68,
-        "receiveAmount": 1979
+        "markup": 0.89,
+        "receiveAmount": 1974
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
+        "rate": 19.6201,
+        "fee": 28.93,
         "markup": 1.49,
-        "receiveAmount": 1245.38
+        "receiveAmount": 1394.4
       },
       "xe": {
         "rate": 19.6866,
@@ -11659,10 +10885,10 @@
         "receiveAmount": 1940.75
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.78,
         "fee": 1.99,
-        "markup": 0.53,
-        "receiveAmount": 1942.56
+        "markup": 0.69,
+        "receiveAmount": 1938.64
       },
       "revolut": {
         "rate": 19.8071,
@@ -11671,40 +10897,16 @@
         "receiveAmount": 1970.81
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9171,
         "fee": 1.71,
-        "markup": -0.16,
-        "receiveAmount": 1961.5
+        "markup": 0,
+        "receiveAmount": 1957.65
       },
       "ria": {
         "rate": 19.49,
         "fee": 0.9,
         "markup": 2.18,
         "receiveAmount": 1931.46
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.54,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 2.02,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.12,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.96,
-        "receiveAmount": 1691.84
       }
     }
   },
@@ -11712,22 +10914,22 @@
     "date": "2026-08-05",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4971,
         "fee": 1.99,
         "markup": 2.01,
-        "receiveAmount": 1910.87
+        "receiveAmount": 1910.91
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.72,
         "fee": 0,
-        "markup": 0.54,
-        "receiveAmount": 1979
+        "markup": 0.89,
+        "receiveAmount": 1972
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.35,
-        "receiveAmount": 1245.38
+        "rate": 19.5939,
+        "fee": 28.88,
+        "markup": 1.53,
+        "receiveAmount": 1393.52
       },
       "xe": {
         "rate": 19.667,
@@ -11766,10 +10968,10 @@
         "receiveAmount": 1938.32
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.76,
         "fee": 1.99,
-        "markup": 0.38,
-        "receiveAmount": 1942.56
+        "markup": 0.69,
+        "receiveAmount": 1936.68
       },
       "revolut": {
         "rate": 19.7876,
@@ -11778,34 +10980,10 @@
         "receiveAmount": 1968.86
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8959,
         "fee": 1.71,
-        "markup": -0.3,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.4,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.88,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.26,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.82,
-        "receiveAmount": 1691.84
+        "markup": 0.01,
+        "receiveAmount": 1955.57
       }
     }
   },
@@ -11813,22 +10991,22 @@
     "date": "2026-08-06",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4769,
         "fee": 1.99,
-        "markup": 2.12,
-        "receiveAmount": 1910.87
+        "markup": 2.21,
+        "receiveAmount": 1908.93
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.73,
         "fee": 0,
-        "markup": 0.65,
-        "receiveAmount": 1979
+        "markup": 0.94,
+        "receiveAmount": 1973
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 1.46,
-        "receiveAmount": 1245.38
+        "rate": 19.5943,
+        "fee": 28.87,
+        "markup": 1.62,
+        "receiveAmount": 1393.74
       },
       "xe": {
         "rate": 19.6806,
@@ -11867,10 +11045,10 @@
         "receiveAmount": 1940.05
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.78,
         "fee": 1.99,
-        "markup": 0.5,
-        "receiveAmount": 1942.56
+        "markup": 0.69,
+        "receiveAmount": 1938.64
       },
       "revolut": {
         "rate": 19.8065,
@@ -11879,34 +11057,10 @@
         "receiveAmount": 1970.75
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.9165,
         "fee": 1.71,
-        "markup": -0.19,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.51,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.99,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.15,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.93,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1957.59
       }
     }
   },
@@ -11914,10 +11068,10 @@
     "date": "2026-08-07",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4915,
         "fee": 1.99,
-        "markup": 1.65,
-        "receiveAmount": 1910.87
+        "markup": 1.67,
+        "receiveAmount": 1910.36
       },
       "skrill": {
         "rate": 19.6552,
@@ -11926,16 +11080,16 @@
         "receiveAmount": 1965.52
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.64,
         "fee": 0,
-        "markup": 0.17,
-        "receiveAmount": 1979
+        "markup": 0.92,
+        "receiveAmount": 1964
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 0.99,
-        "receiveAmount": 1245.38
+        "rate": 19.5461,
+        "fee": 28.9,
+        "markup": 1.39,
+        "receiveAmount": 1389.73
       },
       "xe": {
         "rate": 19.5808,
@@ -11974,10 +11128,10 @@
         "receiveAmount": 1931.04
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.69,
         "fee": 1.99,
-        "markup": 0.02,
-        "receiveAmount": 1942.56
+        "markup": 0.67,
+        "receiveAmount": 1929.82
       },
       "revolut": {
         "rate": 19.7134,
@@ -11986,34 +11140,10 @@
         "receiveAmount": 1961.48
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8213,
         "fee": 1.71,
-        "markup": -0.67,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 4.05,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.52,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.62,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.47,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1948.24
       }
     }
   },
@@ -12021,10 +11151,10 @@
     "date": "2026-08-08",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.3371,
         "fee": 1.99,
-        "markup": 1.58,
-        "receiveAmount": 1910.87
+        "markup": 2.38,
+        "receiveAmount": 1895.23
       },
       "skrill": {
         "rate": 19.6406,
@@ -12033,16 +11163,16 @@
         "receiveAmount": 1964.06
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.63,
         "fee": 0,
-        "markup": 0.1,
-        "receiveAmount": 1979
+        "markup": 0.9,
+        "receiveAmount": 1963
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 0.92,
-        "receiveAmount": 1245.38
+        "rate": 19.5095,
+        "fee": 28.85,
+        "markup": 1.51,
+        "receiveAmount": 1388.1
       },
       "xe": {
         "rate": 19.5414,
@@ -12081,10 +11211,10 @@
         "receiveAmount": 1929.79
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.67,
         "fee": 1.99,
-        "markup": -0.06,
-        "receiveAmount": 1942.56
+        "markup": 0.7,
+        "receiveAmount": 1927.86
       },
       "revolut": {
         "rate": 19.6671,
@@ -12093,34 +11223,10 @@
         "receiveAmount": 1937.21
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8049,
         "fee": 1.71,
-        "markup": -0.74,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 3.98,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.45,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.7,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.39,
-        "receiveAmount": 1691.84
+        "markup": 0.02,
+        "receiveAmount": 1946.62
       }
     }
   },
@@ -12128,16 +11234,16 @@
     "date": "2026-08-09",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.3371,
         "fee": 1.99,
-        "markup": 1.59,
-        "receiveAmount": 1910.87
+        "markup": 2.38,
+        "receiveAmount": 1895.23
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.63,
         "fee": 0,
-        "markup": 0.11,
-        "receiveAmount": 1979
+        "markup": 0.9,
+        "receiveAmount": 1963
       },
       "xe": {
         "rate": 19.5545,
@@ -12176,10 +11282,10 @@
         "receiveAmount": 1929.79
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.66,
         "fee": 1.99,
-        "markup": -0.05,
-        "receiveAmount": 1942.56
+        "markup": 0.75,
+        "receiveAmount": 1926.88
       },
       "revolut": {
         "rate": 19.6602,
@@ -12188,46 +11294,16 @@
         "receiveAmount": 1936.53
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8049,
         "fee": 1.71,
-        "markup": -0.73,
-        "receiveAmount": 1961.5
+        "markup": 0.02,
+        "receiveAmount": 1946.62
       },
       "ria": {
         "rate": 19.27,
         "fee": 0.9,
         "markup": 2.73,
         "receiveAmount": 1909.66
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 3.99,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.46,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.69,
-        "receiveAmount": 1934.95
-      },
-      "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 0.92,
-        "receiveAmount": 1245.38
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.4,
-        "receiveAmount": 1691.84
       }
     }
   },
@@ -12235,22 +11311,22 @@
     "date": "2026-08-10",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.3371,
         "fee": 1.99,
-        "markup": 1.57,
-        "receiveAmount": 1910.87
+        "markup": 2.4,
+        "receiveAmount": 1895.23
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.63,
         "fee": 0,
-        "markup": 0.08,
-        "receiveAmount": 1979
+        "markup": 0.92,
+        "receiveAmount": 1963
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 0.9,
-        "receiveAmount": 1245.38
+        "rate": 19.5095,
+        "fee": 28.87,
+        "markup": 1.53,
+        "receiveAmount": 1387.71
       },
       "western-union": {
         "rate": 19.534,
@@ -12277,10 +11353,10 @@
         "receiveAmount": 1929.8
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.68,
         "fee": 1.99,
-        "markup": -0.07,
-        "receiveAmount": 1942.56
+        "markup": 0.67,
+        "receiveAmount": 1928.84
       },
       "revolut": {
         "rate": 19.6749,
@@ -12289,40 +11365,16 @@
         "receiveAmount": 1957.65
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.8118,
         "fee": 1.71,
-        "markup": -0.76,
-        "receiveAmount": 1961.5
+        "markup": 0.01,
+        "receiveAmount": 1947.3
       },
       "ria": {
         "rate": 19.27,
         "fee": 0.9,
         "markup": 2.71,
         "receiveAmount": 1909.66
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 3.97,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.44,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.71,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.38,
-        "receiveAmount": 1691.84
       }
     }
   },
@@ -12330,22 +11382,22 @@
     "date": "2026-08-11",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.4306,
         "fee": 1.99,
-        "markup": 1.44,
-        "receiveAmount": 1910.87
+        "markup": 1.78,
+        "receiveAmount": 1904.39
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.61,
         "fee": 0,
-        "markup": -0.04,
-        "receiveAmount": 1979
+        "markup": 0.88,
+        "receiveAmount": 1961
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 0.78,
-        "receiveAmount": 1245.38
+        "rate": 19.4919,
+        "fee": 28.88,
+        "markup": 1.47,
+        "receiveAmount": 1386.26
       },
       "xe": {
         "rate": 19.5535,
@@ -12384,10 +11436,10 @@
         "receiveAmount": 1927.27
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.65,
         "fee": 1.99,
-        "markup": -0.19,
-        "receiveAmount": 1942.56
+        "markup": 0.67,
+        "receiveAmount": 1925.9
       },
       "revolut": {
         "rate": 19.674,
@@ -12396,34 +11448,10 @@
         "receiveAmount": 1957.57
       },
       "wise": {
-        "rate": 19.9563,
+        "rate": 19.7837,
         "fee": 1.71,
-        "markup": -0.88,
-        "receiveAmount": 1961.5
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 3.85,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 1.31,
-        "receiveAmount": 1893.85
-      },
-      "monese": {
-        "rate": 19.9479,
-        "fee": 3,
-        "markup": -0.84,
-        "receiveAmount": 1934.95
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 2.26,
-        "receiveAmount": 1691.84
+        "markup": 0,
+        "receiveAmount": 1944.54
       }
     }
   },
@@ -12431,22 +11459,22 @@
     "date": "2026-08-12",
     "providers": {
       "moneygram": {
-        "rate": 19.4967,
+        "rate": 19.3445,
         "fee": 1.99,
-        "markup": 0.99,
-        "receiveAmount": 1910.87
+        "markup": 1.74,
+        "receiveAmount": 1895.95
       },
       "taptap-send": {
-        "rate": 19.79,
+        "rate": 19.52,
         "fee": 0,
-        "markup": -0.5,
-        "receiveAmount": 1979
+        "markup": 0.84,
+        "receiveAmount": 1952
       },
       "deutsche-bank": {
-        "rate": 19.6278,
-        "fee": 36.55,
-        "markup": 0.33,
-        "receiveAmount": 1245.38
+        "rate": 19.4495,
+        "fee": 28.89,
+        "markup": 1.2,
+        "receiveAmount": 1383.05
       },
       "western-union": {
         "rate": 19.4895,
@@ -12473,34 +11501,16 @@
         "receiveAmount": 1917.51
       },
       "remitly": {
-        "rate": 19.82,
+        "rate": 19.55,
         "fee": 1.99,
-        "markup": -0.65,
-        "receiveAmount": 1942.56
+        "markup": 0.69,
+        "receiveAmount": 1916.1
       },
       "wise": {
         "rate": 19.6855,
         "fee": 1.71,
         "markup": 0,
         "receiveAmount": 1934.89
-      },
-      "paypal": {
-        "rate": 19.0203,
-        "fee": 3.99,
-        "markup": 3.41,
-        "receiveAmount": 1826.14
-      },
-      "xoom": {
-        "rate": 19.5222,
-        "fee": 2.99,
-        "markup": 0.86,
-        "receiveAmount": 1893.85
-      },
-      "commerzbank": {
-        "rate": 19.3353,
-        "fee": 12.5,
-        "markup": 1.81,
-        "receiveAmount": 1691.84
       }
     }
   },
@@ -12579,18 +11589,6 @@
         "markup": 0.12,
         "receiveAmount": 1930.2
       },
-      "paypal": {
-        "rate": 18.7901,
-        "fee": 3.99,
-        "markup": 4.43,
-        "receiveAmount": 1804.04
-      },
-      "xoom": {
-        "rate": 19.1653,
-        "fee": 2.99,
-        "markup": 2.52,
-        "receiveAmount": 1859.23
-      },
       "commerzbank": {
         "rate": 19.0106,
         "fee": 12.5,
@@ -12602,6 +11600,18 @@
         "fee": 3,
         "markup": 0.22,
         "receiveAmount": 1902.8
+      },
+      "paypal": {
+        "rate": 18.7901,
+        "fee": 3.99,
+        "markup": 4.43,
+        "receiveAmount": 1804.04
+      },
+      "xoom": {
+        "rate": 19.1653,
+        "fee": 2.99,
+        "markup": 2.52,
+        "receiveAmount": 1859.23
       }
     }
   },
@@ -24856,12 +23866,6 @@
         "markup": 3.36,
         "receiveAmount": 2012.72
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 4.03,
-        "receiveAmount": 2017
-      },
       "banco-santander-es": {
         "rate": 20.1654,
         "fee": 0,
@@ -25023,12 +24027,6 @@
         "markup": 3.15,
         "receiveAmount": 2015.69
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 3.96,
-        "receiveAmount": 2017
-      },
       "xoom": {
         "rate": 20.5416,
         "fee": 2.99,
@@ -25177,12 +24175,6 @@
         "fee": 0.9,
         "markup": 2.41,
         "receiveAmount": 2023.62
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 3.6,
-        "receiveAmount": 2017
       },
       "monese": {
         "rate": 21.0231,
@@ -25339,12 +24331,6 @@
         "markup": 3.86,
         "receiveAmount": 2037.5
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 5.68,
-        "receiveAmount": 2017
-      },
       "lacaixa": {
         "rate": 21.0044,
         "fee": 27,
@@ -25499,12 +24485,6 @@
         "fee": 0.9,
         "markup": 1.92,
         "receiveAmount": 2088.04
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 6.11,
-        "receiveAmount": 2017
       },
       "lacaixa": {
         "rate": 21.1141,
@@ -25667,12 +24647,6 @@
         "markup": 2.39,
         "receiveAmount": 2082.09
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 6.29,
-        "receiveAmount": 2017
-      },
       "unicredit": {
         "rate": 21.0725,
         "fee": 40.25,
@@ -25821,12 +24795,6 @@
         "fee": 0.9,
         "markup": 2.78,
         "receiveAmount": 2070.2
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 6.13,
-        "receiveAmount": 2017
       },
       "banco-santander-es": {
         "rate": 20.7201,
@@ -25983,12 +24951,6 @@
         "markup": 2.92,
         "receiveAmount": 2070.2
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 6.26,
-        "receiveAmount": 2017
-      },
       "abn-amro-bank": {
         "rate": 21.2874,
         "fee": 16,
@@ -26131,12 +25093,6 @@
         "fee": 0.9,
         "markup": 3.02,
         "receiveAmount": 2066.24
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 6.19,
-        "receiveAmount": 2017
       },
       "banco-santander-es": {
         "rate": 20.7298,
@@ -26287,12 +25243,6 @@
         "markup": 2.42,
         "receiveAmount": 2072.18
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 5.87,
-        "receiveAmount": 2017
-      },
       "bbva": {
         "rate": 21.3012,
         "fee": 6,
@@ -26381,12 +25331,6 @@
         "fee": 0.9,
         "markup": 2.2,
         "receiveAmount": 2072.18
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 5.66,
-        "receiveAmount": 2017
       },
       "unicredit": {
         "rate": 20.9974,
@@ -26573,12 +25517,6 @@
         "markup": 3.04,
         "receiveAmount": 2054.34
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 5.66,
-        "receiveAmount": 2017
-      },
       "unicredit": {
         "rate": 20.7505,
         "fee": 40.25,
@@ -26733,12 +25671,6 @@
         "fee": 0.9,
         "markup": 1.9,
         "receiveAmount": 2055.33
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 4.6,
-        "receiveAmount": 2017
       },
       "bbva": {
         "rate": 21.0659,
@@ -26895,12 +25827,6 @@
         "markup": 2.64,
         "receiveAmount": 2065.24
       },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 5.77,
-        "receiveAmount": 2017
-      },
       "abn-amro-bank": {
         "rate": 21.1881,
         "fee": 16,
@@ -26995,12 +25921,6 @@
         "fee": 0.9,
         "markup": 2.66,
         "receiveAmount": 2065.24
-      },
-      "taptap-send": {
-        "rate": 20.17,
-        "fee": 0,
-        "markup": 5.79,
-        "receiveAmount": 2017
       },
       "deutsche-bank": {
         "rate": 21.094,
@@ -27122,16 +26042,10 @@
         "receiveAmount": 2084.67
       },
       "ria": {
-        "rate": 20.84,
+        "rate": 20.9,
         "fee": 0.9,
-        "markup": 2.92,
-        "receiveAmount": 2065.24
-      },
-      "taptap-send": {
-        "rate": 21.27,
-        "fee": 0,
-        "markup": 0.92,
-        "receiveAmount": 2127
+        "markup": 2.64,
+        "receiveAmount": 2071.19
       },
       "deutsche-bank": {
         "rate": 21.0855,
@@ -27240,6 +26154,42 @@
         "fee": 1.71,
         "markup": 0.1,
         "receiveAmount": 2107.78
+      },
+      "taptap-send": {
+        "rate": 21.27,
+        "fee": 0,
+        "markup": 0.92,
+        "receiveAmount": 2127
+      },
+      "xe": {
+        "rate": 21.2611,
+        "fee": 4,
+        "markup": 1.15,
+        "receiveAmount": 2041.07
+      },
+      "currencyfair": {
+        "rate": 21.2895,
+        "fee": 3,
+        "markup": 1.02,
+        "receiveAmount": 2065.08
+      },
+      "paysend": {
+        "rate": 21.4563,
+        "fee": 0,
+        "markup": 0.24,
+        "receiveAmount": 2145.63
+      },
+      "sendwave": {
+        "rate": 21.3804,
+        "fee": 1.99,
+        "markup": 0.59,
+        "receiveAmount": 2095.5
+      },
+      "revolut": {
+        "rate": 21.373,
+        "fee": 0.5,
+        "markup": 0.63,
+        "receiveAmount": 2126.62
       }
     }
   }

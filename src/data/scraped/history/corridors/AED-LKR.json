@@ -473,47 +473,8 @@
     }
   },
   {
-    "date": "2026-05-11",
-    "providers": {
-      "taptap-send": {
-        "rate": 87,
-        "fee": 0,
-        "markup": 0.6,
-        "receiveAmount": 8700
-      }
-    }
-  },
-  {
-    "date": "2026-05-12",
-    "providers": {
-      "taptap-send": {
-        "rate": 87,
-        "fee": 0,
-        "markup": 0.84,
-        "receiveAmount": 8700
-      }
-    }
-  },
-  {
-    "date": "2026-05-13",
-    "providers": {
-      "taptap-send": {
-        "rate": 87,
-        "fee": 0,
-        "markup": 1.09,
-        "receiveAmount": 8700
-      }
-    }
-  },
-  {
     "date": "2026-05-14",
     "providers": {
-      "taptap-send": {
-        "rate": 88,
-        "fee": 0,
-        "markup": 0.42,
-        "receiveAmount": 8800
-      },
       "skrill": {
         "rate": 85.8671,
         "fee": 0,
@@ -531,6 +492,12 @@
         "fee": 8,
         "markup": 0.33,
         "receiveAmount": 8122.68
+      },
+      "taptap-send": {
+        "rate": 88,
+        "fee": 0,
+        "markup": 0.42,
+        "receiveAmount": 8800
       }
     }
   },
@@ -1926,16 +1893,10 @@
         "receiveAmount": 8206.65
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 90.96,
         "fee": 8,
-        "markup": 0.1,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.21,
-        "receiveAmount": 9100
+        "markup": 0.29,
+        "receiveAmount": 8368.32
       }
     }
   },
@@ -1949,16 +1910,10 @@
         "receiveAmount": 8206.99
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 90.87,
         "fee": 8,
-        "markup": -0.06,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.05,
-        "receiveAmount": 9100
+        "markup": 0.25,
+        "receiveAmount": 8360.04
       }
     }
   },
@@ -1978,16 +1933,10 @@
         "receiveAmount": 8206.21
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.14,
         "fee": 8,
-        "markup": 0.29,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.4,
-        "receiveAmount": 9100
+        "markup": 0.18,
+        "receiveAmount": 8384.88
       }
     }
   },
@@ -2007,16 +1956,10 @@
         "receiveAmount": 8237.41
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.29,
         "fee": 8,
-        "markup": 0.14,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.25,
-        "receiveAmount": 9100
+        "markup": 0.06,
+        "receiveAmount": 8398.68
       }
     }
   },
@@ -2030,16 +1973,10 @@
         "receiveAmount": 8236.74
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.14,
         "fee": 8,
-        "markup": 0.11,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.22,
-        "receiveAmount": 9100
+        "markup": 0.15,
+        "receiveAmount": 8384.88
       }
     }
   },
@@ -2059,16 +1996,10 @@
         "receiveAmount": 8236.96
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.21,
         "fee": 8,
-        "markup": 0.3,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.41,
-        "receiveAmount": 9100
+        "markup": 0.18,
+        "receiveAmount": 8391.32
       }
     }
   },
@@ -2088,16 +2019,10 @@
         "receiveAmount": 8237.52
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.2,
         "fee": 8,
-        "markup": 0.3,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.41,
-        "receiveAmount": 9100
+        "markup": 0.2,
+        "receiveAmount": 8390.4
       }
     }
   },
@@ -2111,16 +2036,10 @@
         "receiveAmount": 8236.74
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.19,
         "fee": 8,
-        "markup": 0.62,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 9100
+        "markup": 0.45,
+        "receiveAmount": 8389.48
       }
     }
   },
@@ -2140,16 +2059,10 @@
         "receiveAmount": 8213.12
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.37,
         "fee": 8,
-        "markup": 0.85,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.96,
-        "receiveAmount": 9100
+        "markup": 0.33,
+        "receiveAmount": 8406.04
       }
     }
   },
@@ -2163,16 +2076,10 @@
         "receiveAmount": 8237.41
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.29,
         "fee": 8,
-        "markup": 0.1,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.21,
-        "receiveAmount": 9100
+        "markup": 0.12,
+        "receiveAmount": 8398.68
       }
     }
   },
@@ -2192,16 +2099,10 @@
         "receiveAmount": 8237.41
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.34,
         "fee": 8,
-        "markup": 0.06,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.17,
-        "receiveAmount": 9100
+        "markup": 0.05,
+        "receiveAmount": 8403.28
       }
     }
   },
@@ -2221,16 +2122,10 @@
         "receiveAmount": 8208.51
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.27,
         "fee": 8,
-        "markup": 0.52,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.63,
-        "receiveAmount": 9100
+        "markup": 0.31,
+        "receiveAmount": 8396.84
       }
     }
   },
@@ -2244,16 +2139,10 @@
         "receiveAmount": 8209.07
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.33,
         "fee": 8,
-        "markup": 0.41,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.51,
-        "receiveAmount": 9100
+        "markup": 0.16,
+        "receiveAmount": 8402.36
       }
     }
   },
@@ -2267,16 +2156,10 @@
         "receiveAmount": 8209.07
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.33,
         "fee": 8,
-        "markup": 0.44,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.55,
-        "receiveAmount": 9100
+        "markup": 0.19,
+        "receiveAmount": 8402.36
       }
     }
   },
@@ -2290,16 +2173,10 @@
         "receiveAmount": 8209.74
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.33,
         "fee": 8,
-        "markup": 0.37,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.48,
-        "receiveAmount": 9100
+        "markup": 0.17,
+        "receiveAmount": 8402.36
       }
     }
   },
@@ -2313,16 +2190,10 @@
         "receiveAmount": 8208.63
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.28,
         "fee": 8,
-        "markup": 0.6,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.71,
-        "receiveAmount": 9100
+        "markup": 0.31,
+        "receiveAmount": 8397.76
       }
     }
   },
@@ -2336,16 +2207,10 @@
         "receiveAmount": 8209.3
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.3,
         "fee": 8,
-        "markup": 0.61,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 9100
+        "markup": 0.33,
+        "receiveAmount": 8399.6
       }
     }
   },
@@ -2359,16 +2224,10 @@
         "receiveAmount": 8209.52
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.3,
         "fee": 8,
-        "markup": 0.43,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.54,
-        "receiveAmount": 9100
+        "markup": 0.16,
+        "receiveAmount": 8399.6
       }
     }
   },
@@ -2382,16 +2241,10 @@
         "receiveAmount": 8203.74
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.31,
         "fee": 8,
-        "markup": 0.44,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.55,
-        "receiveAmount": 9100
+        "markup": 0.21,
+        "receiveAmount": 8400.52
       }
     }
   },
@@ -2411,16 +2264,10 @@
         "receiveAmount": 8198.97
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.3,
         "fee": 8,
-        "markup": 0.49,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.6,
-        "receiveAmount": 9100
+        "markup": 0.27,
+        "receiveAmount": 8399.6
       }
     }
   },
@@ -2434,16 +2281,10 @@
         "receiveAmount": 8198.97
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.3,
         "fee": 8,
-        "markup": 0.48,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 9100
+        "markup": 0.27,
+        "receiveAmount": 8399.6
       }
     }
   },
@@ -2457,16 +2298,10 @@
         "receiveAmount": 8199.75
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.33,
         "fee": 8,
-        "markup": 0.28,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.39,
-        "receiveAmount": 9100
+        "markup": 0.11,
+        "receiveAmount": 8402.36
       }
     }
   },
@@ -2486,16 +2321,10 @@
         "receiveAmount": 8208.63
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.3,
         "fee": 8,
-        "markup": 0.68,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 9100
+        "markup": 0.36,
+        "receiveAmount": 8399.6
       }
     }
   },
@@ -2515,16 +2344,10 @@
         "receiveAmount": 8205.37
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.28,
         "fee": 8,
-        "markup": 0.17,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.28,
-        "receiveAmount": 9100
+        "markup": -0.03,
+        "receiveAmount": 8397.76
       }
     }
   },
@@ -2538,16 +2361,10 @@
         "receiveAmount": 8205.37
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.25,
         "fee": 8,
-        "markup": 0.21,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.32,
-        "receiveAmount": 9100
+        "markup": 0.1,
+        "receiveAmount": 8395
       }
     }
   },
@@ -2561,16 +2378,10 @@
         "receiveAmount": 8205.14
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.17,
         "fee": 8,
-        "markup": 0.1,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.21,
-        "receiveAmount": 9100
+        "markup": 0.03,
+        "receiveAmount": 8387.64
       }
     }
   },
@@ -2584,16 +2395,10 @@
         "receiveAmount": 8082.69
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.16,
         "fee": 8,
-        "markup": 0.04,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.15,
-        "receiveAmount": 9100
+        "markup": -0.03,
+        "receiveAmount": 8386.72
       }
     }
   },
@@ -2613,16 +2418,10 @@
         "receiveAmount": 8082.69
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.16,
         "fee": 8,
-        "markup": 0.29,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.4,
-        "receiveAmount": 9100
+        "markup": 0.24,
+        "receiveAmount": 8386.72
       }
     }
   },
@@ -2644,14 +2443,8 @@
       "remitly": {
         "rate": 91.1,
         "fee": 8,
-        "markup": 0,
+        "markup": 0.14,
         "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.11,
-        "receiveAmount": 9100
       }
     }
   },
@@ -2665,16 +2458,10 @@
         "receiveAmount": 8082.58
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.15,
         "fee": 8,
-        "markup": 0.39,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.5,
-        "receiveAmount": 9100
+        "markup": 0.34,
+        "receiveAmount": 8385.8
       }
     }
   },
@@ -2688,16 +2475,10 @@
         "receiveAmount": 8088.06
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.14,
         "fee": 8,
-        "markup": 0.2,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.31,
-        "receiveAmount": 9100
+        "markup": 0.19,
+        "receiveAmount": 8384.88
       }
     }
   },
@@ -2713,14 +2494,8 @@
       "remitly": {
         "rate": 91.1,
         "fee": 8,
-        "markup": 0.14,
+        "markup": 0.17,
         "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.25,
-        "receiveAmount": 9100
       }
     }
   },
@@ -2740,16 +2515,10 @@
         "receiveAmount": 8079.62
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.09,
         "fee": 8,
-        "markup": 0.58,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.69,
-        "receiveAmount": 9100
+        "markup": 0.45,
+        "receiveAmount": 8380.28
       }
     }
   },
@@ -2763,16 +2532,10 @@
         "receiveAmount": 8081.48
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.12,
         "fee": 8,
-        "markup": 0.25,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.36,
-        "receiveAmount": 9100
+        "markup": 0.22,
+        "receiveAmount": 8383.04
       }
     }
   },
@@ -2792,16 +2555,10 @@
         "receiveAmount": 8081.37
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.11,
         "fee": 8,
-        "markup": 0.24,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.35,
-        "receiveAmount": 9100
+        "markup": 0.23,
+        "receiveAmount": 8382.12
       }
     }
   },
@@ -2815,16 +2572,10 @@
         "receiveAmount": 8082.03
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 91.02,
         "fee": 8,
-        "markup": -0.02,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.09,
-        "receiveAmount": 9100
+        "markup": 0.15,
+        "receiveAmount": 8373.84
       }
     }
   },
@@ -2838,16 +2589,10 @@
         "receiveAmount": 8082.03
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 90.95,
         "fee": 8,
-        "markup": 0.25,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.36,
-        "receiveAmount": 9100
+        "markup": 0.34,
+        "receiveAmount": 8367.4
       }
     }
   },
@@ -2861,16 +2606,10 @@
         "receiveAmount": 8067.79
       },
       "remitly": {
-        "rate": 91.1,
+        "rate": 90.81,
         "fee": 8,
-        "markup": -0.08,
-        "receiveAmount": 8381.2
-      },
-      "taptap-send": {
-        "rate": 91,
-        "fee": 0,
-        "markup": 0.03,
-        "receiveAmount": 9100
+        "markup": 0.24,
+        "receiveAmount": 8354.52
       }
     }
   },
@@ -5298,12 +5037,6 @@
         "markup": 0.05,
         "receiveAmount": 7700.07
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.2,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.2307,
         "fee": 0,
@@ -5339,12 +5072,6 @@
         "markup": -0.11,
         "receiveAmount": 7700.07
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.04,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 87.9107,
         "fee": 9,
@@ -5373,12 +5100,6 @@
         "fee": 15,
         "markup": -0.33,
         "receiveAmount": 7700.07
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": -0.18,
-        "receiveAmount": 7620.62
       },
       "paysend": {
         "rate": 89.0944,
@@ -5415,12 +5136,6 @@
         "markup": 0.02,
         "receiveAmount": 7694.18
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.09,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.2489,
         "fee": 0,
@@ -5456,12 +5171,6 @@
         "markup": -0.01,
         "receiveAmount": 7700.07
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.14,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0005,
         "fee": 9,
@@ -5490,12 +5199,6 @@
         "fee": 15,
         "markup": -0.06,
         "receiveAmount": 7700.07
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.09,
-        "receiveAmount": 7620.62
       },
       "paysend": {
         "rate": 89.0249,
@@ -5532,12 +5235,6 @@
         "markup": -0.04,
         "receiveAmount": 7700.07
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.11,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.21,
         "fee": 0,
@@ -5573,12 +5270,6 @@
         "markup": 0.03,
         "receiveAmount": 7699.96
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.18,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0286,
         "fee": 9,
@@ -5607,12 +5298,6 @@
         "fee": 15,
         "markup": 0.01,
         "receiveAmount": 7694.18
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.09,
-        "receiveAmount": 7620.62
       },
       "paysend": {
         "rate": 89.0907,
@@ -5643,12 +5328,6 @@
         "markup": 0.18,
         "receiveAmount": 7695.34
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.27,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0907,
         "fee": 9,
@@ -5677,12 +5356,6 @@
         "fee": 15,
         "markup": 1.06,
         "receiveAmount": 7697.86
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 1.18,
-        "receiveAmount": 7620.62
       },
       "remitly": {
         "rate": 90.34,
@@ -5719,12 +5392,6 @@
         "markup": 0.07,
         "receiveAmount": 7701.33
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.23,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.2048,
         "fee": 0,
@@ -5760,12 +5427,6 @@
         "markup": -0.02,
         "receiveAmount": 7701.33
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.15,
-        "receiveAmount": 7620.62
-      },
       "remitly": {
         "rate": 90.35,
         "fee": 0,
@@ -5788,12 +5449,6 @@
         "fee": 15,
         "markup": -0.02,
         "receiveAmount": 7701.33
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.15,
-        "receiveAmount": 7620.62
       },
       "remitly": {
         "rate": 90.34,
@@ -5823,12 +5478,6 @@
         "fee": 15,
         "markup": 0.07,
         "receiveAmount": 7702.38
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.25,
-        "receiveAmount": 7620.62
       },
       "paysend": {
         "rate": 89.0382,
@@ -5865,12 +5514,6 @@
         "markup": -0.04,
         "receiveAmount": 7702.28
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.14,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.2878,
         "fee": 0,
@@ -5905,12 +5548,6 @@
         "fee": 15,
         "markup": 0,
         "receiveAmount": 7702.28
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.18,
-        "receiveAmount": 7620.62
       },
       "skrill": {
         "rate": 86.2774,
@@ -5947,12 +5584,6 @@
         "markup": 0.03,
         "receiveAmount": 7702.28
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.2,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.2904,
         "fee": 0,
@@ -5987,12 +5618,6 @@
         "fee": 15,
         "markup": 0.08,
         "receiveAmount": 7701.12
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.24,
-        "receiveAmount": 7620.62
       },
       "skrill": {
         "rate": 86.2904,
@@ -6029,12 +5654,6 @@
         "markup": -0.15,
         "receiveAmount": 7701.12
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.02,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.1029,
         "fee": 9,
@@ -6064,12 +5683,6 @@
         "markup": -0.03,
         "receiveAmount": 7701.12
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.14,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0944,
         "fee": 9,
@@ -6081,12 +5694,6 @@
         "fee": 0,
         "markup": 0.26,
         "receiveAmount": 9034
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.64,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6099,12 +5706,6 @@
         "markup": -0.18,
         "receiveAmount": 7701.12
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": -0.01,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0626,
         "fee": 9,
@@ -6116,12 +5717,6 @@
         "fee": 0,
         "markup": 0.17,
         "receiveAmount": 9029
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.49,
-        "receiveAmount": 9000
       },
       "skrill": {
         "rate": 86.2203,
@@ -6140,12 +5735,6 @@
         "markup": -0.08,
         "receiveAmount": 7701.12
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.09,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.2074,
         "fee": 0,
@@ -6163,12 +5752,6 @@
         "fee": 0,
         "markup": 0.22,
         "receiveAmount": 9033
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6180,12 +5763,6 @@
         "fee": 15,
         "markup": -0.06,
         "receiveAmount": 7699.96
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.09,
-        "receiveAmount": 7620.62
       },
       "skrill": {
         "rate": 86.2074,
@@ -6204,12 +5781,6 @@
         "fee": 0,
         "markup": 0.27,
         "receiveAmount": 9029
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6222,12 +5793,6 @@
         "markup": -0.24,
         "receiveAmount": 7708.06
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.01,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0408,
         "fee": 9,
@@ -6239,12 +5804,6 @@
         "fee": 0,
         "markup": 0,
         "receiveAmount": 9046
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.51,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6257,12 +5816,6 @@
         "markup": -0.06,
         "receiveAmount": 7705.75
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.17,
-        "receiveAmount": 7620.62
-      },
       "paysend": {
         "rate": 89.0408,
         "fee": 9,
@@ -6274,12 +5827,6 @@
         "fee": 0,
         "markup": 0.13,
         "receiveAmount": 9049
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6292,23 +5839,11 @@
         "markup": 0.07,
         "receiveAmount": 7705.75
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.3,
-        "receiveAmount": 7620.62
-      },
       "remitly": {
         "rate": 90.48,
         "fee": 0,
         "markup": 0.27,
         "receiveAmount": 9048
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.8,
-        "receiveAmount": 9000
       },
       "skrill": {
         "rate": 86.3604,
@@ -6333,12 +5868,6 @@
         "markup": 0.02,
         "receiveAmount": 7705.75
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.24,
-        "receiveAmount": 7620.62
-      },
       "skrill": {
         "rate": 86.3604,
         "fee": 0,
@@ -6356,12 +5885,6 @@
         "fee": 0,
         "markup": 0.21,
         "receiveAmount": 9048
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.74,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6373,12 +5896,6 @@
         "fee": 15,
         "markup": 0.22,
         "receiveAmount": 7708.06
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.47,
-        "receiveAmount": 7620.62
       },
       "skrill": {
         "rate": 86.3604,
@@ -6397,12 +5914,6 @@
         "fee": 0,
         "markup": 0.48,
         "receiveAmount": 9044
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.97,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6415,23 +5926,11 @@
         "markup": 0.05,
         "receiveAmount": 7708.06
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.31,
-        "receiveAmount": 7620.62
-      },
       "remitly": {
         "rate": 90.48,
         "fee": 0,
         "markup": 0.28,
         "receiveAmount": 9048
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.81,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6444,23 +5943,11 @@
         "markup": 0.02,
         "receiveAmount": 7708.06
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.27,
-        "receiveAmount": 7620.62
-      },
       "remitly": {
         "rate": 90.44,
         "fee": 0,
         "markup": 0.29,
         "receiveAmount": 9044
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6472,12 +5959,6 @@
         "fee": 15,
         "markup": -0.01,
         "receiveAmount": 7710.37
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.27,
-        "receiveAmount": 7620.62
       },
       "skrill": {
         "rate": 86.3396,
@@ -6496,12 +5977,6 @@
         "fee": 0,
         "markup": 0.33,
         "receiveAmount": 9040
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6513,12 +5988,6 @@
         "fee": 15,
         "markup": 0.03,
         "receiveAmount": 7710.37
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.32,
-        "receiveAmount": 7620.62
       },
       "paysend": {
         "rate": 88.9484,
@@ -6537,12 +6006,6 @@
         "fee": 9.76,
         "markup": 0.2,
         "receiveAmount": 8176.89
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.82,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6554,12 +6017,6 @@
         "fee": 15,
         "markup": -0.31,
         "receiveAmount": 7710.37
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": -0.02,
-        "receiveAmount": 7620.62
       },
       "paysend": {
         "rate": 88.9484,
@@ -6578,12 +6035,6 @@
         "fee": 9.76,
         "markup": 0.2,
         "receiveAmount": 8176.89
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.48,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6596,23 +6047,11 @@
         "markup": -0.06,
         "receiveAmount": 7710.37
       },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.22,
-        "receiveAmount": 7620.62
-      },
       "remitly": {
         "rate": 90.41,
         "fee": 0,
         "markup": 0.27,
         "receiveAmount": 9041
-      },
-      "taptap-send": {
-        "rate": 90,
-        "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 9000
       }
     }
   },
@@ -6624,12 +6063,6 @@
         "fee": 15,
         "markup": -0.15,
         "receiveAmount": 7711.53
-      },
-      "e-and-money": {
-        "rate": 90.4525,
-        "fee": 15.75,
-        "markup": 0.14,
-        "receiveAmount": 7620.62
       },
       "remitly": {
         "rate": 90.42,

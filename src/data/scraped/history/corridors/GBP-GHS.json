@@ -8,18 +8,6 @@
         "markup": 4.93,
         "receiveAmount": 1160.65
       },
-      "western-union": {
-        "rate": 14.287,
-        "fee": 2.99,
-        "markup": 0.53,
-        "receiveAmount": 1385.98
-      },
-      "hsbc": {
-        "rate": 13.602,
-        "fee": 0,
-        "markup": 5.3,
-        "receiveAmount": 1360.2
-      },
       "wise": {
         "rate": 14.3629,
         "fee": 2.59,
@@ -60,24 +48,12 @@
         "fee": 0,
         "markup": 0.79,
         "receiveAmount": 1424.9
-      },
-      "hsbc": {
-        "rate": 13.602,
-        "fee": 0,
-        "markup": 5.3,
-        "receiveAmount": 1360.2
       }
     }
   },
   {
     "date": "2026-03-15",
     "providers": {
-      "hsbc": {
-        "rate": 13.602,
-        "fee": 0,
-        "markup": 5.3,
-        "receiveAmount": 1360.2
-      },
       "wise": {
         "rate": 14.3629,
         "fee": 2.59,
@@ -113,12 +89,6 @@
         "markup": 0,
         "receiveAmount": 1411.54
       },
-      "nationwide": {
-        "rate": 13.7847,
-        "fee": 15,
-        "markup": 4.93,
-        "receiveAmount": 1171.7
-      },
       "western-union": {
         "rate": 14.3036,
         "fee": 2.99,
@@ -141,18 +111,6 @@
         "fee": 0,
         "markup": 0.51,
         "receiveAmount": 1439.76
-      },
-      "western-union": {
-        "rate": 14.2762,
-        "fee": 2.99,
-        "markup": 1.35,
-        "receiveAmount": 1384.94
-      },
-      "nationwide": {
-        "rate": 13.7583,
-        "fee": 15,
-        "markup": 4.93,
-        "receiveAmount": 1169.46
       },
       "wise": {
         "rate": 14.4719,
@@ -188,12 +146,6 @@
   {
     "date": "2026-03-28",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.1,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.65,
         "fee": 0,
@@ -217,12 +169,6 @@
   {
     "date": "2026-03-29",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.38,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.65,
         "fee": 0,
@@ -246,12 +192,6 @@
   {
     "date": "2026-03-30",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.21,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.62,
         "fee": 0,
@@ -275,12 +215,6 @@
   {
     "date": "2026-03-31",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.36,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.5,
         "fee": 0,
@@ -304,12 +238,6 @@
   {
     "date": "2026-04-01",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.23,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.51,
         "fee": 0,
@@ -333,12 +261,6 @@
   {
     "date": "2026-04-02",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 0.3,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.68,
         "fee": 0,
@@ -362,12 +284,6 @@
   {
     "date": "2026-04-03",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 0.04,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.68,
         "fee": 0,
@@ -391,12 +307,6 @@
   {
     "date": "2026-04-04",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.25,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.68,
         "fee": 0,
@@ -420,12 +330,6 @@
   {
     "date": "2026-04-05",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.24,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.68,
         "fee": 0,
@@ -449,12 +353,6 @@
   {
     "date": "2026-04-06",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.36,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.68,
         "fee": 0,
@@ -478,12 +376,6 @@
   {
     "date": "2026-04-07",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": -0.02,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.68,
         "fee": 0,
@@ -507,12 +399,6 @@
   {
     "date": "2026-04-08",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 1.37,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.58,
         "fee": 0,
@@ -536,12 +422,6 @@
   {
     "date": "2026-04-09",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 1.27,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.6,
         "fee": 0,
@@ -565,12 +445,6 @@
   {
     "date": "2026-04-10",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 1.53,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.83,
         "fee": 0,
@@ -594,12 +468,6 @@
   {
     "date": "2026-04-11",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 1.92,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.8,
         "fee": 0,
@@ -623,12 +491,6 @@
   {
     "date": "2026-04-12",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.06,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.8,
         "fee": 0,
@@ -652,12 +514,6 @@
   {
     "date": "2026-04-13",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 1.36,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.8,
         "fee": 0,
@@ -681,12 +537,6 @@
   {
     "date": "2026-04-14",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.24,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.87,
         "fee": 0,
@@ -710,12 +560,6 @@
   {
     "date": "2026-04-15",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.87,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.88,
         "fee": 0,
@@ -739,12 +583,6 @@
   {
     "date": "2026-04-16",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.66,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.02,
         "fee": 0,
@@ -768,12 +606,6 @@
   {
     "date": "2026-04-17",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.49,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.01,
         "fee": 0,
@@ -797,12 +629,6 @@
   {
     "date": "2026-04-18",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.56,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.96,
         "fee": 0,
@@ -826,12 +652,6 @@
   {
     "date": "2026-04-19",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.62,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.96,
         "fee": 0,
@@ -855,12 +675,6 @@
   {
     "date": "2026-04-20",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.6,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.96,
         "fee": 0,
@@ -884,12 +698,6 @@
   {
     "date": "2026-04-21",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.65,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.02,
         "fee": 0,
@@ -913,12 +721,6 @@
   {
     "date": "2026-04-22",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.61,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.97,
         "fee": 0,
@@ -936,12 +738,6 @@
   {
     "date": "2026-04-23",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.7,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.96,
         "fee": 0,
@@ -959,12 +755,6 @@
   {
     "date": "2026-04-24",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 2.5,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.97,
         "fee": 0,
@@ -982,12 +772,6 @@
   {
     "date": "2026-04-25",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3.1,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.98,
         "fee": 0,
@@ -1005,12 +789,6 @@
   {
     "date": "2026-04-26",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3.01,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.98,
         "fee": 0,
@@ -1028,12 +806,6 @@
   {
     "date": "2026-04-27",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.98,
         "fee": 0,
@@ -1051,12 +823,6 @@
   {
     "date": "2026-04-28",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3.17,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 14.98,
         "fee": 0,
@@ -1074,12 +840,6 @@
   {
     "date": "2026-04-29",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3.39,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.06,
         "fee": 0,
@@ -1097,12 +857,6 @@
   {
     "date": "2026-04-30",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3.53,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.01,
         "fee": 0,
@@ -1120,12 +874,6 @@
   {
     "date": "2026-05-01",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.44,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.12,
         "fee": 0,
@@ -1149,12 +897,6 @@
   {
     "date": "2026-05-02",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.28,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.12,
         "fee": 0,
@@ -1178,12 +920,6 @@
   {
     "date": "2026-05-03",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.2,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.12,
         "fee": 0,
@@ -1207,12 +943,6 @@
   {
     "date": "2026-05-04",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.3,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.12,
         "fee": 0,
@@ -1236,12 +966,6 @@
   {
     "date": "2026-05-05",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 3.86,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.21,
         "fee": 0,
@@ -1265,12 +989,6 @@
   {
     "date": "2026-05-06",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.3,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.19,
         "fee": 0,
@@ -1294,12 +1012,6 @@
   {
     "date": "2026-05-07",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.91,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.22,
         "fee": 0,
@@ -1323,12 +1035,6 @@
   {
     "date": "2026-05-08",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.84,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.32,
         "fee": 0,
@@ -1352,12 +1058,6 @@
   {
     "date": "2026-05-09",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 5.34,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.32,
         "fee": 0,
@@ -1381,12 +1081,6 @@
   {
     "date": "2026-05-10",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 5.32,
-        "receiveAmount": 1433.57
-      },
       "taptap-send": {
         "rate": 15.32,
         "fee": 0,
@@ -1410,18 +1104,6 @@
   {
     "date": "2026-05-11",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 5.13,
-        "receiveAmount": 1433.57
-      },
-      "taptap-send": {
-        "rate": 15.32,
-        "fee": 0,
-        "markup": 0.13,
-        "receiveAmount": 1532
-      },
       "western-union": {
         "rate": 15.0447,
         "fee": 2.99,
@@ -1439,18 +1121,6 @@
   {
     "date": "2026-05-12",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 5.11,
-        "receiveAmount": 1433.57
-      },
-      "taptap-send": {
-        "rate": 15.32,
-        "fee": 0,
-        "markup": 0.12,
-        "receiveAmount": 1532
-      },
       "instarem": {
         "rate": 15.2351,
         "fee": 0,
@@ -1468,18 +1138,6 @@
   {
     "date": "2026-05-13",
     "providers": {
-      "ria": {
-        "rate": 14.554,
-        "fee": 1.5,
-        "markup": 4.89,
-        "receiveAmount": 1433.57
-      },
-      "taptap-send": {
-        "rate": 15.32,
-        "fee": 0,
-        "markup": -0.12,
-        "receiveAmount": 1532
-      },
       "western-union": {
         "rate": 15.1143,
         "fee": 2.99,
@@ -1497,18 +1155,6 @@
   {
     "date": "2026-05-14",
     "providers": {
-      "ria": {
-        "rate": 15.297,
-        "fee": 1.5,
-        "markup": 0.09,
-        "receiveAmount": 1506.75
-      },
-      "taptap-send": {
-        "rate": 15.33,
-        "fee": 0,
-        "markup": -0.12,
-        "receiveAmount": 1533
-      },
       "western-union": {
         "rate": 15.1222,
         "fee": 2.99,
@@ -1520,6 +1166,18 @@
         "fee": 0,
         "markup": 0.67,
         "receiveAmount": 1520.91
+      },
+      "ria": {
+        "rate": 15.297,
+        "fee": 1.5,
+        "markup": 0.09,
+        "receiveAmount": 1506.75
+      },
+      "taptap-send": {
+        "rate": 15.33,
+        "fee": 0,
+        "markup": -0.12,
+        "receiveAmount": 1533
       }
     }
   },
@@ -2658,12 +2316,6 @@
         "markup": -0.24,
         "receiveAmount": 1490.93
       },
-      "ria": {
-        "rate": 14.85,
-        "fee": 1.5,
-        "markup": 0.16,
-        "receiveAmount": 1462.73
-      },
       "taptap-send": {
         "rate": 14.91,
         "fee": 0,
@@ -2681,6 +2333,12 @@
         "fee": 0,
         "markup": 1.67,
         "receiveAmount": 1462.47
+      },
+      "ria": {
+        "rate": 14.85,
+        "fee": 1.5,
+        "markup": 0.16,
+        "receiveAmount": 1462.73
       }
     }
   },
@@ -3080,1205 +2738,107 @@
     }
   },
   {
-    "date": "2026-07-06",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 0.39,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 0.54,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 1.39,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-07",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.04,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.19,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.03,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
     "date": "2026-07-08",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.24,
         "fee": 1.5,
         "markup": 0,
         "receiveAmount": 1501.14
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 0.92,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.08,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 1.92,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-09",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.26,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.41,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.25,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-10",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.62,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.77,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.61,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-11",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.61,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.76,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.6,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-12",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.74,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.89,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.72,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-13",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.79,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.95,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.78,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-14",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.63,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.78,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.62,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-15",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 1.83,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 1.98,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 2.82,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-16",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 3.01,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 3.16,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.98,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-17",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.71,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.86,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.69,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-18",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.65,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.8,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.62,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-19",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.8,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.95,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.77,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-20",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.83,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.98,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.81,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-21",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.83,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.98,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.8,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-22",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.6,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.75,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.58,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-07-23",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.5,
         "fee": 1.5,
         "markup": 0.3,
         "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.87,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 3.02,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.85,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-07-24",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.5,
         "fee": 1.5,
         "markup": -0.21,
         "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.37,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.52,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.35,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-07-25",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.5,
         "fee": 1.5,
         "markup": -0.22,
         "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.37,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.52,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.35,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-07-26",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.5,
         "fee": 1.5,
         "markup": -0.03,
         "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.56,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.71,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.53,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-27",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "ria": {
-        "rate": 15.5,
-        "fee": 1.5,
-        "markup": 0.15,
-        "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.73,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.88,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.71,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-28",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "ria": {
-        "rate": 15.5,
-        "fee": 1.5,
-        "markup": -0.08,
-        "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.5,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.65,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.48,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-29",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "ria": {
-        "rate": 15.5,
-        "fee": 1.5,
-        "markup": -0.18,
-        "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 2.4,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 2.55,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.38,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-30",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "ria": {
-        "rate": 15.5,
-        "fee": 1.5,
-        "markup": 0.44,
-        "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 3.01,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 3.16,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 3.98,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-07-31",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "ria": {
-        "rate": 15.5,
-        "fee": 1.5,
-        "markup": 1.16,
-        "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 3.71,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 3.86,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 4.68,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-01",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "ria": {
-        "rate": 15.5,
-        "fee": 1.5,
-        "markup": 1.36,
-        "receiveAmount": 1526.75
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 3.91,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.05,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 4.87,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-02",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.15,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.3,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.11,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-03",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.01,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.15,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 4.97,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-04",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 3.87,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.02,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 4.84,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-05",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.13,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.28,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.1,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-06",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.34,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.49,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.3,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-07",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.5,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.65,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.46,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-08-08",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.8,
         "fee": 1.5,
         "markup": 0.35,
         "receiveAmount": 1556.3
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.77,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.92,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.73,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-09",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.81,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.95,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.76,
-        "receiveAmount": 1450.13
-      }
-    }
-  },
-  {
-    "date": "2026-08-10",
-    "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.44,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.59,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.4,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-08-11",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.85,
         "fee": 1.5,
         "markup": 0.26,
         "receiveAmount": 1561.23
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.98,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 5.12,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.93,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-08-12",
     "providers": {
-      "lemfi": {
-        "rate": 15.1255,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 1512.55
-      },
       "ria": {
         "rate": 15.85,
         "fee": 1.5,
         "markup": -0.11,
         "receiveAmount": 1561.23
-      },
-      "taptap-send": {
-        "rate": 15.1,
-        "fee": 0,
-        "markup": 4.62,
-        "receiveAmount": 1510
-      },
-      "instarem": {
-        "rate": 15.0767,
-        "fee": 0,
-        "markup": 4.77,
-        "receiveAmount": 1507.67
-      },
-      "western-union": {
-        "rate": 14.9483,
-        "fee": 2.99,
-        "markup": 5.58,
-        "receiveAmount": 1450.13
       }
     }
   },
   {
     "date": "2026-08-13",
     "providers": {
-      "lemfi": {
-        "rate": 15.335,
-        "fee": 0,
-        "markup": -3.63,
-        "receiveAmount": 1533.5
-      },
       "ria": {
         "rate": 15.85,
         "fee": 1.5,
         "markup": -3.87,
         "receiveAmount": 1561.23
+      },
+      "lemfi": {
+        "rate": 15.335,
+        "fee": 0,
+        "markup": -3.63,
+        "receiveAmount": 1533.5
       },
       "taptap-send": {
         "rate": 15.34,
@@ -4344,12 +2904,6 @@
         "markup": -0.95,
         "receiveAmount": 1496.12
       },
-      "ria": {
-        "rate": 15.85,
-        "fee": 1.5,
-        "markup": -6.95,
-        "receiveAmount": 1561.23
-      },
       "taptap-send": {
         "rate": 14.96,
         "fee": 0,
@@ -4378,12 +2932,6 @@
         "fee": 0,
         "markup": -0.96,
         "receiveAmount": 1496.12
-      },
-      "ria": {
-        "rate": 15.85,
-        "fee": 1.5,
-        "markup": -6.95,
-        "receiveAmount": 1561.23
       },
       "taptap-send": {
         "rate": 14.96,
@@ -4414,12 +2962,6 @@
         "markup": -1.07,
         "receiveAmount": 1496.12
       },
-      "ria": {
-        "rate": 15.85,
-        "fee": 1.5,
-        "markup": -7.08,
-        "receiveAmount": 1561.23
-      },
       "taptap-send": {
         "rate": 14.96,
         "fee": 0,
@@ -4448,12 +2990,6 @@
         "fee": 0,
         "markup": -0.34,
         "receiveAmount": 1496.91
-      },
-      "ria": {
-        "rate": 15.85,
-        "fee": 1.5,
-        "markup": -6.24,
-        "receiveAmount": 1561.23
       },
       "taptap-send": {
         "rate": 14.97,
@@ -7785,12 +6321,6 @@
         "markup": -0.13,
         "receiveAmount": 1523.8
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.45,
-        "receiveAmount": 1552
-      },
       "instarem": {
         "rate": 15.3939,
         "fee": 0,
@@ -7819,12 +6349,6 @@
         "fee": 1.5,
         "markup": -0.15,
         "receiveAmount": 1528.73
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.15,
-        "receiveAmount": 1552
       },
       "western-union": {
         "rate": 15.4779,
@@ -7855,12 +6379,6 @@
         "markup": -0.41,
         "receiveAmount": 1521.12
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.92,
-        "receiveAmount": 1552
-      },
       "western-union": {
         "rate": 15.4416,
         "fee": 1.99,
@@ -7889,12 +6407,6 @@
         "fee": 1.5,
         "markup": -0.04,
         "receiveAmount": 1523.8
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.36,
-        "receiveAmount": 1552
       },
       "western-union": {
         "rate": 15.4546,
@@ -7925,12 +6437,6 @@
         "markup": -0.23,
         "receiveAmount": 1529.89
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.15,
-        "receiveAmount": 1552
-      },
       "western-union": {
         "rate": 15.5381,
         "fee": 1.99,
@@ -7959,12 +6465,6 @@
         "fee": 1.5,
         "markup": -0.39,
         "receiveAmount": 1530.69
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.26,
-        "receiveAmount": 1552
       },
       "western-union": {
         "rate": 15.5472,
@@ -7995,12 +6495,6 @@
         "markup": 0.04,
         "receiveAmount": 1530.69
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": 0.17,
-        "receiveAmount": 1552
-      },
       "instarem": {
         "rate": 15.3541,
         "fee": 0,
@@ -8029,12 +6523,6 @@
         "fee": 1.5,
         "markup": -0.36,
         "receiveAmount": 1530.69
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.23,
-        "receiveAmount": 1552
       },
       "western-union": {
         "rate": 15.5243,
@@ -8065,12 +6553,6 @@
         "markup": 0.53,
         "receiveAmount": 1516.68
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.26,
-        "receiveAmount": 1552
-      },
       "western-union": {
         "rate": 15.5323,
         "fee": 1.99,
@@ -8100,12 +6582,6 @@
         "markup": 0.06,
         "receiveAmount": 1527.74
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": 0,
-        "receiveAmount": 1552
-      },
       "instarem": {
         "rate": 15.3585,
         "fee": 0,
@@ -8134,12 +6610,6 @@
         "fee": 1.5,
         "markup": 0.05,
         "receiveAmount": 1527.74
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.01,
-        "receiveAmount": 1552
       },
       "instarem": {
         "rate": 15.4114,
@@ -8176,12 +6646,6 @@
         "markup": 0.12,
         "receiveAmount": 1526.75
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.01,
-        "receiveAmount": 1552
-      },
       "instarem": {
         "rate": 15.2096,
         "fee": 0,
@@ -8216,12 +6680,6 @@
         "fee": 1.5,
         "markup": -0.66,
         "receiveAmount": 1523.8
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -0.99,
-        "receiveAmount": 1552
       },
       "instarem": {
         "rate": 15.2579,
@@ -8258,12 +6716,6 @@
         "markup": -0.53,
         "receiveAmount": 1518.87
       },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -1.18,
-        "receiveAmount": 1552
-      },
       "western-union": {
         "rate": 15.4755,
         "fee": 1.99,
@@ -8298,12 +6750,6 @@
         "fee": 1.5,
         "markup": -0.54,
         "receiveAmount": 1518.87
-      },
-      "taptap-send": {
-        "rate": 15.52,
-        "fee": 0,
-        "markup": -1.2,
-        "receiveAmount": 1552
       },
       "instarem": {
         "rate": 15.185,
@@ -8340,12 +6786,6 @@
         "markup": -0.3,
         "receiveAmount": 1518.87
       },
-      "taptap-send": {
-        "rate": 15.48,
-        "fee": 0,
-        "markup": -0.69,
-        "receiveAmount": 1548
-      },
       "instarem": {
         "rate": 15.321,
         "fee": 0,
@@ -8363,6 +6803,12 @@
         "fee": 0,
         "markup": -0.58,
         "receiveAmount": 1546.34
+      },
+      "taptap-send": {
+        "rate": 15.48,
+        "fee": 0,
+        "markup": -0.69,
+        "receiveAmount": 1548
       }
     }
   }
