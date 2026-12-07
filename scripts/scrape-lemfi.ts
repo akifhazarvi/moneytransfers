@@ -220,7 +220,15 @@ async function main() {
   }
 
   const outputPath = path.join(OUTPUT_DIR, "lemfi-quotes.json");
-  fs.writeFileSync(outputPath, JSON.stringify(allQuotes, null, 2));
+  // Zero quotes means the API was down or changed, not that LemFi stopped
+  // quoting: keep the previous file (it ages out as stale, labelled) instead of
+  // wiping LemFi from every table, as writeOutput() in lib/browser.ts does.
+  // Instarem's writer lacked this guard and emptied its file on 2026-12-03.
+  if (allQuotes.length === 0 && fs.existsSync(outputPath)) {
+    console.error(`\n✗ LemFi: 0 quotes — keeping the previous lemfi-quotes.json`);
+  } else {
+    fs.writeFileSync(outputPath, JSON.stringify(allQuotes, null, 2));
+  }
 
   const elapsed = Math.round((Date.now() - startTime) / 1000);
   console.log(`\n=== LemFi Scraping Complete ===`);

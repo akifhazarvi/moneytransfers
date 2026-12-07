@@ -5,6 +5,7 @@ import { setRequestLocale } from "next-intl/server";
 import GuideResearchLayout from "@/components/GuideResearchLayout";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import { getAuthor } from "@/data/authors";
+import { longDay, pageUpdated } from "@/lib/content-dates";
 import {
   weekendMarkup as wm,
   widensAtWeekend,
@@ -24,6 +25,11 @@ const author = getAuthor("ahsan-mukhtar");
 // scripts/build-weekend-markup.ts) rather than typed into the copy, so the
 // published numbers can never drift from the underlying data.
 const obs = wm.observations.toLocaleString();
+// The page's content date (rule 16): wm.generatedAt is the day the weekend
+// markup study was last rebuilt from quotes, while the sitemap used the quote
+// collection date, so the two could disagree on any build — the same mismatch
+// that failed four builds on /guides/fx-cost-vs-purchasing-power.
+const CONTENT_DATE = pageUpdated("/guides/best-day-to-send-money-abroad");
 const fromLong = longDate(wm.dataRange.from);
 const toLong = longDate(wm.dataRange.to);
 const widens = widensAtWeekend(8);
@@ -54,7 +60,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       url: URL,
       type: "article",
       publishedTime: "2026-08-14",
-      modifiedTime: wm.generatedAt,
+      modifiedTime: CONTENT_DATE,
       authors: ["Ahsan Mukhtar"],
       images: DEFAULT_OG_IMAGES,
     },
@@ -67,7 +73,7 @@ const articleSchema = {
   "@type": "Article",
   headline: `Is It Cheaper to Send Money on a Weekday? We Checked ${obs} Quotes`,
   datePublished: "2026-08-14",
-  dateModified: wm.generatedAt,
+  dateModified: CONTENT_DATE,
   author: { "@type": "Person", name: "Ahsan Mukhtar", url: `${SITE_URL}/about` },
   publisher: { "@id": "https://sendmoneycompare.com/#organization" },
   mainEntityOfPage: URL,
@@ -80,7 +86,7 @@ const datasetSchema = {
   description: `FX markup versus mid-market rate for ${wm.providers.length} money transfer providers and banks, grouped by the day of week the quote was collected. Derived from ${obs} archived quote observations across ${wm.snapshots} daily snapshots between ${wm.dataRange.from} and ${wm.dataRange.to}.`,
   url: URL,
   temporalCoverage: `${wm.dataRange.from}/${wm.dataRange.to}`,
-  dateModified: wm.generatedAt,
+  dateModified: CONTENT_DATE,
   creator: { "@id": "https://sendmoneycompare.com/#organization" },
   license: "https://creativecommons.org/licenses/by/4.0/",
   measurementTechnique:
@@ -166,7 +172,7 @@ export default async function BestDayToSendMoneyPage({ params }: { params: Promi
           </h1>
 
           <p className="mt-3 text-sm text-[var(--color-on-surface-variant)]">
-            By {author?.name ?? "Ahsan Mukhtar"} · Data {fromLong} – {toLong} · Updated {longDate(wm.generatedAt)}
+            By {author?.name ?? "Ahsan Mukhtar"} · Data {fromLong} – {toLong} · Updated {longDay(CONTENT_DATE)}
           </p>
 
           {/* Direct answer first — this is the passage assistants lift. */}

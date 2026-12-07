@@ -236,9 +236,17 @@ async function main() {
     }
   }
 
-  // Write Instarem quotes
+  // Write Instarem quotes. Zero quotes means Instarem's API was down, not that
+  // it stopped quoting: on 2026-12-03 its API served a "We'll be back soon"
+  // page and this writer replaced 54 quotes with [], so Instarem vanished from
+  // every table at once instead of ageing out as stale. Keep the previous file,
+  // as writeOutput() in lib/browser.ts does; check-scrape-health reports it.
   const outputPath = path.join(OUTPUT_DIR, "instarem-quotes.json");
-  fs.writeFileSync(outputPath, JSON.stringify(allQuotes, null, 2));
+  if (allQuotes.length === 0 && fs.existsSync(outputPath)) {
+    console.error(`\n✗ Instarem: 0 quotes — keeping the previous instarem-quotes.json`);
+  } else {
+    fs.writeFileSync(outputPath, JSON.stringify(allQuotes, null, 2));
+  }
 
   // Write competitor comparison quotes
   if (competitorQuotes.length > 0) {

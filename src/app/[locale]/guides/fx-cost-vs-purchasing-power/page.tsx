@@ -8,6 +8,7 @@ import { getAuthor } from "@/data/authors";
 import FxBiteCharts, { type BiteRow } from "@/components/FxBiteCharts";
 import CostIncomeScatter from "@/components/CostIncomeScatter";
 import { rankDestinations, markupBounds, pppIndex, longDateFromIso, scatterData } from "@/lib/ppp-index";
+import { longDay, pageUpdated } from "@/lib/content-dates";
 
 const SITE_URL = "https://sendmoneycompare.com";
 const PATH = "guides/fx-cost-vs-purchasing-power";
@@ -45,6 +46,11 @@ const topBite = chartRows[0];
 const cheapest = deepArb[0];
 const spreadPp = Math.round((worst.pct - best.pct) * 100) / 100;
 const asOf = longDateFromIso(pppIndex.generatedAt);
+// The page's content date (rule 16). pppIndex.generatedAt is the day the index
+// was last rebuilt from new quotes: printed as "Updated" it disagreed with the
+// sitemap's lastmod whenever the two datasets moved on different days, and
+// check:lastmod failed four production builds on 2026-11-26 and 11-29.
+const CONTENT_DATE = pageUpdated("/guides/fx-cost-vs-purchasing-power");
 
 const scatter = scatterData();
 // How many countries beat the diagonal — cheaper than median AND earning above it.
@@ -66,7 +72,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     alternates: getAlternates(PATH, locale),
     openGraph: {
       title, description, url: URL, type: "article",
-      publishedTime: "2026-08-15", modifiedTime: pppIndex.generatedAt,
+      publishedTime: "2026-08-15", modifiedTime: CONTENT_DATE,
       authors: ["Ahsan Mukhtar"],
       images: DEFAULT_OG_IMAGES,
     },
@@ -79,7 +85,7 @@ const articleSchema = {
   "@type": "Article",
   headline: "The Cheaper the Move, the More Your Transfer Fee Costs You",
   datePublished: "2026-08-15",
-  dateModified: pppIndex.generatedAt,
+  dateModified: CONTENT_DATE,
   author: { "@type": "Person", name: "Ahsan Mukhtar", url: `${SITE_URL}/about` },
   publisher: { "@id": "https://sendmoneycompare.com/#organization" },
   mainEntityOfPage: URL,
@@ -129,7 +135,7 @@ export default async function FxCostVsPurchasingPowerPage({ params }: { params: 
           </h1>
           <p className="mt-3 text-sm text-[var(--color-on-surface-variant)]">
             By {author?.name ?? "Ahsan Mukhtar"} · World Bank PPP {pppIndex.pppYears.from}–{pppIndex.pppYears.to} ·
-            Updated {asOf}
+            Updated {longDay(CONTENT_DATE)} · Figures as of {asOf}
           </p>
 
           <div className="mt-6 rounded-2xl border border-[var(--color-outline)] bg-[var(--color-primary-surface)] p-5">

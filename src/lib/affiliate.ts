@@ -147,6 +147,9 @@ const SLUG_ALIASES: Record<string, string> = {
   "national-australia-bank": "nab",
   "commonwealth-bank-of-australia": "commonwealth-bank",
   "z-rcher-kantonalbank": "zkb",
+  // The Wise comparison feed renamed BNP Paribas "bnp" around 2026-11-18; with
+  // no destination the Scrape health step failed every API run from Nov 22.
+  bnp: "bnp-paribas",
   "hsbc-singapore": "hsbc-sg",
   "ing-germany": "ing-de",
 };
@@ -284,6 +287,10 @@ const affiliateLinks: Record<string, string> = {
   // by tooling.
   rabobank: "https://www.rabobank.nl/",
   "westpac-nz": "https://www.westpac.co.nz/",
+  // Monito listed ASB Bank (NZ) on 2026-12-04 and the browser scrape failed its
+  // health check for want of a destination. asb.co.nz answers 403 to scripts
+  // too; it is the bank's own domain.
+  "asb-bank": "https://www.asb.co.nz/",
   "abn-amro-bank": "https://www.abnamro.nl/",
   unicredit: "https://www.unicredit.it/",
   bbva: "https://www.bbva.es/",

@@ -217,8 +217,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // blog-posts.ts guide — it's a dedicated live route, so it's listed here
     // explicitly. DATA_UPDATED because its figures refresh with each scrape.
     entry("guides/bank-vs-app-transfer-cost-2026", DATA_UPDATED),
-    entry("guides/best-day-to-send-money-abroad", DATA_UPDATED),
-    entry("guides/fx-cost-vs-purchasing-power", DATA_UPDATED),
+    entry("guides/best-day-to-send-money-abroad", pageUpdated("/guides/best-day-to-send-money-abroad")),
+    entry("guides/fx-cost-vs-purchasing-power", pageUpdated("/guides/fx-cost-vs-purchasing-power")),
     // Reader-choice study: GA4 provider choices priced against the quote
     // archive (scripts/build-reader-savings.ts). Inputs are frozen, so its
     // lastModified is the dataset date, not every scrape.
