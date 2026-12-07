@@ -13151,22 +13151,22 @@
     "date": "2026-12-07",
     "providers": {
       "worldremit": {
-        "rate": 107.565,
+        "rate": 107.604,
         "fee": 2.99,
-        "markup": 1.21,
-        "receiveAmount": 10434.87
+        "markup": 1.17,
+        "receiveAmount": 10438.63
       },
       "western-union": {
-        "rate": 105.387,
+        "rate": 105.28,
         "fee": 2.99,
-        "markup": 3.21,
-        "receiveAmount": 10223.64
+        "markup": 3.3,
+        "receiveAmount": 10213.2
       },
       "wise": {
-        "rate": 108.867,
+        "rate": 108.896,
         "fee": 1.64,
-        "markup": 0.01,
-        "receiveAmount": 10708.16
+        "markup": -0.02,
+        "receiveAmount": 10711.01
       }
     }
   }

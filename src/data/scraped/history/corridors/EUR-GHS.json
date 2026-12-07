@@ -20091,14 +20091,14 @@
       "lemfi": {
         "rate": 12.8811,
         "fee": 0,
-        "markup": -0.52,
+        "markup": 0.1,
         "receiveAmount": 1288.11
       },
       "remitly": {
-        "rate": 12.7183,
+        "rate": 12.7811,
         "fee": 1.99,
-        "markup": 0.75,
-        "receiveAmount": 1246.52
+        "markup": 0.26,
+        "receiveAmount": 1252.68
       },
       "ria": {
         "rate": 12.8065,
@@ -20107,34 +20107,34 @@
         "receiveAmount": 1269.12
       },
       "taptap-send": {
-        "rate": 12.93,
+        "rate": 12.88,
         "fee": 0,
-        "markup": -0.91,
-        "receiveAmount": 1293
+        "markup": -0.52,
+        "receiveAmount": 1288
       },
       "instarem": {
-        "rate": 12.4114,
+        "rate": 12.5115,
         "fee": 0,
-        "markup": 3.14,
-        "receiveAmount": 1241.14
+        "markup": 2.36,
+        "receiveAmount": 1251.15
       },
       "western-union": {
-        "rate": 12.9083,
+        "rate": 12.8653,
         "fee": 0.99,
-        "markup": -0.74,
-        "receiveAmount": 1278.05
+        "markup": -0.4,
+        "receiveAmount": 1273.79
       },
       "bnp": {
-        "rate": 12.6311,
+        "rate": 12.662,
         "fee": 0,
-        "markup": 1.43,
-        "receiveAmount": 1263.11
+        "markup": 1.19,
+        "receiveAmount": 1266.2
       },
       "moneygram": {
-        "rate": 12.8485,
+        "rate": 12.9521,
         "fee": 0,
-        "markup": -0.27,
-        "receiveAmount": 1284.85
+        "markup": -1.08,
+        "receiveAmount": 1295.21
       }
     }
   }

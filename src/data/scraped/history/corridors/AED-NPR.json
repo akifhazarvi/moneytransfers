@@ -6866,28 +6866,28 @@
     "date": "2026-12-07",
     "providers": {
       "western-union": {
-        "rate": 40.4324,
+        "rate": 40.4188,
         "fee": 15,
-        "markup": 0.12,
-        "receiveAmount": 3436.76
+        "markup": 0.15,
+        "receiveAmount": 3435.6
       },
       "al-ansari-exchange": {
-        "rate": 40.345,
+        "rate": 40.325,
         "fee": 18.57,
-        "markup": 0.34,
-        "receiveAmount": 3285.29
+        "markup": 0.39,
+        "receiveAmount": 3283.66
       },
       "remitly": {
-        "rate": 40.21,
+        "rate": 40.22,
         "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 4021
+        "markup": 0.64,
+        "receiveAmount": 4022
       },
       "taptap-send": {
-        "rate": 40.5,
+        "rate": 40.3,
         "fee": 0,
-        "markup": -0.05,
-        "receiveAmount": 4050
+        "markup": 0.45,
+        "receiveAmount": 4030
       }
     }
   }

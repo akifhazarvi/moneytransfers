@@ -3482,14 +3482,14 @@
       "lemfi": {
         "rate": 8.3173,
         "fee": 0,
-        "markup": 0,
+        "markup": 0.53,
         "receiveAmount": 831.73
       },
       "taptap-send": {
-        "rate": 8.22,
+        "rate": 8.32,
         "fee": 0,
-        "markup": 1.17,
-        "receiveAmount": 822
+        "markup": -0.03,
+        "receiveAmount": 832
       }
     }
   }

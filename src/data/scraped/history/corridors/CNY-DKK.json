@@ -2225,10 +2225,10 @@
     "date": "2026-12-07",
     "providers": {
       "wise": {
-        "rate": 1.03513,
+        "rate": 1.03252,
         "fee": 23.43,
-        "markup": 0,
-        "receiveAmount": 79.26
+        "markup": 0.25,
+        "receiveAmount": 79.06
       }
     }
   }

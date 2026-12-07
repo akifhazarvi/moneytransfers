@@ -12660,28 +12660,28 @@
     "date": "2026-12-07",
     "providers": {
       "instarem": {
-        "rate": 8.18721,
+        "rate": 8.19189,
         "fee": 0.59,
-        "markup": 0.08,
-        "receiveAmount": 813.89
+        "markup": 0.02,
+        "receiveAmount": 814.36
       },
       "hsbc-hk": {
-        "rate": 8.06553,
+        "rate": 8.06973,
         "fee": 70,
-        "markup": 1.56,
-        "receiveAmount": 241.97
+        "markup": 1.51,
+        "receiveAmount": 242.09
       },
       "paypal": {
-        "rate": 7.81606,
+        "rate": 7.8263,
         "fee": 38.99,
-        "markup": 4.61,
-        "receiveAmount": 476.86
+        "markup": 4.48,
+        "receiveAmount": 477.48
       },
       "wise": {
-        "rate": 8.19514,
+        "rate": 8.19972,
         "fee": 7.86,
-        "markup": -0.02,
-        "receiveAmount": 755.1
+        "markup": -0.08,
+        "receiveAmount": 755.52
       }
     }
   }

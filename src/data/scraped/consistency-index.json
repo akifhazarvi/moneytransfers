@@ -3,7 +3,7 @@
   "comparableCorridors": 214,
   "pairsTracked": 1073,
   "contestedCorridorDays": 18266,
-  "providerDayObservations": 128894,
+  "providerDayObservations": 128848,
   "maxWindowDays": 91,
   "rows": [
     {
@@ -11,8 +11,8 @@
       "providerName": "TapTap Send",
       "corridorsLed": 77,
       "corridorsQuoted": 157,
-      "wins": 6357,
-      "quotedDays": 13569,
+      "wins": 6363,
+      "quotedDays": 13581,
       "winRate": 46.85,
       "avgShortfallPct": 0.53,
       "leadRate": 49.04
@@ -20,22 +20,22 @@
     {
       "providerSlug": "instarem",
       "providerName": "InstaReM",
-      "corridorsLed": 40,
+      "corridorsLed": 41,
       "corridorsQuoted": 79,
-      "wins": 3362,
-      "quotedDays": 7042,
-      "winRate": 47.74,
+      "wins": 3358,
+      "quotedDays": 7040,
+      "winRate": 47.7,
       "avgShortfallPct": 0.49,
-      "leadRate": 50.63
+      "leadRate": 51.9
     },
     {
       "providerSlug": "lemfi",
       "providerName": "LemFi",
       "corridorsLed": 36,
       "corridorsQuoted": 87,
-      "wins": 3051,
-      "quotedDays": 7756,
-      "winRate": 39.34,
+      "wins": 3053,
+      "quotedDays": 7763,
+      "winRate": 39.33,
       "avgShortfallPct": 0.92,
       "leadRate": 41.38
     },
@@ -44,9 +44,9 @@
       "providerName": "Wise",
       "corridorsLed": 20,
       "corridorsQuoted": 98,
-      "wins": 1929,
-      "quotedDays": 8680,
-      "winRate": 22.22,
+      "wins": 1931,
+      "quotedDays": 8673,
+      "winRate": 22.26,
       "avgShortfallPct": 2.9,
       "leadRate": 20.41
     },
@@ -55,33 +55,33 @@
       "providerName": "Western Union",
       "corridorsLed": 12,
       "corridorsQuoted": 127,
-      "wins": 612,
-      "quotedDays": 10642,
+      "wins": 611,
+      "quotedDays": 10634,
       "winRate": 5.75,
       "avgShortfallPct": 3.82,
       "leadRate": 9.45
-    },
-    {
-      "providerSlug": "worldremit",
-      "providerName": "WorldRemit",
-      "corridorsLed": 6,
-      "corridorsQuoted": 55,
-      "wins": 482,
-      "quotedDays": 4128,
-      "winRate": 11.68,
-      "avgShortfallPct": 2.6,
-      "leadRate": 10.91
     },
     {
       "providerSlug": "paysend",
       "providerName": "Paysend",
       "corridorsLed": 5,
       "corridorsQuoted": 58,
-      "wins": 579,
-      "quotedDays": 4853,
-      "winRate": 11.93,
-      "avgShortfallPct": 2.45,
+      "wins": 576,
+      "quotedDays": 4845,
+      "winRate": 11.89,
+      "avgShortfallPct": 2.46,
       "leadRate": 8.62
+    },
+    {
+      "providerSlug": "worldremit",
+      "providerName": "WorldRemit",
+      "corridorsLed": 5,
+      "corridorsQuoted": 55,
+      "wins": 482,
+      "quotedDays": 4126,
+      "winRate": 11.68,
+      "avgShortfallPct": 2.6,
+      "leadRate": 9.09
     },
     {
       "providerSlug": "revolut",
@@ -89,8 +89,8 @@
       "corridorsLed": 4,
       "corridorsQuoted": 38,
       "wins": 253,
-      "quotedDays": 3334,
-      "winRate": 7.59,
+      "quotedDays": 3326,
+      "winRate": 7.61,
       "avgShortfallPct": 2.01,
       "leadRate": 10.53
     },
@@ -111,8 +111,8 @@
       "corridorsLed": 2,
       "corridorsQuoted": 9,
       "wins": 154,
-      "quotedDays": 792,
-      "winRate": 19.44,
+      "quotedDays": 786,
+      "winRate": 19.59,
       "avgShortfallPct": 1.02,
       "leadRate": 22.22
     },
@@ -121,9 +121,9 @@
       "providerName": "Remitly",
       "corridorsLed": 2,
       "corridorsQuoted": 104,
-      "wins": 388,
-      "quotedDays": 8938,
-      "winRate": 4.34,
+      "wins": 387,
+      "quotedDays": 8934,
+      "winRate": 4.33,
       "avgShortfallPct": 3.1,
       "leadRate": 1.92
     },
@@ -132,9 +132,9 @@
       "providerName": "Xoom (PayPal)",
       "corridorsLed": 2,
       "corridorsQuoted": 71,
-      "wins": 130,
+      "wins": 131,
       "quotedDays": 4733,
-      "winRate": 2.75,
+      "winRate": 2.77,
       "avgShortfallPct": 5.73,
       "leadRate": 2.82
     },
@@ -154,10 +154,10 @@
       "providerName": "HSBC",
       "corridorsLed": 1,
       "corridorsQuoted": 21,
-      "wins": 85,
-      "quotedDays": 1864,
-      "winRate": 4.56,
-      "avgShortfallPct": 5.81,
+      "wins": 84,
+      "quotedDays": 1862,
+      "winRate": 4.51,
+      "avgShortfallPct": 5.8,
       "leadRate": 4.76
     },
     {
@@ -187,9 +187,9 @@
       "providerName": "Ria Money Transfer",
       "corridorsLed": 1,
       "corridorsQuoted": 66,
-      "wins": 130,
+      "wins": 129,
       "quotedDays": 5991,
-      "winRate": 2.17,
+      "winRate": 2.15,
       "avgShortfallPct": 3.01,
       "leadRate": 1.52
     },
@@ -212,7 +212,7 @@
       "wins": 49,
       "quotedDays": 370,
       "winRate": 13.24,
-      "avgShortfallPct": 3.95,
+      "avgShortfallPct": 3.96,
       "leadRate": 0
     },
     {
@@ -231,9 +231,9 @@
       "providerName": "Bnp",
       "corridorsLed": 0,
       "corridorsQuoted": 15,
-      "wins": 31,
+      "wins": 30,
       "quotedDays": 375,
-      "winRate": 8.27,
+      "winRate": 8,
       "avgShortfallPct": 2.13,
       "leadRate": 0
     },
@@ -265,7 +265,7 @@
       "corridorsLed": 0,
       "corridorsQuoted": 60,
       "wins": 124,
-      "quotedDays": 3410,
+      "quotedDays": 3406,
       "winRate": 3.64,
       "avgShortfallPct": 3.52,
       "leadRate": 0
@@ -276,9 +276,20 @@
       "corridorsLed": 0,
       "corridorsQuoted": 8,
       "wins": 7,
-      "quotedDays": 700,
+      "quotedDays": 698,
       "winRate": 1,
       "avgShortfallPct": 1.69,
+      "leadRate": 0
+    },
+    {
+      "providerSlug": "moneygram",
+      "providerName": "MoneyGram",
+      "corridorsLed": 0,
+      "corridorsQuoted": 60,
+      "wins": 33,
+      "quotedDays": 5207,
+      "winRate": 0.63,
+      "avgShortfallPct": 3.25,
       "leadRate": 0
     },
     {
@@ -287,20 +298,9 @@
       "corridorsLed": 0,
       "corridorsQuoted": 40,
       "wins": 20,
-      "quotedDays": 3251,
+      "quotedDays": 3247,
       "winRate": 0.62,
       "avgShortfallPct": 3.61,
-      "leadRate": 0
-    },
-    {
-      "providerSlug": "moneygram",
-      "providerName": "MoneyGram",
-      "corridorsLed": 0,
-      "corridorsQuoted": 60,
-      "wins": 32,
-      "quotedDays": 5215,
-      "winRate": 0.61,
-      "avgShortfallPct": 3.24,
       "leadRate": 0
     },
     {
@@ -410,7 +410,7 @@
       "wins": 0,
       "quotedDays": 819,
       "winRate": 0,
-      "avgShortfallPct": 3.56,
+      "avgShortfallPct": 3.55,
       "leadRate": 0
     },
     {
@@ -531,7 +531,7 @@
       "wins": 0,
       "quotedDays": 474,
       "winRate": 0,
-      "avgShortfallPct": 36.15,
+      "avgShortfallPct": 36.14,
       "leadRate": 0
     },
     {
@@ -542,7 +542,7 @@
       "wins": 0,
       "quotedDays": 202,
       "winRate": 0,
-      "avgShortfallPct": 40.4,
+      "avgShortfallPct": 40.39,
       "leadRate": 0
     },
     {
@@ -553,7 +553,7 @@
       "wins": 0,
       "quotedDays": 164,
       "winRate": 0,
-      "avgShortfallPct": 2.58,
+      "avgShortfallPct": 2.57,
       "leadRate": 0
     },
     {
@@ -564,7 +564,7 @@
       "wins": 0,
       "quotedDays": 196,
       "winRate": 0,
-      "avgShortfallPct": 6.2,
+      "avgShortfallPct": 6.19,
       "leadRate": 0
     },
     {
@@ -586,7 +586,7 @@
       "wins": 0,
       "quotedDays": 369,
       "winRate": 0,
-      "avgShortfallPct": 16.05,
+      "avgShortfallPct": 16.04,
       "leadRate": 0
     },
     {
@@ -597,7 +597,7 @@
       "wins": 0,
       "quotedDays": 328,
       "winRate": 0,
-      "avgShortfallPct": 16.64,
+      "avgShortfallPct": 16.63,
       "leadRate": 0
     },
     {
@@ -630,7 +630,7 @@
       "wins": 0,
       "quotedDays": 246,
       "winRate": 0,
-      "avgShortfallPct": 23.86,
+      "avgShortfallPct": 23.85,
       "leadRate": 0
     },
     {
@@ -667,8 +667,8 @@
       "leadRate": 0
     },
     {
-      "providerSlug": "natwest",
-      "providerName": "NatWest",
+      "providerSlug": "rbs",
+      "providerName": "Royal Bank of Scotland",
       "corridorsLed": 0,
       "corridorsQuoted": 11,
       "wins": 0,
@@ -678,8 +678,8 @@
       "leadRate": 0
     },
     {
-      "providerSlug": "rbs",
-      "providerName": "Royal Bank of Scotland",
+      "providerSlug": "natwest",
+      "providerName": "NatWest",
       "corridorsLed": 0,
       "corridorsQuoted": 11,
       "wins": 0,
@@ -810,6 +810,6 @@
       "leadRate": 0
     }
   ],
-  "rotatingCorridors": 72,
-  "stableCorridors": 142
+  "rotatingCorridors": 66,
+  "stableCorridors": 148
 }

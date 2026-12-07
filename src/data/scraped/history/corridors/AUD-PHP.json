@@ -28959,7 +28959,7 @@
       "lemfi": {
         "rate": 42.03,
         "fee": 0,
-        "markup": 0.63,
+        "markup": 0.9,
         "receiveAmount": 4203
       },
       "remitly": {
@@ -28975,64 +28975,64 @@
         "receiveAmount": 4049.49
       },
       "taptap-send": {
-        "rate": 42.3,
+        "rate": 42,
         "fee": 0,
-        "markup": -0.01,
-        "receiveAmount": 4230
+        "markup": 0.7,
+        "receiveAmount": 4200
       },
       "hsbc": {
-        "rate": 41.1751,
+        "rate": 41.2502,
         "fee": 0,
-        "markup": 2.65,
-        "receiveAmount": 4117.51
+        "markup": 2.47,
+        "receiveAmount": 4125.02
       },
       "nab": {
-        "rate": 41.1281,
+        "rate": 41.1892,
         "fee": 0,
-        "markup": 2.76,
-        "receiveAmount": 4112.81
+        "markup": 2.62,
+        "receiveAmount": 4118.92
       },
       "anz": {
-        "rate": 40.4566,
+        "rate": 40.5304,
         "fee": 0,
-        "markup": 4.35,
-        "receiveAmount": 4045.66
+        "markup": 4.18,
+        "receiveAmount": 4053.04
       },
       "instarem": {
-        "rate": 42.2913,
+        "rate": 42.3685,
         "fee": 0.75,
-        "markup": 0.01,
-        "receiveAmount": 4197.41
+        "markup": -0.17,
+        "receiveAmount": 4205.07
       },
       "paypal": {
-        "rate": 40.1471,
+        "rate": 40.1395,
         "fee": 5,
-        "markup": 5.08,
-        "receiveAmount": 3813.97
+        "markup": 5.1,
+        "receiveAmount": 3813.26
       },
       "commonwealth-bank": {
-        "rate": 40.3584,
+        "rate": 40.5455,
         "fee": 0,
-        "markup": 4.58,
-        "receiveAmount": 4035.84
+        "markup": 4.14,
+        "receiveAmount": 4054.55
       },
       "western-union": {
-        "rate": 41.6034,
+        "rate": 41.663,
         "fee": 0.99,
-        "markup": 1.64,
-        "receiveAmount": 4119.15
+        "markup": 1.5,
+        "receiveAmount": 4125.05
       },
       "worldremit": {
-        "rate": 41.9753,
+        "rate": 41.9112,
         "fee": 0,
-        "markup": 0.76,
-        "receiveAmount": 4197.53
+        "markup": 0.91,
+        "receiveAmount": 4191.12
       },
       "wise": {
-        "rate": 42.3121,
+        "rate": 42.4218,
         "fee": 1.34,
-        "markup": -0.04,
-        "receiveAmount": 4174.51
+        "markup": -0.3,
+        "receiveAmount": 4185.33
       }
     }
   }

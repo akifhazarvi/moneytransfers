@@ -4062,16 +4062,16 @@
     "date": "2026-12-07",
     "providers": {
       "taptap-send": {
-        "rate": 4.1,
+        "rate": 4.15,
         "fee": 0,
-        "markup": 1.64,
-        "receiveAmount": 410
+        "markup": 0.44,
+        "receiveAmount": 415
       },
       "wise": {
-        "rate": 4.169,
+        "rate": 4.163,
         "fee": 1.39,
-        "markup": -0.01,
-        "receiveAmount": 411.11
+        "markup": 0.13,
+        "receiveAmount": 410.51
       }
     }
   }

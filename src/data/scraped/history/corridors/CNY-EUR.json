@@ -3437,16 +3437,16 @@
     "date": "2026-12-07",
     "providers": {
       "pandaremit": {
-        "rate": 0.1378,
+        "rate": 0.1375,
         "fee": 80,
-        "markup": 0.5,
-        "receiveAmount": 2.76
+        "markup": 0.72,
+        "receiveAmount": 2.75
       },
       "wise": {
-        "rate": 0.138502,
+        "rate": 0.138159,
         "fee": 20.04,
-        "markup": -0.01,
-        "receiveAmount": 11.07
+        "markup": 0.24,
+        "receiveAmount": 11.05
       }
     }
   }

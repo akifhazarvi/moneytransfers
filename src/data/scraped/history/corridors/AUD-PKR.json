@@ -4549,7 +4549,7 @@
       "lemfi": {
         "rate": 182.97,
         "fee": 0,
-        "markup": -0.67,
+        "markup": -0.41,
         "receiveAmount": 18297
       },
       "ria": {
@@ -4557,6 +4557,12 @@
         "fee": 2.89,
         "markup": -0.42,
         "receiveAmount": 17723.85
+      },
+      "taptap-send": {
+        "rate": 183,
+        "fee": 3.99,
+        "markup": -0.69,
+        "receiveAmount": 17569.83
       }
     }
   }

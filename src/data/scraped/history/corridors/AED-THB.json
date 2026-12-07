@@ -2670,16 +2670,16 @@
     "date": "2026-12-07",
     "providers": {
       "remitly": {
-        "rate": 9.0855,
+        "rate": 9.0804,
         "fee": 5,
-        "markup": 1.4,
-        "receiveAmount": 863.12
+        "markup": 1.46,
+        "receiveAmount": 862.64
       },
       "taptap-send": {
-        "rate": 9.2,
+        "rate": 9.15,
         "fee": 0,
-        "markup": 0.16,
-        "receiveAmount": 920
+        "markup": 0.7,
+        "receiveAmount": 915
       }
     }
   }

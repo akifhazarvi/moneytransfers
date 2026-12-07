@@ -27067,10 +27067,10 @@
     "date": "2026-12-07",
     "providers": {
       "lemfi": {
-        "rate": 0.915,
+        "rate": 0.9129,
         "fee": 0,
-        "markup": 0.9,
-        "receiveAmount": 91.5
+        "markup": 0.89,
+        "receiveAmount": 91.29
       },
       "moneygram": {
         "rate": 0.9172,
@@ -27097,10 +27097,10 @@
         "receiveAmount": 91.73
       },
       "western-union": {
-        "rate": 0.915904,
+        "rate": 0.914553,
         "fee": 0.99,
-        "markup": 0.8,
-        "receiveAmount": 90.68
+        "markup": 0.95,
+        "receiveAmount": 90.55
       },
       "xoom": {
         "rate": 0.8385,
@@ -27121,10 +27121,10 @@
         "receiveAmount": 90.41
       },
       "remitly": {
-        "rate": 0.9166,
+        "rate": 0.9145,
         "fee": 2.99,
-        "markup": 0.72,
-        "receiveAmount": 88.92
+        "markup": 0.95,
+        "receiveAmount": 88.72
       },
       "revolut": {
         "rate": 0.92524,
@@ -27133,40 +27133,40 @@
         "receiveAmount": 90.9
       },
       "wise": {
-        "rate": 0.923361,
+        "rate": 0.921065,
         "fee": 1.35,
-        "markup": -0.01,
-        "receiveAmount": 91.09
+        "markup": 0.24,
+        "receiveAmount": 90.86
       },
       "taptap-send": {
-        "rate": 0.902,
+        "rate": 0.916,
         "fee": 0,
-        "markup": 2.3,
-        "receiveAmount": 90.2
+        "markup": 0.79,
+        "receiveAmount": 91.6
       },
       "instarem": {
-        "rate": 0.916917,
+        "rate": 0.914721,
         "fee": 0,
-        "markup": 0.69,
-        "receiveAmount": 91.69
+        "markup": 0.93,
+        "receiveAmount": 91.47
       },
       "chase": {
-        "rate": 0.896211,
+        "rate": 0.894065,
         "fee": 5,
-        "markup": 2.93,
-        "receiveAmount": 85.14
+        "markup": 3.16,
+        "receiveAmount": 84.94
       },
       "paypal": {
-        "rate": 0.88358,
+        "rate": 0.883785,
         "fee": 4.99,
-        "markup": 4.3,
-        "receiveAmount": 83.95
+        "markup": 4.28,
+        "receiveAmount": 83.97
       },
       "wells-fargo": {
-        "rate": 0.894979,
+        "rate": 0.892835,
         "fee": 0,
-        "markup": 3.07,
-        "receiveAmount": 89.5
+        "markup": 3.3,
+        "receiveAmount": 89.28
       }
     }
   }

@@ -8523,34 +8523,34 @@
     "date": "2026-12-07",
     "providers": {
       "taptap-send": {
-        "rate": 17300,
+        "rate": 17100,
         "fee": 0,
-        "markup": -0.91,
-        "receiveAmount": 1730000
+        "markup": 0.26,
+        "receiveAmount": 1710000
       },
       "instarem": {
-        "rate": 17088.8,
+        "rate": 17131.2,
         "fee": 0.5,
-        "markup": 0.32,
-        "receiveAmount": 1700334.9
+        "markup": 0.07,
+        "receiveAmount": 1704555.59
       },
       "commonwealth-bank": {
-        "rate": 16181,
+        "rate": 16197.6,
         "fee": 0,
-        "markup": 5.62,
-        "receiveAmount": 1618100.8
+        "markup": 5.52,
+        "receiveAmount": 1619757.4
       },
       "western-union": {
-        "rate": 16950.6,
+        "rate": 16953.8,
         "fee": 0.99,
-        "markup": 1.13,
-        "receiveAmount": 1678279.1
+        "markup": 1.11,
+        "receiveAmount": 1678596.04
       },
       "remitly": {
-        "rate": 17028.8,
+        "rate": 17066.3,
         "fee": 1.99,
-        "markup": 0.67,
-        "receiveAmount": 1668992.39
+        "markup": 0.45,
+        "receiveAmount": 1672670.91
       }
     }
   }

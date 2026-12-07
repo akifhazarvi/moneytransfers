@@ -5527,10 +5527,10 @@
     "date": "2026-12-07",
     "providers": {
       "lemfi": {
-        "rate": 595,
+        "rate": 596,
         "fee": 0,
-        "markup": 1.76,
-        "receiveAmount": 59500
+        "markup": 1.36,
+        "receiveAmount": 59600
       },
       "ria": {
         "rate": 593.909,
@@ -5539,16 +5539,16 @@
         "receiveAmount": 58797
       },
       "taptap-send": {
-        "rate": 592,
+        "rate": 597,
         "fee": 0,
-        "markup": 2.25,
-        "receiveAmount": 59200
+        "markup": 1.43,
+        "receiveAmount": 59700
       },
       "western-union": {
-        "rate": 514.894,
+        "rate": 514.227,
         "fee": 3.99,
-        "markup": 14.98,
-        "receiveAmount": 49435.02
+        "markup": 15.09,
+        "receiveAmount": 49370.93
       }
     }
   }

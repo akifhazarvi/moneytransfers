@@ -3366,10 +3366,16 @@
     "date": "2026-12-07",
     "providers": {
       "taptap-send": {
-        "rate": 19.82,
+        "rate": 19,
         "fee": 0,
-        "markup": 6.61,
-        "receiveAmount": 1982
+        "markup": 10.48,
+        "receiveAmount": 1900
+      },
+      "wise": {
+        "rate": 21.175,
+        "fee": 8.21,
+        "markup": 0.23,
+        "receiveAmount": 1943.65
       }
     }
   }

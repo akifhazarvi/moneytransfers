@@ -4028,16 +4028,16 @@
     "date": "2026-12-07",
     "providers": {
       "taptap-send": {
-        "rate": 362,
+        "rate": 358,
         "fee": 0,
-        "markup": -0.47,
-        "receiveAmount": 36200
+        "markup": 0.64,
+        "receiveAmount": 35800
       },
       "wise": {
-        "rate": 360.585,
+        "rate": 361.325,
         "fee": 3.11,
-        "markup": -0.08,
-        "receiveAmount": 34937.08
+        "markup": -0.28,
+        "receiveAmount": 35008.78
       }
     }
   }

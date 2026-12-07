@@ -23769,7 +23769,7 @@
       "lemfi": {
         "rate": 5.71,
         "fee": 0,
-        "markup": -0.06,
+        "markup": -0.17,
         "receiveAmount": 571
       },
       "moneygram": {
@@ -23839,16 +23839,22 @@
         "receiveAmount": 516.12
       },
       "instarem": {
-        "rate": 5.66352,
+        "rate": 5.66054,
         "fee": 0,
-        "markup": 0.76,
-        "receiveAmount": 566.35
+        "markup": 0.81,
+        "receiveAmount": 566.05
       },
       "wise": {
-        "rate": 5.70365,
+        "rate": 5.70065,
         "fee": 1.82,
-        "markup": 0.06,
-        "receiveAmount": 559.98
+        "markup": 0.11,
+        "receiveAmount": 559.69
+      },
+      "taptap-send": {
+        "rate": 5.7,
+        "fee": 0.99,
+        "markup": 0.12,
+        "receiveAmount": 564.36
       }
     }
   }
