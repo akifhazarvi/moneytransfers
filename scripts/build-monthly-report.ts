@@ -97,9 +97,14 @@ for (const [route, obs] of byRoute) {
     s.add(o.date);
   }
 }
+// Membership is decided on complete months only. The current month is shown
+// to date over the same panel, but it cannot have MIN_DAYS of data until the
+// 10th: requiring it emptied the panel in the first days of every month, the
+// very days this script is meant to run (2026-12-07: 0 routes, 0 pairs).
+const panelMonths = monthsShown.filter((month) => month < currentMonth);
 const panelPairs = new Set(
   [...daysPerPairMonth.entries()]
-    .filter(([, m]) => monthsShown.every((month) => (m.get(month)?.size ?? 0) >= MIN_DAYS))
+    .filter(([, m]) => panelMonths.every((month) => (m.get(month)?.size ?? 0) >= MIN_DAYS))
     .map(([key]) => key),
 );
 const panelRoutes = new Set([...panelPairs].map((k) => k.split("|")[0]));

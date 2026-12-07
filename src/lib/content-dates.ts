@@ -171,7 +171,7 @@ const PAGE_UPDATED = {
   "/news": "2026-10-29",                     // round-4: section policy; only items open to Google listed
   "/compare": "2026-10-29",                  // round-4 §0.3: measured head-to-head table; sponsored block below content
   "/travel": "2026-09-26",                   // destination summaries no longer repeated
-  "/remittance-cost-index": "2026-11-15",    // monthly price report section + CSV; 2026-10-29: journalists' summary, chart, CSV, method
+  "/remittance-cost-index": "2026-12-07",    // November edition of the monthly price report; 2026-11-15: monthly report section + CSV; 2026-10-29: journalists' summary, chart, CSV, method
   "/alternatives": "2026-09-20",             // published
   "/currency-converter": "2026-10-18",       // popular-pair rates shown instead of an sr-only block
   "/methodology": "2026-10-29",              // related list links the head-to-head comparisons (/compare)
@@ -184,6 +184,8 @@ const PAGE_UPDATED = {
   "/disclaimer": "2026-10-17",               // what we are and are not; regulator check; data caveats as prose
   "/cookies": "2026-10-20",                  // consent asked where required, GPC honoured, page-view tally; Clarity cookies listed; smc_ext_* storage
   "/guides/best-apps-to-send-money-from-us-2026": "2026-10-28",
+  "/guides/best-day-to-send-money-abroad": "2026-10-28", // editorial dates (round-4 §2.1); its data range is printed beside it
+  "/guides/fx-cost-vs-purchasing-power": "2026-10-28", // editorial dates (round-4 §2.1); its figures carry their own "as of" date
 } as const;
 
 export type DatedPage = keyof typeof PAGE_UPDATED;
