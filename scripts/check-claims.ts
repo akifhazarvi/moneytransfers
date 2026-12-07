@@ -115,9 +115,14 @@ const HARD: Rule[] = [
   // called "second only to Wise". Name the leader with {{TOP_LEADER}} and a
   // rank with {{LEAD_RANK:slug}}; a computed subject (`{TOP_LEADER.providerName}
   // leads the most corridors`, `{{TOP_LEADER}} …`) passes.
+  // Also one provider's own count declared the top: "Wise is cheapest on
+  // {{LEADS:wise}} — more than any other single provider" stood in the quick
+  // answer of /guides/cheapest-way-to-send-money-internationally (Copilot's 5th
+  // most-cited page) until 2026-12-07, two months after TapTap Send overtook.
+  // {{LEAD_RANK:slug}} says where that count ranks.
   {
     id: "leader-typed",
-    re: /\b(?:leads?|led|wins?|won)\s+(?:on\s+)?the\s+most\s+corridors\b|\bmore\s+corridors\s+than\s+any(?:one|\s+other)?\b/gi,
+    re: /\b(?:leads?|led|wins?|won)\s+(?:on\s+)?the\s+most\s+corridors\b|\bmore\s+corridors\s+than\s+any(?:one|\s+other)?\b|\{\{LEADS(?:_SHORT)?:[a-z0-9-]+\}\}[^.]{0,40}?\bmore\s+than\s+any(?:one|\s+other)?\b/gi,
     allow: (before) => NEGATED.test(before) || /\}\s*$/.test(before),
   },
   // The same claim without the word "cheapest". Six country FAQs said "Wise

@@ -623,6 +623,12 @@ const SAME_ROUTE_REDIRECTS: readonly (readonly [string, string])[] = [
   ["usa-to-spain", "send-money-to-spain"],               // 22
   ["usa-to-romania", "send-money-to-romania"],           // 18
   ["usa-to-argentina", "send-money-to-argentina"],       // 6
+  // 2026-12-07, AI Performance export of the same day: the only cited 410s
+  // with a live page on the same route. Every other cited 410 (spain-to-brazil
+  // 376, cad-to-usd 266, …) has no live page, or only a different sender
+  // country's (italy-to-brazil), which rule 15 rules out.
+  ["usd-to-sgd", "send-money-to-singapore"],             // 17
+  ["usd-to-jpy", "send-money-to-japan"],                 // 12
 ];
 
 export const DUPLICATE_CORRIDOR_REDIRECTS: ReadonlyMap<string, string> = new Map(

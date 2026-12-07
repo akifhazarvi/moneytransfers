@@ -270,14 +270,14 @@ const rawBlogPosts: BlogPost[] = [
     category: "Guides",
     readTime: "10 min read",
     publishedAt: "2026-01-15",
-    updatedAt: "2026-03-13",
+    updatedAt: "2026-12-07",
     author: "Awais Imran",
     tags: ["cheap transfers", "fees", "comparison", "best rates", "international transfers"],
     featuredImage: "/images/blog/cheapest-way-to-send-money.jpg",
     sections: [
       {
         heading: "Why Does the 'Cheapest' Option Depend on Your Transfer?",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> Based on our analysis of {{PROVIDER_COUNT}} providers across {{CORRIDOR_COUNT}} corridors, most recently refreshed {{QUOTE_DATE}}, the cheapest way to send money internationally is through specialist online transfer services rather than traditional banks. <a href="/companies/wise">Wise</a> is cheapest on {{LEADS:wise}} — more than any other single provider, but not most of them — using the mid-market exchange rate (0% markup) with fees from 0.41%. <a href="/companies/remitly">Remitly</a> offers $0 fees on many corridors with express delivery in minutes. <a href="/companies/instarem">Instarem</a> combines zero transfer fees with a low average markup of {{AVG_MARKUP:instarem}}. Across every corridor we price at $1,000, specialists average {{AVG_SPECIALIST_COST}} in total cost against {{AVG_BANK_COST}} for banks — <strong>{{BANK_SAVINGS_PCT}} cheaper on average</strong> (<a href="/remittance-cost-index">see the full index</a>), and considerably more than that against the most expensive bank wires. Banks typically charge $25–$50 per wire plus 2–5% in exchange rate markup. The cheapest provider varies by amount and corridor — <a href="/send-money">use our comparison tool</a> with your exact transfer details to find the best deal.</p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> Use a specialist online transfer service, not your bank. Across every corridor we price at $1,000, specialists cost {{AVG_SPECIALIST_COST}} on average against {{AVG_BANK_COST}} for banks, <strong>{{BANK_SAVINGS_PCT}} less</strong> (<a href="/remittance-cost-index">see the full index</a>). Which specialist is cheapest depends on your route and amount: {{TOP_LEADER}} gives the top payout most often, on {{TOP_LEADS}}, but no provider leads everywhere, and on a $100 transfer a fixed fee can cost more than the exchange rate does. Our figures come from quotes for {{PROVIDER_COUNT}} providers, last collected {{QUOTE_DATE}}; <a href="/send-money">compare your exact transfer</a> for today's answer.</p></div>
 <p class="blog-footnote"><strong>Which of our pages you want.</strong> This one explains how transfer pricing works and why the cheapest option changes. For who is measurably cheapest right now, see the <a href="/guides/best-money-transfer-apps">cost ranking</a>; for your own route and amount, use the <a href="/send-money">live comparison</a>.</p>
 <p>There's no single cheapest way to send money internationally — it depends on how much you're sending, where you're sending it, and how fast you need it there. A provider that's cheapest for a $100 transfer to India might be expensive for a $10,000 transfer to Europe.</p>
 <p>We analyzed <strong>thousands of real quotes</strong> from {{PROVIDER_COUNT}} providers across {{CORRIDOR_COUNT}} corridors to find the true cost of sending money abroad. Here's what matters most.</p>`,
@@ -294,43 +294,36 @@ const rawBlogPosts: BlogPost[] = [
 {{QUOTE_LIST:USD:INR:1000:wise,remitly,wells-fargo}}
 </ul>
 <p>The gap between {{CHEAPER:remitly:wells-fargo:USD:INR:1000}} and {{PRICIER:remitly:wells-fargo:USD:INR:1000}} is {{RECEIVE_DIFF:remitly:wells-fargo:USD:INR:1000}} on a single $1,000 transfer — and it comes almost entirely from the exchange rate, not the fee. See how <a href="/compare/wise-vs-remitly">Wise compares to Remitly</a> in our detailed head-to-head.</p>
-<p><strong>New in 2026:</strong> A <a href="/guides/us-remittance-tax-2026">1% federal remittance tax</a> now applies to cash-funded transfers from the US. Digital transfers are exempt — one more reason to switch from cash to app-based providers.</p>
-<p>According to the <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">World Bank Remittance Prices Worldwide</a> database, the global average cost of sending $200 remains above 6%, well above the UN Sustainable Development Goal of 3%. The <a href="https://www.knomad.org/" target="_blank" rel="noopener noreferrer">KNOMAD</a> global knowledge partnership also tracks remittance flows and their impact on developing economies.</p>
-<div class="blog-table-box">
-<h3 style="margin-top: 0;">Quick Comparison: Best Providers for Cheapest International Transfers</h3>
-<table>
-<thead><tr><th>Category</th><th>Provider</th><th>Why</th></tr></thead>
-<tbody>
-<tr class="blog-row-highlight"><td><strong>Mid-market rate</strong></td><td><a href="/companies/wise">Wise</a></td><td>0% markup, transparent fees, 70+ countries</td></tr>
-<tr><td><strong>Fastest Transfer</strong></td><td><a href="/companies/remitly">Remitly</a></td><td>Express option delivers in minutes</td></tr>
-<tr><td><strong>No transfer fee</strong></td><td><a href="/companies/instarem">Instarem</a></td><td>Zero fees and a {{AVG_MARKUP_PCT:instarem}} median markup</td></tr>
-</tbody>
-</table>
-<p class="blog-footnote">Based on real quotes from our comparison engine. <a href="/send-money">Compare live rates →</a></p>
-</div>`,
+<p><strong>New in 2026:</strong> A <a href="/guides/us-remittance-tax-2026">1% US remittance tax</a> applies to transfers from the US paid in cash, by money order or by cashier's check. Transfers funded from a bank account or a US debit or credit card are exempt, one more reason to pay an online service from your account instead of at a counter.</p>
+<p>According to the <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">World Bank Remittance Prices Worldwide</a> database, the global average cost of sending $200 remains above 6%, well above the UN Sustainable Development Goal of 3%. The <a href="https://www.knomad.org/" target="_blank" rel="noopener noreferrer">KNOMAD</a> global knowledge partnership also tracks remittance flows and their impact on developing economies.</p>`,
       },
       {
         heading: "Which Providers Are Best by Transfer Size?",
-        content: `<p>Our data shows that different providers win at different transfer sizes:</p>
+        content: `<p>The cheapest provider changes with the amount, because a fixed fee weighs most on a small transfer and the exchange rate weighs most on a large one.</p>
 <h3>Small Transfers ($100–$500)</h3>
-<p>For small amounts, flat fees matter most. Providers like <strong>Remitly</strong>, <strong>Instarem</strong>, and <strong>Xoom</strong> often charge $0 fees on smaller transfers, though a $0 fee can sit on a wider exchange-rate margin, so compare the amount that arrives. Wise's visible fee ({{FEE:wise:USD:INR:100}} on $100 to India today) is a larger share of a small transfer than of a large one.</p>
+<p>For small amounts, flat fees matter most. On $100 to India today, Wise charges a visible fee of {{FEE:wise:USD:INR:100}}, a total cost of {{COST_PCT:wise:USD:INR:100}} of the transfer; on $1,000 its total cost falls to {{COST_PCT:wise:USD:INR:1000}}. Providers that charge no fee on small transfers usually price through a wider exchange-rate margin instead, so compare the amount that arrives, not the fee.</p>
 <h3>Medium Transfers ($500–$5,000)</h3>
-<p>This is where <strong>Wise</strong> and <strong>Instarem</strong> excel. Wise's 0% markup means you always get the real exchange rate, and their fees scale reasonably. Instarem's low markup (avg 0.42%) with zero fees is also competitive.</p>
+<p>Here the exchange rate starts to outweigh the fee. Wise says it adds no markup to the mid-market rate and charges a visible fee instead; across the corridors we quote it on, we measure its median margin at {{AVG_MARKUP_PCT:wise}}. Remitly's fee on $1,000 to India is {{FEE:remitly:USD:INR:1000}}, and it takes its margin in the rate: a median {{AVG_MARKUP_PCT:remitly}} across its corridors. Neither model is cheaper everywhere: the table below shows who paid the most on six popular routes today.</p>
 <h3>Large Transfers ($5,000+)</h3>
-<p>For large transfers, the exchange rate markup becomes the dominant cost. <strong>Wise</strong>, <strong>OFX</strong>, and <strong>TorFX</strong> are strong options. OFX charges no transfer fees and negotiates better rates for large amounts. TorFX offers rate-matching and dedicated dealers for transfers over $10,000.</p>`,
+<p>For large transfers, the exchange rate markup becomes the dominant cost, and a few tenths of a percent is real money: 0.5% of $10,000 is $50. Currency brokers such as <strong>OFX</strong> and <strong>TorFX</strong> are built for larger transfers, so get their quote as well and compare the amount that arrives with the specialists in our <a href="/send-money">comparison</a>.</p>`,
       },
       {
         heading: "Which Providers Are Cheapest by Corridor?",
-        content: `<p>The cheapest provider varies by corridor. Here are the winners for the most popular routes:</p>
-<ul>
-<li><strong>USD → INR</strong>: Xoom ($0 fee, 0.32% markup) or Remitly ($0 fee, 0.45% markup). See our <a href="/send-money/usa-to-india">USA to India</a> corridor guide.</li>
-<li><strong>USD → PHP</strong>: Remitly or Instarem — both offer near-zero fees. Full details on the <a href="/send-money/usa-to-philippines">USA to Philippines</a> route.</li>
-<li><strong>USD → MXN</strong>: Remitly for small amounts, Wise for $1,000+. Compare options on our <a href="/send-money/usa-to-mexico">USA to Mexico</a> page.</li>
-<li><strong>GBP → EUR</strong>: Wise (0% markup, £1.05 fee) — unbeatable in Europe. See <a href="/send-money/usa-to-europe">UK to Europe</a> options.</li>
-<li><strong>GBP → INR</strong>: Instarem or Wise — both under 0.5% total cost. Full <a href="/send-money/uk-to-india">UK to India</a> comparison available.</li>
-<li><strong>AUD → INR</strong>: Instarem or Remitly — competitive in the Australia corridor</li>
-<li><strong>CAD → INR</strong>: Wise or Remitly. See the <a href="/send-money/canada-to-india">Canada to India</a> corridor page.</li>
-</ul>
+        content: `<p>The cheapest provider varies by corridor, and on many routes from one day to the next. These are the top payouts for 1,000 units of the sending currency in quotes collected {{QUOTE_DATE}}:</p>
+<div class="blog-table-box">
+<table>
+<thead><tr><th>Route</th><th>Top payout today</th><th>Recipient gets</th><th>Gap to the lowest quote</th></tr></thead>
+<tbody>
+<tr><td><a href="/send-money/usa-to-india">USD → INR</a></td><td>{{BEST_PROVIDER:USD:INR:1000}}</td><td>{{BEST_RECEIVE:USD:INR:1000}}</td><td>{{SPREAD:USD:INR:1000}}</td></tr>
+<tr><td><a href="/send-money/usa-to-philippines">USD → PHP</a></td><td>{{BEST_PROVIDER:USD:PHP:1000}}</td><td>{{BEST_RECEIVE:USD:PHP:1000}}</td><td>{{SPREAD:USD:PHP:1000}}</td></tr>
+<tr><td><a href="/send-money/usa-to-mexico">USD → MXN</a></td><td>{{BEST_PROVIDER:USD:MXN:1000}}</td><td>{{BEST_RECEIVE:USD:MXN:1000}}</td><td>{{SPREAD:USD:MXN:1000}}</td></tr>
+<tr><td>GBP → EUR</td><td>{{BEST_PROVIDER:GBP:EUR:1000}}</td><td>{{BEST_RECEIVE:GBP:EUR:1000}}</td><td>{{SPREAD:GBP:EUR:1000}}</td></tr>
+<tr><td><a href="/send-money/uk-to-india">GBP → INR</a></td><td>{{BEST_PROVIDER:GBP:INR:1000}}</td><td>{{BEST_RECEIVE:GBP:INR:1000}}</td><td>{{SPREAD:GBP:INR:1000}}</td></tr>
+<tr><td><a href="/send-money/canada-to-india">CAD → INR</a></td><td>{{BEST_PROVIDER:CAD:INR:1000}}</td><td>{{BEST_RECEIVE:CAD:INR:1000}}</td><td>{{SPREAD:CAD:INR:1000}}</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">"Gap to the lowest quote" is what the recipient would lose with the lowest payout we hold for the same route and amount. <a href="/methodology">How we collect and rank quotes</a>.</p>
+</div>
 <p>Always compare at your exact amount — rankings shift significantly between $100 and $10,000. Use our <a href="/send-money">comparison of providers by destination country</a> with your real transfer details.</p>`,
       },
       {
@@ -338,8 +331,8 @@ const rawBlogPosts: BlogPost[] = [
         content: `<ol>
 <li><strong>Compare at your exact amount</strong> — Use our <a href="/send-money">comparison tool</a> with your real transfer amount, not just the default $1,000.</li>
 <li><strong>Check the mid-market rate</strong> — Google "[currency] to [currency]" to see the real rate, then compare it to what the provider offers. Our <a href="/guides/exchange-rate-markup-explained">guide to exchange rate markups</a> explains exactly how this works.</li>
-<li><strong>Avoid bank transfers</strong> — Banks typically charge 2–4% in hidden markup. Our data shows Chase and Wells Fargo are consistently among the most expensive options.</li>
-<li><strong>Use bank debit</strong> — Paying by bank transfer or direct debit is usually cheaper than card payments. <a href="/companies/wise">Wise</a> charges $7.33 for bank debit vs higher fees for card.</li>
+<li><strong>Avoid sending through your bank</strong> — On the routes where we compare banks with online services, Chase recipients got a median {{BANK_MEDIAN:chase}} less than with the best online option ({{BANK_CORRIDORS:chase}} routes), and Wells Fargo recipients {{BANK_MEDIAN:wells-fargo}} less ({{BANK_CORRIDORS:wells-fargo}} routes).</li>
+<li><strong>Pay from your bank account</strong> — Paying by bank transfer or debit card is usually cheaper than paying by credit card, which some providers charge more for and some card issuers treat as a cash advance.</li>
 <li><strong>Time your transfer</strong> — Exchange rates fluctuate based on central bank decisions and interbank rates like <a href="/guides/how-euribor-affects-euro-transfers">Euribor</a>. Set a rate alert to transfer when the rate is favorable.</li>
 <li><strong>Send larger amounts less frequently</strong> — Some providers have minimum fees, so sending $2,000 once is cheaper than $500 four times.</li>
 </ol>
@@ -347,7 +340,7 @@ const rawBlogPosts: BlogPost[] = [
       },
       {
         heading: "Sources & Methodology",
-        content: `<p>External sources include the <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">World Bank Remittance Prices Worldwide database</a>, provider-published fee schedules, and regulatory filings with the <a href="https://www.fca.org.uk/" target="_blank" rel="noopener noreferrer">FCA</a> and <a href="https://www.fincen.gov/" target="_blank" rel="noopener noreferrer">FinCEN</a>.</p>`,
+        content: `<p>Provider figures on this page are our own measurements: quotes collected every {{REFRESH_HOURS}} hours from providers' own calculators and comparison feeds, restated as what the recipient gets for the amount sent (<a href="/methodology">methodology</a>). External sources include the <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">World Bank Remittance Prices Worldwide database</a>, provider-published fee schedules, and regulatory filings with the <a href="https://www.fca.org.uk/" target="_blank" rel="noopener noreferrer">FCA</a> and <a href="https://www.fincen.gov/" target="_blank" rel="noopener noreferrer">FinCEN</a>.</p>`,
       },
     ],
     faqs: [
@@ -359,7 +352,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "Are bank transfers cheaper than money transfer services?",
         answer:
-          "No. Banks are consistently the most expensive option. Our data shows that banks like Chase and Wells Fargo charge 2–4% in hidden <a href=\"/guides/exchange-rate-markup-explained\">exchange rate markups</a>, while dedicated transfer services like <a href=\"/companies/wise\">Wise</a> charge 0–0.5%. On a $1,000 transfer, this difference can mean $20–$40 less received.",
+          "No. Across every corridor we price at $1,000, banks cost {{AVG_BANK_COST}} on average against {{AVG_SPECIALIST_COST}} for specialist transfer services. Much of a bank's cost sits in its <a href=\"/guides/exchange-rate-markup-explained\">exchange rate markup</a> rather than the fee it shows, so compare the amount your recipient gets, not the fee.",
       },
       {
         question: "Is it cheaper to send a large amount or multiple small amounts?",
@@ -5049,7 +5042,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Business",
     readTime: "14 min read",
     publishedAt: "2026-03-16",
-    updatedAt: "2026-03-16",
+    updatedAt: "2026-12-07",
     author: "Ahsan Mukhtar",
     tags: ["business", "B2B payments", "Wise Business", "OFX", "Revolut Business", "provider review", "batch payments", "FX management"],
     featuredImage: "/images/blog/business-international-payments.jpg",
@@ -5250,7 +5243,8 @@ const rawBlogPosts: BlogPost[] = [
       },
       {
         heading: "InstaReM (Nium) Business",
-        content: `<p><strong>Overview:</strong> <a href="/companies/instarem">InstaReM</a> is a Singapore-based fintech that rebranded its B2B arm to Nium. It's particularly strong in Asia-Pacific corridors — if your business makes regular payments to India, Singapore, Malaysia, or other APAC countries, InstaReM often offers the best rates.</p>
+        content: `<p class="blog-footnote"><strong>Suspended since 3 December 2026.</strong> Instarem stopped transfers, account access and Amaze card payments on 3–5 December after it identified “irregular activity” in its systems, and on 7 December it had not said when service would return (<a href="/news/instarem-suspended-taptap-send-outage-2026">what happened</a>). We have removed it from our comparisons until it quotes again. Check that it is sending money before you choose it.</p>
+<p><strong>Overview:</strong> <a href="/companies/instarem">InstaReM</a> is the Singapore money transfer service of Nium, which also sells business payments under the Nium name. It is built around Asia-Pacific corridors — payments to India, Singapore, Malaysia and other APAC countries.</p>
 
 <h3>Pricing</h3>
 <p>Low fees with competitive exchange rates, especially on Asian currency pairs. InstaReM also offers an InstaPoints rewards program that provides cashback on transfers.</p>
@@ -5271,7 +5265,7 @@ const rawBlogPosts: BlogPost[] = [
 <p>Less well-known in Western markets. Fewer accounting integrations than Wise. Limited forward contract options compared to OFX or TorFX.</p>
 
 <h3>Verdict</h3>
-<p><strong>Strong choice for businesses focused on Asia-Pacific corridors.</strong> If APAC is where your money goes, InstaReM should be on your shortlist alongside Wise. <a href="/companies/instarem">Read our full InstaReM review →</a></p>`,
+<p><strong>A choice for businesses focused on Asia-Pacific corridors once its service is back.</strong> If APAC is where your money goes, compare it with Wise when it quotes again. <a href="/companies/instarem">Read our full InstaReM review →</a></p>`,
       },
       {
         heading: "Comparison Table: All Business Providers at a Glance",
