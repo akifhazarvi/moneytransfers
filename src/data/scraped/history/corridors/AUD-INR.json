@@ -22920,10 +22920,10 @@
         "receiveAmount": 6028.72
       },
       "ria": {
-        "rate": 60.775,
+        "rate": 60.6504,
         "fee": 2.89,
-        "markup": 0.23,
-        "receiveAmount": 5901.86
+        "markup": 0.43,
+        "receiveAmount": 5889.76
       },
       "taptap-send": {
         "rate": 61,
@@ -22978,6 +22978,30 @@
         "fee": 1.42,
         "markup": 0.09,
         "receiveAmount": 5999.73
+      },
+      "moneygram": {
+        "rate": 60.5213,
+        "fee": 1.49,
+        "markup": 0.56,
+        "receiveAmount": 5961.95
+      },
+      "currencyfair": {
+        "rate": 60.4255,
+        "fee": 1.99,
+        "markup": 0.72,
+        "receiveAmount": 5922.3
+      },
+      "paysend": {
+        "rate": 60.6769,
+        "fee": 0,
+        "markup": 0.31,
+        "receiveAmount": 6067.69
+      },
+      "revolut": {
+        "rate": 60.6336,
+        "fee": 0.41,
+        "markup": 0.38,
+        "receiveAmount": 6038.5
       }
     }
   }

@@ -9691,6 +9691,42 @@
         "fee": 0,
         "markup": -0.15,
         "receiveAmount": 4897.9
+      },
+      "moneygram": {
+        "rate": 48.4118,
+        "fee": 0.99,
+        "markup": 1.04,
+        "receiveAmount": 4793.25
+      },
+      "western-union": {
+        "rate": 48.3966,
+        "fee": 0.99,
+        "markup": 1.07,
+        "receiveAmount": 4791.75
+      },
+      "profee": {
+        "rate": 48.2517,
+        "fee": 1.7,
+        "markup": 1.37,
+        "receiveAmount": 4743.14
+      },
+      "paysend": {
+        "rate": 48.6892,
+        "fee": 1.5,
+        "markup": 0.47,
+        "receiveAmount": 4795.89
+      },
+      "revolut": {
+        "rate": 48.3143,
+        "fee": 0,
+        "markup": 1.24,
+        "receiveAmount": 4831.43
+      },
+      "wise": {
+        "rate": 48.7842,
+        "fee": 2.2,
+        "markup": 0.28,
+        "receiveAmount": 4771.09
       }
     }
   }

@@ -8924,6 +8924,30 @@
         "fee": 8.45,
         "markup": 0.05,
         "receiveAmount": 1082.97
+      },
+      "moneygram": {
+        "rate": 11.6863,
+        "fee": 8,
+        "markup": 1.19,
+        "receiveAmount": 1075.14
+      },
+      "skrill": {
+        "rate": 11.2546,
+        "fee": 0,
+        "markup": 4.84,
+        "receiveAmount": 1125.46
+      },
+      "western-union": {
+        "rate": 11.7709,
+        "fee": 5,
+        "markup": 0.48,
+        "receiveAmount": 1118.24
+      },
+      "currencyfair": {
+        "rate": 11.743,
+        "fee": 10.22,
+        "markup": 0.71,
+        "receiveAmount": 1054.29
       }
     }
   }

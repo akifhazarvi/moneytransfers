@@ -15335,10 +15335,10 @@
     "date": "2026-12-08",
     "providers": {
       "ria": {
-        "rate": 146.906,
+        "rate": 146.47,
         "fee": 1.9,
-        "markup": 1.02,
-        "receiveAmount": 14411.46
+        "markup": 1.31,
+        "receiveAmount": 14368.69
       },
       "taptap-send": {
         "rate": 147.25,
@@ -15375,6 +15375,30 @@
         "fee": 2.97,
         "markup": 0.03,
         "receiveAmount": 14396.83
+      },
+      "moneygram": {
+        "rate": 146.914,
+        "fee": 1.99,
+        "markup": 0.91,
+        "receiveAmount": 14399.02
+      },
+      "worldremit": {
+        "rate": 146.204,
+        "fee": 0.99,
+        "markup": 1.39,
+        "receiveAmount": 14475.65
+      },
+      "xe": {
+        "rate": 146.544,
+        "fee": 4,
+        "markup": 1.16,
+        "receiveAmount": 14068.2
+      },
+      "paysend": {
+        "rate": 148.118,
+        "fee": 1.99,
+        "markup": 0.1,
+        "receiveAmount": 14517.01
       }
     }
   }

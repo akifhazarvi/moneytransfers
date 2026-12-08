@@ -20850,10 +20850,10 @@
         "receiveAmount": 6347.13
       },
       "ria": {
-        "rate": 64.6573,
+        "rate": 64.5792,
         "fee": 1.9,
-        "markup": 0.62,
-        "receiveAmount": 6342.89
+        "markup": 0.74,
+        "receiveAmount": 6335.22
       },
       "taptap-send": {
         "rate": 65,
@@ -20908,6 +20908,30 @@
         "fee": 2.59,
         "markup": 0.06,
         "receiveAmount": 6333.89
+      },
+      "moneygram": {
+        "rate": 64.335,
+        "fee": 3.99,
+        "markup": 0.92,
+        "receiveAmount": 6176.8
+      },
+      "xe": {
+        "rate": 64.8067,
+        "fee": 1.99,
+        "markup": 0.19,
+        "receiveAmount": 6351.7
+      },
+      "paysend": {
+        "rate": 64.6482,
+        "fee": 0,
+        "markup": 0.44,
+        "receiveAmount": 6464.82
+      },
+      "koho": {
+        "rate": 64.8731,
+        "fee": 1.24,
+        "markup": 0.09,
+        "receiveAmount": 6406.87
       }
     }
   }

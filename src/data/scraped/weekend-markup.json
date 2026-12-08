@@ -4,9 +4,9 @@
     "from": "2026-03-10",
     "to": "2026-12-08"
   },
-  "observations": 8602990,
-  "skipped": 857750,
-  "snapshots": 697,
+  "observations": 8615855,
+  "skipped": 859433,
+  "snapshots": 698,
   "byDayOfWeek": [
     {
       "day": "Sun",
@@ -16,25 +16,25 @@
     },
     {
       "day": "Mon",
-      "n": 1091668,
+      "n": 1091682,
       "mean": 1.691,
       "median": 1.102
     },
     {
       "day": "Tue",
-      "n": 981622,
-      "mean": 1.548,
+      "n": 994242,
+      "mean": 1.55,
       "median": 1.008
     },
     {
       "day": "Wed",
-      "n": 1300004,
+      "n": 1300214,
       "mean": 1.455,
       "median": 0.983
     },
     {
       "day": "Thu",
-      "n": 1037225,
+      "n": 1037246,
       "mean": 1.592,
       "median": 1.044
     },
@@ -62,63 +62,63 @@
       "weekday": 1.74,
       "weekend": 2.88,
       "premiumPp": 1.15,
-      "n": 5773
+      "n": 5781
     },
     {
       "slug": "china-construction-bank-hk",
       "weekday": 3.45,
       "weekend": 4.39,
       "premiumPp": 0.94,
-      "n": 6348
-    },
-    {
-      "slug": "uob",
-      "weekday": 3.26,
-      "weekend": 4.19,
-      "premiumPp": 0.93,
-      "n": 1782
+      "n": 6360
     },
     {
       "slug": "national-australia-bank",
       "weekday": 2.73,
       "weekend": 3.6,
       "premiumPp": 0.87,
-      "n": 15757
+      "n": 15790
+    },
+    {
+      "slug": "uob",
+      "weekday": 3.39,
+      "weekend": 4.19,
+      "premiumPp": 0.8,
+      "n": 1819
     },
     {
       "slug": "santander-uk",
-      "weekday": 7.06,
+      "weekday": 7.07,
       "weekend": 7.77,
       "premiumPp": 0.7,
-      "n": 11238
+      "n": 11259
     },
     {
       "slug": "nab",
       "weekday": 2.68,
       "weekend": 3.37,
       "premiumPp": 0.69,
-      "n": 11567
+      "n": 11585
     },
     {
       "slug": "hang-seng",
-      "weekday": 3.35,
+      "weekday": 3.36,
       "weekend": 4.04,
       "premiumPp": 0.68,
-      "n": 7766
+      "n": 7781
     },
     {
       "slug": "hsbc-australia",
       "weekday": 3.54,
       "weekend": 4.22,
       "premiumPp": 0.68,
-      "n": 6054
+      "n": 6066
     },
     {
       "slug": "hsbc-hk",
       "weekday": 3.08,
       "weekend": 3.74,
-      "premiumPp": 0.66,
-      "n": 10535
+      "premiumPp": 0.65,
+      "n": 10555
     },
     {
       "slug": "ocbc-wing-hang-bank",
@@ -132,14 +132,14 @@
       "weekday": 3.6,
       "weekend": 4.16,
       "premiumPp": 0.56,
-      "n": 325545
+      "n": 326138
     },
     {
       "slug": "scotiabank",
       "weekday": 3.23,
       "weekend": 3.75,
       "premiumPp": 0.52,
-      "n": 1463
+      "n": 1464
     },
     {
       "slug": "citibank-singapore",
@@ -160,42 +160,42 @@
       "weekday": 6.35,
       "weekend": 6.74,
       "premiumPp": 0.39,
-      "n": 4149
+      "n": 4158
     },
     {
       "slug": "monese",
       "weekday": 1.22,
       "weekend": 1.58,
       "premiumPp": 0.36,
-      "n": 46745
+      "n": 46825
     },
     {
       "slug": "lacaixa",
-      "weekday": 6.47,
+      "weekday": 6.48,
       "weekend": 6.82,
       "premiumPp": 0.35,
-      "n": 16963
+      "n": 17009
     },
     {
       "slug": "xe-money-transfer-fx",
-      "weekday": 1.05,
+      "weekday": 1.06,
       "weekend": 1.36,
-      "premiumPp": 0.31,
-      "n": 14021
+      "premiumPp": 0.3,
+      "n": 14045
     },
     {
       "slug": "pandaremit",
       "weekday": 0.58,
       "weekend": 0.87,
       "premiumPp": 0.29,
-      "n": 24659
+      "n": 24704
     },
     {
       "slug": "migros",
       "weekday": 5.41,
       "weekend": 5.69,
       "premiumPp": 0.28,
-      "n": 11660
+      "n": 11683
     },
     {
       "slug": "starling",
@@ -209,98 +209,105 @@
       "weekday": 3.46,
       "weekend": 3.7,
       "premiumPp": 0.24,
-      "n": 18755
+      "n": 18807
     },
     {
       "slug": "banco-santander-es",
       "weekday": 2.3,
       "weekend": 2.51,
       "premiumPp": 0.21,
-      "n": 3249
+      "n": 3263
     },
     {
       "slug": "sparkasse",
-      "weekday": 5.76,
+      "weekday": 5.77,
       "weekend": 5.96,
-      "premiumPp": 0.2,
-      "n": 12670
+      "premiumPp": 0.19,
+      "n": 12702
     },
     {
       "slug": "commonwealth-bank-of-australia",
       "weekday": 4.23,
       "weekend": 4.37,
       "premiumPp": 0.15,
-      "n": 17999
+      "n": 18035
     },
     {
       "slug": "kiwibank",
       "weekday": 2.03,
       "weekend": 2.17,
       "premiumPp": 0.15,
-      "n": 4205
+      "n": 4211
     },
     {
       "slug": "hsbc",
       "weekday": 1.92,
       "weekend": 2.06,
       "premiumPp": 0.14,
-      "n": 50178
+      "n": 50265
     },
     {
       "slug": "rbc",
       "weekday": 2.88,
       "weekend": 3.01,
       "premiumPp": 0.13,
-      "n": 7317
+      "n": 7328
     },
     {
       "slug": "paysend",
       "weekday": 0.82,
       "weekend": 0.94,
       "premiumPp": 0.12,
-      "n": 68018
+      "n": 68120
     },
     {
       "slug": "state-bank-of-india",
       "weekday": 1.33,
       "weekend": 1.44,
       "premiumPp": 0.11,
-      "n": 13816
+      "n": 13845
     },
     {
       "slug": "hsbc-singapore",
       "weekday": 1.35,
       "weekend": 1.45,
       "premiumPp": 0.11,
-      "n": 11802
+      "n": 11826
     },
     {
       "slug": "chase-us",
       "weekday": 3.72,
       "weekend": 3.83,
       "premiumPp": 0.11,
-      "n": 7023
+      "n": 7035
     },
     {
       "slug": "koho",
       "weekday": 0.05,
       "weekend": 0.15,
       "premiumPp": 0.09,
-      "n": 2598
+      "n": 2602
+    },
+    {
+      "slug": "abn-amro-bank",
+      "weekday": 3.8,
+      "weekend": 3.89,
+      "premiumPp": 0.09,
+      "n": 19079
     },
     {
       "slug": "sabadell",
       "weekday": 6.08,
       "weekend": 6.17,
       "premiumPp": 0.09,
-      "n": 12684
+      "n": 12720
     },
     {
       "slug": "commonwealth-bank",
       "weekday": 3.86,
       "weekend": 3.94,
       "premiumPp": 0.08,
-      "n": 22834
+      "n": 22868
     },
     {
       "slug": "singx",
@@ -310,32 +317,25 @@
       "n": 3622
     },
     {
-      "slug": "abn-amro-bank",
-      "weekday": 3.81,
-      "weekend": 3.89,
-      "premiumPp": 0.08,
-      "n": 19025
-    },
-    {
       "slug": "chase",
       "weekday": 3.11,
       "weekend": 3.18,
       "premiumPp": 0.07,
-      "n": 6587
+      "n": 6597
     },
     {
       "slug": "hdfc-bank",
       "weekday": 2.61,
       "weekend": 2.68,
       "premiumPp": 0.07,
-      "n": 12600
+      "n": 12630
     },
     {
       "slug": "revolut-money-transfer",
       "weekday": 0.55,
       "weekend": 0.62,
       "premiumPp": 0.06,
-      "n": 44822
+      "n": 44897
     },
     {
       "slug": "unplex",
@@ -346,31 +346,24 @@
     },
     {
       "slug": "mukuru",
-      "weekday": 2.45,
+      "weekday": 2.46,
       "weekend": 2.51,
       "premiumPp": 0.05,
-      "n": 9706
+      "n": 9718
     },
     {
       "slug": "e-and-money",
       "weekday": -0.06,
       "weekend": -0.01,
       "premiumPp": 0.05,
-      "n": 5166
-    },
-    {
-      "slug": "rbs",
-      "weekday": 2.4,
-      "weekend": 2.44,
-      "premiumPp": 0.04,
-      "n": 33339
+      "n": 5187
     },
     {
       "slug": "wells-fargo-expresssend",
       "weekday": 0.99,
       "weekend": 1.03,
       "premiumPp": 0.04,
-      "n": 5028
+      "n": 5040
     },
     {
       "slug": "bank-of-america",
@@ -384,56 +377,63 @@
       "weekday": 2.41,
       "weekend": 2.44,
       "premiumPp": 0.03,
-      "n": 33339
+      "n": 33397
+    },
+    {
+      "slug": "rbs",
+      "weekday": 2.41,
+      "weekend": 2.44,
+      "premiumPp": 0.03,
+      "n": 33397
     },
     {
       "slug": "lloyds",
       "weekday": 4.06,
       "weekend": 4.09,
       "premiumPp": 0.03,
-      "n": 25541
+      "n": 25582
     },
     {
       "slug": "commerzbank",
       "weekday": 3.58,
       "weekend": 3.61,
       "premiumPp": 0.03,
-      "n": 20840
+      "n": 20879
     },
     {
       "slug": "xe-money-transfer",
       "weekday": 0.93,
       "weekend": 0.97,
       "premiumPp": 0.03,
-      "n": 39408
+      "n": 39478
     },
     {
       "slug": "bnp",
       "weekday": 1.96,
       "weekend": 1.98,
       "premiumPp": 0.03,
-      "n": 2190
+      "n": 2220
     },
     {
       "slug": "paypal",
       "weekday": 4.96,
       "weekend": 4.98,
       "premiumPp": 0.02,
-      "n": 154588
+      "n": 154889
     },
     {
       "slug": "wells-fargo",
       "weekday": 3.13,
       "weekend": 3.14,
       "premiumPp": 0.01,
-      "n": 18020
+      "n": 18049
     },
     {
       "slug": "worldremit",
       "weekday": 1.1,
       "weekend": 1.11,
       "premiumPp": 0.01,
-      "n": 175473
+      "n": 175825
     },
     {
       "slug": "halifax",
@@ -444,52 +444,52 @@
     },
     {
       "slug": "nationwide",
-      "weekday": 3.73,
+      "weekday": 3.74,
       "weekend": 3.74,
       "premiumPp": 0.01,
-      "n": 34941
+      "n": 35001
     },
     {
       "slug": "hsbc-sg",
       "weekday": 0.82,
       "weekend": 0.83,
       "premiumPp": 0.01,
-      "n": 5630
+      "n": 5638
     },
     {
       "slug": "united-overseas-bank",
       "weekday": 2.49,
       "weekend": 2.5,
       "premiumPp": 0.01,
-      "n": 1289
+      "n": 1291
     },
     {
       "slug": "taptap-send",
-      "weekday": 1.28,
+      "weekday": 1.27,
       "weekend": 1.29,
       "premiumPp": 0.01,
-      "n": 3832606
+      "n": 3837256
     },
     {
       "slug": "bnp-paribas",
       "weekday": 2.18,
       "weekend": 2.19,
       "premiumPp": 0.01,
-      "n": 26907
+      "n": 26982
     },
     {
       "slug": "instarem",
       "weekday": 0.76,
       "weekend": 0.76,
       "premiumPp": 0,
-      "n": 368374
+      "n": 368901
     },
     {
       "slug": "western-union",
       "weekday": 1.73,
       "weekend": 1.73,
       "premiumPp": 0,
-      "n": 439001
+      "n": 439926
     },
     {
       "slug": "zkb",
@@ -503,147 +503,147 @@
       "weekday": 4.13,
       "weekend": 4.13,
       "premiumPp": 0,
-      "n": 1507
+      "n": 1510
     },
     {
       "slug": "ing-de",
       "weekday": 1.34,
       "weekend": 1.34,
       "premiumPp": 0,
-      "n": 2516
-    },
-    {
-      "slug": "deutsche-bank",
-      "weekday": 3.93,
-      "weekend": 3.91,
-      "premiumPp": -0.01,
-      "n": 29718
+      "n": 2522
     },
     {
       "slug": "bmo",
       "weekday": 4.34,
       "weekend": 4.33,
       "premiumPp": -0.01,
-      "n": 22277
+      "n": 22320
     },
     {
       "slug": "auckland-savings-bank-nz",
       "weekday": 1.73,
       "weekend": 1.73,
       "premiumPp": -0.01,
-      "n": 3605
+      "n": 3613
     },
     {
       "slug": "xe",
       "weekday": 0.61,
       "weekend": 0.6,
       "premiumPp": -0.01,
-      "n": 48094
+      "n": 48165
     },
     {
       "slug": "currencyfair",
       "weekday": 0.72,
       "weekend": 0.7,
       "premiumPp": -0.01,
-      "n": 57479
+      "n": 57569
     },
     {
       "slug": "torfx",
       "weekday": 0.78,
       "weekend": 0.77,
       "premiumPp": -0.01,
-      "n": 13539
+      "n": 13559
     },
     {
       "slug": "chase-bank",
       "weekday": 3.26,
       "weekend": 3.25,
       "premiumPp": -0.01,
-      "n": 2488
+      "n": 2492
     },
     {
       "slug": "santander",
       "weekday": 3.02,
       "weekend": 3.01,
       "premiumPp": -0.01,
-      "n": 12420
+      "n": 12440
     },
     {
       "slug": "royal-bank-of-canada",
       "weekday": 2.81,
       "weekend": 2.8,
       "premiumPp": -0.01,
-      "n": 10181
+      "n": 10205
     },
     {
       "slug": "xoom",
-      "weekday": 2.9,
+      "weekday": 2.89,
       "weekend": 2.88,
       "premiumPp": -0.02,
-      "n": 234508
+      "n": 235059
     },
     {
       "slug": "wise",
       "weekday": 0.62,
       "weekend": 0.6,
       "premiumPp": -0.02,
-      "n": 602906
+      "n": 603924
+    },
+    {
+      "slug": "deutsche-bank",
+      "weekday": 3.93,
+      "weekend": 3.91,
+      "premiumPp": -0.02,
+      "n": 29781
     },
     {
       "slug": "unicredit",
       "weekday": 6.61,
       "weekend": 6.59,
       "premiumPp": -0.02,
-      "n": 6528
+      "n": 6550
     },
     {
       "slug": "barclays",
       "weekday": 2.74,
       "weekend": 2.71,
       "premiumPp": -0.03,
-      "n": 35644
+      "n": 35707
     },
     {
       "slug": "td-bank",
       "weekday": 3.38,
       "weekend": 3.35,
       "premiumPp": -0.03,
-      "n": 18888
+      "n": 18923
     },
     {
       "slug": "anz",
       "weekday": 3.59,
       "weekend": 3.55,
       "premiumPp": -0.04,
-      "n": 30377
+      "n": 30432
     },
     {
       "slug": "sendwave",
       "weekday": 0.62,
       "weekend": 0.58,
       "premiumPp": -0.04,
-      "n": 29288
+      "n": 29332
     },
     {
       "slug": "skyremit",
       "weekday": 0.55,
       "weekend": 0.5,
       "premiumPp": -0.04,
-      "n": 202104
+      "n": 202120
     },
     {
       "slug": "moneycorp",
       "weekday": 2.53,
       "weekend": 2.48,
       "premiumPp": -0.05,
-      "n": 6653
+      "n": 6664
     },
     {
       "slug": "lemfi",
       "weekday": 0.59,
       "weekend": 0.54,
       "premiumPp": -0.05,
-      "n": 97289
+      "n": 97462
     },
     {
       "slug": "westpac",
@@ -657,28 +657,28 @@
       "weekday": 1.09,
       "weekend": 1.03,
       "premiumPp": -0.06,
-      "n": 92295
+      "n": 92444
     },
     {
       "slug": "skrill",
       "weekday": 3.2,
       "weekend": 3.13,
-      "premiumPp": -0.07,
-      "n": 80936
+      "premiumPp": -0.08,
+      "n": 81062
     },
     {
       "slug": "currencies-direct",
       "weekday": 2.02,
       "weekend": 1.95,
       "premiumPp": -0.08,
-      "n": 14139
+      "n": 14160
     },
     {
       "slug": "boss-money",
       "weekday": 1.09,
       "weekend": 1.01,
       "premiumPp": -0.08,
-      "n": 19731
+      "n": 19759
     },
     {
       "slug": "dahabshiil",
@@ -692,14 +692,14 @@
       "weekday": -0.11,
       "weekend": -0.2,
       "premiumPp": -0.09,
-      "n": 12332
+      "n": 12346
     },
     {
       "slug": "westpac-nz",
       "weekday": 2.28,
       "weekend": 2.15,
       "premiumPp": -0.13,
-      "n": 5421
+      "n": 5429
     },
     {
       "slug": "taptapsend",
@@ -713,28 +713,28 @@
       "weekday": 1.07,
       "weekend": 0.94,
       "premiumPp": -0.13,
-      "n": 10754
+      "n": 10770
     },
     {
       "slug": "moneygram",
       "weekday": 1.15,
       "weekend": 1.01,
       "premiumPp": -0.14,
-      "n": 104076
+      "n": 104268
     },
     {
       "slug": "al-ansari-exchange",
       "weekday": 0.72,
       "weekend": 0.57,
       "premiumPp": -0.15,
-      "n": 3690
+      "n": 3705
     },
     {
       "slug": "remitly",
       "weekday": 1.26,
       "weekend": 1.08,
       "premiumPp": -0.18,
-      "n": 519827
+      "n": 520758
     },
     {
       "slug": "bnc",
@@ -748,51 +748,51 @@
       "weekday": 2.32,
       "weekend": 2.13,
       "premiumPp": -0.18,
-      "n": 1976
+      "n": 1979
     },
     {
       "slug": "bbva",
-      "weekday": 2.66,
+      "weekday": 2.65,
       "weekend": 2.39,
-      "premiumPp": -0.27,
-      "n": 6366
+      "premiumPp": -0.26,
+      "n": 6388
     },
     {
       "slug": "postfinance",
-      "weekday": 3.72,
+      "weekday": 3.71,
       "weekend": 3.13,
       "premiumPp": -0.59,
-      "n": 5278
+      "n": 5281
     },
     {
       "slug": "ocbc",
       "weekday": 3.29,
       "weekend": 2.63,
       "premiumPp": -0.66,
-      "n": 4979
+      "n": 5015
     }
   ],
   "quarantined": [
     {
       "slug": "bank-of-east-asia",
-      "weekday": 7.18,
+      "weekday": 7.19,
       "weekend": 8.35,
-      "premiumPp": 1.17,
-      "n": 6348
+      "premiumPp": 1.16,
+      "n": 6360
     },
     {
       "slug": "la-banque-postale",
       "weekday": 9.2,
       "weekend": 9.19,
       "premiumPp": 0,
-      "n": 9049
+      "n": 9075
     },
     {
       "slug": "pnb-europe",
-      "weekday": 20.22,
+      "weekday": 20.21,
       "weekend": 18.97,
       "premiumPp": -1.24,
-      "n": 2656
+      "n": 2660
     }
   ]
 }

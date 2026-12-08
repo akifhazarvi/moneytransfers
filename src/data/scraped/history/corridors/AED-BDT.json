@@ -6368,6 +6368,18 @@
         "fee": 0,
         "markup": -0.28,
         "receiveAmount": 3410
+      },
+      "paysend": {
+        "rate": 33.3049,
+        "fee": 9,
+        "markup": 1.88,
+        "receiveAmount": 3030.75
+      },
+      "wise": {
+        "rate": 33.9355,
+        "fee": 9.9,
+        "markup": 0.02,
+        "receiveAmount": 3057.59
       }
     }
   }

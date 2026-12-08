@@ -7328,6 +7328,24 @@
         "fee": 0,
         "markup": 1.46,
         "receiveAmount": 1720
+      },
+      "currencyfair": {
+        "rate": 17.35,
+        "fee": 34.61,
+        "markup": 0.74,
+        "receiveAmount": 1134.52
+      },
+      "paysend": {
+        "rate": 17.4356,
+        "fee": 9,
+        "markup": 0.25,
+        "receiveAmount": 1586.64
+      },
+      "wise": {
+        "rate": 17.4785,
+        "fee": 4.17,
+        "markup": 0.01,
+        "receiveAmount": 1674.96
       }
     }
   }

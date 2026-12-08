@@ -16752,10 +16752,10 @@
     "date": "2026-12-08",
     "providers": {
       "ria": {
-        "rate": 330.828,
+        "rate": 330.826,
         "fee": 1.9,
         "markup": 0.62,
-        "receiveAmount": 32454.19
+        "receiveAmount": 32453.99
       },
       "taptap-send": {
         "rate": 330,
@@ -16792,6 +16792,36 @@
         "fee": 2.32,
         "markup": -0.02,
         "receiveAmount": 32522.56
+      },
+      "moneygram": {
+        "rate": 331.87,
+        "fee": 1.99,
+        "markup": 0.36,
+        "receiveAmount": 32526.58
+      },
+      "xe": {
+        "rate": 329.993,
+        "fee": 4,
+        "markup": 0.93,
+        "receiveAmount": 31679.33
+      },
+      "paysend": {
+        "rate": 332.19,
+        "fee": 1.99,
+        "markup": 0.27,
+        "receiveAmount": 32557.94
+      },
+      "sendwave": {
+        "rate": 329.698,
+        "fee": 0,
+        "markup": 1.02,
+        "receiveAmount": 32969.77
+      },
+      "revolut": {
+        "rate": 331.799,
+        "fee": 0.75,
+        "markup": 0.38,
+        "receiveAmount": 32931.07
       }
     }
   }

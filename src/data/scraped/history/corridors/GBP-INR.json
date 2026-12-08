@@ -38994,10 +38994,10 @@
     "date": "2026-12-08",
     "providers": {
       "moneygram": {
-        "rate": 120.47,
+        "rate": 120.269,
         "fee": 1.49,
-        "markup": -0.02,
-        "receiveAmount": 11867.46
+        "markup": 0.05,
+        "receiveAmount": 11847.7
       },
       "hsbc": {
         "rate": 119.187,
@@ -39006,16 +39006,16 @@
         "receiveAmount": 11918.75
       },
       "sbi": {
-        "rate": 117.191,
+        "rate": 117.079,
         "fee": 7.08,
         "markup": 2.7,
-        "receiveAmount": 10889.39
+        "receiveAmount": 10878.98
       },
       "xe": {
-        "rate": 120.12,
+        "rate": 119.484,
         "fee": 1.99,
-        "markup": 0.27,
-        "receiveAmount": 11772.93
+        "markup": 0.7,
+        "receiveAmount": 11710.68
       },
       "western-union": {
         "rate": 119.835,
@@ -39024,22 +39024,22 @@
         "receiveAmount": 11744.99
       },
       "ofx": {
-        "rate": 115.254,
+        "rate": 115.141,
         "fee": 0,
         "markup": 4.31,
-        "receiveAmount": 11525.37
+        "receiveAmount": 11514.09
       },
       "currencyfair": {
-        "rate": 119.586,
+        "rate": 119.428,
         "fee": 1,
-        "markup": 0.71,
-        "receiveAmount": 11839.02
+        "markup": 0.75,
+        "receiveAmount": 11823.37
       },
       "transfergo": {
-        "rate": 120.236,
+        "rate": 120.1,
         "fee": 0,
-        "markup": 0.17,
-        "receiveAmount": 12023.62
+        "markup": 0.19,
+        "receiveAmount": 12010
       },
       "worldremit": {
         "rate": 120.53,
@@ -39048,16 +39048,16 @@
         "receiveAmount": 11933.68
       },
       "mukuru": {
-        "rate": 116.63,
+        "rate": 116.36,
         "fee": 2.99,
-        "markup": 3.17,
-        "receiveAmount": 11314.28
+        "markup": 3.3,
+        "receiveAmount": 11288.08
       },
       "paysend": {
-        "rate": 120.196,
+        "rate": 119.991,
         "fee": 0,
-        "markup": 0.21,
-        "receiveAmount": 12019.6
+        "markup": 0.28,
+        "receiveAmount": 11999.13
       },
       "remitly": {
         "rate": 120.2,
@@ -39066,16 +39066,16 @@
         "receiveAmount": 11780.8
       },
       "revolut": {
-        "rate": 119.885,
+        "rate": 119.802,
         "fee": 0.35,
-        "markup": 0.46,
-        "receiveAmount": 11946.49
+        "markup": 0.44,
+        "receiveAmount": 11938.3
       },
       "ria": {
-        "rate": 120.71,
+        "rate": 120.32,
         "fee": 1.5,
-        "markup": -0.18,
-        "receiveAmount": 11889.94
+        "markup": 0.14,
+        "receiveAmount": 11851.52
       },
       "taptap-send": {
         "rate": 120.4,

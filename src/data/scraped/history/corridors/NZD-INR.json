@@ -13116,10 +13116,10 @@
     "date": "2026-12-08",
     "providers": {
       "ria": {
-        "rate": 49.348,
+        "rate": 49.4552,
         "fee": 1.99,
-        "markup": 1.48,
-        "receiveAmount": 4836.59
+        "markup": 1.27,
+        "receiveAmount": 4847.1
       },
       "auckland-savings-bank-nz": {
         "rate": 49.1061,
@@ -13144,6 +13144,30 @@
         "fee": 1.78,
         "markup": 0.05,
         "receiveAmount": 4917.42
+      },
+      "moneygram": {
+        "rate": 48.6651,
+        "fee": 4.99,
+        "markup": 2.75,
+        "receiveAmount": 4623.67
+      },
+      "western-union": {
+        "rate": 49.2911,
+        "fee": 1.2,
+        "markup": 1.5,
+        "receiveAmount": 4869.96
+      },
+      "remitly": {
+        "rate": 49.36,
+        "fee": 2.99,
+        "markup": 1.36,
+        "receiveAmount": 4788.41
+      },
+      "revolut": {
+        "rate": 49.8697,
+        "fee": 0.75,
+        "markup": 0.34,
+        "receiveAmount": 4949.57
       }
     }
   }

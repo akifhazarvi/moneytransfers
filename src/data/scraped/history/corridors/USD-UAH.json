@@ -6715,6 +6715,30 @@
         "fee": 0,
         "markup": -0.13,
         "receiveAmount": 4503.7
+      },
+      "moneygram": {
+        "rate": 43.4626,
+        "fee": 1.99,
+        "markup": 3.55,
+        "receiveAmount": 4259.77
+      },
+      "western-union": {
+        "rate": 44.0217,
+        "fee": 11,
+        "markup": 2.31,
+        "receiveAmount": 3917.93
+      },
+      "paysend": {
+        "rate": 44.9818,
+        "fee": 1.99,
+        "markup": 0.18,
+        "receiveAmount": 4408.67
+      },
+      "wise": {
+        "rate": 44.95,
+        "fee": 7.94,
+        "markup": 0.25,
+        "receiveAmount": 4138.1
       }
     }
   }

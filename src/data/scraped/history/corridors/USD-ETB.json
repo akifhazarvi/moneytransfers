@@ -13438,6 +13438,36 @@
         "fee": 8.21,
         "markup": 0.21,
         "receiveAmount": 14818.58
+      },
+      "moneygram": {
+        "rate": 175.148,
+        "fee": 4,
+        "markup": -6.44,
+        "receiveAmount": 16814.16
+      },
+      "boss-money": {
+        "rate": 173.264,
+        "fee": 2.49,
+        "markup": -5.29,
+        "receiveAmount": 16894.97
+      },
+      "worldremit": {
+        "rate": 175.007,
+        "fee": 1.99,
+        "markup": -6.35,
+        "receiveAmount": 17152.44
+      },
+      "xe": {
+        "rate": 181,
+        "fee": 5,
+        "markup": -9.99,
+        "receiveAmount": 17195
+      },
+      "remitly": {
+        "rate": 161.47,
+        "fee": 2.99,
+        "markup": 1.88,
+        "receiveAmount": 15664.2
       }
     }
   }
