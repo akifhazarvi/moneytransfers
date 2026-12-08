@@ -12773,10 +12773,10 @@
     "date": "2026-12-08",
     "providers": {
       "remitly": {
-        "rate": 33.42,
+        "rate": 33.38,
         "fee": 1.99,
-        "markup": 1.34,
-        "receiveAmount": 3275.49
+        "markup": 1.46,
+        "receiveAmount": 3271.57
       },
       "ria": {
         "rate": 33.2684,
@@ -12785,22 +12785,22 @@
         "receiveAmount": 3276.93
       },
       "taptap-send": {
-        "rate": 34,
+        "rate": 33.9,
         "fee": 1.99,
-        "markup": -0.37,
-        "receiveAmount": 3332.34
+        "markup": -0.08,
+        "receiveAmount": 3322.54
       },
       "instarem": {
-        "rate": 33.623,
+        "rate": 33.5903,
         "fee": 0,
-        "markup": 0.74,
-        "receiveAmount": 3362.3
+        "markup": 0.84,
+        "receiveAmount": 3359.03
       },
       "wells-fargo": {
-        "rate": 32.7814,
+        "rate": 32.7495,
         "fee": 0,
-        "markup": 3.23,
-        "receiveAmount": 3278.14
+        "markup": 3.32,
+        "receiveAmount": 3274.95
       },
       "xoom": {
         "rate": 32.3462,
@@ -12809,28 +12809,28 @@
         "receiveAmount": 3073.21
       },
       "western-union": {
-        "rate": 33.2386,
+        "rate": 33.1146,
         "fee": 1.99,
-        "markup": 1.88,
-        "receiveAmount": 3257.71
+        "markup": 2.24,
+        "receiveAmount": 3245.56
       },
       "paypal": {
-        "rate": 32.4475,
+        "rate": 32.4269,
         "fee": 4.99,
-        "markup": 4.21,
-        "receiveAmount": 3082.83
+        "markup": 4.27,
+        "receiveAmount": 3080.88
       },
       "worldremit": {
-        "rate": 33.1771,
+        "rate": 33.157,
         "fee": 1.99,
-        "markup": 2.06,
-        "receiveAmount": 3251.69
+        "markup": 2.12,
+        "receiveAmount": 3249.72
       },
       "wise": {
-        "rate": 33.8575,
+        "rate": 33.828,
         "fee": 2.87,
-        "markup": 0.05,
-        "receiveAmount": 3288.58
+        "markup": 0.14,
+        "receiveAmount": 3285.71
       }
     }
   }

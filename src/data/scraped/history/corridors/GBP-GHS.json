@@ -6816,10 +6816,10 @@
     "date": "2026-12-08",
     "providers": {
       "lemfi": {
-        "rate": 15.4208,
+        "rate": 15.5166,
         "fee": 0,
-        "markup": 0.34,
-        "receiveAmount": 1542.08
+        "markup": -0.57,
+        "receiveAmount": 1551.66
       },
       "ria": {
         "rate": 15.4,
@@ -6828,28 +6828,28 @@
         "receiveAmount": 1516.9
       },
       "taptap-send": {
-        "rate": 15.42,
+        "rate": 15.52,
         "fee": 0,
-        "markup": 0.35,
-        "receiveAmount": 1542
+        "markup": -0.3,
+        "receiveAmount": 1552
       },
       "instarem": {
-        "rate": 15.3378,
+        "rate": 15.3539,
         "fee": 0,
-        "markup": 0.88,
-        "receiveAmount": 1533.78
+        "markup": 0.78,
+        "receiveAmount": 1535.39
       },
       "western-union": {
-        "rate": 15.4073,
+        "rate": 15.5262,
         "fee": 1.99,
-        "markup": 0.43,
-        "receiveAmount": 1510.07
+        "markup": -0.34,
+        "receiveAmount": 1521.72
       },
       "worldremit": {
-        "rate": 15.4148,
+        "rate": 15.5214,
         "fee": 0,
-        "markup": 0.38,
-        "receiveAmount": 1541.48
+        "markup": -0.31,
+        "receiveAmount": 1552.14
       }
     }
   }

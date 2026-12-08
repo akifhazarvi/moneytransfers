@@ -2761,16 +2761,16 @@
     "date": "2026-12-08",
     "providers": {
       "lemfi": {
-        "rate": 8.3324,
+        "rate": 8.3519,
         "fee": 0,
-        "markup": 0.27,
-        "receiveAmount": 833.24
+        "markup": -0.35,
+        "receiveAmount": 835.19
       },
       "taptap-send": {
-        "rate": 8.33,
+        "rate": 8.35,
         "fee": 0,
-        "markup": 0.3,
-        "receiveAmount": 833
+        "markup": 0.06,
+        "receiveAmount": 835
       }
     }
   }

@@ -7312,16 +7312,16 @@
     "date": "2026-12-08",
     "providers": {
       "western-union": {
-        "rate": 17.448,
+        "rate": 17.4528,
         "fee": 10,
-        "markup": 0.04,
-        "receiveAmount": 1570.32
+        "markup": 0.01,
+        "receiveAmount": 1570.76
       },
       "remitly": {
-        "rate": 17.35,
+        "rate": 17.36,
         "fee": 5,
-        "markup": 0.6,
-        "receiveAmount": 1648.25
+        "markup": 0.55,
+        "receiveAmount": 1649.2
       },
       "taptap-send": {
         "rate": 17.2,

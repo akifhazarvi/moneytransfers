@@ -13605,10 +13605,10 @@
     "date": "2026-12-08",
     "providers": {
       "lemfi": {
-        "rate": 0.6393,
+        "rate": 0.637,
         "fee": 0,
-        "markup": 0.93,
-        "receiveAmount": 63.93
+        "markup": 1.35,
+        "receiveAmount": 63.7
       },
       "taptap-send": {
         "rate": 0.642,
@@ -13617,52 +13617,52 @@
         "receiveAmount": 64.2
       },
       "remitly": {
-        "rate": 0.64093,
+        "rate": 0.6413,
         "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 64.09
+        "markup": 0.62,
+        "receiveAmount": 64.13
       },
       "paypal": {
-        "rate": 0.619286,
+        "rate": 0.619154,
         "fee": 2.99,
-        "markup": 4.03,
-        "receiveAmount": 60.08
+        "markup": 4.05,
+        "receiveAmount": 60.06
       },
       "td-bank": {
-        "rate": 0.62622,
+        "rate": 0.626495,
         "fee": 0,
-        "markup": 2.95,
-        "receiveAmount": 62.62
+        "markup": 2.91,
+        "receiveAmount": 62.65
       },
       "instarem": {
-        "rate": 0.642288,
+        "rate": 0.642507,
         "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 64.23
+        "markup": 0.43,
+        "receiveAmount": 64.25
       },
       "rbc": {
-        "rate": 0.626049,
+        "rate": 0.626198,
         "fee": 0,
-        "markup": 2.98,
-        "receiveAmount": 62.6
+        "markup": 2.96,
+        "receiveAmount": 62.62
       },
       "western-union": {
-        "rate": 0.630077,
+        "rate": 0.63102,
         "fee": 1.99,
-        "markup": 2.36,
-        "receiveAmount": 61.75
+        "markup": 2.21,
+        "receiveAmount": 61.85
       },
       "bmo": {
-        "rate": 0.616048,
+        "rate": 0.619786,
         "fee": 0,
-        "markup": 4.53,
-        "receiveAmount": 61.6
+        "markup": 3.95,
+        "receiveAmount": 61.98
       },
       "xoom": {
-        "rate": 0.609904,
+        "rate": 0.61029,
         "fee": 2.99,
-        "markup": 5.48,
-        "receiveAmount": 59.17
+        "markup": 5.42,
+        "receiveAmount": 59.2
       }
     }
   }

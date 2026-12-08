@@ -3343,16 +3343,16 @@
     "date": "2026-12-08",
     "providers": {
       "taptap-send": {
-        "rate": 4.15,
+        "rate": 4.13,
         "fee": 0,
-        "markup": 0.32,
-        "receiveAmount": 415
+        "markup": 0.8,
+        "receiveAmount": 413
       },
       "wise": {
-        "rate": 4.1645,
+        "rate": 4.142,
         "fee": 1.39,
-        "markup": -0.03,
-        "receiveAmount": 410.66
+        "markup": 0.51,
+        "receiveAmount": 408.44
       }
     }
   }

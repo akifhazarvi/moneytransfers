@@ -13396,70 +13396,70 @@
     "date": "2026-12-08",
     "providers": {
       "taptap-send": {
-        "rate": 22.3,
+        "rate": 22.2,
         "fee": 0,
-        "markup": -0.2,
-        "receiveAmount": 2230
+        "markup": 0.25,
+        "receiveAmount": 2220
       },
       "remitly": {
-        "rate": 22.1017,
+        "rate": 22.1213,
         "fee": 1.99,
-        "markup": 0.69,
-        "receiveAmount": 2166.19
+        "markup": 0.6,
+        "receiveAmount": 2168.11
       },
       "anz": {
-        "rate": 21.4292,
+        "rate": 21.4412,
         "fee": 0,
-        "markup": 3.71,
-        "receiveAmount": 2142.92
+        "markup": 3.66,
+        "receiveAmount": 2144.12
       },
       "instarem": {
-        "rate": 22.2308,
+        "rate": 22.2432,
         "fee": 0.5,
-        "markup": 0.11,
-        "receiveAmount": 2211.96
+        "markup": 0.05,
+        "receiveAmount": 2213.19
       },
       "commonwealth-bank": {
-        "rate": 21.5612,
+        "rate": 21.524,
         "fee": 0,
-        "markup": 3.12,
-        "receiveAmount": 2156.12
+        "markup": 3.28,
+        "receiveAmount": 2152.4
       },
       "xoom": {
-        "rate": 21.2576,
+        "rate": 21.2378,
         "fee": 0,
-        "markup": 4.48,
-        "receiveAmount": 2125.76
+        "markup": 4.57,
+        "receiveAmount": 2123.78
       },
       "paypal": {
-        "rate": 21.2778,
+        "rate": 21.304,
         "fee": 5,
-        "markup": 4.39,
-        "receiveAmount": 2021.39
+        "markup": 4.27,
+        "receiveAmount": 2023.88
       },
       "western-union": {
-        "rate": 22.0147,
+        "rate": 21.9911,
         "fee": 0.99,
-        "markup": 1.08,
-        "receiveAmount": 2179.68
+        "markup": 1.18,
+        "receiveAmount": 2177.34
       },
       "hsbc": {
-        "rate": 21.6879,
+        "rate": 21.7,
         "fee": 30,
-        "markup": 2.55,
-        "receiveAmount": 1518.15
+        "markup": 2.49,
+        "receiveAmount": 1519
       },
       "nab": {
-        "rate": 21.6702,
+        "rate": 21.6695,
         "fee": 0,
         "markup": 2.63,
-        "receiveAmount": 2167.02
+        "receiveAmount": 2166.95
       },
       "worldremit": {
-        "rate": 21.86,
+        "rate": 21.9043,
         "fee": 1.99,
-        "markup": 1.77,
-        "receiveAmount": 2142.5
+        "markup": 1.57,
+        "receiveAmount": 2146.84
       }
     }
   }

@@ -5871,28 +5871,28 @@
     "date": "2026-12-08",
     "providers": {
       "instarem": {
-        "rate": 3.22132,
+        "rate": 3.20324,
         "fee": 0.55,
-        "markup": -0.04,
-        "receiveAmount": 320.36
+        "markup": 0.52,
+        "receiveAmount": 318.56
       },
       "paypal": {
-        "rate": 3.07742,
+        "rate": 3.07697,
         "fee": 6.45,
-        "markup": 4.43,
-        "receiveAmount": 287.89
+        "markup": 4.44,
+        "receiveAmount": 287.85
       },
       "uob": {
-        "rate": 3.1737,
+        "rate": 3.16978,
         "fee": 30,
-        "markup": 1.44,
-        "receiveAmount": 222.16
+        "markup": 1.56,
+        "receiveAmount": 221.88
       },
       "hsbc-sg": {
-        "rate": 3.21736,
+        "rate": 3.20067,
         "fee": 0,
-        "markup": 0.08,
-        "receiveAmount": 321.74
+        "markup": 0.6,
+        "receiveAmount": 320.07
       }
     }
   }
