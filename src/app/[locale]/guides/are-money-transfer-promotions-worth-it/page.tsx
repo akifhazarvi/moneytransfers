@@ -81,7 +81,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { absolute: TITLE },
     description: seoDescription(DESCRIPTION),
     alternates: getAlternates(PATH, locale),
-    robots: locale === "en" ? robotsFor(`/${PATH}`) : { index: false, follow: true },
+    // robotsFor() is undefined once Google may index the page: omit the key then,
+    // so the layout's index/snippet directives apply (as /news/[slug] does). An
+    // explicit `robots: undefined` printed no robots meta at all.
+    ...(locale !== "en" && { robots: { index: false, follow: true } }),
+    ...(locale === "en" && robotsFor(`/${PATH}`) && { robots: robotsFor(`/${PATH}`) }),
     openGraph: {
       title: TITLE,
       description: seoDescription(DESCRIPTION),

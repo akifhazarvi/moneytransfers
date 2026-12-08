@@ -472,6 +472,23 @@ export const GOOGLE_RELEASE_BATCHES: readonly { readonly released: string; reado
       "/news/instarem-suspended-taptap-send-outage-2026",
     ],
   },
+  {
+    // Batch 6 — owner decision 2026-12-07 ("yes do it"), outside the round-4
+    // waves, as batch 5: a research page built on our own quote archive. QA
+    // (worksheet-12 items) on the live Bing-only build of 2026-12-07: 200;
+    // self-canonical; <title> (63 chars) differs from the H1; description 159;
+    // dated (published 2026-12-07, data window printed in the byline); every
+    // figure read from first-transfer-offers.json
+    // (scripts/build-first-transfer-offers.ts), Ria's offers checked against
+    // Ria's own API, Xoom's gap disclosed; Article + Dataset + FAQPage JSON-LD;
+    // rule-3 duplication measured against a same-commit baseline; in-content
+    // links from /research, /guides, /transfer-cost-by-amount and
+    // /provider-consistency. Bing demand: new page, none yet.
+    released: "2026-12-08",
+    routes: [
+      "/guides/are-money-transfer-promotions-worth-it",
+    ],
+  },
 ];
 
 /**
@@ -637,7 +654,8 @@ export const GOOGLE_HIDDEN_ROUTES: ReadonlySet<string> = new Set<string>([
   "/guides/send-money-from-india-lrs-tcs",
   "/guides/tax-on-money-sent-to-family-abroad",
   // 2026-12-07 first-transfer offer study (scripts/build-first-transfer-offers.ts):
-  // open to Bing from launch, hidden from Google until a release batch lists it.
+  // open to Bing from launch; released to Google in batch 6 (owner decision), which
+  // outranks this entry — kept so the record shows where it started.
   "/guides/are-money-transfer-promotions-worth-it",
   // 2026-12-07 news: Instarem suspension + TapTap Send outage. In SITEMAP_NEWS_SLUGS
   // (Bing); released to Google the same day in batch 5 (owner decision), which

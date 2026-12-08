@@ -274,7 +274,12 @@ export default async function TransferCostByAmountPage({ params }: { params: Pro
               <p>
                 <strong className="text-[var(--color-on-surface)]">Limits.</strong> These are averages across every
                 corridor a provider quotes, so a specific corridor can differ from the table — check your own before
-                sending. Promotional first-transfer rates are excluded. Delivery speed is not measured. Coverage differs
+                sending. Promotional first-transfer rates are excluded; what they add, and how quickly the provider
+                gives it back, is in our{" "}
+                <Link href="/guides/are-money-transfer-promotions-worth-it" className="text-[var(--color-primary)] hover:underline">
+                  first-transfer offer study
+                </Link>
+                . Delivery speed is not measured. Coverage differs
                 between tiers, so a provider dearer on small transfers may simply serve different corridors at each
                 amount.
               </p>

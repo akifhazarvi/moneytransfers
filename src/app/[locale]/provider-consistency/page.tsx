@@ -413,7 +413,11 @@ export default async function ProviderConsistencyPage({ params }: { params: Prom
               <p>
                 <strong className="text-[var(--color-on-surface)]">Limitations.</strong> Amounts are the corridor&rsquo;s
                 headline sample amount; a different amount can change the leader where fee structures differ. Quotes are
-                the advertised rate at the moment of collection and exclude promotional first-transfer rates. Delivery
+                the advertised rate at the moment of collection and exclude promotional first-transfer rates, which{" "}
+                <Link href="/guides/are-money-transfer-promotions-worth-it" className="text-[var(--color-primary)] hover:underline">
+                  a separate study of new-customer deals
+                </Link>{" "}
+                measures. Delivery
                 speed is not measured and is not part of this index. Providers may be cheapest on corridors we do not
                 yet track.
               </p>
