@@ -1,60 +1,60 @@
 {
-  "dataAsOf": "2026-12-07",
-  "corridorsScored": 198,
+  "dataAsOf": "2026-12-08",
+  "corridorsScored": 194,
   "corridorsWithAnyScore": 1065,
-  "singleProviderReadings": 867,
+  "singleProviderReadings": 871,
   "bands": {
-    "exceptional": 3,
-    "great": 58,
-    "good": 41,
-    "typical": 31,
-    "poor": 65
+    "exceptional": 15,
+    "great": 46,
+    "good": 49,
+    "typical": 29,
+    "poor": 55
   },
-  "goodOrBetterPct": 52,
+  "goodOrBetterPct": 57,
   "confidence": {
-    "high": 198,
+    "high": 194,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 255,
+  "medianDaysObserved": 218,
   "example": {
     "pair": "USD-INR",
     "score": {
-      "score": 46,
+      "score": 43,
       "band": "typical",
       "headline": "Typical time to send",
-      "explanation": "Best rate -0.24% vs the 30-day average, 17% up the 90-day range. Rates are flat over the past week. Today's best beats the median provider by +2.24%.",
+      "explanation": "Best rate -0.46% vs the 30-day average, 12% up the 90-day range. Rates are flat over the past week. Today's best beats the median provider by +2.23%.",
       "components": [
         {
           "key": "range",
           "label": "Position in the 90-day range",
           "weight": 40,
-          "score": 17.13997056950191,
-          "detail": "17% up the 90-day range"
+          "score": 11.65579495288919,
+          "detail": "12% up the 90-day range"
         },
         {
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 45.99648991196183,
-          "detail": "-0.24% vs the 30-day average"
+          "score": 42.3231487580643,
+          "detail": "-0.46% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
           "score": 100,
-          "detail": "today's best beats the median provider by +2.24%"
+          "detail": "today's best beats the median provider by +2.23%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 51.59624613338487,
+          "score": 52.134271735380075,
           "detail": "flat over the past week"
         }
       ],
-      "daysObserved": 261,
+      "daysObserved": 262,
       "rangeWindowDays": 90,
       "confidence": "high"
     }

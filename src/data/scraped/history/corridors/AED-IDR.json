@@ -2174,5 +2174,22 @@
         "receiveAmount": 496360
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "providers": {
+      "remitly": {
+        "rate": 4970.32,
+        "fee": 7,
+        "markup": 0.65,
+        "receiveAmount": 462239.76
+      },
+      "taptap-send": {
+        "rate": 4989.51,
+        "fee": 0,
+        "markup": 0.27,
+        "receiveAmount": 498951
+      }
+    }
   }
 ]

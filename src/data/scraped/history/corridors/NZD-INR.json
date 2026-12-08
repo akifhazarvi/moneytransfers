@@ -13111,5 +13111,40 @@
         "receiveAmount": 4920.62
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "providers": {
+      "ria": {
+        "rate": 49.348,
+        "fee": 1.99,
+        "markup": 1.48,
+        "receiveAmount": 4836.59
+      },
+      "auckland-savings-bank-nz": {
+        "rate": 49.1061,
+        "fee": 5,
+        "markup": 1.97,
+        "receiveAmount": 4665.08
+      },
+      "westpac-nz": {
+        "rate": 48.7488,
+        "fee": 25,
+        "markup": 2.68,
+        "receiveAmount": 3656.16
+      },
+      "bank-of-new-zealand-nz": {
+        "rate": 49.2285,
+        "fee": 0,
+        "markup": 1.72,
+        "receiveAmount": 4922.85
+      },
+      "wise": {
+        "rate": 50.0654,
+        "fee": 1.78,
+        "markup": 0.05,
+        "receiveAmount": 4917.42
+      }
+    }
   }
 ]

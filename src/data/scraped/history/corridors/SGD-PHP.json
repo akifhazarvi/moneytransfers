@@ -17071,5 +17071,52 @@
         "receiveAmount": 4914.91
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "providers": {
+      "ria": {
+        "rate": 49.4036,
+        "fee": 0,
+        "markup": 0.36,
+        "receiveAmount": 4940.36
+      },
+      "paypal": {
+        "rate": 47.3591,
+        "fee": 6.45,
+        "markup": 4.48,
+        "receiveAmount": 4430.45
+      },
+      "instarem": {
+        "rate": 49.5292,
+        "fee": 0.65,
+        "markup": 0.11,
+        "receiveAmount": 4920.72
+      },
+      "western-union": {
+        "rate": 49.4373,
+        "fee": 3,
+        "markup": 0.29,
+        "receiveAmount": 4795.41
+      },
+      "ocbc": {
+        "rate": 48.1026,
+        "fee": 0,
+        "markup": 2.98,
+        "receiveAmount": 4810.26
+      },
+      "hsbc-sg": {
+        "rate": 48.8068,
+        "fee": 0,
+        "markup": 1.56,
+        "receiveAmount": 4880.68
+      },
+      "wise": {
+        "rate": 49.5591,
+        "fee": 1.05,
+        "markup": 0.04,
+        "receiveAmount": 4903.87
+      }
+    }
   }
 ]
