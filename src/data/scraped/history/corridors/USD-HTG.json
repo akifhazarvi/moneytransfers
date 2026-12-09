@@ -11871,5 +11871,58 @@
         "receiveAmount": 10764.22
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "providers": {
+      "moneygram": {
+        "rate": 130.851,
+        "fee": 8.49,
+        "markup": 0.23,
+        "receiveAmount": 11974.21
+      },
+      "boss-money": {
+        "rate": 130.851,
+        "fee": 4.49,
+        "markup": 0.23,
+        "receiveAmount": 12497.62
+      },
+      "western-union": {
+        "rate": 130.851,
+        "fee": 12.99,
+        "markup": 0.23,
+        "receiveAmount": 11385.38
+      },
+      "xe": {
+        "rate": 130.197,
+        "fee": 4,
+        "markup": 0.73,
+        "receiveAmount": 12498.92
+      },
+      "sendwave": {
+        "rate": 130.851,
+        "fee": 2.49,
+        "markup": 0.23,
+        "receiveAmount": 12759.32
+      },
+      "remitly": {
+        "rate": 130.85,
+        "fee": 5.49,
+        "markup": 0.23,
+        "receiveAmount": 12366.63
+      },
+      "wise": {
+        "rate": 131.239,
+        "fee": 17.98,
+        "markup": -0.07,
+        "receiveAmount": 10764.22
+      },
+      "taptap-send": {
+        "rate": 131,
+        "fee": 2.49,
+        "markup": 0,
+        "receiveAmount": 12773.81
+      }
+    }
   }
 ]

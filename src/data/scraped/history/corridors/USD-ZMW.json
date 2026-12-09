@@ -2634,5 +2634,22 @@
         "receiveAmount": 1966.18
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "providers": {
+      "taptap-send": {
+        "rate": 20.42,
+        "fee": 0,
+        "markup": 4.14,
+        "receiveAmount": 2042
+      },
+      "wise": {
+        "rate": 21.2249,
+        "fee": 8.21,
+        "markup": 0.36,
+        "receiveAmount": 1948.23
+      }
+    }
   }
 ]
