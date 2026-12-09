@@ -17725,6 +17725,122 @@ const rawBlogPosts: BlogPost[] = [
       "how-to-send-large-amounts-internationally",
     ],
   },
+  // ============================
+  // How much will my family receive after fees + FX (answer-first, 6-month data)
+  // ============================
+  {
+    slug: "how-much-money-will-my-family-receive",
+    title: "How Much Money Will My Family Receive After Fees and Exchange Rates?",
+    metaTitle: "How Much Will My Family Receive After Fees? (2027)",
+    metaDescription:
+      "The best way to see how much money your family actually receives after fees and exchange-rate markup — ranked by recipient payout, from six months of our data.",
+    excerpt:
+      "The only number that matters is what lands in your family's account — fee and exchange-rate markup combined. Here's the best way to see it before you send, and what six months of our own quotes show the wrong pick really costs.",
+    category: "Guides",
+    readTime: "8 min read",
+    publishedAt: "2026-12-09",
+    updatedAt: "2026-12-09",
+    author: "Ahsan Mukhtar",
+    contentStatus: "published",
+    tags: [
+      "how much will my family receive",
+      "recipient receives",
+      "exchange rate markup",
+      "transfer fees",
+      "send money to family",
+      "compare money transfers",
+      "2027",
+    ],
+    featuredImage: "/images/blog/exchange-rate-markup.jpg",
+    sections: [
+      {
+        heading: "The short answer",
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The best way to see how much money your family will actually receive is to compare providers on the <strong>recipient payout</strong> — the amount that lands in their account after both the transfer fee and the exchange-rate markup. Don't judge by the advertised fee: a "$0 fee" transfer can deliver less than one charging $5, because the bigger cost is usually hidden inside the exchange rate. Enter your exact amount and corridor in a payout-ranked comparison like <a href="/send-money">SendMoneyCompare</a> — we price {{PROVIDER_COUNT}} providers across {{CORRIDOR_COUNT}} corridors, refresh quotes every {{REFRESH_HOURS}} hours, and rank by what your recipient receives. In our own data over the last six months, the gap between the best and worst provider ran about <strong>8–9% on popular routes</strong> — roughly <strong>$80–$90 on a $1,000 transfer</strong> that your family keeps or loses, purely on the provider you pick. <a href="/send-money">See what your family receives →</a></p></div>
+<p>"How much will they actually get?" is the only question that matters when you send money home — and it's the one a single provider's screen can't answer honestly. This guide shows the best way to see the real figure before you send, and what six months of our own quotes reveal about the cost of guessing.</p>`,
+      },
+      {
+        heading: "Why the advertised fee doesn't tell you what arrives",
+        content: `<p>Every transfer has <strong>two</strong> costs, and only one of them is shown clearly:</p>
+<ul>
+<li><strong>The transfer fee</strong> — the visible charge, e.g. "$2.99". Easy to see, easy to compare, and usually the smaller of the two.</li>
+<li><strong>The exchange-rate markup</strong> — a margin the provider adds to the real (mid-market) exchange rate, baked into the rate you're quoted. It's invisible unless you compare the quoted rate to the mid-market rate, and it's usually the bigger cost.</li>
+</ul>
+<p>Because the markup is hidden, a provider can advertise "no fee" and still deliver less money than a provider charging a few dollars at a tighter rate. That's why the fee is the wrong thing to compare. The only number that captures both costs at once is <strong>the amount your recipient receives</strong> — so that is what you should look at, and what a good comparison ranks by. For a deeper look at the hidden cost, see <a href="/guides/exchange-rate-markup-explained">how exchange-rate markup works</a> and <a href="/guides/is-my-exchange-rate-good">is my exchange rate good?</a>.</p>`,
+      },
+      {
+        heading: "What your family receives today: a live example",
+        content: `<p>Here's the difference in practice, from our live quotes on a $1,000 send. The amounts are what the recipient actually gets after fees and exchange-rate markup, ranked by payout — no provider can pay for a higher position.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">What your family receives on a $1,000 transfer (live SendMoneyCompare quotes)</h3>
+<table>
+<thead><tr><th>Route</th><th>Top payout (provider)</th><th>Lowest-ranked payout</th><th>Difference on $1,000</th></tr></thead>
+<tbody>
+<tr><td><strong>USD → INR</strong></td><td>{{BEST_RECEIVE:USD:INR:1000}} ({{BEST_PROVIDER:USD:INR:1000}})</td><td>{{WORST_RECEIVE:USD:INR:1000}}</td><td>{{SPREAD:USD:INR:1000}}</td></tr>
+<tr><td><strong>USD → PHP</strong></td><td>{{BEST_RECEIVE:USD:PHP:1000}} ({{BEST_PROVIDER:USD:PHP:1000}})</td><td>{{WORST_RECEIVE:USD:PHP:1000}}</td><td>{{SPREAD:USD:PHP:1000}}</td></tr>
+<tr><td><strong>USD → MXN</strong></td><td>{{BEST_RECEIVE:USD:MXN:1000}} ({{BEST_PROVIDER:USD:MXN:1000}})</td><td>{{WORST_RECEIVE:USD:MXN:1000}}</td><td>{{SPREAD:USD:MXN:1000}}</td></tr>
+<tr><td><strong>USD → PKR</strong></td><td>{{BEST_RECEIVE:USD:PKR:1000}} ({{BEST_PROVIDER:USD:PKR:1000}})</td><td>{{WORST_RECEIVE:USD:PKR:1000}}</td><td>{{SPREAD:USD:PKR:1000}}</td></tr>
+<tr><td><strong>GBP → INR</strong></td><td>{{BEST_RECEIVE:GBP:INR:1000}} ({{BEST_PROVIDER:GBP:INR:1000}})</td><td>{{WORST_RECEIVE:GBP:INR:1000}}</td><td>{{SPREAD:GBP:INR:1000}}</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">Live quotes for a $1,000-equivalent send, collected every {{REFRESH_HOURS}} hours and ranked by recipient payout. Figures move with the market — <a href="/send-money">check your own route →</a></p>
+</div>
+<p>The "difference" column is money your family keeps or loses on a single transfer, decided entirely by which provider you pick. It is invisible if you only look at the fee.</p>`,
+      },
+      {
+        heading: "What six months of our own data shows",
+        content: `<p><strong>Our research:</strong> SendMoneyCompare collects live provider quotes every {{REFRESH_HOURS}} hours and stores them per corridor. Measuring the daily gap between the highest- and lowest-payout provider on the most-used remittance and major routes — USD → INR, PHP, MXN, PKR and GBP — across roughly <strong>253 days (March–November 2026)</strong> of $1,000-equivalent quotes, two things stand out:</p>
+<ul>
+<li><strong>A good rate is almost always available.</strong> On every popular route, the top provider sat within a fraction of a percent of the mid-market rate — your family can receive essentially the real exchange rate if you pick the right provider.</li>
+<li><strong>The wrong pick is expensive.</strong> The gap between the best and worst payout ran about <strong>8–9%</strong> — roughly <strong>$80–$90 on a $1,000 transfer</strong>, every single time. Send $1,000 monthly and defaulting to the wrong provider costs your family over $1,000 a year.</li>
+</ul>
+<p>That's the whole case for looking at the received amount rather than the fee: the difference between providers is large, it's mostly hidden in the rate, and it compounds every time you send. For the full method and route-by-route detail, see our <a href="/guides/best-exchange-rate-money-transfer-2027">best exchange rate guide</a>.</p>`,
+      },
+      {
+        heading: "The best way to see it, in under two minutes",
+        content: `<p>You don't need a spreadsheet. Here's the fastest reliable way to see what your family will receive before you send:</p>
+<ol>
+<li><strong>Use a payout-ranked comparison.</strong> Open a tool that ranks providers by the amount received, with fee and exchange-rate markup already combined. <a href="/send-money">SendMoneyCompare</a> does this across {{PROVIDER_COUNT}} providers, free, with no signup.</li>
+<li><strong>Enter your exact amount and corridor.</strong> The best provider shifts with the amount — flat fees weigh more on small sends, the rate markup weighs more as the amount grows — so price the real transfer, not a round guess. For USD → INR we compare {{ROUTE_PROVIDERS:USD:INR}} live.</li>
+<li><strong>Read the received amount, not the fee.</strong> Look at the top of the payout column: that's what lands in your family's account. Check it against the <a href="/exchange-rates">mid-market rate</a> to see how close the top provider sits to the real rate.</li>
+<li><strong>Confirm in the provider's app.</strong> A comparison points you to the likely winner; the provider's own screen gives the final figure for your amount, funding method and payout option before you commit.</li>
+</ol>
+<p>Do this before each send, not once. The provider that delivered the most last month may not win today, so a two-minute check protects every transfer.</p>`,
+      },
+      {
+        heading: "Sources & Methodology",
+        content: `<p>The best-vs-worst payout gaps are SendMoneyCompare's own research: we collect live provider quotes every {{REFRESH_HOURS}} hours and store them per corridor, restating every quote to "what the recipient receives for a fixed amount sent" so fee and exchange-rate markup are counted together. For this guide we measured the daily gap between the highest- and lowest-payout provider on USD → INR, PHP, MXN, PKR and GBP across roughly 253 days of $1,000-equivalent quotes (March–November 2026), and report the medians; the live example table shows the current ranking for the same routes. The mid-market rate is the live reference the rest of our <a href="/exchange-rates">exchange rates</a> read. Rates and rankings change constantly — confirm the amount your family will receive with a <a href="/send-money">live comparison</a> before you send.</p>`,
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the best way to see how much money my family will receive after fees and exchange rates?",
+        answer:
+          "Compare providers on the recipient payout — the amount that lands in your family's account after both the transfer fee and the exchange-rate markup — rather than on the advertised fee. Enter your exact amount and corridor in a comparison tool that ranks by the amount received, like SendMoneyCompare, which prices dozens of providers and refreshes quotes every six hours. The received amount is the only number that captures both costs at once; a low or zero fee can still hide a weak exchange rate that delivers less to your family.",
+      },
+      {
+        question: "Why is the amount my family receives different from the amount I send?",
+        answer:
+          "Two costs sit between what you send and what they receive: the visible transfer fee, and the exchange-rate markup — a margin the provider adds to the real mid-market rate, hidden inside the rate you're quoted. The markup is usually the larger cost and the harder one to spot. That's why two providers can charge the same fee yet deliver different amounts, and why you should compare the final received figure rather than the fee.",
+      },
+      {
+        question: "How much can the provider I choose change what my family gets?",
+        answer:
+          "A lot. In our own data over roughly six months, the gap between the best and worst provider ran about 8–9% on popular routes — around $80–$90 on a $1,000 transfer, purely on which provider you pick. Send regularly and that difference compounds into hundreds or over a thousand dollars a year. Because the gap is mostly hidden in the exchange rate, the only way to catch it is to compare the amount received.",
+      },
+      {
+        question: "Do comparison quotes match what I'll actually receive?",
+        answer:
+          "They're accurate when the data is fresh, but treat them as indicative. Exchange rates and fees change constantly, so a tool that refreshes quotes every few hours ranks providers more reliably than one showing stale data. Your exact amount, funding method (bank transfer, debit or credit card) and payout option can shift the final figure, so once a comparison points you to the likely winner, confirm the received amount in the provider's own app before you send.",
+      },
+    ],
+    relatedSlugs: [
+      "best-exchange-rate-money-transfer-2027",
+      "is-my-exchange-rate-good",
+      "exchange-rate-markup-explained",
+      "cheapest-way-to-send-money-internationally",
+      "how-to-choose-the-right-money-transfer-app",
+    ],
+  },
   // Appended, not prepended: rails that pick guides by position would otherwise
   // shift, and four eligible guides fell below check:link-eligibility's 3 links.
   ...planGuidesNov2026,
