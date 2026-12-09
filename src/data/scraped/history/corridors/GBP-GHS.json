@@ -6859,7 +6859,7 @@
       "lemfi": {
         "rate": 15.5166,
         "fee": 0,
-        "markup": -0.09,
+        "markup": -0.21,
         "receiveAmount": 1551.66
       },
       "ria": {
@@ -6869,28 +6869,28 @@
         "receiveAmount": 1516.9
       },
       "taptap-send": {
-        "rate": 15.52,
+        "rate": 15.48,
         "fee": 0,
-        "markup": -0.11,
-        "receiveAmount": 1552
+        "markup": 0.15,
+        "receiveAmount": 1548
       },
       "western-union": {
-        "rate": 15.4732,
+        "rate": 15.4767,
         "fee": 1.99,
-        "markup": 0.19,
-        "receiveAmount": 1516.53
+        "markup": 0.17,
+        "receiveAmount": 1516.87
       },
       "instarem": {
-        "rate": 15.3523,
+        "rate": 15.3475,
         "fee": 0,
-        "markup": 0.97,
-        "receiveAmount": 1535.23
+        "markup": 1,
+        "receiveAmount": 1534.75
       },
       "worldremit": {
-        "rate": 15.5166,
+        "rate": 15.4948,
         "fee": 0,
-        "markup": -0.09,
-        "receiveAmount": 1551.66
+        "markup": 0.05,
+        "receiveAmount": 1549.48
       }
     }
   }

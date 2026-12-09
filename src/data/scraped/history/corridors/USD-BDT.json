@@ -19787,10 +19787,10 @@
     "date": "2026-12-09",
     "providers": {
       "lemfi": {
-        "rate": 124.61,
+        "rate": 124.63,
         "fee": 0,
-        "markup": -0.09,
-        "receiveAmount": 12461
+        "markup": -0.08,
+        "receiveAmount": 12463
       },
       "moneygram": {
         "rate": 123.888,
@@ -19847,16 +19847,16 @@
         "receiveAmount": 12313.11
       },
       "remitly": {
-        "rate": 124.01,
+        "rate": 123.91,
         "fee": 3.99,
-        "markup": 0.39,
-        "receiveAmount": 11906.2
+        "markup": 0.47,
+        "receiveAmount": 11896.6
       },
       "wise": {
-        "rate": 124.645,
+        "rate": 124.5,
         "fee": 3.18,
-        "markup": -0.12,
-        "receiveAmount": 12068.13
+        "markup": 0,
+        "receiveAmount": 12054.09
       },
       "taptap-send": {
         "rate": 124,
@@ -19865,10 +19865,10 @@
         "receiveAmount": 12400
       },
       "instarem": {
-        "rate": 123.649,
+        "rate": 123.505,
         "fee": 0,
-        "markup": 0.68,
-        "receiveAmount": 12364.85
+        "markup": 0.8,
+        "receiveAmount": 12350.47
       }
     }
   }

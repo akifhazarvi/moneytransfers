@@ -11572,10 +11572,10 @@
     "date": "2026-12-09",
     "providers": {
       "remitly": {
-        "rate": 18265.5,
+        "rate": 18245.6,
         "fee": 1.99,
-        "markup": 0.67,
-        "receiveAmount": 1790201.66
+        "markup": 0.78,
+        "receiveAmount": 1788254.2
       },
       "ria": {
         "rate": 18106.3,
@@ -11584,22 +11584,22 @@
         "receiveAmount": 1776225.09
       },
       "taptap-send": {
-        "rate": 18300,
+        "rate": 18350,
         "fee": 1.99,
-        "markup": 0.48,
-        "receiveAmount": 1793583
+        "markup": 0.21,
+        "receiveAmount": 1798483.5
       },
       "western-union": {
-        "rate": 18048.7,
+        "rate": 18070.3,
         "fee": 0.99,
-        "markup": 1.85,
-        "receiveAmount": 1786998.72
+        "markup": 1.73,
+        "receiveAmount": 1789139.02
       },
       "instarem": {
-        "rate": 18245.2,
+        "rate": 18238.2,
         "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 1824519.3
+        "markup": 0.82,
+        "receiveAmount": 1823824.8
       },
       "xoom": {
         "rate": 17929,
@@ -11608,16 +11608,16 @@
         "receiveAmount": 1703430.81
       },
       "worldremit": {
-        "rate": 18067.8,
+        "rate": 18056.7,
         "fee": 1.99,
-        "markup": 1.74,
-        "receiveAmount": 1770826.35
+        "markup": 1.81,
+        "receiveAmount": 1769736.58
       },
       "wise": {
-        "rate": 18388,
+        "rate": 18386,
         "fee": 1.66,
-        "markup": 0,
-        "receiveAmount": 1808275.92
+        "markup": 0.01,
+        "receiveAmount": 1808079.24
       }
     }
   }

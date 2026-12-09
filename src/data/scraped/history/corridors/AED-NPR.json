@@ -6417,16 +6417,16 @@
     "date": "2026-12-09",
     "providers": {
       "western-union": {
-        "rate": 40.2996,
+        "rate": 40.2669,
         "fee": 15,
-        "markup": 0.23,
-        "receiveAmount": 3425.47
+        "markup": 0.31,
+        "receiveAmount": 3422.69
       },
       "al-ansari-exchange": {
-        "rate": 40.185,
+        "rate": 40.155,
         "fee": 18.57,
-        "markup": 0.51,
-        "receiveAmount": 3272.26
+        "markup": 0.58,
+        "receiveAmount": 3269.82
       },
       "skrill": {
         "rate": 38.4301,
@@ -6441,10 +6441,10 @@
         "receiveAmount": 3607.51
       },
       "remitly": {
-        "rate": 40.15,
+        "rate": 40.1,
         "fee": 0,
-        "markup": 0.6,
-        "receiveAmount": 4015
+        "markup": 0.72,
+        "receiveAmount": 4010
       },
       "wise": {
         "rate": 40.3159,

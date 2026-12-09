@@ -6387,10 +6387,10 @@
     "date": "2026-12-09",
     "providers": {
       "western-union": {
-        "rate": 33.9232,
+        "rate": 34.0201,
         "fee": 0,
-        "markup": -0.07,
-        "receiveAmount": 3392.32
+        "markup": -0.35,
+        "receiveAmount": 3402.01
       },
       "al-ansari-exchange": {
         "rate": 33.85,
@@ -6405,10 +6405,10 @@
         "receiveAmount": 3030.75
       },
       "remitly": {
-        "rate": 33.88,
+        "rate": 33.85,
         "fee": 9,
-        "markup": 0.06,
-        "receiveAmount": 3083.08
+        "markup": 0.15,
+        "receiveAmount": 3080.35
       },
       "wise": {
         "rate": 33.9355,

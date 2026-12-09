@@ -3751,16 +3751,16 @@
     "date": "2026-12-09",
     "providers": {
       "instarem": {
-        "rate": 3.64635,
+        "rate": 3.64685,
         "fee": 0,
-        "markup": 0.71,
-        "receiveAmount": 364.64
+        "markup": 0.7,
+        "receiveAmount": 364.69
       },
       "wise": {
-        "rate": 3.6725,
+        "rate": 3.67295,
         "fee": 3.28,
-        "markup": 0,
-        "receiveAmount": 355.2
+        "markup": -0.01,
+        "receiveAmount": 355.25
       }
     }
   }

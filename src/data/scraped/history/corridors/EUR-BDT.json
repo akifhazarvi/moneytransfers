@@ -20652,10 +20652,10 @@
     "date": "2026-12-09",
     "providers": {
       "lemfi": {
-        "rate": 135.3,
+        "rate": 135.25,
         "fee": 0,
-        "markup": -0.03,
-        "receiveAmount": 13530
+        "markup": 0.01,
+        "receiveAmount": 13525
       },
       "moneygram": {
         "rate": 134.879,
@@ -20664,10 +20664,10 @@
         "receiveAmount": 13219.45
       },
       "western-union": {
-        "rate": 129.753,
+        "rate": 130.243,
         "fee": 0.99,
-        "markup": 4.08,
-        "receiveAmount": 12846.86
+        "markup": 3.71,
+        "receiveAmount": 12895.33
       },
       "worldremit": {
         "rate": 134.68,
@@ -20694,10 +20694,10 @@
         "receiveAmount": 13323.91
       },
       "remitly": {
-        "rate": 134.67,
+        "rate": 134.69,
         "fee": 0.99,
-        "markup": 0.44,
-        "receiveAmount": 13333.68
+        "markup": 0.43,
+        "receiveAmount": 13335.66
       },
       "revolut": {
         "rate": 134.552,
@@ -20706,10 +20706,10 @@
         "receiveAmount": 13145.7
       },
       "wise": {
-        "rate": 135.414,
+        "rate": 135.313,
         "fee": 3.14,
-        "markup": -0.11,
-        "receiveAmount": 13116.2
+        "markup": -0.03,
+        "receiveAmount": 13106.42
       },
       "ria": {
         "rate": 134.93,
@@ -20718,34 +20718,34 @@
         "receiveAmount": 13493
       },
       "taptap-send": {
-        "rate": 135.25,
+        "rate": 135,
         "fee": 0,
-        "markup": 0.01,
-        "receiveAmount": 13525
+        "markup": 0.2,
+        "receiveAmount": 13500
       },
       "bnp": {
-        "rate": 131.876,
+        "rate": 131.834,
         "fee": 0,
-        "markup": 2.51,
-        "receiveAmount": 13187.65
+        "markup": 2.54,
+        "receiveAmount": 13183.37
       },
       "skrill": {
-        "rate": 128.918,
+        "rate": 129.028,
         "fee": 0,
-        "markup": 4.69,
-        "receiveAmount": 12891.78
+        "markup": 4.61,
+        "receiveAmount": 12902.84
       },
       "instarem": {
-        "rate": 134.597,
+        "rate": 134.632,
         "fee": 0,
-        "markup": 0.49,
-        "receiveAmount": 13459.67
+        "markup": 0.47,
+        "receiveAmount": 13463.24
       },
       "xoom": {
-        "rate": 132.243,
+        "rate": 132.475,
         "fee": 2.99,
-        "markup": 2.23,
-        "receiveAmount": 12828.88
+        "markup": 2.06,
+        "receiveAmount": 12851.37
       }
     }
   }

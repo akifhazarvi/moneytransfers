@@ -6121,34 +6121,34 @@
     "date": "2026-12-09",
     "providers": {
       "western-union": {
-        "rate": 334.355,
+        "rate": 332.167,
         "fee": 0.99,
-        "markup": 1.42,
-        "receiveAmount": 33104.52
+        "markup": 2.07,
+        "receiveAmount": 32887.89
       },
       "remitly": {
-        "rate": 335.29,
+        "rate": 334.031,
         "fee": 0.99,
-        "markup": 1.15,
-        "receiveAmount": 33197.04
+        "markup": 1.52,
+        "receiveAmount": 33072.45
       },
       "paypal": {
-        "rate": 324.943,
+        "rate": 324.491,
         "fee": 4.99,
-        "markup": 4.2,
-        "receiveAmount": 30872.8
+        "markup": 4.33,
+        "receiveAmount": 30829.87
       },
       "xoom": {
-        "rate": 325.71,
+        "rate": 324.388,
         "fee": 4.99,
-        "markup": 3.97,
-        "receiveAmount": 30945.69
+        "markup": 4.36,
+        "receiveAmount": 30820.14
       },
       "wise": {
-        "rate": 339.241,
+        "rate": 338.523,
         "fee": 1.45,
-        "markup": -0.02,
-        "receiveAmount": 33432.2
+        "markup": 0.2,
+        "receiveAmount": 33361.44
       }
     }
   }

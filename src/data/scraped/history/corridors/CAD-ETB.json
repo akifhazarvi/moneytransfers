@@ -2778,16 +2778,16 @@
     "date": "2026-12-09",
     "providers": {
       "lemfi": {
-        "rate": 113.58,
+        "rate": 113.59,
         "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 11358
+        "markup": -0.86,
+        "receiveAmount": 11359
       },
       "taptap-send": {
-        "rate": 126,
+        "rate": 127,
         "fee": 0,
-        "markup": -10.06,
-        "receiveAmount": 12600
+        "markup": -10.93,
+        "receiveAmount": 12700
       }
     }
   }

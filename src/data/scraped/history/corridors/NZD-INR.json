@@ -13205,28 +13205,34 @@
         "receiveAmount": 4864.12
       },
       "westpac-nz": {
-        "rate": 48.9811,
+        "rate": 48.7917,
         "fee": 25,
-        "markup": 2.63,
-        "receiveAmount": 3673.58
+        "markup": 3,
+        "receiveAmount": 3659.38
       },
       "auckland-savings-bank-nz": {
-        "rate": 49.2613,
+        "rate": 48.7996,
         "fee": 5,
-        "markup": 2.07,
-        "receiveAmount": 4679.83
+        "markup": 2.99,
+        "receiveAmount": 4635.96
       },
       "bank-of-new-zealand-nz": {
-        "rate": 49.3671,
+        "rate": 49.2629,
         "fee": 0,
-        "markup": 1.86,
-        "receiveAmount": 4936.71
+        "markup": 2.07,
+        "receiveAmount": 4926.29
       },
       "wise": {
-        "rate": 50.251,
-        "fee": 1.77,
-        "markup": 0.1,
-        "receiveAmount": 4936.16
+        "rate": 50.1236,
+        "fee": 1.78,
+        "markup": 0.35,
+        "receiveAmount": 4923.14
+      },
+      "kiwibank": {
+        "rate": 49.0302,
+        "fee": 20,
+        "markup": 2.53,
+        "receiveAmount": 3922.41
       }
     }
   }

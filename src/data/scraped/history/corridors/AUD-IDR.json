@@ -10161,58 +10161,58 @@
     "date": "2026-12-09",
     "providers": {
       "taptap-send": {
-        "rate": 12000,
+        "rate": 12100,
         "fee": 0,
-        "markup": 1.06,
-        "receiveAmount": 1200000
+        "markup": 0.24,
+        "receiveAmount": 1210000
       },
       "western-union": {
-        "rate": 11964.4,
+        "rate": 12065.3,
         "fee": 0.99,
-        "markup": 1.36,
-        "receiveAmount": 1184598.02
+        "markup": 0.52,
+        "receiveAmount": 1194589.02
       },
       "commonwealth-bank": {
-        "rate": 11460.2,
+        "rate": 11470.3,
         "fee": 0,
-        "markup": 5.51,
-        "receiveAmount": 1146019.3
+        "markup": 5.43,
+        "receiveAmount": 1147032.5
       },
       "paypal": {
-        "rate": 11649.9,
+        "rate": 11691.9,
         "fee": 5,
-        "markup": 3.95,
-        "receiveAmount": 1106742.21
+        "markup": 3.6,
+        "receiveAmount": 1110726.7
       },
       "xoom": {
-        "rate": 11838.7,
+        "rate": 11842.6,
         "fee": 0,
-        "markup": 2.39,
-        "receiveAmount": 1183867.9
+        "markup": 2.36,
+        "receiveAmount": 1184258.9
       },
       "instarem": {
-        "rate": 12129,
+        "rate": 12125.2,
         "fee": 0.7,
-        "markup": 0,
-        "receiveAmount": 1204411.69
+        "markup": 0.03,
+        "receiveAmount": 1204034.25
       },
       "remitly": {
-        "rate": 12071.9,
+        "rate": 12026.2,
         "fee": 0.99,
-        "markup": 0.47,
-        "receiveAmount": 1195234.26
+        "markup": 0.85,
+        "receiveAmount": 1190716.34
       },
       "nab": {
-        "rate": 11803.5,
+        "rate": 11793.7,
         "fee": 0,
-        "markup": 2.68,
-        "receiveAmount": 1180354.6
+        "markup": 2.76,
+        "receiveAmount": 1179366.1
       },
       "worldremit": {
-        "rate": 12024.7,
+        "rate": 12023,
         "fee": 0.99,
-        "markup": 0.86,
-        "receiveAmount": 1190562.48
+        "markup": 0.87,
+        "receiveAmount": 1190399.71
       }
     }
   }

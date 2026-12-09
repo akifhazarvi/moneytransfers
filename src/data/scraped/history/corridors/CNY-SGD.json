@@ -2825,15 +2825,15 @@
     "date": "2026-12-09",
     "providers": {
       "pandaremit": {
-        "rate": 0.1926,
+        "rate": 0.1925,
         "fee": 80,
-        "markup": 0.58,
+        "markup": 0.63,
         "receiveAmount": 3.85
       },
       "wise": {
-        "rate": 0.19373,
+        "rate": 0.193757,
         "fee": 24.34,
-        "markup": 0,
+        "markup": -0.01,
         "receiveAmount": 14.66
       }
     }

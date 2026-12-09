@@ -2639,16 +2639,16 @@
     "date": "2026-12-09",
     "providers": {
       "taptap-send": {
-        "rate": 20.42,
+        "rate": 20.5,
         "fee": 0,
-        "markup": 4.14,
-        "receiveAmount": 2042
+        "markup": 3.76,
+        "receiveAmount": 2050
       },
       "wise": {
-        "rate": 21.2249,
+        "rate": 21.5048,
         "fee": 8.21,
-        "markup": 0.36,
-        "receiveAmount": 1948.23
+        "markup": -0.95,
+        "receiveAmount": 1973.93
       }
     }
   }

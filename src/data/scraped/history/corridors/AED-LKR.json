@@ -6117,10 +6117,10 @@
     "date": "2026-12-09",
     "providers": {
       "western-union": {
-        "rate": 90.6979,
+        "rate": 90.7251,
         "fee": 15,
-        "markup": -0.2,
-        "receiveAmount": 7709.32
+        "markup": -0.23,
+        "receiveAmount": 7711.63
       },
       "paysend": {
         "rate": 88.9167,
@@ -6129,10 +6129,10 @@
         "receiveAmount": 8091.42
       },
       "remitly": {
-        "rate": 90.49,
+        "rate": 90.44,
         "fee": 0,
-        "markup": 0.03,
-        "receiveAmount": 9049
+        "markup": 0.08,
+        "receiveAmount": 9044
       },
       "wise": {
         "rate": 90.6888,

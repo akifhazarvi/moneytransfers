@@ -5900,28 +5900,28 @@
     "date": "2026-12-09",
     "providers": {
       "uob": {
-        "rate": 3.15932,
+        "rate": 3.1588,
         "fee": 30,
-        "markup": 1.42,
-        "receiveAmount": 221.15
+        "markup": 1.44,
+        "receiveAmount": 221.12
       },
       "hsbc-sg": {
-        "rate": 3.20525,
+        "rate": 3.19664,
         "fee": 0,
-        "markup": -0.01,
-        "receiveAmount": 320.52
+        "markup": 0.25,
+        "receiveAmount": 319.66
       },
       "instarem": {
-        "rate": 3.20782,
+        "rate": 3.19921,
         "fee": 0.55,
-        "markup": -0.09,
-        "receiveAmount": 319.02
+        "markup": 0.17,
+        "receiveAmount": 318.16
       },
       "paypal": {
-        "rate": 3.06765,
-        "fee": 6.45,
-        "markup": 4.28,
-        "receiveAmount": 286.98
+        "rate": 3.07133,
+        "fee": 6.46,
+        "markup": 4.16,
+        "receiveAmount": 287.29
       }
     }
   }

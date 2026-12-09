@@ -2749,10 +2749,16 @@
     "date": "2026-12-09",
     "providers": {
       "taptap-send": {
-        "rate": 3000,
+        "rate": 2995,
         "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 300000
+        "markup": 0.95,
+        "receiveAmount": 299500
+      },
+      "lemfi": {
+        "rate": 2992.37,
+        "fee": 0,
+        "markup": 0.38,
+        "receiveAmount": 299237
       }
     }
   }

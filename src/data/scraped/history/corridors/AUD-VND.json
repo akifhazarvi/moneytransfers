@@ -7041,34 +7041,34 @@
     "date": "2026-12-09",
     "providers": {
       "taptap-send": {
-        "rate": 17000,
+        "rate": 17100,
         "fee": 0,
-        "markup": 1.03,
-        "receiveAmount": 1700000
+        "markup": 0.44,
+        "receiveAmount": 1710000
       },
       "western-union": {
-        "rate": 16798.3,
+        "rate": 16847.7,
         "fee": 0.99,
-        "markup": 2.2,
-        "receiveAmount": 1663201.17
+        "markup": 1.91,
+        "receiveAmount": 1668086.32
       },
       "commonwealth-bank": {
-        "rate": 16140,
+        "rate": 16092.8,
         "fee": 0,
-        "markup": 6.03,
-        "receiveAmount": 1613995.5
+        "markup": 6.31,
+        "receiveAmount": 1609284.4
       },
       "instarem": {
-        "rate": 17118.3,
+        "rate": 17024.6,
         "fee": 0.5,
-        "markup": 0.34,
-        "receiveAmount": 1703274.53
+        "markup": 0.88,
+        "receiveAmount": 1693949.39
       },
       "remitly": {
-        "rate": 17058.7,
+        "rate": 16916.8,
         "fee": 1.99,
-        "markup": 0.69,
-        "receiveAmount": 1671920.83
+        "markup": 1.51,
+        "receiveAmount": 1658014.69
       }
     }
   }

@@ -7983,10 +7983,10 @@
     "date": "2026-12-09",
     "providers": {
       "pandaremit": {
-        "rate": 4.3752,
+        "rate": 4.3651,
         "fee": 5.99,
-        "markup": 0.62,
-        "receiveAmount": 411.31
+        "markup": 0.85,
+        "receiveAmount": 410.36
       },
       "taptap-send": {
         "rate": 4.29,
@@ -7995,28 +7995,28 @@
         "receiveAmount": 429
       },
       "remitly": {
-        "rate": 4.3697,
+        "rate": 4.35796,
         "fee": 2.99,
-        "markup": 0.75,
-        "receiveAmount": 423.9
+        "markup": 1.01,
+        "receiveAmount": 422.77
       },
       "western-union": {
-        "rate": 4.31629,
+        "rate": 4.35256,
         "fee": 0.99,
-        "markup": 1.96,
-        "receiveAmount": 427.36
+        "markup": 1.14,
+        "receiveAmount": 430.95
       },
       "nab": {
-        "rate": 4.26963,
+        "rate": 4.2691,
         "fee": 0,
-        "markup": 3.02,
-        "receiveAmount": 426.96
+        "markup": 3.03,
+        "receiveAmount": 426.91
       },
       "instarem": {
-        "rate": 4.40289,
+        "rate": 4.40247,
         "fee": 0.37,
-        "markup": -0.01,
-        "receiveAmount": 438.66
+        "markup": 0,
+        "receiveAmount": 438.62
       }
     }
   }
