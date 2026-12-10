@@ -20704,22 +20704,22 @@
         "receiveAmount": 1190
       },
       "moneygram": {
-        "rate": 11.89,
+        "rate": 11.85,
         "fee": 8.49,
-        "markup": -0.06,
-        "receiveAmount": 1088.05
+        "markup": 0.46,
+        "receiveAmount": 1084.39
       },
       "ria": {
-        "rate": 11.7196,
+        "rate": 11.7393,
         "fee": 3,
-        "markup": 1.68,
-        "receiveAmount": 1136.8
+        "markup": 1.52,
+        "receiveAmount": 1138.72
       },
       "boss-money": {
-        "rate": 11.85,
+        "rate": 11.95,
         "fee": 0,
-        "markup": 0.28,
-        "receiveAmount": 1185
+        "markup": -0.38,
+        "receiveAmount": 1195
       },
       "western-union": {
         "rate": 10.7479,
@@ -20728,28 +20728,28 @@
         "receiveAmount": 1064.15
       },
       "worldremit": {
-        "rate": 11.89,
+        "rate": 11.85,
         "fee": 0,
-        "markup": -0.06,
-        "receiveAmount": 1189
+        "markup": 0.46,
+        "receiveAmount": 1185
       },
       "xe": {
-        "rate": 11.7909,
+        "rate": 11.8107,
         "fee": 4,
-        "markup": 0.78,
-        "receiveAmount": 1131.93
+        "markup": 0.79,
+        "receiveAmount": 1133.83
       },
       "paysend": {
         "rate": 12.2939,
         "fee": 1.99,
-        "markup": -3.46,
+        "markup": -3.27,
         "receiveAmount": 1204.93
       },
       "sendwave": {
-        "rate": 11.89,
+        "rate": 11.85,
         "fee": 0,
-        "markup": -0.06,
-        "receiveAmount": 1189
+        "markup": 0.46,
+        "receiveAmount": 1185
       },
       "remitly": {
         "rate": 11.459,
@@ -20758,10 +20758,10 @@
         "receiveAmount": 1145.9
       },
       "revolut": {
-        "rate": 11.7948,
+        "rate": 11.8444,
         "fee": 0.75,
-        "markup": 0.74,
-        "receiveAmount": 1170.63
+        "markup": 0.5,
+        "receiveAmount": 1175.56
       },
       "wise": {
         "rate": 11.902,
@@ -20776,10 +20776,10 @@
         "receiveAmount": 1189
       },
       "xoom": {
-        "rate": 11.7132,
+        "rate": 11.6743,
         "fee": 0,
-        "markup": 1.74,
-        "receiveAmount": 1171.32
+        "markup": 2.06,
+        "receiveAmount": 1167.43
       }
     }
   }
