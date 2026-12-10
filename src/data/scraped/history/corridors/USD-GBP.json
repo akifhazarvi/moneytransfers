@@ -22607,5 +22607,100 @@
         "receiveAmount": 74.34
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "providers": {
+      "lemfi": {
+        "rate": 0.7644,
+        "fee": 0,
+        "markup": 0.59,
+        "receiveAmount": 76.44
+      },
+      "moneygram": {
+        "rate": 0.7548,
+        "fee": 1.99,
+        "markup": 1.49,
+        "receiveAmount": 73.98
+      },
+      "boss-money": {
+        "rate": 0.7503,
+        "fee": 2.49,
+        "markup": 2.08,
+        "receiveAmount": 73.16
+      },
+      "xe": {
+        "rate": 0.7584,
+        "fee": 0,
+        "markup": 1.02,
+        "receiveAmount": 75.84
+      },
+      "western-union": {
+        "rate": 0.75784,
+        "fee": 0.99,
+        "markup": 1.44,
+        "receiveAmount": 75.03
+      },
+      "currencyfair": {
+        "rate": 0.7613,
+        "fee": 3.28,
+        "markup": 0.64,
+        "receiveAmount": 73.63
+      },
+      "worldremit": {
+        "rate": 0.748265,
+        "fee": 1.99,
+        "markup": 2.69,
+        "receiveAmount": 73.34
+      },
+      "paysend": {
+        "rate": 0.765228,
+        "fee": 1.99,
+        "markup": 0.13,
+        "receiveAmount": 75
+      },
+      "remitly": {
+        "rate": 0.7661,
+        "fee": 2.99,
+        "markup": 0.37,
+        "receiveAmount": 74.32
+      },
+      "revolut": {
+        "rate": 0.763815,
+        "fee": 0.75,
+        "markup": 0.32,
+        "receiveAmount": 75.81
+      },
+      "wise": {
+        "rate": 0.76926,
+        "fee": 1.42,
+        "markup": -0.04,
+        "receiveAmount": 75.83
+      },
+      "taptap-send": {
+        "rate": 0.762,
+        "fee": 0,
+        "markup": 0.9,
+        "receiveAmount": 76.2
+      },
+      "paypal": {
+        "rate": 0.735646,
+        "fee": 4.99,
+        "markup": 4.33,
+        "receiveAmount": 69.89
+      },
+      "chase": {
+        "rate": 0.747493,
+        "fee": 5,
+        "markup": 2.79,
+        "receiveAmount": 71.01
+      },
+      "wells-fargo": {
+        "rate": 0.746362,
+        "fee": 0,
+        "markup": 2.94,
+        "receiveAmount": 74.64
+      }
+    }
   }
 ]

@@ -9275,5 +9275,46 @@
         "receiveAmount": 2530889.15
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "providers": {
+      "remitly": {
+        "rate": 25717.2,
+        "fee": 1.99,
+        "markup": 1.32,
+        "receiveAmount": 2520545.71
+      },
+      "ria": {
+        "rate": 25787.8,
+        "fee": 1.9,
+        "markup": 1.05,
+        "receiveAmount": 2529783.18
+      },
+      "taptap-send": {
+        "rate": 25800,
+        "fee": 0,
+        "markup": 1.01,
+        "receiveAmount": 2580000
+      },
+      "western-union": {
+        "rate": 25624.2,
+        "fee": 0.99,
+        "markup": 1.68,
+        "receiveAmount": 2537048.87
+      },
+      "xoom": {
+        "rate": 25210.5,
+        "fee": 2.99,
+        "markup": 3.27,
+        "receiveAmount": 2445673.94
+      },
+      "wise": {
+        "rate": 25989.5,
+        "fee": 2.51,
+        "markup": 0.28,
+        "receiveAmount": 2533716.36
+      }
+    }
   }
 ]

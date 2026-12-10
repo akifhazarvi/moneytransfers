@@ -23699,5 +23699,112 @@
         "receiveAmount": 29466.47
       }
     }
+  },
+  {
+    "date": "2026-12-10",
+    "providers": {
+      "moneygram": {
+        "rate": 299.464,
+        "fee": 0.99,
+        "markup": 0.01,
+        "receiveAmount": 29649.89
+      },
+      "deutsche-bank": {
+        "rate": 295.961,
+        "fee": 36.55,
+        "markup": 1.18,
+        "receiveAmount": 18778.73
+      },
+      "western-union": {
+        "rate": 294.412,
+        "fee": 0.99,
+        "markup": 1.7,
+        "receiveAmount": 29149.78
+      },
+      "profee": {
+        "rate": 299.128,
+        "fee": 1.2,
+        "markup": 0.52,
+        "receiveAmount": 29553.85
+      },
+      "worldremit": {
+        "rate": 296.515,
+        "fee": 2.99,
+        "markup": 0.99,
+        "receiveAmount": 28764.96
+      },
+      "xe": {
+        "rate": 298.275,
+        "fee": 1,
+        "markup": 0.8,
+        "receiveAmount": 29529.19
+      },
+      "paysend": {
+        "rate": 298.512,
+        "fee": 0,
+        "markup": 0.72,
+        "receiveAmount": 29851.17
+      },
+      "sendwave": {
+        "rate": 299.888,
+        "fee": 1.99,
+        "markup": 0.26,
+        "receiveAmount": 29391.99
+      },
+      "remitly": {
+        "rate": 297.49,
+        "fee": 1.99,
+        "markup": 0.67,
+        "receiveAmount": 29156.99
+      },
+      "revolut": {
+        "rate": 298.909,
+        "fee": 0.6,
+        "markup": 0.59,
+        "receiveAmount": 29711.56
+      },
+      "ria": {
+        "rate": 300.335,
+        "fee": 0.9,
+        "markup": -0.28,
+        "receiveAmount": 29763.17
+      },
+      "taptap-send": {
+        "rate": 301,
+        "fee": 0.99,
+        "markup": -0.5,
+        "receiveAmount": 29802.01
+      },
+      "bnp": {
+        "rate": 292.743,
+        "fee": 0,
+        "markup": 2.25,
+        "receiveAmount": 29274.32
+      },
+      "skrill": {
+        "rate": 285.157,
+        "fee": 0,
+        "markup": 4.79,
+        "receiveAmount": 28515.74
+      },
+      "abn-amro-bank": {
+        "rate": 295.63,
+        "fee": 10,
+        "markup": 1.29,
+        "receiveAmount": 26606.74
+      },
+      "xoom": {
+        "rate": 292.938,
+        "fee": 0,
+        "markup": 2.19,
+        "receiveAmount": 29293.82
+      },
+      "wise": {
+        "rate": 299.451,
+        "fee": 1.92,
+        "markup": 0.01,
+        "receiveAmount": 29370.15
+      }
+    }
   }
 ]
