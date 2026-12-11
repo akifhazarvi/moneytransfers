@@ -28101,10 +28101,10 @@
         "receiveAmount": 35492.54
       },
       "hsbc": {
-        "rate": 345.299,
-        "fee": 20.45,
+        "rate": 344.438,
+        "fee": 20.49,
         "markup": 3.5,
-        "receiveAmount": 27468.53
+        "receiveAmount": 27386.26
       },
       "western-union": {
         "rate": 359.125,
@@ -28113,16 +28113,16 @@
         "receiveAmount": 35197.82
       },
       "ofx": {
-        "rate": 327.577,
+        "rate": 326.585,
         "fee": 0,
-        "markup": 8.45,
-        "receiveAmount": 32757.72
+        "markup": 8.5,
+        "receiveAmount": 32658.51
       },
       "transfergo": {
-        "rate": 357.685,
+        "rate": 356.895,
         "fee": 0,
-        "markup": 0.04,
-        "receiveAmount": 35768.55
+        "markup": 0.01,
+        "receiveAmount": 35689.51
       },
       "worldremit": {
         "rate": 358.648,
@@ -28131,28 +28131,28 @@
         "receiveAmount": 35509.7
       },
       "xe": {
-        "rate": 358.532,
+        "rate": 356.624,
         "fee": 1.5,
-        "markup": -0.2,
-        "receiveAmount": 35315.39
+        "markup": 0.09,
+        "receiveAmount": 35127.48
       },
       "mukuru": {
-        "rate": 335.22,
+        "rate": 335.15,
         "fee": 0,
-        "markup": 6.32,
-        "receiveAmount": 33522
+        "markup": 6.1,
+        "receiveAmount": 33515
       },
       "paysend": {
-        "rate": 354.941,
+        "rate": 354.001,
         "fee": 1,
-        "markup": 0.81,
-        "receiveAmount": 35139.17
+        "markup": 0.82,
+        "receiveAmount": 35046.13
       },
       "sendwave": {
-        "rate": 358.176,
+        "rate": 357.453,
         "fee": 1.99,
-        "markup": -0.1,
-        "receiveAmount": 35104.8
+        "markup": -0.15,
+        "receiveAmount": 35033.96
       },
       "remitly": {
         "rate": 358.21,
@@ -28161,10 +28161,10 @@
         "receiveAmount": 34749.95
       },
       "revolut": {
-        "rate": 355.695,
+        "rate": 354.715,
         "fee": 0.5,
-        "markup": 0.59,
-        "receiveAmount": 35391.67
+        "markup": 0.62,
+        "receiveAmount": 35294.1
       },
       "taptap-send": {
         "rate": 359,
@@ -28195,6 +28195,12 @@
         "fee": 1.34,
         "markup": 0.13,
         "receiveAmount": 35356.88
+      },
+      "ria": {
+        "rate": 360.55,
+        "fee": 1.5,
+        "markup": -0.47,
+        "receiveAmount": 35514.18
       }
     }
   }
