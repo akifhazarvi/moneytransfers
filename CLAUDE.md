@@ -924,7 +924,9 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   still runs; `check-scrape-health` treats its file as a known outage (a warning,
   not a failure) until 2027-01-07 (`KNOWN_OUTAGES`), and warns the first run it
   returns rows. To restore it: drop `"instarem"` from `HIDDEN_PROVIDER_SLUGS`,
-  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry.
+  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry, and
+  decide whether it returns to /guides/best-apps-to-send-money-abroad-2027 and
+  /guides/how-to-choose-the-right-money-transfer-app (taken out 2026-12-13).
 - **Playwright** (`scrape-browsers.yml`, daily): `scrape-monito` (4 shards),
   `scrape-xoom`, `scrape-ria` (browser auth, then API); `scrape-reviews` +
   `scrape-app-ratings` in `scrape-reviews.yml`

@@ -111,7 +111,7 @@ const KNOWN_OUTAGES: Record<string, { until: string; why: string; whenBack: stri
   "instarem-quotes.json": {
     until: "2027-01-07",
     why: "Instarem suspended all services on 2026-12-03 (instarem.com serves a maintenance page)",
-    whenBack: 'remove "instarem" from HIDDEN_PROVIDER_SLUGS in src/data/providers.ts, re-add /companies/instarem to HUB_CHILD_LINKS, and delete this entry',
+    whenBack: 'remove "instarem" from HIDDEN_PROVIDER_SLUGS in src/data/providers.ts, re-add /companies/instarem to HUB_CHILD_LINKS, delete this entry, and decide whether it returns to the best-apps-to-send-money-abroad-2027 and how-to-choose-the-right-money-transfer-app guides (taken out 2026-12-13)',
   },
 };
 const today = new Date().toISOString().slice(0, 10);
