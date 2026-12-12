@@ -20955,10 +20955,10 @@
         "receiveAmount": 13216.84
       },
       "ria": {
-        "rate": 134.62,
+        "rate": 133.9,
         "fee": 0,
-        "markup": -0.24,
-        "receiveAmount": 13462
+        "markup": 0.3,
+        "receiveAmount": 13390
       },
       "taptap-send": {
         "rate": 134.3,
@@ -20995,6 +20995,42 @@
         "fee": 3.14,
         "markup": 0.03,
         "receiveAmount": 13003.94
+      },
+      "moneygram": {
+        "rate": 134.62,
+        "fee": 1.99,
+        "markup": -0.05,
+        "receiveAmount": 13194.11
+      },
+      "worldremit": {
+        "rate": 133.936,
+        "fee": 3.99,
+        "markup": 0.46,
+        "receiveAmount": 12859.2
+      },
+      "xe": {
+        "rate": 133.837,
+        "fee": 4,
+        "markup": 0.53,
+        "receiveAmount": 12848.3
+      },
+      "paysend": {
+        "rate": 134.259,
+        "fee": 0,
+        "markup": 0.22,
+        "receiveAmount": 13425.89
+      },
+      "sendwave": {
+        "rate": 133.828,
+        "fee": 0.99,
+        "markup": 0.54,
+        "receiveAmount": 13250.35
+      },
+      "revolut": {
+        "rate": 133.407,
+        "fee": 3.3,
+        "markup": 0.85,
+        "receiveAmount": 12900.45
       }
     }
   }

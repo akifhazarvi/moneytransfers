@@ -23924,10 +23924,10 @@
         "receiveAmount": 29084.47
       },
       "ria": {
-        "rate": 300.003,
+        "rate": 298.397,
         "fee": 0.9,
-        "markup": -0.66,
-        "receiveAmount": 29730.26
+        "markup": -0.12,
+        "receiveAmount": 29571.19
       },
       "taptap-send": {
         "rate": 300,
@@ -23988,6 +23988,36 @@
         "fee": 1.93,
         "markup": -0.01,
         "receiveAmount": 29233
+      },
+      "profee": {
+        "rate": 296.655,
+        "fee": 1.2,
+        "markup": 0.5,
+        "receiveAmount": 29309.5
+      },
+      "xe": {
+        "rate": 295.861,
+        "fee": 1,
+        "markup": 0.77,
+        "receiveAmount": 29290.25
+      },
+      "paysend": {
+        "rate": 296.007,
+        "fee": 0,
+        "markup": 0.72,
+        "receiveAmount": 29600.72
+      },
+      "sendwave": {
+        "rate": 297.494,
+        "fee": 1.99,
+        "markup": 0.22,
+        "receiveAmount": 29157.36
+      },
+      "revolut": {
+        "rate": 296.188,
+        "fee": 1.6,
+        "markup": 0.66,
+        "receiveAmount": 29144.92
       }
     }
   }

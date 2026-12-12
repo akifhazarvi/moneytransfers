@@ -23245,6 +23245,42 @@
         "fee": 6,
         "markup": 0,
         "receiveAmount": 1034.08
+      },
+      "skrill": {
+        "rate": 10.686,
+        "fee": 0,
+        "markup": 2.9,
+        "receiveAmount": 1068.6
+      },
+      "xe": {
+        "rate": 10.8747,
+        "fee": 1.99,
+        "markup": 1.18,
+        "receiveAmount": 1065.83
+      },
+      "worldremit": {
+        "rate": 10.7111,
+        "fee": 1.99,
+        "markup": 2.67,
+        "receiveAmount": 1049.79
+      },
+      "paysend": {
+        "rate": 10.866,
+        "fee": 0,
+        "markup": 1.26,
+        "receiveAmount": 1086.6
+      },
+      "sendwave": {
+        "rate": 10.9168,
+        "fee": 1.99,
+        "markup": 0.8,
+        "receiveAmount": 1069.96
+      },
+      "revolut": {
+        "rate": 10.8554,
+        "fee": 2.75,
+        "markup": 1.36,
+        "receiveAmount": 1055.68
       }
     }
   }

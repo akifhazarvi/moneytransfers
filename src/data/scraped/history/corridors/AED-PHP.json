@@ -7456,6 +7456,30 @@
         "fee": 0,
         "markup": 1.15,
         "receiveAmount": 1725
+      },
+      "skrill": {
+        "rate": 16.6157,
+        "fee": 0,
+        "markup": 4.77,
+        "receiveAmount": 1661.57
+      },
+      "currencyfair": {
+        "rate": 17.314,
+        "fee": 34.62,
+        "markup": 0.77,
+        "receiveAmount": 1131.99
+      },
+      "paysend": {
+        "rate": 17.3912,
+        "fee": 9,
+        "markup": 0.33,
+        "receiveAmount": 1582.6
+      },
+      "wise": {
+        "rate": 17.4469,
+        "fee": 4.17,
+        "markup": 0.01,
+        "receiveAmount": 1671.94
       }
     }
   }

@@ -17487,5 +17487,34 @@
         "receiveAmount": 370561.6
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "western-union": {
+        "rate": 3731.3,
+        "fee": 1.99,
+        "markup": -0.84,
+        "receiveAmount": 365705.01
+      },
+      "xe": {
+        "rate": 3734.35,
+        "fee": 0.99,
+        "markup": -0.92,
+        "receiveAmount": 369737.75
+      },
+      "remitly": {
+        "rate": 3680.78,
+        "fee": 2.99,
+        "markup": 0.53,
+        "receiveAmount": 357072.47
+      },
+      "revolut": {
+        "rate": 3703.4,
+        "fee": 2,
+        "markup": -0.08,
+        "receiveAmount": 362932.75
+      }
+    }
   }
 ]
