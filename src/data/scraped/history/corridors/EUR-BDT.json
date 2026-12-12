@@ -20945,14 +20945,14 @@
       "lemfi": {
         "rate": 134.5,
         "fee": 0,
-        "markup": -0.15,
+        "markup": 0.15,
         "receiveAmount": 13450
       },
       "remitly": {
-        "rate": 133.49,
+        "rate": 133.47,
         "fee": 0.99,
-        "markup": 0.6,
-        "receiveAmount": 13216.84
+        "markup": 0.62,
+        "receiveAmount": 13214.86
       },
       "ria": {
         "rate": 133.9,
@@ -20985,10 +20985,10 @@
         "receiveAmount": 12762.23
       },
       "western-union": {
-        "rate": 129.051,
+        "rate": 129.154,
         "fee": 0.99,
-        "markup": 3.91,
-        "receiveAmount": 12777.31
+        "markup": 3.83,
+        "receiveAmount": 12787.55
       },
       "wise": {
         "rate": 134.255,

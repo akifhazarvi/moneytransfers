@@ -24634,7 +24634,7 @@
       "lemfi": {
         "rate": 19.82,
         "fee": 1.99,
-        "markup": 0.04,
+        "markup": -0.05,
         "receiveAmount": 1942.56
       },
       "moneygram": {
@@ -24710,10 +24710,10 @@
         "receiveAmount": 1949.85
       },
       "taptap-send": {
-        "rate": 19.63,
+        "rate": 19.85,
         "fee": 0,
-        "markup": 1,
-        "receiveAmount": 1963
+        "markup": -0.11,
+        "receiveAmount": 1985
       },
       "paypal": {
         "rate": 18.9836,
