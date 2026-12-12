@@ -14,6 +14,7 @@ import { SITE_STATS, atLeast } from "./site-stats";
 import { resolveRouteProviderTokens } from "./provider-counts";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { getMidMarketRate, quoteDataDate, providerNames } from "@/lib/unified-quotes";
+import everSeenProviderNames from "@/data/provider-names.json";
 import { providers, type TransferQuote } from "@/data/providers";
 import { sendCurrencies, currencies } from "@/data/transfer-currencies";
 import { companyPageRenders } from "@/lib/route-map";
@@ -354,8 +355,21 @@ function totalCost(q: TransferQuote, from: string, to: string, amount: number): 
   return q.fee + (Math.max(0, markupPctOf(q, from, to)) / 100) * amount;
 }
 
+/**
+ * Every provider any scrape has ever quoted (provider-names.json only grows:
+ * build-provider-names.ts merges), plus the curated list. "Known" must not
+ * mean "quoted today": `providerNames` holds only slugs in the current data,
+ * so when every feed dropped BMO on 2026-12-12, {{MARKUP:bmo:CAD:USD:1000}}
+ * read as a typo, stayed literal, and check:assets failed three production
+ * builds in a row. A provider we have quoted before is a data gap, not a typo.
+ */
+const EVER_SEEN = everSeenProviderNames as Record<string, string>;
+function knownProvider(slug: string): boolean {
+  return slug in providerNames || slug in EVER_SEEN || providers.some((p) => p.slug === slug);
+}
+
 function providerName(slug: string): string {
-  return providers.find((p) => p.slug === slug)?.name ?? providerNames[slug] ?? slug;
+  return providers.find((p) => p.slug === slug)?.name ?? providerNames[slug] ?? EVER_SEEN[slug] ?? slug;
 }
 /**
  * Affiliate href for a table row, tagged with the corridor and amount so the
@@ -504,7 +518,7 @@ const unpricedLogged = new Set<string>();
 
 function unpriced(match: string, slugs: string[], from: string, to: string): string {
   const known =
-    slugs.every((s) => s in providerNames || providers.some((p) => p.slug === s)) &&
+    slugs.every(knownProvider) &&
     [from, to].every((c) => currencies.some((x) => x.code === c) || sendCurrencies.some((x) => x.code === c));
   if (!known) return match;
   if (!unpricedLogged.has(match)) {
@@ -525,7 +539,7 @@ function unpriced(match: string, slugs: string[], from: string, to: string): str
  * the claim; an unknown slug is still a typo and still fails check:assets.
  */
 function unmeasured(match: string, slug: string): string {
-  if (!(slug in providerNames || providers.some((p) => p.slug === slug))) return match;
+  if (!knownProvider(slug)) return match;
   if (!unpricedLogged.has(match)) {
     unpricedLogged.add(match);
     console.warn(`[ratings-tokens] no measurement for ${match}; the claim around it is dropped this build`);
