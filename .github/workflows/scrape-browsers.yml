@@ -224,12 +224,9 @@ jobs:
       # hook will handle it"), so after the hook's removal NO scraped-data commit
       # deployed. It now builds every commit.
 
-      - name: Ping IndexNow (Bing)
-        run: npx tsx scripts/ping-indexnow.ts
-        env:
-          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
-        timeout-minutes: 2
-        continue-on-error: true
+      # IndexNow moved to indexnow.yml (2026-12-13): it pinged all ~636 sitemap
+      # URLs after every scrape run, deployed or not; now only URLs whose lastmod
+      # moved are submitted, once a production deploy is live.
 
       # Data is committed by now; this only makes a broken scraper visible.
       - name: Fail run if a scraper is unhealthy

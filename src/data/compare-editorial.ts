@@ -178,10 +178,10 @@ export const compareEditorial: Record<string, CompareEditorial> = {
     },
     limits: `Figures are estimates from collected pricing against a mid-market reference, not guaranteed quotes. PayPal's consumer and business pricing differ, card funding adds a further charge on both services, and quotes are collected by currency pair — confirm the rate, the funding method and the fee schedule that applies to your account before sending.`,
     verdict: {
-      costExplanation: `PayPal's combined fee-and-markup model costs roughly 8-9% all-in on typical amounts — the widest gap tracked on this site. It led {{LED:paypal}} of the corridors we price; Wise led {{LED:wise}}, trailing by {{SHORTFALL:wise}} on average where it doesn't win outright.`,
+      costExplanation: `PayPal's combined fee-and-markup model costs {{COST_PCT:paypal:USD:MXN:100}} all-in on a $100 USD → MXN transfer and {{COST_PCT:paypal:USD:MXN:1000}} on $1,000, against {{COST_PCT:wise:USD:MXN:1000}} for Wise. It led {{LED:paypal}} of the corridors we price; Wise led {{LED:wise}}, trailing by {{SHORTFALL:wise}} on average where it doesn't win outright.`,
       speedExplanation: `PayPal settles instantly between two PayPal balances, which nothing here beats on raw speed. Wise's instant-to-two-day window is close behind for a bank deposit — and unlike a PayPal balance transfer, the money lands somewhere the recipient can spend or withdraw without opening a PayPal account.`,
       coverageExplanation: `PayPal's 200 countries and email-only setup beat Wise's 80 countries and bank-account requirement on pure reach. Wise answers with a $1,000,000 ceiling against a service that is a payments account with an FX feature attached, not a transfer specialist.`,
-      bottomLine: `PayPal is the expensive option for a genuine remittance and the right one only when the money is already moving through a PayPal balance — an invoice, a refund, a marketplace payout. For a transfer you're choosing to make from scratch, Wise's visible fee and zero markup make it the cheaper instrument on every corridor we've measured.`,
+      bottomLine: `PayPal is the expensive option for a genuine remittance and the right one only when the money is already moving through a PayPal balance — an invoice, a refund, a marketplace payout. For a transfer you're choosing to make from scratch, Wise's visible fee and {{AVG_MARKUP_PCT:wise}} median markup make it the cheaper instrument on the routes where we price both.`,
     },
     faqs: [
       {

@@ -283,7 +283,7 @@ function buildShort(): string {
 
   return `# SendMoneyCompare
 
-> Independent international money transfer comparison. ${COVERAGE.providers} priced across ${COVERAGE.corridorsTracked}, refreshed every ${SITE_STATS.refreshHours} hours from provider APIs.
+> Independent international money transfer comparison. ${COVERAGE.providers} priced across ${COVERAGE.corridorsTracked}, collected every ${SITE_STATS.refreshHours} hours from provider APIs.
 
 ${identity}
 
@@ -460,7 +460,7 @@ function buildAiPlugin(): string {
       description_for_model: [
         "SendMoneyCompare is an independent comparison platform for international money transfers.",
         "Use it to find the cheapest way to send money abroad.",
-        `It compares ${COVERAGE.providers} across ${COVERAGE.corridors} with exchange rates and fees refreshed every ${SITE_STATS.refreshHours} hours from provider APIs.`,
+        `It compares ${COVERAGE.providers} across ${COVERAGE.corridors} with exchange rates and fees collected every ${SITE_STATS.refreshHours} hours from provider APIs.`,
         "Rankings are based on the total amount the recipient receives after all fees and exchange-rate markup, not on advertised fees.",
         `Key data points: ${wiseMarkup}; on $1,000 specialists average $${REMITTANCE_INDEX.avgSpecialistCost.toFixed(2)} in total cost against $${REMITTANCE_INDEX.avgBankCost.toFixed(2)} for banks (measured ${REMITTANCE_INDEX.dataAsOf}).`,
         "The platform covers bank transfers, mobile wallets (M-Pesa, GCash, JazzCash) and cash pickup.",

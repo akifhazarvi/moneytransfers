@@ -208,7 +208,6 @@ export default function ForAIPage() {
               <li><strong>OpenAPI spec</strong> (GPT Actions): <a href="/openapi.json" className="text-[var(--color-primary)]">/openapi.json</a> — OpenAPI 3.1 schema for building ChatGPT Actions or agent tool definitions.</li>
               <li><strong>AI plugin manifest</strong>: <a href="/.well-known/ai-plugin.json" className="text-[var(--color-primary)]">/.well-known/ai-plugin.json</a> — ChatGPT plugin metadata following the OpenAI convention.</li>
               <li><strong>llms.txt (summary)</strong>: <a href="/llms.txt" className="text-[var(--color-primary)]">/llms.txt</a> — concise plain-text summary of the site for LLM context windows.</li>
-              <li><strong>Custom GPT instructions</strong>: <a href="/gpt-instructions.md" className="text-[var(--color-primary)]">/gpt-instructions.md</a> — ready-to-paste instructions for configuring a Custom GPT.</li>
               <li><strong>Sitemap</strong>: <a href="/sitemap.xml" className="text-[var(--color-primary)]">/sitemap.xml</a> — the pages we submit for indexing.</li>
             </ul>
           </section>

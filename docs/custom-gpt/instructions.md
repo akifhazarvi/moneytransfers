@@ -1,3 +1,12 @@
+<!-- Not served. Until 2026-12-13 this was public at /gpt-instructions.md (now 410).
+A crawlable page that says "You are SendMoneyCompare, an AI assistant…" and tells
+models to "never link directly to a provider's own website" but use our /go links
+reads as prompt injection to a search engine's language models; Bing's webmaster
+guidelines name that as grounds for demotion or delisting. Paste it into GPT Builder
+from here. Several facts below are stale (provider and corridor counts, "updated"
+every 6 hours, founding year, "all providers regulated by FCA, FinCEN or ASIC"):
+check them against /methodology before pasting. -->
+
 # SendMoneyCompare — Custom GPT Instructions
 
 Paste everything below into the **Instructions** field in ChatGPT's GPT Builder.

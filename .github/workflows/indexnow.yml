@@ -1,0 +1,34 @@
+name: IndexNow — changed URLs after a production deploy
+
+# Submits to IndexNow only the sitemap URLs whose lastmod moved in the last two
+# days, once a deploy is live (scripts/indexnow-changed.mjs says why). Replaces
+# the full-site ping that scrape.yml and scrape-browsers.yml sent after every
+# scrape run, whether or not anything deployed.
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+concurrency:
+  group: indexnow-production
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' && startsWith(github.event.deployment.environment, 'Production'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/indexnow-changed.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Submit changed URLs
+        run: node scripts/indexnow-changed.mjs --days=2
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}

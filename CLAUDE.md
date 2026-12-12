@@ -202,6 +202,11 @@ what enforces it. Where a rule is not automated, it says how to check it.
 11. **After a deploy that changes URLs or indexing:** run
     `npm run ping:indexnow` (Bing and the IndexNow engines), and confirm GSC
     still lists only `sitemap-google.xml`.
+    Routine pings are automatic and narrow: `indexnow.yml` submits, after each
+    successful production deploy, only sitemap URLs whose `lastmod` moved in the
+    last 2 days (`scripts/indexnow-changed.mjs`). Until 2026-12-13 every scrape
+    run pinged all ~636 URLs, ~5×/day, deployed or not, against a sitemap whose
+    lastmod said October; never reintroduce a ping that is not tied to a change.
 12. **The service worker never serves a stale figure to someone online, and
     never caches money paths.** Navigations are network-first; a saved copy is
     served only when the network fails, and the worker writes a "copy saved
