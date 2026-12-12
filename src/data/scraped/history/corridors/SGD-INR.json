@@ -14530,5 +14530,40 @@
         "receiveAmount": 7056.35
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "ria": {
+        "rate": 71.17,
+        "fee": 0,
+        "markup": 0.11,
+        "receiveAmount": 7117
+      },
+      "paypal": {
+        "rate": 67.9876,
+        "fee": 6.47,
+        "markup": 4.57,
+        "receiveAmount": 6358.88
+      },
+      "hsbc-sg": {
+        "rate": 70.4743,
+        "fee": 0,
+        "markup": 1.08,
+        "receiveAmount": 7047.43
+      },
+      "ocbc": {
+        "rate": 69.0604,
+        "fee": 0,
+        "markup": 3.07,
+        "receiveAmount": 6906.04
+      },
+      "wise": {
+        "rate": 71.1337,
+        "fee": 1.07,
+        "markup": 0.16,
+        "receiveAmount": 7037.26
+      }
+    }
   }
 ]

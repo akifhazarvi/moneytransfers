@@ -23146,5 +23146,106 @@
         "receiveAmount": 1035.09
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "lemfi": {
+        "rate": 10.93,
+        "fee": 0,
+        "markup": 0.64,
+        "receiveAmount": 1093
+      },
+      "remitly": {
+        "rate": 10.74,
+        "fee": 2.49,
+        "markup": 2.37,
+        "receiveAmount": 1047.26
+      },
+      "ria": {
+        "rate": 10.8637,
+        "fee": 0.49,
+        "markup": 1.24,
+        "receiveAmount": 1081.05
+      },
+      "taptap-send": {
+        "rate": 10.95,
+        "fee": 0,
+        "markup": 0.46,
+        "receiveAmount": 1095
+      },
+      "lacaixa": {
+        "rate": 10.6986,
+        "fee": 42,
+        "markup": 2.74,
+        "receiveAmount": 620.52
+      },
+      "sabadell": {
+        "rate": 10.6751,
+        "fee": 22,
+        "markup": 2.96,
+        "receiveAmount": 832.66
+      },
+      "western-union": {
+        "rate": 10.7147,
+        "fee": 0.99,
+        "markup": 2.6,
+        "receiveAmount": 1060.86
+      },
+      "xoom": {
+        "rate": 10.6623,
+        "fee": 1.49,
+        "markup": 3.07,
+        "receiveAmount": 1050.34
+      },
+      "la-banque-postale": {
+        "rate": 10.7214,
+        "fee": 37.9,
+        "markup": 2.54,
+        "receiveAmount": 665.8
+      },
+      "moneygram": {
+        "rate": 10.8388,
+        "fee": 0,
+        "markup": 1.47,
+        "receiveAmount": 1083.88
+      },
+      "abn-amro-bank": {
+        "rate": 10.8878,
+        "fee": 19,
+        "markup": 1.02,
+        "receiveAmount": 881.91
+      },
+      "bnp": {
+        "rate": 10.838,
+        "fee": 0,
+        "markup": 1.48,
+        "receiveAmount": 1083.8
+      },
+      "deutsche-bank": {
+        "rate": 10.7573,
+        "fee": 36.55,
+        "markup": 2.21,
+        "receiveAmount": 682.55
+      },
+      "rabobank": {
+        "rate": 10.9642,
+        "fee": 16,
+        "markup": 0.33,
+        "receiveAmount": 921
+      },
+      "commerzbank": {
+        "rate": 10.6592,
+        "fee": 12.5,
+        "markup": 3.1,
+        "receiveAmount": 932.68
+      },
+      "wise": {
+        "rate": 11.0008,
+        "fee": 6,
+        "markup": 0,
+        "receiveAmount": 1034.08
+      }
+    }
   }
 ]

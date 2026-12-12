@@ -7001,5 +7001,40 @@
         "receiveAmount": 94252.22
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "lemfi": {
+        "rate": 1022,
+        "fee": 0,
+        "markup": -6.66,
+        "receiveAmount": 102200
+      },
+      "ria": {
+        "rate": 1019.28,
+        "fee": 1.9,
+        "markup": -6.37,
+        "receiveAmount": 99991.61
+      },
+      "taptap-send": {
+        "rate": 1022,
+        "fee": 0,
+        "markup": -6.66,
+        "receiveAmount": 102200
+      },
+      "xoom": {
+        "rate": 940.314,
+        "fee": 0,
+        "markup": 1.87,
+        "receiveAmount": 94031.42
+      },
+      "western-union": {
+        "rate": 991.239,
+        "fee": 1.99,
+        "markup": -3.45,
+        "receiveAmount": 97151.36
+      }
+    }
   }
 ]

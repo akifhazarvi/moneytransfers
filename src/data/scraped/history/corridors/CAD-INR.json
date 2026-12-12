@@ -21159,5 +21159,64 @@
         "receiveAmount": 6272.36
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "remitly": {
+        "rate": 63.83,
+        "fee": 1.99,
+        "markup": 0.61,
+        "receiveAmount": 6255.98
+      },
+      "ria": {
+        "rate": 64.0256,
+        "fee": 1.9,
+        "markup": 0.3,
+        "receiveAmount": 6280.91
+      },
+      "taptap-send": {
+        "rate": 64.37,
+        "fee": 1.99,
+        "markup": -0.23,
+        "receiveAmount": 6308.9
+      },
+      "worldremit": {
+        "rate": 64.4727,
+        "fee": 0.99,
+        "markup": -0.39,
+        "receiveAmount": 6383.44
+      },
+      "xoom": {
+        "rate": 63.2124,
+        "fee": 0,
+        "markup": 1.57,
+        "receiveAmount": 6321.24
+      },
+      "western-union": {
+        "rate": 64.139,
+        "fee": 1.99,
+        "markup": 0.13,
+        "receiveAmount": 6286.26
+      },
+      "td-bank": {
+        "rate": 62.251,
+        "fee": 0,
+        "markup": 3.07,
+        "receiveAmount": 6225.1
+      },
+      "rbc": {
+        "rate": 62.0347,
+        "fee": 0,
+        "markup": 3.4,
+        "receiveAmount": 6203.47
+      },
+      "wise": {
+        "rate": 64.1353,
+        "fee": 2.6,
+        "markup": 0.13,
+        "receiveAmount": 6246.78
+      }
+    }
   }
 ]

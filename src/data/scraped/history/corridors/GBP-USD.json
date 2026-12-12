@@ -25008,5 +25008,112 @@
         "receiveAmount": 128.67
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "lemfi": {
+        "rate": 1.282,
+        "fee": 0,
+        "markup": 0.78,
+        "receiveAmount": 128.2
+      },
+      "taptap-send": {
+        "rate": 1.28,
+        "fee": 0,
+        "markup": 0.94,
+        "receiveAmount": 128
+      },
+      "paypal": {
+        "rate": 1.23101,
+        "fee": 2.99,
+        "markup": 4.73,
+        "receiveAmount": 119.42
+      },
+      "western-union": {
+        "rate": 1.25945,
+        "fee": 2.49,
+        "markup": 2.53,
+        "receiveAmount": 122.81
+      },
+      "hsbc": {
+        "rate": 1.28194,
+        "fee": 0,
+        "markup": 0.79,
+        "receiveAmount": 128.19
+      },
+      "remitly": {
+        "rate": 1.285,
+        "fee": 1.99,
+        "markup": 0.55,
+        "receiveAmount": 125.94
+      },
+      "skrill": {
+        "rate": 1.2307,
+        "fee": 0,
+        "markup": 4.75,
+        "receiveAmount": 123.07
+      },
+      "natwest": {
+        "rate": 1.26193,
+        "fee": 10,
+        "markup": 2.33,
+        "receiveAmount": 113.57
+      },
+      "monese": {
+        "rate": 1.2911,
+        "fee": 4,
+        "markup": 0.08,
+        "receiveAmount": 123.95
+      },
+      "santander": {
+        "rate": 1.25679,
+        "fee": 25,
+        "markup": 2.73,
+        "receiveAmount": 94.26
+      },
+      "moneygram": {
+        "rate": 1.27918,
+        "fee": 0,
+        "markup": 1,
+        "receiveAmount": 127.92
+      },
+      "nationwide": {
+        "rate": 1.26497,
+        "fee": 15,
+        "markup": 2.1,
+        "receiveAmount": 107.52
+      },
+      "worldremit": {
+        "rate": 1.2754,
+        "fee": 1.99,
+        "markup": 1.29,
+        "receiveAmount": 125
+      },
+      "xoom": {
+        "rate": 1.2177,
+        "fee": 1.99,
+        "markup": 5.76,
+        "receiveAmount": 119.35
+      },
+      "lloyds": {
+        "rate": 1.24662,
+        "fee": 9.5,
+        "markup": 3.52,
+        "receiveAmount": 112.82
+      },
+      "rbs": {
+        "rate": 1.26164,
+        "fee": 10,
+        "markup": 2.36,
+        "receiveAmount": 113.55
+      },
+      "barclays": {
+        "rate": 1.2567,
+        "fee": 0,
+        "markup": 2.74,
+        "receiveAmount": 125.67
+      }
+    }
   }
 ]

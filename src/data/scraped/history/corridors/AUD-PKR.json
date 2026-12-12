@@ -3539,5 +3539,28 @@
         "receiveAmount": 17281.8
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "lemfi": {
+        "rate": 181.32,
+        "fee": 0,
+        "markup": -0.56,
+        "receiveAmount": 18132
+      },
+      "ria": {
+        "rate": 180.364,
+        "fee": 2.89,
+        "markup": -0.03,
+        "receiveAmount": 17515.15
+      },
+      "taptap-send": {
+        "rate": 181,
+        "fee": 3.99,
+        "markup": -0.38,
+        "receiveAmount": 17377.81
+      }
+    }
   }
 ]

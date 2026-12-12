@@ -12368,5 +12368,28 @@
         "receiveAmount": 754.01
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "hsbc-hk": {
+        "rate": 7.99995,
+        "fee": 70,
+        "markup": 2.26,
+        "receiveAmount": 240
+      },
+      "paypal": {
+        "rate": 7.83252,
+        "fee": 38.99,
+        "markup": 4.3,
+        "receiveAmount": 477.86
+      },
+      "wise": {
+        "rate": 8.18418,
+        "fee": 7.86,
+        "markup": 0,
+        "receiveAmount": 754.09
+      }
+    }
   }
 ]

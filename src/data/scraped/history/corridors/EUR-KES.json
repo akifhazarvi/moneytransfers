@@ -23805,5 +23805,82 @@
         "receiveAmount": 13595.98
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "lemfi": {
+        "rate": 140,
+        "fee": 0,
+        "markup": 0.24,
+        "receiveAmount": 14000
+      },
+      "remitly": {
+        "rate": 137.24,
+        "fee": 1.99,
+        "markup": 2.21,
+        "receiveAmount": 13450.89
+      },
+      "ria": {
+        "rate": 138.808,
+        "fee": 1.9,
+        "markup": 1.09,
+        "receiveAmount": 13617.1
+      },
+      "taptap-send": {
+        "rate": 140,
+        "fee": 0,
+        "markup": 0.24,
+        "receiveAmount": 14000
+      },
+      "western-union": {
+        "rate": 133.458,
+        "fee": 1.99,
+        "markup": 4.9,
+        "receiveAmount": 13080.24
+      },
+      "xoom": {
+        "rate": 134.009,
+        "fee": 2.99,
+        "markup": 4.51,
+        "receiveAmount": 13000.17
+      },
+      "skrill": {
+        "rate": 133.728,
+        "fee": 0,
+        "markup": 4.71,
+        "receiveAmount": 13372.82
+      },
+      "rabobank": {
+        "rate": 138.262,
+        "fee": 16,
+        "markup": 1.48,
+        "receiveAmount": 11613.97
+      },
+      "deutsche-bank": {
+        "rate": 137.906,
+        "fee": 36.55,
+        "markup": 1.73,
+        "receiveAmount": 8750.12
+      },
+      "abn-amro-bank": {
+        "rate": 138.112,
+        "fee": 21,
+        "markup": 1.58,
+        "receiveAmount": 10910.89
+      },
+      "bnp": {
+        "rate": 136.701,
+        "fee": 0,
+        "markup": 2.59,
+        "receiveAmount": 13670.1
+      },
+      "wise": {
+        "rate": 140.455,
+        "fee": 3.55,
+        "markup": -0.08,
+        "receiveAmount": 13546.88
+      }
+    }
   }
 ]

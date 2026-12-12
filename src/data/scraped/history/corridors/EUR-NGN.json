@@ -18609,5 +18609,64 @@
         "receiveAmount": 158555.12
       }
     }
+  },
+  {
+    "date": "2026-12-12",
+    "providers": {
+      "lemfi": {
+        "rate": 1601,
+        "fee": 0,
+        "markup": -7.74,
+        "receiveAmount": 160100
+      },
+      "remitly": {
+        "rate": 1578.25,
+        "fee": 0,
+        "markup": -6.21,
+        "receiveAmount": 157825
+      },
+      "ria": {
+        "rate": 1583,
+        "fee": 0.9,
+        "markup": -6.53,
+        "receiveAmount": 156875.6
+      },
+      "taptap-send": {
+        "rate": 1602,
+        "fee": 0,
+        "markup": -7.81,
+        "receiveAmount": 160200
+      },
+      "western-union": {
+        "rate": 1589.14,
+        "fee": 0.99,
+        "markup": -6.95,
+        "receiveAmount": 157341.21
+      },
+      "xoom": {
+        "rate": 1475.9,
+        "fee": 0.49,
+        "markup": 0.68,
+        "receiveAmount": 146867.11
+      },
+      "moneygram": {
+        "rate": 1583.59,
+        "fee": 0.99,
+        "markup": -6.57,
+        "receiveAmount": 156791.29
+      },
+      "bnp": {
+        "rate": 1466.79,
+        "fee": 0,
+        "markup": 1.29,
+        "receiveAmount": 146679
+      },
+      "wise": {
+        "rate": 1613.31,
+        "fee": 1.72,
+        "markup": -8.57,
+        "receiveAmount": 158556.11
+      }
+    }
   }
 ]
