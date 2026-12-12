@@ -15,6 +15,7 @@ import { resolveRouteProviderTokens } from "./provider-counts";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { getMidMarketRate, quoteDataDate, providerNames } from "@/lib/unified-quotes";
 import everSeenProviderNames from "@/data/provider-names.json";
+import payoutGaps from "@/data/payout-gaps.json";
 import { providers, type TransferQuote } from "@/data/providers";
 import { sendCurrencies, currencies } from "@/data/transfer-currencies";
 import { companyPageRenders } from "@/lib/route-map";
@@ -230,6 +231,11 @@ ${body}
 //   {{BEST_RECEIVE:USD:INR:1000}}          ₹94,411
 //   {{WORST_PROVIDER|WORST_RECEIVE:…}}     the other end of the same table
 //   {{SPREAD:USD:INR:1000}}                ₹6,797  (best minus worst)
+//   {{SPREAD_PCT:USD:INR:1000}}            4.6%    (how much more the best delivers)
+//   {{PAYOUT_GAP:USD:INR}}                 8.5%    the same gap on the median day
+//        of the quote history, at the 100-unit send it keeps — say "$100";
+//        {{PAYOUT_GAP_DAYS:…}} 266, {{PAYOUT_GAP_PERIOD:…}} "13 March – 12
+//        December 2026" (build-payout-gaps.ts, prebuild)
 //   {{MID_RATE:USD:INR}}                   94.5145 (mid-market, from the XE snapshot)
 //   {{MID_RECEIVE:USD:INR:1000}}           ₹94,515 (the amount at mid-market, i.e.
 //        what a transfer would deliver with no markup and no fee)
@@ -571,6 +577,17 @@ function thinRoute(match: string, from: string, to: string, ranked: number): str
   return UNPRICED;
 }
 
+/** A route of known currencies with too little history for {{PAYOUT_GAP…}}: drop the claim. */
+const PAYOUT_GAPS = (payoutGaps as { pairs: Record<string, { gapPct: number; days: number; from: string; to: string }> }).pairs;
+function unmeasuredRoute(match: string, from: string, to: string): string {
+  if (!knownPair(from, to)) return match;
+  if (!unpricedLogged.has(match)) {
+    unpricedLogged.add(match);
+    console.warn(`[ratings-tokens] ${from}→${to} has under 30 compared days of history for ${match}; the claim around it is dropped this build`);
+  }
+  return UNPRICED;
+}
+
 // Sources, not instances: a shared /g regex carries lastIndex between calls.
 const BLOCK_OPEN = String.raw`<(?:p|li|td|th|div|h[1-6]|blockquote)(?:\s[^>]*)?>|<br\s*\/?>`;
 const SENTENCE_END = String.raw`[.!?](?=\s|<|$)`;
@@ -792,7 +809,7 @@ function renderQuoteTokens(html: string): string {
   });
 
   out = out.replace(
-    /\{\{(BEST_PROVIDER|BEST_RECEIVE|WORST_PROVIDER|WORST_RECEIVE|SPREAD|PROVIDER_TALLY):([A-Z]{3}):([A-Z]{3}):(\d+)\}\}/g,
+    /\{\{(BEST_PROVIDER|BEST_RECEIVE|WORST_PROVIDER|WORST_RECEIVE|SPREAD_PCT|SPREAD|PROVIDER_TALLY):([A-Z]{3}):([A-Z]{3}):(\d+)\}\}/g,
     (match, kind: string, from: string, to: string, amt: string) => {
       const rows = byPayout(from, to, Number(amt));
       if (rows.length < 3) return thinRoute(match, from, to, rows.length);
@@ -813,6 +830,9 @@ function renderQuoteTokens(html: string): string {
           const gap = best.receiveAmount - worst.receiveAmount;
           return fmtMoney(to, gap, gap >= 100 ? 0 : 2);
         }
+        case "SPREAD_PCT":
+          // "4.6%": how much more the top payout delivers than the lowest-ranked.
+          return `${(((best.receiveAmount - worst.receiveAmount) / worst.receiveAmount) * 100).toFixed(1)}%`;
         case "PROVIDER_TALLY":
           return String(rows.length);
       }
@@ -830,6 +850,25 @@ function renderQuoteTokens(html: string): string {
     (match, from: string, to: string, amt: string) => {
       const rate = getMidMarketRate(from, to);
       return rate > 0 ? fmtMoney(to, rate * Number(amt)) : match;
+    },
+  );
+
+  // {{PAYOUT_GAP:USD:INR}} "8.5%" — on the median day of the history, how much
+  // more the provider that delivered the most paid than the one that delivered
+  // the least, at the 100-unit send the history keeps (build-payout-gaps.ts).
+  // Say "on a $100 send" beside it: on 2026-12-13 the $1,000 gap on the same
+  // routes was about half ({{SPREAD_PCT:…:1000}} is the live one).
+  out = out.replace(
+    /\{\{PAYOUT_GAP(_DAYS|_PERIOD)?:([A-Z]{3}):([A-Z]{3})\}\}/g,
+    (match, kind: string | undefined, from: string, to: string) => {
+      const g = PAYOUT_GAPS[`${from}_${to}`];
+      if (!g) return unmeasuredRoute(match, from, to);
+      if (kind === "_DAYS") return g.days.toLocaleString("en-US");
+      if (kind === "_PERIOD") {
+        const [a, b] = [longDate(g.from), longDate(g.to)];
+        return a.slice(-4) === b.slice(-4) ? `${a.slice(0, -5)} – ${b}` : `${a} – ${b}`;
+      }
+      return `${g.gapPct.toFixed(1)}%`;
     },
   );
 

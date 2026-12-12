@@ -230,17 +230,34 @@ async function westernUnion(): Promise<ProviderQuote[]> {
 const E_AND_PKR_FREE_ABOVE_AED = 367.25;
 interface EandRate { exchangeRate?: string; fee?: { amount?: string }; vat?: string; deliveryOptionText?: string }
 
+// Accept must be JSON only. From 2026-10-29 e& answers a request that also
+// accepts text/html (get()'s default) with a 302 to the HTML page, so the
+// scraper read 0 quotes for six weeks while its October rows were carried
+// forward and quarantined as stale. Checked 2026-12-13: "application/json" or
+// "*/*" → 200 JSON; "application/json, text/html" → 302.
+const EAND_RATE_URL = "https://www.eandmoney.com/en/home.moneyexchangerate.html";
+
+async function eandRates(iso3: string, cur: string): Promise<EandRate[] | string> {
+  const res = await get(`${EAND_RATE_URL}?receiverCountry=${iso3}&receiverCurrency=${cur}&currentLanguage=en`, {
+    headers: { Accept: "application/json", "Content-Type": "application/json", "CSRF-Token": "" },
+    redirect: "manual",
+  });
+  const type = res.headers.get("content-type") ?? "";
+  if (!res.ok || !type.includes("json")) return `HTTP ${res.status} ${type.split(";")[0]}`;
+  const json = (await res.json()) as { rates?: EandRate[] };
+  return json.rates?.length ? json.rates : "no rates in the response";
+}
+
 async function eandMoney(): Promise<ProviderQuote[]> {
   const rows: ProviderQuote[] = [];
+  const missed: string[] = [];
   for (const d of DESTS) {
     try {
-      const res = await get(
-        `https://www.eandmoney.com/en/home.moneyexchangerate.html?receiverCountry=${d.iso3}&receiverCurrency=${d.cur}&currentLanguage=en`,
-        { headers: { "Content-Type": "application/json", "CSRF-Token": "" } },
-      );
-      if (!res.ok) continue;
-      const json = (await res.json()) as { rates?: EandRate[] };
-      const options = json.rates ?? [];
+      const options = await eandRates(d.iso3, d.cur);
+      if (typeof options === "string") {
+        missed.push(`${d.cur} (${options})`);
+        continue;
+      }
       const opt = options.find((o) => o.deliveryOptionText === "Bank account") ?? options[0];
       const rate = Number(opt?.exchangeRate);
       if (!rate) continue;
@@ -256,11 +273,12 @@ async function eandMoney(): Promise<ProviderQuote[]> {
           deliveryMethod: opt?.deliveryOptionText === "Bank account" ? "Bank Deposit" : (opt?.deliveryOptionText ?? null),
         }));
       }
-    } catch {
-      // next destination
+    } catch (err) {
+      missed.push(`${d.cur} (${(err as Error).message})`);
     }
   }
-  console.log(`  ${rows.length ? "✓" : "✗"} e& money: ${rows.length} quotes`);
+  const why = missed.length ? ` — no rate for ${missed.join(", ")}` : "";
+  console.log(`  ${rows.length ? "✓" : "✗"} e& money: ${rows.length} quotes${why}`);
   return rows;
 }
 
@@ -276,8 +294,13 @@ async function alAnsari(): Promise<Partial<Record<Dest, number>>> {
   // The converter's nonce lives in CC_Ajax_Object; the page carries other
   // plugins' ajax_nonce values that admin-ajax rejects with 403 "-1".
   const nonce = /CC_Ajax_Object\s*=\s*\{[^}]*"ajax_nonce":"([a-f0-9]+)"/.exec(await home.text())?.[1];
-  if (!nonce) return {};
+  // Rates stopped on 2026-12-09 with nothing in the log to say why; say it.
+  if (!nonce) {
+    console.log(`    Al Ansari: homepage HTTP ${home.status}, ${home.ok ? "no CC_Ajax_Object nonce on it" : "refused"}`);
+    return {};
+  }
   const out: Partial<Record<Dest, number>> = {};
+  const refused: string[] = [];
   for (const [cur, id] of Object.entries(IDS) as [Dest, number][]) {
     const res = await get("https://alansariexchange.com/wp-admin/admin-ajax.php", {
       method: "POST",
@@ -287,7 +310,9 @@ async function alAnsari(): Promise<Partial<Record<Dest, number>>> {
     const json = (await res.json().catch(() => null)) as { amount?: string; status_msg?: string } | null;
     const amount = Number(json?.amount);
     if (json?.status_msg === "SUCCESS" && amount > 0) out[cur] = amount / 1000;
+    else refused.push(`${cur} HTTP ${res.status} ${json?.status_msg ?? "(not JSON)"}`);
   }
+  if (refused.length) console.log(`    Al Ansari converter: ${refused.join("; ")}`);
   return out;
 }
 

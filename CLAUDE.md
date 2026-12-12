@@ -49,6 +49,7 @@ npm run check:link-eligibility # internal links point only at Google-eligible pa
 npm run build:google-eligible  # regenerate src/data/google-eligible-routes.json (= sitemap-google.xml; prebuild runs it)
 npm run check:middleware # middleware bundle ≤1 MB, no quote data: it runs on every page request, and from Sep 20 to Oct 29 2026 it parsed 5.5 MB of quotes (postbuild)
 npm run build:corridor-manifest # gone-corridors.ts answers → corridor-render-manifest.json, which middleware reads (prebuild; postbuild --check)
+npm run build:payout-gaps  # history → payout-gaps.json, the median day's best-vs-worst gap ($100) for {{PAYOUT_GAP}} (prebuild)
 
 # End-to-end (Playwright, e2e/) — the installed app: manifest, worker, offline, install flows
 npm run build && npm run test:e2e        # against `next start` on :3210
@@ -164,7 +165,12 @@ what enforces it. Where a rule is not automated, it says how to check it.
    (`{{ROUTE_PROVIDERS:…}}`), *reviewed* (`{{REVIEWED_COUNT}}`). A lead share
    is `{{LEADRATE:slug}}` (corridors led ÷ compared); `{{WINRATE}}` is days won
    and must be worded as days (`check:claims` `winrate-unlabelled`) — mixing
-   the two printed "23 of 97 … 21.7%" on /companies/wise.
+   the two printed "23 of 97 … 21.7%" on /companies/wise. The quote history
+   keeps only the 100-unit send, so a history figure is a $100 figure:
+   `{{PAYOUT_GAP:FROM:TO}}` (median day, most vs least delivered, from
+   `build-payout-gaps.ts`); the live $1,000 one is `{{SPREAD_PCT:…:1000}}`.
+   Two guides (2026-11-29, 12-09) printed the $100 gap as "8–9%, $80–$90 on a
+   $1,000 transfer"; the live $1,000 gap on the same routes was 4.6–5.5%.
 8. **SWIFT codes come from the directory.** A new or rewritten code is shown
    only when `src/data/scraped/swift-codes.json` (or `bank-details.json`)
    holds it for that bank, matched both ways on distinctive name words, or the
@@ -180,6 +186,9 @@ what enforces it. Where a rule is not automated, it says how to check it.
    scrape workflow. Restore them with `git checkout -- <path>` before
    `git add`; never `git add -A src`. The exception is `src/data/scraped/*.d.json.ts`:
    hand-written types (see *Editor & TypeScript load*), committed like code.
+   Prebuild also rewrites `src/data/{corridor-recent-providers,payout-gaps,
+   provider-names,google-eligible-routes,corridor-render-manifest}.json`:
+   each is committed only as a seed so a fresh clone resolves the import.
 10. **A space after a JSX value must survive the build.** A text run that
     spans lines and holds an entity (`&rsquo;`) loses the space after an
     expression, and an expression ending a line loses the line break — so
@@ -722,6 +731,10 @@ visitors who allow analytics (see *Consent*).
   says quotes are "collected every 6 hours", never "refreshed/updated every 6
   hours". Skew Protection is off (`skewProtectionMaxAge: 0`, same day): its
   `?dpl=` changed every `/_next` URL per deploy. Push code once a day at most.
+- **`tsx` is a pinned devDependency.** Until 2026-12-12 it was in no
+  package.json, so every `npx tsx` in prebuild and CI downloaded the latest
+  release: 4.23.16 was published at 22:22 UTC and its tarball 404'd a build
+  84 seconds later. Bump it deliberately, never by `npx -y`.
 - **GitHub Actions** workflow at `.github/workflows/scrape.yml` runs scrapers on schedule.
 
 ## Route Gating — read before writing any internal link
@@ -977,6 +990,15 @@ are in the scrapers' own comments — read them before "fixing" a parse.
     LemFi" landed back on our comparison. Add the provider's own site (or an
     alias to an existing entry) when a scraper starts quoting it; the Scrape
     health step fails the run until you do.
+16. **A dead operator inside a shared file** — `scrape-gulf` (and TapTap's
+    fallback) carry an operator's previous rows forward when it returns
+    nothing, so the file is rewritten and its row count holds. e& money
+    returned 0 quotes from 2026-10-29 to 2026-12-13 with every run green: e&
+    began answering any request whose `Accept` includes `text/html` with a 302
+    to the page, and `get()` sent `application/json, text/html`. The health
+    step now warns when a provider's newest row is >72h behind its file
+    (quarantined, shown nowhere) and fails past 7 days; a `<file>#<slug>`
+    entry in `KNOWN_OUTAGES` excuses a provider that is down at its end.
 
 ### Shared Browser Utilities (`scripts/lib/browser.ts`)
 All Playwright scrapers import from this shared library: `setupBrowserContext`, `dismissOverlays`, `fillAmountInput`, `withRetry`, `delay`, `jitteredDelay`, `writeOutput`, `parseNumber`.

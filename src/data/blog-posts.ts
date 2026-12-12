@@ -17342,11 +17342,11 @@ const rawBlogPosts: BlogPost[] = [
     metaDescription:
       "Worried you're overcharged on the exchange rate? How to tell if a transfer rate is good, and how to find the best rate sending money abroad in 2027.",
     excerpt:
-      "Two questions decide what your recipient keeps: is the rate I've been offered actually good, and how do I find the best one? Here's the 2027 playbook — plus six months of our own data on how far the best and worst providers really sit apart.",
+      "Two questions decide what your recipient keeps: is the rate I've been offered actually good, and how do I find the best one? Here's the 2027 playbook — plus our own quote history on how far the best and worst providers really sit apart.",
     category: "Guides",
     readTime: "9 min read",
     publishedAt: "2026-11-29",
-    updatedAt: "2026-12-06",
+    updatedAt: "2026-12-13",
     author: "Ahsan Mukhtar",
     contentStatus: "published",
     tags: [
@@ -17363,7 +17363,7 @@ const rawBlogPosts: BlogPost[] = [
     sections: [
       {
         heading: "The short answer",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> To tell if a transfer rate is good, compare it to the <strong>mid-market rate</strong> — the real rate on Google, before any provider adds a margin. A good rate is close to mid-market — ideally <strong>no more than about 1% below it</strong>; more than 2–3% off means you're being overcharged. To find the best rate, don't trust a single provider's quote — rank providers by the amount your recipient actually receives (fee and exchange-rate markup combined). In our own data over the last six months, the best provider on popular routes sat almost exactly at mid-market, while the gap between the best and worst payout ran about <strong>8–9%</strong> — roughly <strong>$80–$90 on a $1,000 transfer</strong>. We rank {{PROVIDER_COUNT}} providers by recipient payout, refreshed every {{REFRESH_HOURS}} hours. <a href="/send-money">Compare your transfer →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> To tell if a transfer rate is good, compare it to the <strong>mid-market rate</strong> — the real rate on Google, before any provider adds a margin. A good rate is close to mid-market — ideally <strong>no more than about 1% below it</strong>; more than 2–3% off means you're being overcharged. To find the best rate, don't trust a single provider's quote — rank providers by the amount your recipient actually receives (fee and exchange-rate markup combined). In our quote history the top payout on popular routes sat almost exactly at mid-market on the median day, while on a $1,000 USD → INR transfer today it delivers <strong>{{SPREAD_PCT:USD:INR:1000}} more</strong> than the lowest-ranked provider (<strong>{{SPREAD:USD:INR:1000}}</strong>). We rank {{PROVIDER_COUNT}} providers by recipient payout, from quotes collected every {{REFRESH_HOURS}} hours. <a href="/send-money">Compare your transfer →</a></p></div>
 <p><strong>How to find the best exchange rate when sending money abroad:</strong></p>
 <ol>
 <li>Look up the mid-market rate for your currency pair on our <a href="/exchange-rates">exchange rates page</a>.</li>
@@ -17405,23 +17405,23 @@ const rawBlogPosts: BlogPost[] = [
 <p>Brand loyalty is the expensive habit. Even an excellent provider isn't cheapest on every route, every day.</p>`,
       },
       {
-        heading: "What does six months of our own data show?",
-        content: `<p><strong>Our research:</strong> SendMoneyCompare collects live provider quotes every {{REFRESH_HOURS}} hours and stores them per route. We measured the most-used remittance and major corridors over roughly <strong>253 days (March–November 2026)</strong>, comparing the highest and lowest payout each day.</p>
+        heading: "What does our own quote history show?",
+        content: `<p><strong>Our research:</strong> SendMoneyCompare collects live provider quotes every {{REFRESH_HOURS}} hours and keeps a daily history per route. For the most-used remittance and major routes we compared the highest and lowest payout on every day from {{PAYOUT_GAP_PERIOD:USD:INR}} ({{PAYOUT_GAP_DAYS:USD:INR}} days on USD → INR), and set today's live gap on a $1,000 send beside it.</p>
 <div class="blog-table-box">
-<h3 style="margin-top: 0;">Best vs worst payout for a $1,000 send (SendMoneyCompare data, Mar–Nov 2026)</h3>
+<h3 style="margin-top: 0;">How much more the top payout delivers than the lowest-ranked one</h3>
 <table>
-<thead><tr><th>Route</th><th>Best provider vs mid-market</th><th>Most vs least delivered</th><th>Cost of the wrong pick on $1,000</th></tr></thead>
+<thead><tr><th>Route</th><th>$100 send, median day</th><th>$1,000 send, today</th><th>On $1,000 today, the recipient gets</th></tr></thead>
 <tbody>
-<tr><td><strong>USD → INR</strong></td><td>~0% (at mid-market)</td><td>~7.9% more</td><td>~$79</td></tr>
-<tr><td><strong>USD → PHP</strong></td><td>~0% (at mid-market)</td><td>~8.8% more</td><td>~$88</td></tr>
-<tr><td><strong>USD → MXN</strong></td><td>~0% (at mid-market)</td><td>~9.0% more</td><td>~$90</td></tr>
-<tr><td><strong>USD → PKR</strong></td><td>~0% (at mid-market)</td><td>~8.9% more</td><td>~$89</td></tr>
-<tr><td><strong>USD → GBP</strong></td><td>~0% (at mid-market)</td><td>~8.7% more</td><td>~$87</td></tr>
+<tr><td><strong>USD → INR</strong></td><td>{{PAYOUT_GAP:USD:INR}} more</td><td>{{SPREAD_PCT:USD:INR:1000}} more</td><td>{{SPREAD:USD:INR:1000}} more</td></tr>
+<tr><td><strong>USD → PHP</strong></td><td>{{PAYOUT_GAP:USD:PHP}} more</td><td>{{SPREAD_PCT:USD:PHP:1000}} more</td><td>{{SPREAD:USD:PHP:1000}} more</td></tr>
+<tr><td><strong>USD → MXN</strong></td><td>{{PAYOUT_GAP:USD:MXN}} more</td><td>{{SPREAD_PCT:USD:MXN:1000}} more</td><td>{{SPREAD:USD:MXN:1000}} more</td></tr>
+<tr><td><strong>USD → PKR</strong></td><td>{{PAYOUT_GAP:USD:PKR}} more</td><td>{{SPREAD_PCT:USD:PKR:1000}} more</td><td>{{SPREAD:USD:PKR:1000}} more</td></tr>
+<tr><td><strong>USD → GBP</strong></td><td>{{PAYOUT_GAP:USD:GBP}} more</td><td>{{SPREAD_PCT:USD:GBP:1000}} more</td><td>{{SPREAD:USD:GBP:1000}} more</td></tr>
 </tbody>
 </table>
-<p class="blog-footnote">SendMoneyCompare research: median daily gap between the highest- and lowest-payout provider across ~253 days of live $1,000-equivalent quotes. <a href="/send-money">Compare live →</a></p>
+<p class="blog-footnote">SendMoneyCompare research: the median day's gap between the highest- and lowest-payout provider in our quote history, which keeps the 100-unit send, and today's gap on $1,000 from the live comparison ({{QUOTE_DATE}}). <a href="/send-money">Compare live →</a></p>
 </div>
-<p>Two things stand out. First, a good rate is always available: on every popular route the best provider sat within a fraction of a percent of mid-market. Second, picking the wrong provider is expensive — the best-versus-worst gap runs about 8–9%, so on a $1,000 transfer that's roughly $80–$90 your recipient keeps or loses, every single time. Send monthly and the wrong default costs over $1,000 a year.</p>
+<p>Two things stand out. First, a good rate is there to be had: on the median day the top payout on each of these routes sat within a fraction of a percent of mid-market. Second, the wrong pick costs most on small transfers, where a fixed fee is a large share of the money: on a $100 send to India the top payout delivered {{PAYOUT_GAP:USD:INR}} more than the lowest-ranked one on the median day. On $1,000 that fee weighs a tenth as much, and today the gap is {{SPREAD_PCT:USD:INR:1000}}, or {{SPREAD:USD:INR:1000}} your recipient keeps or loses on that one transfer.</p>
 <p><strong>Check your own route before you send:</strong> <a href="/send-money">compare providers now</a>. Or install our Chrome/Edge extension to see how a provider's rate compares while you're on supported provider sites, including Wise and Remitly, and to save currency pairs and set rate alerts.</p>`,
       },
       {
@@ -17432,11 +17432,11 @@ const rawBlogPosts: BlogPost[] = [
 <li><strong>Instant rails are the norm.</strong> UPI (India), PIX (Brazil), SPEI (Mexico) and similar networks mean a great rate no longer means a slow transfer — you rarely have to trade one for the other.</li>
 <li><strong>AI assistants are the new comparison layer.</strong> People increasingly ask an assistant "who gives the best rate?" The answer is only as good as the live data behind it, so always confirm an assistant's suggestion against a live, payout-ranked comparison before you send.</li>
 </ul>
-<p><strong>Our recommendation for 2027:</strong> treat the exchange rate as the main event and the fee as the sideshow. Before every transfer, run your exact amount and corridor through a comparison that ranks by recipient payout, confirm the winner sits no more than about 1% below the real rate, and fund it from a bank account or debit card. That two-minute habit is worth about $80–$90 per $1,000 on the routes we measure — more than any single provider's loyalty perk.</p>`,
+<p><strong>Our recommendation for 2027:</strong> treat the exchange rate as the main event and the fee as the sideshow. Before every transfer, run your exact amount and corridor through a comparison that ranks by recipient payout, confirm the winner sits no more than about 1% below the real rate, and fund it from a bank account or debit card. That two-minute habit is worth {{SPREAD:USD:INR:1000}} on a $1,000 transfer to India today, and a larger share of a smaller one — more than any single provider's loyalty perk.</p>`,
       },
       {
         heading: "Sources & Methodology",
-        content: `<p>The best-vs-worst payout gaps are SendMoneyCompare's own research: we collect live provider quotes every {{REFRESH_HOURS}} hours and store them per corridor. For this guide we measured the daily gap between the highest- and lowest-payout provider on USD → INR, PHP, MXN, PKR and GBP across roughly 253 days of $1,000-equivalent quotes (March–November 2026), and report the medians. We use the payout gap (the amount actually received) rather than a single markup figure because it captures fee and exchange-rate margin together. The mid-market rate is the live reference the rest of our <a href="/exchange-rates">exchange rates</a> read. Rates change constantly — confirm the current ranking with a <a href="/send-money">live comparison</a> before you send.</p>`,
+        content: `<p>The best-vs-worst payout gaps are SendMoneyCompare's own research: we collect live provider quotes every {{REFRESH_HOURS}} hours and store them per corridor. For this guide we took, for each day from {{PAYOUT_GAP_PERIOD:USD:INR}}, the gap between the highest- and lowest-payout provider on USD → INR, PHP, MXN, PKR and GBP, counting only days when at least three providers quoted the route, and report the median day. The history keeps the 100-unit send ($100 on these routes), where a fixed fee weighs ten times what it does on $1,000, so the table sets today's $1,000 gap from the live comparison beside it. We use the payout gap (the amount actually received) rather than a single markup figure because it captures fee and exchange-rate margin together. The mid-market rate is the live reference the rest of our <a href="/exchange-rates">exchange rates</a> read. Rates change constantly — confirm the current ranking with a <a href="/send-money">live comparison</a> before you send.</p>`,
       },
     ],
     faqs: [
@@ -17448,7 +17448,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "How do I find the best exchange rate when sending money to another country?",
         answer:
-          "Don't rely on a single provider's quote — it only shows that provider's price. Run your exact amount and corridor through a comparison tool that ranks providers by recipient payout (fee and exchange-rate markup combined), then confirm the top provider is no more than about 1% below the mid-market rate. The cheapest provider changes by route, amount and day, so compare before each send and fund by bank transfer or debit card to avoid card surcharges. In our six-month data the gap between the best and worst payout ran about 8–9% on popular routes — roughly $80–$90 on a $1,000 transfer.",
+          "Don't rely on a single provider's quote — it only shows that provider's price. Run your exact amount and corridor through a comparison tool that ranks providers by recipient payout (fee and exchange-rate markup combined), then confirm the top provider is no more than about 1% below the mid-market rate. The cheapest provider changes by route, amount and day, so compare before each send and fund by bank transfer or debit card to avoid card surcharges. On a $1,000 USD → INR transfer today, the top payout delivers {{SPREAD_PCT:USD:INR:1000}} more than the lowest-ranked one.",
       },
       {
         question: "What is a good exchange rate margin for a money transfer?",
@@ -17733,13 +17733,13 @@ const rawBlogPosts: BlogPost[] = [
     title: "How Much Money Will My Family Receive After Fees and Exchange Rates?",
     metaTitle: "How Much Will My Family Receive After Fees? (2027)",
     metaDescription:
-      "The best way to see how much money your family actually receives after fees and exchange-rate markup — ranked by recipient payout, from six months of our data.",
+      "The best way to see how much money your family actually receives after fees and exchange-rate markup — ranked by recipient payout, from our own live quotes and quote history.",
     excerpt:
-      "The only number that matters is what lands in your family's account — fee and exchange-rate markup combined. Here's the best way to see it before you send, and what six months of our own quotes show the wrong pick really costs.",
+      "The only number that matters is what lands in your family's account — fee and exchange-rate markup combined. Here's the best way to see it before you send, and what our own quote history shows the wrong pick really costs.",
     category: "Guides",
     readTime: "8 min read",
     publishedAt: "2026-12-09",
-    updatedAt: "2026-12-09",
+    updatedAt: "2026-12-13",
     author: "Ahsan Mukhtar",
     contentStatus: "published",
     tags: [
@@ -17755,8 +17755,8 @@ const rawBlogPosts: BlogPost[] = [
     sections: [
       {
         heading: "The short answer",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The best way to see how much money your family will actually receive is to compare providers on the <strong>recipient payout</strong> — the amount that lands in their account after both the transfer fee and the exchange-rate markup. Don't judge by the advertised fee: a "$0 fee" transfer can deliver less than one charging $5, because the bigger cost is usually hidden inside the exchange rate. Enter your exact amount and corridor in a payout-ranked comparison like <a href="/send-money">SendMoneyCompare</a> — we price {{PROVIDER_COUNT}} providers across {{CORRIDOR_COUNT}} corridors, refresh quotes every {{REFRESH_HOURS}} hours, and rank by what your recipient receives. In our own data over the last six months, the gap between the best and worst provider ran about <strong>8–9% on popular routes</strong> — roughly <strong>$80–$90 on a $1,000 transfer</strong> that your family keeps or loses, purely on the provider you pick. <a href="/send-money">See what your family receives →</a></p></div>
-<p>"How much will they actually get?" is the only question that matters when you send money home — and it's the one a single provider's screen can't answer honestly. This guide shows the best way to see the real figure before you send, and what six months of our own quotes reveal about the cost of guessing.</p>`,
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The best way to see how much money your family will actually receive is to compare providers on the <strong>recipient payout</strong> — the amount that lands in their account after both the transfer fee and the exchange-rate markup. Don't judge by the advertised fee: a "$0 fee" transfer can deliver less than one charging $5, because the bigger cost is usually hidden inside the exchange rate. Enter your exact amount and corridor in a payout-ranked comparison like <a href="/send-money">SendMoneyCompare</a> — we price {{PROVIDER_COUNT}} providers across {{CORRIDOR_COUNT}} corridors, collect quotes every {{REFRESH_HOURS}} hours, and rank by what your recipient receives. On a $1,000 transfer to India today, the top payout delivers <strong>{{SPREAD_PCT:USD:INR:1000}} more</strong> than the lowest-ranked provider: <strong>{{SPREAD:USD:INR:1000}}</strong> that your family keeps or loses, purely on the provider you pick. <a href="/send-money">See what your family receives →</a></p></div>
+<p>"How much will they actually get?" is the only question that matters when you send money home — and it's the one a single provider's screen can't answer honestly. This guide shows the best way to see the real figure before you send, and what our own quote history reveals about the cost of guessing.</p>`,
       },
       {
         heading: "Why the advertised fee doesn't tell you what arrives",
@@ -17787,13 +17787,13 @@ const rawBlogPosts: BlogPost[] = [
 <p>The "difference" column is money your family keeps or loses on a single transfer, decided entirely by which provider you pick. It is invisible if you only look at the fee.</p>`,
       },
       {
-        heading: "What six months of our own data shows",
-        content: `<p><strong>Our research:</strong> SendMoneyCompare collects live provider quotes every {{REFRESH_HOURS}} hours and stores them per corridor. Measuring the daily gap between the highest- and lowest-payout provider on the most-used remittance and major routes — USD → INR, PHP, MXN, PKR and GBP — across roughly <strong>253 days (March–November 2026)</strong> of $1,000-equivalent quotes, two things stand out:</p>
+        heading: "What our quote history shows",
+        content: `<p><strong>Our research:</strong> SendMoneyCompare collects live provider quotes every {{REFRESH_HOURS}} hours and keeps a daily history per route. Comparing the highest and lowest payout on each day from {{PAYOUT_GAP_PERIOD:USD:INR}} on the most-used remittance and major routes — USD → INR, PHP, MXN, PKR and GBP — two things stand out:</p>
 <ul>
-<li><strong>A good rate is almost always available.</strong> On every popular route, the top provider sat within a fraction of a percent of the mid-market rate — your family can receive essentially the real exchange rate if you pick the right provider.</li>
-<li><strong>The wrong pick is expensive.</strong> The gap between the best and worst payout ran about <strong>8–9%</strong> — roughly <strong>$80–$90 on a $1,000 transfer</strong>, every single time. Send $1,000 monthly and defaulting to the wrong provider costs your family over $1,000 a year.</li>
+<li><strong>A good rate is there to be had.</strong> On the median day, the top payout on each of these routes sat within a fraction of a percent of the mid-market rate — your family can receive close to the real exchange rate if you pick the right provider.</li>
+<li><strong>The wrong pick costs most on small transfers.</strong> On a $100 send to India, the top payout delivered <strong>{{PAYOUT_GAP:USD:INR}} more</strong> than the lowest-ranked one on the median day, because a fixed fee is a large share of $100. On $1,000 the same fee weighs a tenth as much, and the gap today is <strong>{{SPREAD_PCT:USD:INR:1000}}</strong>: the difference column in the table above.</li>
 </ul>
-<p>That's the whole case for looking at the received amount rather than the fee: the difference between providers is large, it's mostly hidden in the rate, and it compounds every time you send. For the full method and route-by-route detail, see our <a href="/guides/best-exchange-rate-money-transfer-2027">best exchange rate guide</a>.</p>`,
+<p>That's the whole case for looking at the received amount rather than the fee: the difference between providers is large, much of it is hidden in the rate, and it repeats every time you send. For the full method and route-by-route detail, see our <a href="/guides/best-exchange-rate-money-transfer-2027">best exchange rate guide</a>.</p>`,
       },
       {
         heading: "The best way to see it, in under two minutes",
@@ -17808,14 +17808,14 @@ const rawBlogPosts: BlogPost[] = [
       },
       {
         heading: "Sources & Methodology",
-        content: `<p>The best-vs-worst payout gaps are SendMoneyCompare's own research: we collect live provider quotes every {{REFRESH_HOURS}} hours and store them per corridor, restating every quote to "what the recipient receives for a fixed amount sent" so fee and exchange-rate markup are counted together. For this guide we measured the daily gap between the highest- and lowest-payout provider on USD → INR, PHP, MXN, PKR and GBP across roughly 253 days of $1,000-equivalent quotes (March–November 2026), and report the medians; the live example table shows the current ranking for the same routes. The mid-market rate is the live reference the rest of our <a href="/exchange-rates">exchange rates</a> read. Rates and rankings change constantly — confirm the amount your family will receive with a <a href="/send-money">live comparison</a> before you send.</p>`,
+        content: `<p>The best-vs-worst payout gaps are SendMoneyCompare's own research: we collect live provider quotes every {{REFRESH_HOURS}} hours and store them per corridor, restating every quote to "what the recipient receives for a fixed amount sent" so fee and exchange-rate markup are counted together. For this guide we took, for each day from {{PAYOUT_GAP_PERIOD:USD:INR}}, the gap between the highest- and lowest-payout provider on USD → INR, PHP, MXN, PKR and GBP, counting only days when at least three providers quoted the route, and report the median day. That history keeps the 100-unit send ($100 on these routes); the live example table shows today's $1,000 ranking for the same routes. The mid-market rate is the live reference the rest of our <a href="/exchange-rates">exchange rates</a> read. Rates and rankings change constantly — confirm the amount your family will receive with a <a href="/send-money">live comparison</a> before you send.</p>`,
       },
     ],
     faqs: [
       {
         question: "What is the best way to see how much money my family will receive after fees and exchange rates?",
         answer:
-          "Compare providers on the recipient payout — the amount that lands in your family's account after both the transfer fee and the exchange-rate markup — rather than on the advertised fee. Enter your exact amount and corridor in a comparison tool that ranks by the amount received, like SendMoneyCompare, which prices dozens of providers and refreshes quotes every six hours. The received amount is the only number that captures both costs at once; a low or zero fee can still hide a weak exchange rate that delivers less to your family.",
+          "Compare providers on the recipient payout — the amount that lands in your family's account after both the transfer fee and the exchange-rate markup — rather than on the advertised fee. Enter your exact amount and corridor in a comparison tool that ranks by the amount received, like SendMoneyCompare, which prices dozens of providers and collects quotes every {{REFRESH_HOURS}} hours. The received amount is the only number that captures both costs at once; a low or zero fee can still hide a weak exchange rate that delivers less to your family.",
       },
       {
         question: "Why is the amount my family receives different from the amount I send?",
@@ -17825,7 +17825,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "How much can the provider I choose change what my family gets?",
         answer:
-          "A lot. In our own data over roughly six months, the gap between the best and worst provider ran about 8–9% on popular routes — around $80–$90 on a $1,000 transfer, purely on which provider you pick. Send regularly and that difference compounds into hundreds or over a thousand dollars a year. Because the gap is mostly hidden in the exchange rate, the only way to catch it is to compare the amount received.",
+          "A lot, and most on small transfers. On a $100 send to India, the top payout in our quote history delivered {{PAYOUT_GAP:USD:INR}} more than the lowest-ranked provider on the median day, because a fixed fee is a large share of a small amount. On a $1,000 transfer today the gap is {{SPREAD_PCT:USD:INR:1000}}, or {{SPREAD:USD:INR:1000}}. Send regularly and that difference repeats on every transfer. Because much of it is hidden in the exchange rate, the only way to catch it is to compare the amount received.",
       },
       {
         question: "Do comparison quotes match what I'll actually receive?",

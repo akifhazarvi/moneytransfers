@@ -14,9 +14,18 @@
  *   warning  row count fell by more than a quarter
  *   error    a provider slug with no destination in src/lib/affiliate.ts — its
  *            /go link would send the reader back to our own /send-money
+ *   warning  a provider whose newest row is >72h behind the file's freshest:
+ *            unified-quotes quarantines it as stale, so it is shown nowhere
+ *   error    the same, past 7 days
+ *
+ * The last two exist because a multi-provider scraper carries an operator's
+ * previous rows forward when it returns nothing, so the file is rewritten and
+ * its row count holds: e& money returned 0 quotes from 2026-10-29 to
+ * 2026-12-13 and every run stayed green.
  *
  * A file in KNOWN_OUTAGES (a provider that is down, not a scraper that broke)
  * reports warning instead of error until its expiry date, then fails again.
+ * A "<file>#<providerSlug>" key does the same for one provider in a shared file.
  * The first run it comes back with rows is a warning too: time to unhide it.
  *
  * Writes a table to $GITHUB_STEP_SUMMARY, emits ::error/::warning annotations,
@@ -70,6 +79,28 @@ function slugsWithoutDestination(json: unknown): string[] {
   return [...slugs].filter((s) => getAffiliateUrl(s).startsWith("https://sendmoneycompare.com")).sort();
 }
 
+// unified-quotes quarantines a row more than 72h behind the freshest row, so a
+// provider past that line is on no page; past 7 days it is a broken scraper.
+const STALE_HOURS = 72;
+const DARK_FAIL_DAYS = 7;
+function darkProviders(json: unknown): { slug: string; days: number; newest: string }[] {
+  const list = Array.isArray(json) ? json : (json as { quotes?: unknown } | null)?.quotes;
+  if (!Array.isArray(list)) return [];
+  const newest = new Map<string, number>();
+  for (const r of list) {
+    const { providerSlug, dateCollected } = (r ?? {}) as { providerSlug?: unknown; dateCollected?: unknown };
+    if (typeof providerSlug !== "string" || typeof dateCollected !== "string") continue;
+    const t = Date.parse(dateCollected);
+    if (Number.isFinite(t) && t > (newest.get(providerSlug) ?? -Infinity)) newest.set(providerSlug, t);
+  }
+  if (newest.size < 2) return []; // one provider: "not rewritten" already covers it
+  const freshest = Math.max(...newest.values());
+  return [...newest]
+    .filter(([, t]) => freshest - t > STALE_HOURS * 3600_000)
+    .map(([slug, t]) => ({ slug, days: Math.round(((freshest - t) / 86400_000) * 10) / 10, newest: new Date(t).toISOString().slice(0, 10) }))
+    .sort((a, b) => b.days - a.days);
+}
+
 // A provider that is down at its end, not a scraper that broke. Its file warns
 // instead of failing the run until `until` (inclusive, UTC), so a known outage
 // does not turn every run red and hide a new failure behind it. After that date
@@ -99,10 +130,12 @@ for (const file of files) {
   }
   let after = 0;
   let homeless: string[] = [];
+  let dark: ReturnType<typeof darkProviders> = [];
   try {
     const json = JSON.parse(current);
     after = countRows(json);
     homeless = slugsWithoutDestination(json);
+    dark = darkProviders(json);
   } catch {
     rows.push({ file, before: null, after: 0, level: "error", note: "not valid JSON" });
     continue;
@@ -136,6 +169,14 @@ for (const file of files) {
     }
   } else if (outage && level === "error") {
     note = `${note}; the known-outage entry expired ${outage.until} — is ${outage.why.split(" ")[0]} back?`;
+  }
+  for (const d of dark) {
+    const known = KNOWN_OUTAGES[`${file}#${d.slug}`];
+    const excused = known && today <= known.until ? known : null;
+    const dLevel: Level = d.days > DARK_FAIL_DAYS && !excused ? "error" : "warning";
+    if (dLevel === "error" || level === "ok") level = dLevel;
+    const what = `${d.slug}: newest row ${d.newest}, ${d.days} days behind — carried forward, shown nowhere`;
+    note = [note, excused ? `known outage until ${excused.until}: ${excused.why} (${what})` : what].filter(Boolean).join("; ");
   }
   if (homeless.length > 0) {
     level = "error";
