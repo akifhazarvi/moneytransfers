@@ -641,6 +641,22 @@ export const GOOGLE_RELEASE_BATCHES: readonly { readonly released: string; reado
       "/guides/are-money-transfer-promotions-worth-it",
     ],
   },
+  {
+    // Batch 7 — owner decision 2026-12-13 ("do ping now for google and bing",
+    // with the page added to the main navigation), outside the round-4 waves,
+    // as batches 5–6: a year-in-review loses its value by the time a
+    // checkpoint would pass. QA (worksheet-12 items) on the live Bing-only
+    // build of 2026-12-13: 200; self-canonical; <title> (52 chars) differs from
+    // the H1; description 155; dated byline (content-dates.ts), data windows
+    // printed beside each figure; every figure read from wrapped-2026.json
+    // (scripts/build-wrapped.ts), no hidden provider named as a leader;
+    // Article + Dataset JSON-LD; in-content links from /research, the homepage
+    // and /provider-consistency, plus the header. Bing demand: new page, none yet.
+    released: "2026-12-13",
+    routes: [
+      "/wrapped/2026",
+    ],
+  },
 ];
 
 /**
@@ -813,8 +829,9 @@ export const GOOGLE_HIDDEN_ROUTES: ReadonlySet<string> = new Set<string>([
   // (Bing); released to Google the same day in batch 5 (owner decision), which
   // outranks this entry — kept so the record shows where it started.
   "/news/instarem-suspended-taptap-send-outage-2026",
-  // 2026-12-13 Wrapped 2026 (scripts/build-wrapped.ts): open to Bing from launch,
-  // hidden from Google until a release batch lists it (rule 17, owner decision).
+  // 2026-12-13 Wrapped 2026 (scripts/build-wrapped.ts): open to Bing from launch;
+  // released to Google the same day in batch 7 (owner decision), which outranks
+  // this entry — kept so the record shows where it started.
   "/wrapped/2026",
   // cash-out
   "/cash-out/brazil",

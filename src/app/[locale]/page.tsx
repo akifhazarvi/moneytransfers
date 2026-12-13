@@ -1,4 +1,5 @@
 import HomeTransferPaths from "@/components/HomeTransferPaths";
+import WrappedPromo from "@/components/wrapped/WrappedPromo";
 import "@/app/home.css";
 import InstallSlot from "@/components/pwa/InstallSlot";
 import Link from "@/components/EligibleLink";
@@ -282,6 +283,8 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
         <LazyHomeDynamicSection />
       </HomeSelectionProvider>
       <Container><InstallSlot placement="home-after-comparison" /><HomeTransferPaths /></Container>
+      {/* The year in review, one strip under the comparison (owner 2026-12-13). */}
+      <Container><WrappedPromo /></Container>
 
       {/* ─── TRUST STRIP + WHY TRUST US — collapsed on mobile to keep Send CTAs near the fold ─── */}
       <MobileDetailsRail label={`Why trust SendMoneyCompare`}>

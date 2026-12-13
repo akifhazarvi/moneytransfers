@@ -448,6 +448,10 @@ export default async function ProviderConsistencyPage({ params }: { params: Prom
                 <Link href="/research" className="text-[var(--color-primary)] hover:underline">
                   the research hub
                 </Link>
+                , and how the top spot changed hands over the whole year is in{" "}
+                <Link href="/wrapped/2026" className="text-[var(--color-primary)] hover:underline">
+                  2026 Wrapped
+                </Link>
                 .
               </p>
             </div>

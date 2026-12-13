@@ -156,7 +156,7 @@ export const CASH_OUT_CONTENT_DATE = "2026-10-09";
 
 const PAGE_UPDATED = {
   "/business": "2026-10-29",                 // round-4 §0.3: descriptive H1, how to compare, feature-matrix summary, byline
-  "/research": "2026-10-29",                 // round-4 §0.3: byline, update cadence per dataset, how to cite
+  "/research": "2026-12-13",                 // 2026 Wrapped listed first; 2026-10-29 round-4 §0.3: byline, update cadence per dataset, how to cite
   "/exchange-rates": "2026-10-29",           // round-4 §0.3: major pairs table, 30-day change, ECB and Fed sources
   "/exchange-rates/history": "2026-10-29",   // round-4: open history pairs linked; twelve-month range table
   "/swift-codes": "2026-10-29",              // round-4 §0.3: country table, directory examples, source and date

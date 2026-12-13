@@ -8,6 +8,9 @@
 .desktop :is(a, button):hover, .mobile a:hover { background: var(--color-surface-dim); color: var(--color-on-surface); }
 .desktop a[aria-current="page"], .mobile a[aria-current="page"] { background: var(--color-primary-surface); color: var(--color-primary); }
 .resources { position: relative; }
+/* The year-in-review (/wrapped/2026): one top-level link, marked by a gradient dot. */
+.desktop > a.wrapped { font-weight: 700; color: var(--color-on-surface); }
+.wrappedDot { width: 8px; height: 8px; border-radius: 50%; background: linear-gradient(135deg, #ff2e7e, #5b2bff); }
 .resourcePanel { position: absolute; top: calc(100% + 12px); left: -180px; width: 540px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 16px; border-radius: 20px; border: 1px solid var(--color-outline); background: var(--color-surface); box-shadow: var(--shadow-xl); }
 .resourcePanel a { display: flex; flex-direction: column; gap: 4px; padding: 12px; border-radius: 12px; font-size: 14px; font-weight: 600; }
 .resourcePanel small { color: var(--color-on-surface-muted); font-size: 12px; font-weight: 400; line-height: 1.5; }

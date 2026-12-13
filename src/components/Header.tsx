@@ -100,6 +100,7 @@ export default function Header() {
                 </div>
               )}
             </div>
+            <Link href="/wrapped/2026" aria-current={active("/wrapped") ? "page" : undefined} onClick={close} className={styles.wrapped}><span className={styles.wrappedDot} aria-hidden="true" />2026 Wrapped</Link>
             <Link href="/developers" aria-current={active("/developers") ? "page" : undefined} onClick={close}><Code2 size={16} aria-hidden="true" /> Developers</Link>
             <ExtensionDetailsButton placement="header_details" className={styles.extensionLink} />
           </nav>
@@ -118,7 +119,7 @@ export default function Header() {
         {open === "mobile" && (
           <nav id="header-mobile" aria-label="Mobile navigation" className={styles.mobile}>
             <div className={styles.mobileLinks}>
-              {[{ href: "/", label: t("home") }, { href: "/send-money", label: "Compare transfers" }, { href: "/companies", label: t("companies") }, ...resources, { href: "/developers", label: "Developers · Data API" }].map((item) => (
+              {[{ href: "/", label: t("home") }, { href: "/send-money", label: "Compare transfers" }, { href: "/wrapped/2026", label: "2026 Wrapped" }, { href: "/companies", label: t("companies") }, ...resources, { href: "/developers", label: "Developers · Data API" }].map((item) => (
                 <Link key={item.href} href={item.href} aria-current={pathname === item.href || (item.href !== "/" && active(item.href)) ? "page" : undefined} onClick={close}>{item.label}</Link>
               ))}
             </div>
