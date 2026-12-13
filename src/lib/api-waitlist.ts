@@ -4,15 +4,19 @@ import { storeKeyCommand } from "@/lib/api-keys";
 /**
  * Data API signups (/developers → POST /api/waitlist): a free key for
  * everyone, and a place on the waitlist for those who pick a paid plan.
- * Since 2026-12-07 every signup gets a key (api-keys.ts), shown at once and
- * emailed; "free" is the default plan and means "the key is enough".
+ * Since 2026-12-07 every signup gets a key (api-keys.ts); "free" is the
+ * default plan and means "the key is enough". Since 2026-12-13 the key is
+ * only emailed, never shown on the page, and one address gets at most one key
+ * email a day: a repeat signup that day updates the answers and keeps the
+ * key already sent.
  *
  * Every lead is kept, in two places, so one failing never loses it:
  *   1. Upstash Redis — the store the live activity strip already uses (REST
  *      only; see activity-store.ts for the plan and its command budget):
  *        wl:api          hash, email → JSON {plan, useCase, company, note, country, at, key}
- *                        (a repeat signup replaces the answers; its new key
- *                        joins api:keys beside the old one, which keeps working)
+ *                        (a repeat signup replaces the answers; a new key, on
+ *                        a later day, joins api:keys beside the old one, which
+ *                        keeps working)
  *        wl:api:first    hash, email → when that email first joined
  *        wl:api:suspect  hash, the same shape, for signups that looked automated
  *                        (honeypot filled, crawler user agent, over the per-IP
@@ -109,18 +113,30 @@ export function overRate(count: number): boolean {
   return count > SIGNUPS_PER_IP_HOUR;
 }
 
-/** Keep the lead and its key in Redis, in one round trip. True when stored. */
-export async function storeSignup(entry: WaitlistEntry, country: string, at: string, key: string): Promise<boolean> {
+/**
+ * Keep the lead and its key in Redis. True when stored. `key` null: no new key
+ * was issued (one was already emailed today), so the record keeps the key it
+ * holds.
+ */
+export async function storeSignup(entry: WaitlistEntry, country: string, at: string, key: string | null): Promise<boolean> {
   if (!storeEnabled) return false;
   const { email, suspect, ...answers } = entry;
-  const record = JSON.stringify({ ...answers, country, at, key, ...(suspect ? { suspect } : {}) });
-  const keyCommand = storeKeyCommand(key, email, at, suspect);
+  const list = suspect ? SUSPECT_KEY : LIST_KEY;
   try {
-    await pipeline(
-      suspect
-        ? [["HSET", SUSPECT_KEY, email, record], keyCommand]
-        : [["HSET", LIST_KEY, email, record], ["HSETNX", FIRST_KEY, email, at], keyCommand],
-    );
+    let kept = key;
+    if (!kept) {
+      const [previous] = await pipeline([["HGET", list, email]]);
+      try {
+        kept = typeof previous === "string" ? ((JSON.parse(previous) as { key?: string }).key ?? null) : null;
+      } catch {
+        kept = null;
+      }
+    }
+    const record = JSON.stringify({ ...answers, country, at, key: kept, ...(suspect ? { suspect } : {}) });
+    const commands: Command[] = [["HSET", list, email, record]];
+    if (!suspect) commands.push(["HSETNX", FIRST_KEY, email, at]);
+    if (key) commands.push(storeKeyCommand(key, email, at, suspect));
+    await pipeline(commands);
     return true;
   } catch {
     return false;
@@ -129,8 +145,13 @@ export async function storeSignup(entry: WaitlistEntry, country: string, at: str
 
 const planName = (id: string) => API_PLANS.find((p) => p.id === id)?.name ?? id;
 
-/** Email the lead to the team (and add it to the launch audience). True when the email was accepted. */
-export async function notifySignup(entry: WaitlistEntry, country: string, at: string, stored: boolean, key: string): Promise<boolean> {
+/**
+ * Email the lead to the team (and add it to the launch audience). True when
+ * the email was accepted. `key`: the key issued, or null when none was (one
+ * was already emailed to this address today). `emailed`: whether the reader's
+ * key email went out; when it did not, this email is how the key reaches them.
+ */
+export async function notifySignup(entry: WaitlistEntry, country: string, at: string, stored: boolean, key: string | null, emailed: boolean): Promise<boolean> {
   if (!notifyEnabled || entry.suspect) return false;
   const headers = { authorization: `Bearer ${RESEND_KEY}`, "content-type": "application/json" };
   const lines = [
@@ -141,11 +162,12 @@ export async function notifySignup(entry: WaitlistEntry, country: string, at: st
     `Needs: ${entry.note || "(not given)"}`,
     `Country: ${country || "(unknown)"}`,
     `Joined: ${at}`,
-    `Key: ${key}`,
+    `Key: ${key ?? "(none issued: a key was already emailed to this address today)"}`,
     "",
     stored
       ? "Also stored in Redis (wl:api, api:keys)."
       : "NOT stored in Redis — this email is the only copy. Add the lead to wl:api and the key to api:keys by hand.",
+    ...(key && !emailed ? ["", "The key email to the reader did NOT go out. Reply to them with the key above (the page told them we would)."] : []),
   ];
   const sends: Promise<Response>[] = [
     fetch("https://api.resend.com/emails", {

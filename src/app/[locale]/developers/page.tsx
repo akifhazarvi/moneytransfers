@@ -5,19 +5,19 @@ import Container from "@/components/Container";
 import ApiPlayground from "@/components/ApiPlayground";
 import ApiKeyForm from "@/components/ApiKeyForm";
 import { PageByline } from "@/components/PageByline";
-import { API_PLANS, API_USE_CASES } from "@/data/api-plans";
+import { API_PLANS, API_USE_CASES, FREE_DAILY_LIMIT } from "@/data/api-plans";
 import { currencies, sendCurrencies } from "@/data/providers";
 import { EDITORIAL_AUTHOR_SLUG, pageUpdated } from "@/lib/content-dates";
 import { DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import { setLinkSource } from "@/lib/link-eligibility";
-import { API_LICENCE, API_REQUESTS_PER_MINUTE, buildPublicQuotes } from "@/lib/public-api";
+import { API_LICENCE, API_REQUESTS_PER_MINUTE, buildPublicQuotes, publicAccess } from "@/lib/public-api";
 import { robotsFor } from "@/lib/seo-indexing";
 import { seoDescription } from "@/lib/seo-title";
 import { COVERAGE } from "@/lib/site-stats";
 
 const SITE_URL = "https://sendmoneycompare.com";
 const PATH = "/developers";
-const DESCRIPTION = `Money transfer quotes and mid-market rate history as clean JSON: ${COVERAGE.providers} across ${COVERAGE.corridors}. Free endpoints and free keys today; paid plans on a waitlist.`;
+const DESCRIPTION = `Money transfer quotes and mid-market rate history as clean JSON: ${COVERAGE.providers} across ${COVERAGE.corridors}. Free with a key sent to your inbox; paid plans on a waitlist.`;
 
 export const metadata: Metadata = {
   title: "Money Transfer Data API: Quotes and Rate History",
@@ -59,7 +59,11 @@ const CLEAN_STEPS = [
 const FAQ = [
   {
     q: "Is the Data API free?",
-    a: `The two v1 endpoints and the CSV datasets are free under ${API_LICENCE.name}: use them commercially or not, as long as you credit SendMoneyCompare with a link. No key is required. A free key costs one email and is issued at once; add it to a request as the key parameter and we can tell you before anything in v1 changes. The paid plans add higher volume, longer history, bulk exports and support.`,
+    a: `Yes. The two v1 endpoints and the CSV datasets are free under ${API_LICENCE.name}: use them commercially or not, as long as you credit SendMoneyCompare with a link. The endpoints need a free key: give us an email and the key arrives in your inbox; add it to every request as the key parameter. The paid plans add higher volume, longer history, bulk exports and support.`,
+  },
+  {
+    q: "Why does every request need a key?",
+    a: "So we know who builds on the data. We email key holders before anything in v1 changes, and what you tell us decides which routes, amounts and fields come next. A request without a key is refused with a 401 that says how to get one. The live demo on this page is the only exception.",
   },
   {
     q: "How fresh is the data?",
@@ -70,8 +74,8 @@ const FAQ = [
     a: "From providers' own APIs and calculators first, then from comparison feeds where a provider has no public calculator, merged by source tier and checked as described above. Our methodology page describes the sources and the checks.",
   },
   {
-    q: "Are there limits on the free endpoints?",
-    a: `Yes: ${API_REQUESTS_PER_MINUTE} requests a minute per IP address, with or without a free key. Past that the API answers 429 with a Retry-After header until the minute is up. Responses are cached for up to an hour, so cache on your side too; sustained heavy use needs a paid plan.`,
+    q: "Are there limits on a free key?",
+    a: `Yes. A free key makes up to ${FREE_DAILY_LIMIT} requests a day (UTC) that reach our servers; repeats of the same URL within the hour are usually answered from our cache and do not count. Past that the API answers 429 until midnight UTC. Every IP address is also limited to ${API_REQUESTS_PER_MINUTE} requests a minute. Need more? Reply to the email your key came in and tell us what you are building: until the paid plans open, we raise limits by hand.`,
   },
   {
     q: "When do the paid plans launch, and can the prices change?",
@@ -82,7 +86,7 @@ const FAQ = [
 export default function DevelopersPage() {
   setLinkSource(PATH); // Bing-only pages may link each other (link-eligibility.ts)
 
-  const sample = buildPublicQuotes("USD", "INR", 1000);
+  const sample = buildPublicQuotes("USD", "INR", 1000, publicAccess("demo"));
   const sampleBody = JSON.stringify(sample, null, 2);
   const toPicker = (list: readonly { code: string; name: string }[]) => list.map((c) => ({ code: c.code, name: c.name }));
 
@@ -111,8 +115,8 @@ export default function DevelopersPage() {
             </h1>
             <p className="mt-4 text-lg text-[var(--color-on-surface-variant)] max-w-[60ch]">
               The quotes our comparison ranks, from {COVERAGE.providers} across {COVERAGE.corridors}, and daily
-              mid-market history for every pair. Free to call today, with or without a key. A free key takes one email
-              and lets us tell you before anything changes; paid plans with history and exports are coming.
+              mid-market history for every pair. Free with a key: give us an email and the key arrives in your inbox.
+              Paid plans with history and exports are coming.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a href="#demo" className="rounded-full bg-[var(--color-cta)] px-5 py-3 text-sm font-medium text-[var(--color-cta-text)] hover:opacity-90">
@@ -194,7 +198,7 @@ export default function DevelopersPage() {
               </table>
             </div>
             <p className="mt-4 text-sm text-[var(--color-on-surface-variant)] max-w-[60ch]">
-              {`JSON, CORS open, no cookies, ${API_REQUESTS_PER_MINUTE} requests a minute per IP. Optional free key: add &key=… to any request. Licence ${API_LICENCE.name}: credit “${API_LICENCE.attribution}” with a link. Machine-readable description:`}{" "}
+              {`JSON, CORS open, no cookies. Every request needs your free key: add &key=… (the live demo above is the only exception). A free key makes ${FREE_DAILY_LIMIT} requests a day, and each IP ${API_REQUESTS_PER_MINUTE} a minute. Licence ${API_LICENCE.name}: credit “${API_LICENCE.attribution}” with a link. Machine-readable description:`}{" "}
               <a href="/openapi.json" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                 openapi.json
               </a>
@@ -234,7 +238,7 @@ export default function DevelopersPage() {
           <section id="pricing" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-2">Data API plans and planned pricing</h2>
             <p className="text-[var(--color-on-surface-variant)] mb-6 max-w-[60ch]">
-              Free works today. Paid plans are planned and their prices may change before launch.
+              Free works today, with a key. Paid plans are planned and their prices may change before launch.
             </p>
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
               {API_PLANS.map((p) => (
@@ -282,9 +286,9 @@ export default function DevelopersPage() {
               <p className="mb-3 text-xs font-semibold uppercase tracking-widest text-[var(--color-primary)]">Build with us</p>
               <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-2">Get a free Data API key</h2>
               <p className="text-[var(--color-on-surface-variant)] mb-5">
-                One email and the key is yours at once, on this page and in your inbox. Calls without a key keep
-                working; with one, we can tell you before anything in v1 changes. Tell us what you are building: the
-                routes and fields people ask for decide what the paid plans ship first.
+                One email and the key arrives in your inbox. Every request needs one, and a free key makes{" "}
+                {FREE_DAILY_LIMIT}{" "}requests a day; reply to the email if you need more. Tell us what you are
+                building: the routes and fields people ask for decide what the paid plans ship first.
               </p>
             </div>
             <ApiKeyForm

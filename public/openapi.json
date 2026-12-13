@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "SendMoneyCompare API",
-    "description": "Compare international money transfer providers with live exchange rates and fees. Data updated every 6 hours from provider APIs. Returns quotes ranked by total amount the recipient receives.",
+    "description": "Compare international money transfer providers with live exchange rates and fees. Data collected every 6 hours from provider APIs. Returns quotes ranked by total amount the recipient receives. Every /api/v1 request needs a free key (query parameter `key`, one email at https://sendmoneycompare.com/developers#key); /api/ai quotes need one too, unless an AI assistant fetches them for a person.",
     "version": "1.0.0",
     "contact": {
       "name": "SendMoneyCompare",
@@ -23,8 +23,13 @@
     "/api/v1/quotes": {
       "get": {
         "operationId": "getQuotesV1",
+        "security": [
+          {
+            "apiKey": []
+          }
+        ],
         "summary": "Clean quotes for a route and amount",
-        "description": "Every provider the SendMoneyCompare comparison shows for the route, in the comparison's order (by payout; near-ties within 0.1% ordered by rating), restated to what the recipient gets for a total outlay of `amount`. Quotes are collected every 6 hours. Free, CC BY 4.0; the `key` parameter is optional. Docs and live demo: https://sendmoneycompare.com/developers",
+        "description": "Every provider the SendMoneyCompare comparison shows for the route, in the comparison's order (by payout; near-ties within 0.1% ordered by rating), restated to what the recipient gets for a total outlay of `amount`. Quotes are collected every 6 hours. Free, CC BY 4.0, with a free key: `key` is required (since 2026-12-13; a free key makes 100 requests a day). Docs and live demo: https://sendmoneycompare.com/developers",
         "parameters": [
           {
             "name": "from",
@@ -62,12 +67,12 @@
           {
             "name": "key",
             "in": "query",
-            "required": false,
+            "required": true,
             "schema": {
               "type": "string",
               "pattern": "^smc_[A-Za-z0-9_-]{24}$"
             },
-            "description": "Optional free API key from https://sendmoneycompare.com/developers#key. Never required and never refused: an unknown key is served the same data, and `access.key` says how it was read."
+            "description": "Your free API key, emailed to you from https://sendmoneycompare.com/developers#key. Required since 2026-12-13: without it, or with a key we did not issue, the answer is 401. A free key makes 100 requests a day (UTC) that reach our servers; repeats of a URL served from cache do not count."
           }
         ],
         "responses": {
@@ -212,7 +217,7 @@
                     },
                     "access": {
                       "type": "object",
-                      "description": "Added 2026-12-07. How the request's optional key was read, and where to get one.",
+                      "description": "Added 2026-12-07. How the request's key was read, and where to get one.",
                       "properties": {
                         "key": {
                           "type": [
@@ -225,7 +230,7 @@
                             "unchecked",
                             null
                           ],
-                          "description": "null: no key sent. valid: a key we issued. unknown: not one of ours (served all the same). unchecked: we could not check it just now."
+                          "description": "valid: a key we issued. unchecked: we could not check it just now (served all the same). null: the keyless live demo on /developers. unknown: no longer served; an unknown key is a 401 since 2026-12-13."
                         },
                         "getKey": {
                           "type": "string"
@@ -243,8 +248,11 @@
           "400": {
             "description": "Invalid currency or amount"
           },
+          "401": {
+            "description": "No key, or a key we did not issue. The body's getKey says where to get a free one."
+          },
           "429": {
-            "description": "More than 100 requests a minute from one IP. Wait for the Retry-After header."
+            "description": "More than 100 requests a minute from one IP, or a key past its daily limit (100 a day for a free key; resets at midnight UTC). Wait for the Retry-After header, or write to info@sendmoneycompare.com for a higher limit."
           }
         }
       }
@@ -252,8 +260,13 @@
     "/api/v1/history": {
       "get": {
         "operationId": "getRateHistoryV1",
+        "security": [
+          {
+            "apiKey": []
+          }
+        ],
         "summary": "Daily mid-market rates for a currency pair",
-        "description": "Daily mid-market rates for the pair, oldest first. Free, CC BY 4.0; the `key` parameter is optional. Docs: https://sendmoneycompare.com/developers",
+        "description": "Daily mid-market rates for the pair, oldest first. Free, CC BY 4.0, with a free key: `key` is required (since 2026-12-13). Docs: https://sendmoneycompare.com/developers",
         "parameters": [
           {
             "name": "from",
@@ -278,12 +291,12 @@
           {
             "name": "key",
             "in": "query",
-            "required": false,
+            "required": true,
             "schema": {
               "type": "string",
               "pattern": "^smc_[A-Za-z0-9_-]{24}$"
             },
-            "description": "Optional free API key from https://sendmoneycompare.com/developers#key. Never required and never refused: an unknown key is served the same data, and `access.key` says how it was read."
+            "description": "Your free API key, emailed to you from https://sendmoneycompare.com/developers#key. Required since 2026-12-13: without it, or with a key we did not issue, the answer is 401. A free key makes 100 requests a day (UTC) that reach our servers; repeats of a URL served from cache do not count."
           }
         ],
         "responses": {
@@ -339,7 +352,7 @@
                     },
                     "access": {
                       "type": "object",
-                      "description": "Added 2026-12-07. How the request's optional key was read, and where to get one.",
+                      "description": "Added 2026-12-07. How the request's key was read, and where to get one.",
                       "properties": {
                         "key": {
                           "type": [
@@ -352,7 +365,7 @@
                             "unchecked",
                             null
                           ],
-                          "description": "null: no key sent. valid: a key we issued. unknown: not one of ours (served all the same). unchecked: we could not check it just now."
+                          "description": "valid: a key we issued. unchecked: we could not check it just now (served all the same). null: the keyless live demo on /developers. unknown: no longer served; an unknown key is a 401 since 2026-12-13."
                         },
                         "getKey": {
                           "type": "string"
@@ -370,8 +383,11 @@
           "400": {
             "description": "Invalid currency"
           },
+          "401": {
+            "description": "No key, or a key we did not issue. The body's getKey says where to get a free one."
+          },
           "429": {
-            "description": "More than 100 requests a minute from one IP. Wait for the Retry-After header."
+            "description": "More than 100 requests a minute from one IP, or a key past its daily limit (100 a day for a free key; resets at midnight UTC). Wait for the Retry-After header, or write to info@sendmoneycompare.com for a higher limit."
           }
         }
       }
@@ -380,7 +396,7 @@
       "get": {
         "operationId": "getTransferQuotes",
         "summary": "Get live money transfer quotes or provider information",
-        "description": "When called with from, to, and amount parameters, returns live transfer quotes from 90+ providers ranked by best value (most money received). When called without parameters, returns provider summaries, supported currencies, and key facts about international money transfers.",
+        "description": "When called with from, to, and amount parameters, returns live transfer quotes from 90+ providers ranked by best value (most money received). When called without parameters, returns provider summaries, supported currencies, and key facts about international money transfers. The quotes need no key when an AI assistant fetches them for a person; apps and scripts add a free Data API key (`key`).",
         "parameters": [
           {
             "name": "from",
@@ -411,6 +427,16 @@
               "type": "number",
               "default": 1000,
               "example": 500
+            }
+          },
+          {
+            "name": "key",
+            "in": "query",
+            "required": false,
+            "description": "A free Data API key from https://sendmoneycompare.com/developers#key. Not needed by an AI assistant fetching quotes for a person; required for apps and scripts asking for quotes.",
+            "schema": {
+              "type": "string",
+              "pattern": "^smc_[A-Za-z0-9_-]{24}$"
             }
           }
         ],
@@ -478,12 +504,26 @@
                 }
               }
             }
+          },
+          "401": {
+            "description": "Quotes asked for without a key (or with one we did not issue) by a caller that is not an AI assistant fetching for a person."
+          },
+          "429": {
+            "description": "More than 100 requests a minute from one IP, or a key past its daily limit."
           }
         }
       }
     }
   },
   "components": {
+    "securitySchemes": {
+      "apiKey": {
+        "type": "apiKey",
+        "in": "query",
+        "name": "key",
+        "description": "Free key, emailed from https://sendmoneycompare.com/developers#key."
+      }
+    },
     "schemas": {
       "QuoteResponse": {
         "type": "object",

@@ -303,6 +303,8 @@ export function trackToolCTA(tool: string, params?: EventParams) {
 // ═════════════════════════════════════════════════════════════════
 // Data API (/developers) — free keys since 2026-12-07; paid plans on a waitlist.
 // Events renamed that day from api_waitlist_* (one start and no joins in Nov 15–Dec 7).
+// Since 2026-12-13 the key is only emailed, so api_key_copied is gone; a
+// "nothing arrived?" mailto counts as api_key_fallback (clicked).
 // ═════════════════════════════════════════════════════════════════
 
 /** A reader got a free Data API key. `plan` is the paid plan they picked ("free" = none), never the email. */
@@ -313,11 +315,6 @@ export function trackApiKeyCreated(plan: string, useCase: string, emailed: boole
 /** First interaction with the key form — started vs created is the form's drop-off. */
 export function trackApiKeyStarted() {
   dual("api_key_started");
-}
-
-/** The reader copied their new key (`what`: key | curl). */
-export function trackApiKeyCopied(what: string) {
-  dual("api_key_copied", { what });
 }
 
 /** Saving failed and the reader was offered the email fallback (`clicked` once they open it). */

@@ -10,6 +10,7 @@ import { trustpilotIndex } from "@/lib/unified-quotes";
 import { MEASURED_MARKUPS, REMITTANCE_INDEX } from "@/lib/remittance-cost-index";
 import { THIRD_PARTY_FACTS } from "@/data/cited-facts";
 import { clientIp, createRateLimiter } from "@/lib/rate-limit";
+import { authorize } from "@/lib/public-api";
 
 const SITE = "https://sendmoneycompare.com";
 
@@ -106,6 +107,15 @@ export async function OPTIONS(request: Request) {
  *
  * GET /api/ai — returns provider summaries + top corridor data
  * GET /api/ai?from=USD&to=INR&amount=1000 — returns live quotes for a corridor
+ *
+ * The quotes need no key for an AI assistant fetching for a person
+ * (ChatGPT-User, Claude-User, Perplexity-User…): that is who this endpoint
+ * is for, and its sendUrls carry them to /go. Anyone else needs a free Data
+ * API key (&key=…) since 2026-12-13: apps and scripts ("AfriConvert", a
+ * "homelab rate tracker", Google Apps Script) had been using these quotes as
+ * a free feed once /api/v1 asked for a key (public-api.ts authorize()).
+ * Keyless answers are never cached, so a cached copy cannot reach a caller
+ * the function would refuse. The summary (no parameters) stays open.
  */
 export async function GET(request: Request) {
   const origin = request.headers.get("origin");
@@ -123,13 +133,18 @@ export async function GET(request: Request) {
 
   // If corridor params provided, return quotes
   if (from && to) {
+    const decision = await authorize(request, { assistants: true, countPrefix: "ai:" });
+    if (decision.refusal) {
+      for (const [name, value] of Object.entries(corsHeaders(origin))) decision.refusal.headers.set(name, value);
+      return decision.refusal;
+    }
     const validFrom = currencies.find((c) => c.code === from);
     const validTo = currencies.find((c) => c.code === to);
     if (!validFrom || !validTo) {
-      return NextResponse.json({ error: `Invalid currency. Supported: ${currencies.map((c) => c.code).join(", ")}` }, { status: 400, headers: corsHeaders(origin) });
+      return NextResponse.json({ error: `Invalid currency. Supported: ${currencies.map((c) => c.code).join(", ")}` }, { status: 400, headers: { ...corsHeaders(origin), "Cache-Control": "private, no-store" } });
     }
     if (!Number.isFinite(amount) || amount <= 0 || amount > 1_000_000) {
-      return NextResponse.json({ error: "Give 'amount' as a number above 0 and up to 1,000,000." }, { status: 400, headers: corsHeaders(origin) });
+      return NextResponse.json({ error: "Give 'amount' as a number above 0 and up to 1,000,000." }, { status: 400, headers: { ...corsHeaders(origin), "Cache-Control": "private, no-store" } });
     }
 
     const quotes = generateQuotes(amount, from, to);
@@ -157,7 +172,8 @@ export async function GET(request: Request) {
     }, {
       headers: {
         ...corsHeaders(origin),
-        "Cache-Control": "public, max-age=3600, stale-while-revalidate=21600",
+        // A keyed answer may be cached (its URL carries the key); a keyless one never.
+        "Cache-Control": decision.shareable ? "public, max-age=3600, stale-while-revalidate=21600" : "private, no-store",
         "X-Robots-Tag": "noindex",
       },
     });
@@ -186,7 +202,7 @@ export async function GET(request: Request) {
     website: "https://sendmoneycompare.com",
     llmsTxt: "https://sendmoneycompare.com/llms.txt",
     openApiSpec: "https://sendmoneycompare.com/openapi.json",
-    apiUsage: "Add ?from=USD&to=INR&amount=1000 to get quotes for any corridor, collected every 6 hours. Rank by receiveAmount (highest = best value). Clean JSON for developers: /api/v1/quotes (see dataApi).",
+    apiUsage: "Add ?from=USD&to=INR&amount=1000 to get quotes for any corridor, collected every 6 hours. Rank by receiveAmount (highest = best value). AI assistants fetching for a person need no key; apps and scripts add &key= with a free key from https://sendmoneycompare.com/developers#key. Clean JSON for developers: /api/v1/quotes (see dataApi).",
     dataApi: `${SITE}/developers`,
     supportedCurrencies: currencies.map((c) => c.code),
     popularCorridors: POPULAR_CORRIDORS,

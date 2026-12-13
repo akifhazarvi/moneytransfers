@@ -411,7 +411,7 @@ ${methodology}
 
 **Response fields**: \`provider\`, \`fee\`, \`exchangeRate\`, \`receiveAmount\`, \`speed\`, \`rating\`, \`reviewUrl\`, \`compareUrl\`
 
-**Authentication**: none. **CORS**: enabled for all origins. **Format**: JSON.
+**Authentication**: none for an AI assistant fetching for a person. Apps and scripts add \`&key=\` with a free key from ${SITE}/developers#key (the clean-JSON Data API, \`/api/v1/quotes\`, needs one on every request). **CORS**: enabled. **Format**: JSON.
 
 ---
 

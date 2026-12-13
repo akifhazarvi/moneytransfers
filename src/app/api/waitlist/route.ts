@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { emailKey, newApiKey } from "@/lib/api-keys";
+import { claimKeyEmail, emailKey, newApiKey, releaseKeyEmail } from "@/lib/api-keys";
 import { countSignup, notifySignup, overRate, parseSignup, storeSignup } from "@/lib/api-waitlist";
 import { classifyTrafficSource } from "@/lib/traffic-source";
 
@@ -10,16 +10,24 @@ const json = (body: unknown, status = 200) =>
 
 /**
  * POST /api/waitlist — get a free Data API key on /developers, and join the
- * waitlist when a paid plan is picked. Answers {ok, key, emailed}.
+ * waitlist when a paid plan is picked. Answers {ok, emailed, reason?}.
+ *
+ * The key is never in the answer (since 2026-12-13): it goes only to the
+ * address given, which is how we know the address is real now that every
+ * API call needs a key (api-keys.ts). `reason` when `emailed` is false:
+ * "already-sent" (this address had its key email today; no new key is
+ * issued) or "not-sent" (the send failed; the team's email carries the key
+ * and a note to forward it, and the day's slot is given back).
  *
  * Nothing that reaches here with a valid email is thrown away. A normal lead
  * goes to Redis AND to an email (src/lib/api-waitlist.ts); a signup that looks
  * automated (honeypot, crawler user agent, cross-site, over the per-IP rate)
- * is kept in a separate suspect list and still answered with success and a
- * working key, so a bot learns nothing — but it is never emailed, so the form
- * cannot send mail to an address its owner did not type. Only when every copy fails does it answer 502 — and then
- * the lead is written to the runtime log, and the form offers a ready-made
- * email to us instead. The country comes from Vercel's header, never the form.
+ * is kept in a separate suspect list and answered as if its key were sent, so
+ * a bot learns nothing, but nothing is emailed, so the form cannot send mail
+ * to an address its owner did not type. Only when every copy fails does it
+ * answer 502 — and then the lead is written to the runtime log, and the form
+ * offers a ready-made email to us instead. The country comes from Vercel's
+ * header, never the form.
  */
 export async function POST(request: Request) {
   let body: Record<string, unknown>;
@@ -45,17 +53,22 @@ export async function POST(request: Request) {
   const country = /^[A-Z]{2}$/.test(header) ? header : "";
   const at = new Date().toISOString();
 
-  const key = newApiKey();
-  const stored = await storeSignup(entry, country, at, key);
-  const [notified, emailed] = await Promise.all([
-    notifySignup(entry, country, at, stored, key).catch(() => false),
-    // Only a key we kept is worth emailing: an unstored one would read "unknown".
-    stored && !entry.suspect ? emailKey(entry.email, key) : Promise.resolve(false),
-  ]);
+  if (entry.suspect) {
+    const stored = await storeSignup(entry, country, at, newApiKey());
+    if (!stored) console.warn("[api-waitlist] suspect signup not stored", JSON.stringify({ ...entry, country, at }));
+    return json({ ok: true, emailed: true });
+  }
 
-  if (stored || notified || entry.suspect) {
-    if (!stored && entry.suspect) console.warn("[api-waitlist] suspect signup not stored", JSON.stringify({ ...entry, country, at }));
-    return json({ ok: true, key, emailed });
+  // One key email per address per day: a repeat signup today keeps the key already sent.
+  const key = (await claimKeyEmail(entry.email)) ? newApiKey() : null;
+  const stored = await storeSignup(entry, country, at, key);
+  // Only a key we kept is worth emailing: an unstored one would be refused.
+  const emailed = key && stored ? await emailKey(entry.email, key) : false;
+  if (key && !emailed) await releaseKeyEmail(entry.email);
+  const notified = await notifySignup(entry, country, at, stored, key, emailed).catch(() => false);
+
+  if (stored || notified) {
+    return json({ ok: true, emailed, ...(emailed ? {} : { reason: key ? "not-sent" : "already-sent" }) });
   }
   // Last copy: Vercel runtime logs. Searchable as "[api-waitlist] LOST".
   console.error("[api-waitlist] LOST — store and email both failed", JSON.stringify({ ...entry, country, at }));

@@ -10,6 +10,16 @@
  * publishes under CC BY 4.0.
  */
 
+/**
+ * Requests a free key may make a day (UTC) that reach our servers; repeats of
+ * a URL the CDN answers from cache do not count. Owner decision 2026-12-13:
+ * the API stays free, but every caller needs a key, and heavy use means
+ * talking to us. A key's own `limit` (scripts/api-key-limit.mjs) overrides it.
+ * Kept under the Developer plan's 10,000 a month. public/openapi.json repeats
+ * the number in prose: change both.
+ */
+export const FREE_DAILY_LIMIT = 100;
+
 export type ApiPlanId = "free" | "developer" | "business" | "enterprise";
 
 export interface ApiPlan {
@@ -29,9 +39,10 @@ export const API_PLANS: readonly ApiPlan[] = [
     id: "free",
     name: "Free",
     monthlyUsd: 0,
-    tagline: "Available now, key optional",
+    tagline: "Available now with a free key",
     features: [
-      "Free key in one step: we tell you before v1 changes",
+      "Free key by email, in one step",
+      `${FREE_DAILY_LIMIT} requests a day on your key; more on request`,
       "Quotes for any route and amount the comparison prices",
       "Daily mid-market history per currency pair",
       "Research datasets as CSV",

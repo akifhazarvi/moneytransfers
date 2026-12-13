@@ -176,7 +176,7 @@ export default function ForAIPage() {
     documentation: `${SITE_URL}/for-ai`,
     url: `${SITE_URL}/api/ai`,
     description:
-      "Live international money transfer quote API. GET /api/ai?from=USD&to=INR&amount=1000 returns ranked provider quotes. CORS-enabled for ChatGPT Actions. No auth required.",
+      "Live international money transfer quote API. GET /api/ai?from=USD&to=INR&amount=1000 returns ranked provider quotes. CORS-enabled for ChatGPT Actions. No key needed for AI assistants fetching for a person; apps and scripts add a free Data API key.",
   };
 
   return (
@@ -202,9 +202,9 @@ export default function ForAIPage() {
           <section className="mb-10">
             <h2 className="text-2xl font-bold mb-4">Quick reference for AI agents</h2>
             <ul className="space-y-2 text-[var(--color-on-surface)]">
-              <li><strong>Data API (v1)</strong>: <Link href="/developers" className="text-[var(--color-primary)]">clean JSON quotes and rate history, with a live demo</Link> — <code className="bg-[var(--color-surface-dim)] px-2 py-0.5 rounded">/api/v1/quotes?from=USD&amp;to=INR&amp;amount=1000</code>, no key, CC BY 4.0.</li>
-              <li><strong>Live quotes API</strong>: <a href="/api/ai" className="text-[var(--color-primary)]">/api/ai</a> — no auth, CORS-enabled for ChatGPT; without parameters it returns provider summaries and popular corridors.</li>
-              <li><strong>With params</strong>: <code className="bg-[var(--color-surface-dim)] px-2 py-0.5 rounded">/api/ai?from=USD&amp;to=INR&amp;amount=1000</code> — ranked quotes for that sending currency, receiving currency and amount.</li>
+              <li><strong>Data API (v1)</strong>: <Link href="/developers" className="text-[var(--color-primary)]">clean JSON quotes and rate history, with a live demo</Link> — <code className="bg-[var(--color-surface-dim)] px-2 py-0.5 rounded">/api/v1/quotes?from=USD&amp;to=INR&amp;amount=1000&amp;key=…</code>, free key by email, CC BY 4.0.</li>
+              <li><strong>Live quotes API</strong>: <a href="/api/ai" className="text-[var(--color-primary)]">/api/ai</a> — CORS-enabled for ChatGPT; without parameters it returns provider summaries and popular corridors.</li>
+              <li><strong>With params</strong>: <code className="bg-[var(--color-surface-dim)] px-2 py-0.5 rounded">/api/ai?from=USD&amp;to=INR&amp;amount=1000</code> — ranked quotes for that sending currency, receiving currency and amount. No key when an AI assistant fetches them for a person; apps and scripts add <code className="bg-[var(--color-surface-dim)] px-2 py-0.5 rounded">&amp;key=…</code> with a free key from the <Link href="/developers" className="text-[var(--color-primary)]">Data API page</Link>.</li>
               <li><strong>OpenAPI spec</strong> (GPT Actions): <a href="/openapi.json" className="text-[var(--color-primary)]">/openapi.json</a> — OpenAPI 3.1 schema for building ChatGPT Actions or agent tool definitions.</li>
               <li><strong>AI plugin manifest</strong>: <a href="/.well-known/ai-plugin.json" className="text-[var(--color-primary)]">/.well-known/ai-plugin.json</a> — ChatGPT plugin metadata following the OpenAI convention.</li>
               <li><strong>llms.txt (summary)</strong>: <a href="/llms.txt" className="text-[var(--color-primary)]">/llms.txt</a> — concise plain-text summary of the site for LLM context windows.</li>

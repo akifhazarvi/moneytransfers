@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import Link from "@/components/EligibleLink";
-import { trackApiKeyCopied, trackApiKeyCreated, trackApiKeyFallback, trackApiKeyStarted } from "@/lib/analytics";
+import { trackApiKeyCreated, trackApiKeyFallback, trackApiKeyStarted } from "@/lib/analytics";
 
 interface Option {
   id: string;
@@ -10,12 +10,13 @@ interface Option {
 }
 
 const CONTACT = "info@sendmoneycompare.com";
-const SITE = "https://sendmoneycompare.com";
 
 /**
  * The free Data API key form on /developers. Posts to /api/waitlist, which
  * issues a key, keeps the lead in two places (src/lib/api-waitlist.ts) and
- * emails the key (src/lib/api-keys.ts). Only the email is required; picking a
+ * emails the key (src/lib/api-keys.ts). Since 2026-12-13 the key is only in
+ * that email, never on this page: every API call needs a key, and the email
+ * is how we know the address is real. Only the email is required; picking a
  * paid plan also puts the reader on that plan's waitlist. If saving fails,
  * what the reader typed stays in the form and they get a ready-made email to
  * us, so the lead still arrives. A pricing card's "Join the waitlist" link is
@@ -26,8 +27,7 @@ export default function ApiKeyForm({ plans, useCases }: { plans: Option[]; useCa
   const [state, setState] = useState<"idle" | "sending" | "done" | "error">("idle");
   const [error, setError] = useState("");
   const [fallback, setFallback] = useState("");
-  const [issued, setIssued] = useState<{ key: string; email: string; emailed: boolean } | null>(null);
-  const [copied, setCopied] = useState("");
+  const [issued, setIssued] = useState<{ email: string; emailed: boolean; reason: string } | null>(null);
   const formRef = useRef<HTMLFormElement>(null);
   const started = useRef(false);
 
@@ -50,17 +50,6 @@ export default function ApiKeyForm({ plans, useCases }: { plans: Option[]; useCa
     started.current = true;
     trackApiKeyStarted();
   };
-
-  async function copy(text: string, what: string) {
-    try {
-      await navigator.clipboard.writeText(text);
-      setCopied(what);
-      trackApiKeyCopied(what);
-      setTimeout(() => setCopied(""), 2000);
-    } catch {
-      /* the key stays on screen to select by hand */
-    }
-  }
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -92,9 +81,9 @@ export default function ApiKeyForm({ plans, useCases }: { plans: Option[]; useCa
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ ...values, consent: true }),
       });
-      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; key?: string; emailed?: boolean; error?: string };
-      if (res.ok && data.ok && data.key) {
-        setIssued({ key: data.key, email: values.email, emailed: Boolean(data.emailed) });
+      const data = (await res.json().catch(() => ({}))) as { ok?: boolean; emailed?: boolean; reason?: string; error?: string };
+      if (res.ok && data.ok) {
+        setIssued({ email: values.email, emailed: Boolean(data.emailed), reason: data.reason ?? "" });
         setState("done");
         trackApiKeyCreated(plan, values.useCase, Boolean(data.emailed));
         return;
@@ -126,35 +115,29 @@ export default function ApiKeyForm({ plans, useCases }: { plans: Option[]; useCa
   }
 
   if (state === "done" && issued) {
-    const curl = `curl "${SITE}/api/v1/quotes?from=USD&to=INR&amount=1000&key=${issued.key}"`;
     // "Business ($199/month, planned)" → "Business"
     const paid = plan !== "free" ? plans.find((p) => p.id === plan)?.label.replace(/\s*\(.*\)$/, "") : null;
-    const button = "shrink-0 min-h-11 rounded-full border border-[var(--color-outline)] bg-[var(--color-surface)] px-4 text-sm font-medium text-[var(--color-primary)] hover:bg-[var(--color-primary-surface)]";
+    const heading = issued.emailed ? "Check your inbox" : issued.reason === "already-sent" ? "Your key is already in your inbox" : "We will send your key by hand";
     return (
-      <div role="status" className="min-w-0 rounded-2xl border border-[var(--color-outline)] bg-[var(--color-primary-surface)] p-5 sm:p-6 space-y-4">
-        <p className="text-base font-medium text-[var(--color-on-surface)]">Your Data API key</p>
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-center">
-          <code data-api-key className="min-w-0 flex-1 break-all rounded-xl bg-[var(--color-surface)] px-4 py-3 font-mono text-sm text-[var(--color-on-surface)]">
-            {issued.key}
-          </code>
-          <button type="button" onClick={() => copy(issued.key, "key")} className={button}>
-            {copied === "key" ? "Copied" : "Copy key"}
-          </button>
-        </div>
-        <div>
-          <p className="mb-2 text-sm text-[var(--color-on-surface-variant)]">Add it to any request as the key parameter:</p>
-          <div className="flex flex-col gap-2 sm:flex-row sm:items-start">
-            <pre className="min-w-0 flex-1 whitespace-pre-wrap break-all rounded-xl bg-[#0f172a] p-3 font-mono text-xs text-[#e2e8f0]">{curl}</pre>
-            <button type="button" onClick={() => copy(curl, "curl")} className={button}>
-              {copied === "curl" ? "Copied" : "Copy curl"}
-            </button>
-          </div>
-        </div>
+      <div role="status" className="min-w-0 rounded-2xl border border-[var(--color-outline)] bg-[var(--color-primary-surface)] p-5 sm:p-6 space-y-3">
+        <p className="text-base font-medium text-[var(--color-on-surface)]">{heading}</p>
         <p className="text-sm text-[var(--color-on-surface-variant)]">
           {issued.emailed
-            ? `We have emailed it to ${issued.email} as well.`
-            : "Copy it now: we did not email it this time, and this page will not show it again."}
+            ? <>We have emailed your Data API key to <strong className="text-[var(--color-on-surface)]">{issued.email}</strong>. It usually arrives within a minute, from SendMoneyCompare; if it does not, check your spam folder.</>
+            : issued.reason === "already-sent"
+              ? <>We emailed a key to <strong className="text-[var(--color-on-surface)]">{issued.email}</strong> earlier today, and send one key email a day per address. Look for “Your SendMoneyCompare Data API key”, spam folder included.</>
+              : <>Our email to <strong className="text-[var(--color-on-surface)]">{issued.email}</strong> did not go out just now. We have your request and will send the key ourselves, usually within a working day.</>}
+        </p>
+        <p className="text-sm text-[var(--color-on-surface-variant)]">
+          Add the key to every request as <code className="rounded bg-[var(--color-surface)] px-1.5 py-0.5 font-mono text-xs">{"&key=…"}</code>. Need more than the free daily limit? Reply to that email.
           {paid ? ` You are on the ${paid} waitlist too: we will email you when it opens.` : ""}
+        </p>
+        <p className="text-sm text-[var(--color-on-surface-variant)]">
+          Nothing arrived?{" "}
+          <a href={`mailto:${CONTACT}?subject=${encodeURIComponent("Data API key")}&body=${encodeURIComponent(`Please send my Data API key to ${issued.email}.`)}`} onClick={() => trackApiKeyFallback(true)} className="font-medium text-[var(--color-primary)] underline">
+            Write to {CONTACT}
+          </a>
+          .
         </p>
       </div>
     );
@@ -253,10 +236,10 @@ export default function ApiKeyForm({ plans, useCases }: { plans: Option[]; useCa
           disabled={state === "sending"}
           className="shrink-0 min-h-11 rounded-full bg-[var(--color-cta)] px-6 py-2.5 text-sm font-medium text-[var(--color-cta-text)] hover:opacity-90 disabled:opacity-60"
         >
-          {state === "sending" ? "Creating your key…" : "Get my free key"}
+          {state === "sending" ? "Sending your key…" : "Get my free key"}
         </button>
         <p className="text-xs text-[var(--color-on-surface-variant)]">
-          We email you about the Data API only: your key, changes to v1 and, if you pick a paid plan, when it opens.
+          We email you your key, and after that only about the Data API: changes to v1 and, if you pick a paid plan, when it opens.
           We never share your answers, and delete them when you ask.{" "}
           <Link href="/privacy-policy" className="text-[var(--color-primary)] underline">
             Privacy policy

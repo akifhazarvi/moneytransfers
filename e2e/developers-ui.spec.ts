@@ -47,7 +47,7 @@ test("demo validates amounts and identifies a response after controls change", a
   await expect(page.locator("#demo pre")).toContainText("500.25");
 });
 
-test("key form preserves answers on failure, then shows the key", async ({ page }) => {
+test("key form preserves answers on failure, then sends the key by email only", async ({ page }) => {
   await page.goto("/developers#join-business");
   await page.route("**/api/waitlist", (route) => route.fulfill({ status: 503, json: { error: "Please try again." } }));
   await page.locator("#wl-email").fill("developer@example.com");
@@ -56,15 +56,23 @@ test("key form preserves answers on failure, then shows the key", async ({ page 
   await expect(page.locator("#key").getByRole("alert")).toContainText("Please try again.");
   await expect(page.locator("#wl-company")).toHaveValue("Example project");
   await expect(page.getByRole("link", { name: "Ask us by email instead" })).toHaveAttribute("href", /developer%40example.com/);
-  const key = "smc_e2eExampleKeyAAAAAAAAAAA";
-  await page.route("**/api/waitlist", (route) => route.fulfill({ json: { ok: true, key, emailed: true } }));
+  await page.route("**/api/waitlist", (route) => route.fulfill({ json: { ok: true, emailed: true } }));
   await page.getByRole("button", { name: "Get my free key" }).click();
   const issued = page.locator("#key [role=status]");
-  await expect(issued.locator("[data-api-key]")).toHaveText(key);
-  await expect(issued).toContainText(`&key=${key}`);
-  await expect(issued).toContainText("emailed it to developer@example.com");
+  // Since 2026-12-13 the key is only in the email: the page never shows one.
+  await expect(issued).toContainText("Check your inbox");
+  await expect(issued).toContainText("emailed your Data API key to developer@example.com");
   await expect(issued).toContainText("Business");
-  // The issued key fits a phone screen.
+  await expect(issued).not.toContainText("smc_");
+  await expect(issued.getByRole("link", { name: /Write to info@sendmoneycompare\.com/ })).toHaveAttribute("href", /developer%40example\.com/);
   await page.setViewportSize({ width: 320, height: 800 });
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
+});
+
+test("a second request the same day points at the email already sent", async ({ page }) => {
+  await page.goto("/developers");
+  await page.route("**/api/waitlist", (route) => route.fulfill({ json: { ok: true, emailed: false, reason: "already-sent" } }));
+  await page.locator("#wl-email").fill("developer@example.com");
+  await page.getByRole("button", { name: "Get my free key" }).click();
+  await expect(page.locator("#key [role=status]")).toContainText("already in your inbox");
 });

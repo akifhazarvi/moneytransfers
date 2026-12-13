@@ -152,7 +152,7 @@ export default function Footer() {
           {isLinkEligible("/developers") && <div className="rounded-2xl border border-white/15 p-6 sm:p-8">
             <p className="text-xs font-semibold uppercase tracking-widest text-white/65">For developers</p>
             <p className="mt-3 text-2xl font-semibold">Build with transfer data.</p>
-            <p className="mt-3 text-sm leading-relaxed text-white/75">Explore money transfer quotes, rate history and research datasets. Try the free endpoints without an API key.</p>
+            <p className="mt-3 text-sm leading-relaxed text-white/75">Explore money transfer quotes, rate history and research datasets. Free with an API key sent to your inbox.</p>
             <Link href="/developers" className="mt-5 inline-flex min-h-11 items-center rounded-full border border-white/30 px-5 text-sm font-semibold hover:bg-white/10">Explore the Data API →</Link>
           </div>}
         </div>

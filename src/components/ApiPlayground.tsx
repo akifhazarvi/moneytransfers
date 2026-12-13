@@ -16,7 +16,10 @@ const SITE = "https://sendmoneycompare.com";
  * The live demo on /developers: build a request, send it to the real public
  * endpoint (/api/v1/*), and see the status, timing and JSON that came back.
  * The server renders a real sample response first, so the page shows the
- * data's shape before any script runs.
+ * data's shape before any script runs. Since 2026-12-13 the API needs a key;
+ * the demo's own fetch is served without one because the browser marks it
+ * same-origin from this page (api-keys.ts isDemoRequest), so the URL and
+ * curl it shows carry the key parameter a reader's code will need.
  */
 export default function ApiPlayground({
   sendCurrencies,
@@ -47,7 +50,7 @@ export default function ApiPlayground({
     endpoint === "quotes"
       ? `/api/v1/quotes?from=${from}&to=${to}&amount=${encodeURIComponent(amount || "")}`
       : `/api/v1/history?from=${from}&to=${to}`;
-  const url = SITE + path;
+  const url = `${SITE}${path}&key=YOUR_KEY`;
   const curl = `curl "${url}"`;
 
   async function run(event: FormEvent<HTMLFormElement>) {
@@ -170,6 +173,10 @@ export default function ApiPlayground({
             {copied === "curl" ? "Copied" : "Copy curl"}
           </button>
         </div>
+        <p className="text-xs text-[var(--color-on-surface-variant)]">
+          This demo runs without a key on this page only. From your own code, replace YOUR_KEY with the{" "}
+          <a href="#key" className="text-[var(--color-primary)] underline">free key we email you</a>.
+        </p>
       </form>
 
       <div className="bg-[#0f172a] text-[#e2e8f0]" aria-busy={running}>

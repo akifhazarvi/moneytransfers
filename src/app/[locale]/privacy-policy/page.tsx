@@ -342,8 +342,9 @@ export default async function PrivacyPolicyPage({ params }: { params: Promise<{ 
                   </li>
                   <li>
                     <strong className="text-[var(--color-on-surface)]">How your key is used:</strong>{" "}
-                    we count the requests that reach our server with your key, per day. Those daily counts are deleted
-                    after 120 days. We do not keep the IP address or the device a request came from.
+                    we count the requests that reach our server with your key, per day, to apply your key’s daily
+                    limit. Those daily counts are deleted after 120 days. We do not keep the IP address or the device a
+                    request came from.
                   </li>
                   <li>
                     <strong className="text-[var(--color-on-surface)]">Abuse protection:</strong>{" "}
@@ -352,8 +353,8 @@ export default async function PrivacyPolicyPage({ params }: { params: Promise<{ 
                   </li>
                   <li>
                     <strong className="text-[var(--color-on-surface)]">How long:</strong>{" "}
-                    your key and answers until you ask us to delete them (a deleted key is no longer recognised, though
-                    keyless calls keep working); a waitlist signup without a key until 12 months after the paid API
+                    your key and answers until you ask us to delete them (a deleted key stops working); a waitlist
+                    signup without a key until 12 months after the paid API
                     launches, or until you ask, whichever comes first. To be removed, email{" "}
                     <a href="mailto:info@sendmoneycompare.com" className="text-[var(--color-primary)] hover:underline">
                       info@sendmoneycompare.com

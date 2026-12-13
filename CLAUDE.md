@@ -477,6 +477,25 @@ e2e contexts answer yes by default (`hasExtension` fixture option,
 and the same steps with no identifier in `ext:v1:<day>`
 (`scripts/report-extension.mjs`).
 
+## Data API (/developers, /api/v1)
+
+Owner decision 2026-12-13: free, but **every call needs a key**, the key is
+**emailed only** (never shown on the page: the email is what proves the
+address), and a free key makes `FREE_DAILY_LIMIT` (100, `src/data/api-plans.ts`)
+requests a day that reach the function (CDN-cached repeats do not count). Past
+it the answer is a 429 telling them to write to us; raise a key with
+`npm run api:limit -- <email> <n>`. Keys were optional from 2026-12-07 and
+~300 uncached keyless calls a day (RemitHarbour, Python/Node scripts, apps
+reading `/api/ai` quotes) produced zero keys. Keyless exceptions: the
+/developers demo (browser-set `Sec-Fetch-Site: same-origin` + Referer
+/developers, 20/min per IP) and, on `/api/ai` quotes only, an AI assistant
+fetching for a person (`assistantSource()`). Only a keyed answer may be
+CDN-cached (its URL carries the key); every keyless answer is
+`private, no-store`, or a cached copy would reach callers the function
+refuses. The response shape is still a v1 contract (add fields, never change
+or remove one). `/api/ext/v1/*` stays keyless: installed extension copies have
+no key. `src/lib/api-keys.ts` has the rules; `npm run api:usage` the counts.
+
 ## Installed app (PWA)
 
 The site installs as an app on Android, iOS, macOS, Windows and ChromeOS.

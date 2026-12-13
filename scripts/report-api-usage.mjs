@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Data API usage (src/lib/api-keys.ts): requests that reached /api/v1 per UTC
- * day, keyless ones by kind of client, keyed ones by key with its owner.
+ * Data API usage (src/lib/api-keys.ts): requests that reached /api/v1 (and
+ * /api/ai's quotes) per UTC day, keyless ones by kind of client, keyed ones by
+ * key with its owner, its daily limit and the days it went past it.
  *
  *   npm run api:usage              # last 14 days
  *   npm run api:usage -- --days=60
@@ -51,41 +52,63 @@ const owners = new Map(
   }),
 );
 
+// Fields (api-keys.ts): "key:<key>" served or over its limit; "key:unknown",
+// "anon:<client>" refused (keyless calls were served until 2026-12-13);
+// "demo" the /developers demo; "ai:…" the same for /api/ai quotes, where
+// "ai:assistant:<who>" is an AI assistant served without a key.
 const perKey = new Map();
+const perKeyDays = new Map();
 const classes = new Set();
 const rows = days.map((day, i) => {
   const counts = Object.fromEntries(pairs(usage[i]).map(([f, n]) => [f, Number(n)]));
   let anon = 0;
   let keyed = 0;
-  for (const [field, n] of Object.entries(counts)) {
-    if (field.startsWith("anon:")) {
-      anon += n;
-      classes.add(field);
-    } else if (field === "key:unknown") {
-      classes.add(field);
-    } else if (field.startsWith("key:")) {
+  for (const [rawField, n] of Object.entries(counts)) {
+    const field = rawField.replace(/^ai:/, "");
+    const isKey = field.startsWith("key:") && field !== "key:unknown";
+    if (isKey) {
       keyed += n;
       const key = field.slice(4);
       perKey.set(key, (perKey.get(key) ?? 0) + n);
+      perKeyDays.set(key, [...(perKeyDays.get(key) ?? []), [day, n]]);
+    } else {
+      if (rawField.startsWith("anon:") || rawField.startsWith("ai:anon:")) anon += n;
+      classes.add(rawField);
     }
   }
   return { day, anon, keyed, counts };
 });
 
 const cols = [...classes].sort();
+const label = (c) => c.replace(/^(ai:)?(anon|key):/, "$1");
 console.log(`Data API requests reaching the server, last ${DAYS} days (UTC)\n`);
-console.log(["day       ", "keyless", "keyed", ...cols.map((c) => c.replace(/^(anon|key):/, ""))].join("  "));
+console.log(["day       ", "keyless", "keyed", ...cols.map(label)].join("  "));
 for (const r of rows) {
-  if (!r.anon && !r.keyed && !r.counts["key:unknown"]) continue;
-  console.log([r.day, String(r.anon).padStart(7), String(r.keyed).padStart(5), ...cols.map((c) => String(r.counts[c] ?? 0).padStart(c.length - c.indexOf(":") - 1))].join("  "));
+  if (!Object.keys(r.counts).length) continue;
+  console.log([r.day, String(r.anon).padStart(7), String(r.keyed).padStart(5), ...cols.map((c) => String(r.counts[c] ?? 0).padStart(label(c).length))].join("  "));
 }
 const total = (f) => rows.reduce((s, r) => s + r[f], 0);
-console.log(`\nTotal: ${total("anon")} keyless, ${total("keyed")} keyed.`);
+console.log(`\nTotal: ${total("anon")} keyless (refused from 2026-12-13), ${total("keyed")} keyed.`);
 
+const FREE_DAILY_LIMIT = 100; // src/data/api-plans.ts
 console.log(`\nKeys issued: ${owners.size} (${[...owners.values()].filter((o) => o.suspect).length} from suspect signups)`);
 const ranked = [...owners.entries()]
-  .map(([key, o]) => ({ key, email: o.email ?? "?", at: (o.at ?? "").slice(0, 10), suspect: o.suspect ?? "", requests: perKey.get(key) ?? 0 }))
+  .map(([key, o]) => {
+    const limit = Number(o.limit) > 0 ? Number(o.limit) : FREE_DAILY_LIMIT;
+    const daily = perKeyDays.get(key) ?? [];
+    return {
+      key,
+      email: o.email ?? "?",
+      at: (o.at ?? "").slice(0, 10),
+      suspect: o.suspect ?? "",
+      limit,
+      requests: perKey.get(key) ?? 0,
+      peak: Math.max(0, ...daily.map(([, n]) => n)),
+      overDays: daily.filter(([, n]) => n > limit).length,
+    };
+  })
   .sort((a, b) => b.requests - a.requests || b.at.localeCompare(a.at));
 for (const k of ranked.slice(0, 50)) {
-  console.log(`  ${String(k.requests).padStart(6)}  ${k.at}  ${k.email}${k.suspect ? ` [suspect: ${k.suspect}]` : ""}  ${k.key.slice(0, 10)}…`);
+  const over = k.overDays ? `  OVER LIMIT on ${k.overDays} day(s): write to them` : "";
+  console.log(`  ${String(k.requests).padStart(6)}  peak ${String(k.peak).padStart(5)}/${k.limit}  ${k.at}  ${k.email}${k.suspect ? ` [suspect: ${k.suspect}]` : ""}  ${k.key.slice(0, 10)}…${over}`);
 }

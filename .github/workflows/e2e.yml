@@ -58,6 +58,9 @@ jobs:
     timeout-minutes: 20
     env:
       E2E_BASE_URL: https://sendmoneycompare.com
+      # A Data API key issued for CI (src/lib/api-keys.ts), so the keyed path is
+      # asserted on every deploy; e2e/public-api.spec.ts skips that test without it.
+      E2E_API_KEY: ${{ secrets.E2E_API_KEY }}
     steps:
       - uses: actions/checkout@v4
         with:
