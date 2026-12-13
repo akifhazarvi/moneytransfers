@@ -16,7 +16,7 @@ import { generateQuotes } from "@/lib/quotes-engine";
 import { getMidMarketRate, quoteDataDate, providerNames } from "@/lib/unified-quotes";
 import everSeenProviderNames from "@/data/provider-names.json";
 import payoutGaps from "@/data/payout-gaps.json";
-import { providers, type TransferQuote } from "@/data/providers";
+import { providers, HIDDEN_PROVIDER_SLUGS, type TransferQuote } from "@/data/providers";
 import { sendCurrencies, currencies } from "@/data/transfer-currencies";
 import { companyPageRenders } from "@/lib/route-map";
 import { getGoUrl } from "@/lib/affiliate";
@@ -966,7 +966,9 @@ export function renderDataTokens(html: string): string {
   // same mean-trap rule as everywhere else on the site.
   out = out.replace(/\{\{(BANK_MEDIAN|BANK_CORRIDORS|BANK_WORST|BANK_WINS):([a-z0-9-]+)\}\}/g, (match, kind: string, slug: string) => {
     const stats = getBankAggregateStats(slug);
-    if (!stats.corridorCount) return match;
+    // A bank no feed quotes this build is a data gap, not a typo (the BMO class,
+    // 2026-12-12): drop the claim; an unknown slug still fails check:assets.
+    if (!stats.corridorCount) return unmeasured(match, slug);
     switch (kind) {
       case "BANK_MEDIAN":
         return `${stats.medianLossPct.toFixed(2)}%`;
@@ -976,7 +978,7 @@ export function renderDataTokens(html: string): string {
         return String(stats.winCount);
       case "BANK_WORST": {
         const w = stats.largestLossExample;
-        return w ? `${w.sendCurrency}\u2192${w.receiveCurrency}` : match;
+        return w ? `${w.sendCurrency}\u2192${w.receiveCurrency}` : unmeasured(match, slug);
       }
     }
     return match;
@@ -1149,13 +1151,13 @@ export function renderDataTokens(html: string): string {
   // {{TRUSTPILOT:wise}} -> "4.3/5 (299K reviews)"
   out = out.replace(/\{\{TRUSTPILOT:([a-z0-9-]+)\}\}/g, (match, slug: string) => {
     const rendered = renderTrustpilot(slug);
-    return rendered || match;
+    return rendered || unmeasured(match, slug);
   });
 
   // {{APP_SCORES:remitly}} -> "4.9 App Store / 4.8 Google Play"
   out = out.replace(/\{\{APP_SCORES:([a-z0-9-]+)\}\}/g, (match, slug: string) => {
     const rendered = renderAppScores(slug);
-    return rendered || match;
+    return rendered || unmeasured(match, slug);
   });
 
   // Coverage counts. Article prose used to hand-type these ("50+ providers
@@ -1297,10 +1299,14 @@ export function renderDataTokens(html: string): string {
   );
   out = out.split("{{ROTATION_RATE}}").join(`${ROTATION_RATE}%`);
   out = out.replace(/\{\{LEAD_RANK:([a-z0-9-]+)\}\}/g, (match, slug: string) => {
-    const row = CONSISTENCY_ROWS.find((r) => r.providerSlug === slug);
+    // Ranked among the providers we show: a hidden one (Instarem, suspended
+    // 2026-12-03) still holds leads in the 91-day record, and counting it made
+    // LemFi "the third-most" on a page that lists it second (2026-12-13).
+    const shown = CONSISTENCY_ROWS.filter((r) => !HIDDEN_PROVIDER_SLUGS.has(r.providerSlug));
+    const row = shown.find((r) => r.providerSlug === slug);
     if (!row || row.corridorsLed === 0) return unmeasured(match, slug);
-    const ahead = CONSISTENCY_ROWS.filter((r) => r.corridorsLed > row.corridorsLed).length;
-    const tied = CONSISTENCY_ROWS.some((r) => r !== row && r.corridorsLed === row.corridorsLed);
+    const ahead = shown.filter((r) => r.corridorsLed > row.corridorsLed).length;
+    const tied = shown.some((r) => r !== row && r.corridorsLed === row.corridorsLed);
     const words = ["", "second-", "third-", "fourth-", "fifth-", "sixth-", "seventh-", "eighth-", "ninth-", "tenth-"];
     const n = ahead + 1;
     const suffix = n % 100 >= 11 && n % 100 <= 13 ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th");

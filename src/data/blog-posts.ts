@@ -2463,15 +2463,15 @@ const rawBlogPosts: BlogPost[] = [
   {
     slug: "best-money-transfer-services",
     title: "Best Money Transfer Services 2026: Features, Reach and Cost",
-    metaTitle: "Best Money Transfer Services 2026: Features, Reach & Cost",
+    metaTitle: "Best Money Transfer Services 2026: Apps, Banks and Brokers",
     metaDescription:
-      "8 money transfer services compared by what each does best — cash pickup, large sums, speed, coverage — with rate margins measured across {{CORRIDOR_COUNT}} corridors.",
+      "Money transfer services, brokers and banks compared on our own quotes: exchange-rate markups, what $10,000 costs, and wire fees from each bank's schedule.",
     excerpt:
-      "From SoFi and XE to Western Union and Remitly, we break down the top-rated money transfer services — who they're best for, what they cost, and how they compare.",
+      "No service pays the most on every route, so this page compares money transfer services, currency brokers and banks on our own quotes: the margin each adds to the exchange rate, what a large transfer delivers, and the wire fees banks publish.",
     category: "Reviews",
-    readTime: "8 min read",
+    readTime: "12 min read",
     publishedAt: "2026-03-14",
-    updatedAt: "2026-09-26",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: [
       "best transfer services",
@@ -2482,181 +2482,184 @@ const rawBlogPosts: BlogPost[] = [
     ],
     featuredImage: "/images/blog/best-money-transfer-services.jpg",
     sections: [
-      {
-        heading: "How We Ranked These Providers",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> There is no single best service here, and no overall winner: each of the eight below is listed for one job. <a href="/companies/xe">XE</a> for rates close to mid-market (a {{AVG_MARKUP_PCT:xe}} median margin in our quotes), <a href="/companies/remitly">Remitly</a> for speed, <a href="/companies/ofx">OFX</a> for no transfer fee, <a href="/companies/western-union">Western Union</a> for coverage, plus picks for cash pickup, large sums, repeat sending and a US bank account. On measured cost, no provider wins most routes — <a href="/companies/wise">Wise</a> and <a href="/companies/taptap-send">TapTap Send</a>, neither of them in this list, came out cheapest on {{LEADS_SHORT:wise}} and {{LEADS_SHORT:taptap-send}} comparable routes respectively over the last 91 days. <strong>Which of our pages you want.</strong> This list weighs country coverage, delivery speed and account features alongside price, which is why a banking product can appear here and not in a pure cost table. For the measured cost ranking, see <a href="/guides/best-money-transfer-apps">best send money apps</a>. Cost rankings on this site come from live quotes across {{PROVIDER_COUNT}} providers and {{CORRIDOR_COUNT}} corridors — measured, and published in full in the <a href="/remittance-cost-index">Remittance Cost Index</a>. The list below is broader than cost alone, weighing country coverage, delivery speed, account features and Trustpilot ratings.</p></div>
-<p>We looked at five things: <strong>fees and pricing transparency</strong>, <strong>exchange rate competitiveness</strong>, <strong>transfer speed</strong>, <strong>country coverage</strong>, and <strong>user experience</strong>. There is no composite score. Each service appears for the one of these it does best, and where we quote a rate margin it is our own measurement, not the provider's claim.</p>
-<p>The picks draw on our own data from comparing {{PROVIDER_COUNT}} providers across {{CORRIDOR_COUNT}} currency corridors with editorial research on features, regulation, and customer satisfaction. Customer satisfaction ratings sourced from <a href="https://www.trustpilot.com/" target="_blank" rel="noopener noreferrer nofollow">Trustpilot</a>, last collected {{RATINGS_DATE}}. The eight are numbered for reference, not ranked.</p>
-<p>For a data-driven look at costs, see our <a href="/guides/cost-of-sending-1000-abroad">report on the cost of sending $1,000 abroad</a>. To understand how exchange rate markups affect you, read our <a href="/guides/exchange-rate-markup-explained">exchange rate markup explained</a> guide.</p>
-
+  {
+    heading: "Best Money Transfer Services: What Our Quotes Show",
+    content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The best money transfer service is the one that delivers the most on your route and amount, and no single service does that everywhere. In the quotes we collect every {{REFRESH_HOURS}} hours, the service that most often pays the most is {{TOP_LEADER}}, the leader on {{TOP_LEADS}}, and on {{ROTATION_RATE}} of routes today's top payout comes from a service other than the route's usual leader. Banks cost more on average: {{AVG_BANK_COST}} per $1,000 sent, against {{AVG_SPECIALIST_COST}} with a specialist service. Chase, Bank of America and Wells Fargo charge $30 to $50 to wire US dollars abroad, depending on the bank and how you send, and all three say their exchange rate includes a spread or markup on top. <a href="/send-money">Compare your own route →</a></p></div>
+<p>This page puts money transfer services, currency brokers and banks side by side on what we measure ourselves: the margin each adds to the exchange rate, what it costs in all on $1,000, how many routes it leads, and what a $10,000 transfer delivers. Features such as cash pickup networks, transfer limits and broker services come from each provider's own pages, linked where we quote them, and are the provider's own description.</p>
+<p>A service we hold no quotes for is not ranked. SoFi and OnePay, listed in earlier editions of this page, are gone: we hold no quotes for either, so we cannot measure what they cost. Instarem is out too: it temporarily suspended all its platform operations in early December 2026, <a href="https://sg.news.yahoo.com/instarem-suspends-services-freezes-amaze-102642532.html" target="_blank" rel="noopener">The Straits Times reported</a>, and we leave it out of our comparisons until it quotes again.</p>`,
+  },
+  {
+    heading: "International Money Transfer Services Compared on Our Data",
+    content: `<p>Every figure in this table is computed from our own quote archive or read from Trustpilot; none is typed in. <strong>Median markup</strong> is the gap between the service's exchange rate and the mid-market rate, the median across every route and amount we quote it on. <strong>All-in cost on $1,000</strong> adds the fee to that margin, averaged over the routes in our <a href="/remittance-cost-index">Remittance Cost Index</a>, and the next column says how many routes that is. <strong>Routes it leads</strong> counts the routes where the service delivered the most on more days than any other over the last 91 days, out of every route we can compare.</p>
 <div class="blog-table-box">
-<h3 style="margin-top: 0;">Quick Comparison: Which Service for Which Job</h3>
+<h3 style="margin-top: 0;">Money transfer services and brokers, measured</h3>
 <table>
-<thead><tr><th>Category</th><th>Provider</th><th>Why</th></tr></thead>
+<thead><tr><th>Service</th><th>Median markup</th><th>All-in cost on $1,000</th><th>Routes in that average</th><th>Routes it leads</th><th>Trustpilot</th></tr></thead>
 <tbody>
-<tr><td><strong>Rates close to mid-market</strong></td><td><a href="/companies/xe">XE</a></td><td>Median margin {{AVG_MARKUP_PCT:xe}}; no transfer limits</td></tr>
-<tr><td><strong>Fastest Transfer</strong></td><td><a href="/companies/remitly">Remitly</a></td><td>Express delivery in minutes, competitive rates for small-medium amounts</td></tr>
-<tr><td><strong>No transfer fee</strong></td><td><a href="/companies/ofx">OFX</a></td><td>$0 fee, but a {{AVG_MARKUP_PCT:ofx}} median margin</td></tr>
+<tr><td colspan="6"><strong>Online transfer services</strong></td></tr>
+<tr><td><a href="/companies/taptap-send">TapTap Send</a></td><td>{{AVG_MARKUP_PCT:taptap-send}}</td><td>{{AVGCOST:taptap-send}}</td><td>{{COSTCORRIDORS:taptap-send}}</td><td>{{LEADS_SHORT:taptap-send}}</td><td>{{TRUSTPILOT:taptap-send}}</td></tr>
+<tr><td><a href="/companies/lemfi">LemFi</a></td><td>{{AVG_MARKUP_PCT:lemfi}}</td><td>{{AVGCOST:lemfi}}</td><td>{{COSTCORRIDORS:lemfi}}</td><td>{{LEADS_SHORT:lemfi}}</td><td>—</td></tr>
+<tr><td><a href="/companies/wise">Wise</a></td><td>{{AVG_MARKUP_PCT:wise}}</td><td>{{AVGCOST:wise}}</td><td>{{COSTCORRIDORS:wise}}</td><td>{{LEADS_SHORT:wise}}</td><td>{{TRUSTPILOT:wise}}</td></tr>
+<tr><td><a href="/companies/paysend">Paysend</a></td><td>{{AVG_MARKUP_PCT:paysend}}</td><td>{{AVGCOST:paysend}}</td><td>{{COSTCORRIDORS:paysend}}</td><td>{{LEADS_SHORT:paysend}}</td><td>—</td></tr>
+<tr><td><a href="/companies/remitly">Remitly</a></td><td>{{AVG_MARKUP_PCT:remitly}}</td><td>{{AVGCOST:remitly}}</td><td>{{COSTCORRIDORS:remitly}}</td><td>{{LEADS_SHORT:remitly}}</td><td>{{TRUSTPILOT:remitly}}</td></tr>
+<tr><td><a href="/companies/xe">XE</a></td><td>{{AVG_MARKUP_PCT:xe}}</td><td>{{AVGCOST:xe}}</td><td>{{COSTCORRIDORS:xe}}</td><td>{{LEADS_SHORT:xe}}</td><td>{{TRUSTPILOT:xe}}</td></tr>
+<tr><td colspan="6"><strong>Agent networks for cash pickup</strong></td></tr>
+<tr><td><a href="/companies/western-union">Western Union</a></td><td>{{AVG_MARKUP_PCT:western-union}}</td><td>{{AVGCOST:western-union}}</td><td>{{COSTCORRIDORS:western-union}}</td><td>{{LEADS_SHORT:western-union}}</td><td>{{TRUSTPILOT:western-union}}</td></tr>
+<tr><td><a href="/companies/worldremit">WorldRemit</a></td><td>{{AVG_MARKUP_PCT:worldremit}}</td><td>{{AVGCOST:worldremit}}</td><td>{{COSTCORRIDORS:worldremit}}</td><td>{{LEADS_SHORT:worldremit}}</td><td>{{TRUSTPILOT:worldremit}}</td></tr>
+<tr><td><a href="/companies/ria">Ria</a></td><td>{{AVG_MARKUP_PCT:ria}}</td><td>{{AVGCOST:ria}}</td><td>{{COSTCORRIDORS:ria}}</td><td>{{LEADS_SHORT:ria}}</td><td>—</td></tr>
+<tr><td><a href="/companies/moneygram">MoneyGram</a></td><td>{{AVG_MARKUP_PCT:moneygram}}</td><td>{{AVGCOST:moneygram}}</td><td>{{COSTCORRIDORS:moneygram}}</td><td>{{LEADS_SHORT:moneygram}}</td><td>{{TRUSTPILOT:moneygram}}</td></tr>
+<tr><td colspan="6"><strong>Currency brokers and large-transfer specialists</strong></td></tr>
+<tr><td><a href="/companies/currencyfair">CurrencyFair</a></td><td>{{AVG_MARKUP_PCT:currencyfair}}</td><td>{{AVGCOST:currencyfair}}</td><td>{{COSTCORRIDORS:currencyfair}}</td><td>{{LEADS_SHORT:currencyfair}}</td><td>—</td></tr>
+<tr><td><a href="/companies/torfx">TorFX</a></td><td>{{AVG_MARKUP_PCT:torfx}}</td><td>{{AVGCOST:torfx}}</td><td>{{COSTCORRIDORS:torfx}}</td><td>{{LEADS_SHORT:torfx}}</td><td>{{TRUSTPILOT:torfx}}</td></tr>
+<tr><td><a href="/companies/currencies-direct">Currencies Direct</a></td><td>{{AVG_MARKUP_PCT:currencies-direct}}</td><td>{{AVGCOST:currencies-direct}}</td><td>{{COSTCORRIDORS:currencies-direct}}</td><td>{{LEADS_SHORT:currencies-direct}}</td><td>{{TRUSTPILOT:currencies-direct}}</td></tr>
+<tr><td><a href="/companies/ofx">OFX</a></td><td>{{AVG_MARKUP_PCT:ofx}}</td><td>{{AVGCOST:ofx}}</td><td>{{COSTCORRIDORS:ofx}}</td><td>{{LEADS_SHORT:ofx}}</td><td>{{TRUSTPILOT:ofx}}</td></tr>
 </tbody>
 </table>
-<p class="blog-footnote">Rate margins measured from our collected quotes; the categories themselves reflect features. <a href="/send-money">Compare the cost on your route →</a></p>
-</div>`,
-      },
-      {
-        heading: "1. SoFi Checking & Savings — Best Banking-Plus-Transfers Account for US Senders",
-        content: `<p class="blog-footnote"><strong>Not a measured cost ranking.</strong> SoFi does not publish quotes we can capture, so it is absent from our live dataset and from the <a href="/remittance-cost-index">Remittance Cost Index</a>. Its place here reflects account features for US senders, not a cost we have verified against the mid-market rate. For the cost ranking, use the index or the <a href="/send-money">live comparison</a> for your own corridor.</p>
-<p>SoFi suits US-based senders because of its <strong>flat-fee pricing</strong>, broad coverage of 30+ countries (including major corridors like Mexico and India), and zero monthly or overdraft fees on its banking product.</p>
+<p class="blog-footnote">Quotes collected every {{REFRESH_HOURS}} hours from providers' own calculators and comparison feeds, last on {{QUOTE_DATE}}; Trustpilot scores collected {{RATINGS_DATE}}. Groups say what each service is built for; rows inside a group are not ranked. A dash means we hold too few quotes for that figure, or no Trustpilot score for that service. <a href="/methodology">How we collect and measure quotes</a>.</p>
+</div>
+<p>Three readings the table supports. First, a $0 fee is not a low price: OFX's US help page says "there are no transfer fees", and its median markup in our quotes is {{AVG_MARKUP_PCT:ofx}}, so the cost sits in the rate. Second, Wise says it uses "only the mid-market rate"; we measure its median markup at {{AVG_MARKUP_PCT:wise}}, and because it charges its fee separately, its all-in cost on $1,000 is {{AVGCOST:wise}}. Third, an average means little without the routes behind it: XE's cost average covers {{COSTCORRIDORS:xe}} routes and TapTap Send's {{COSTCORRIDORS:taptap-send}}.</p>`,
+  },
+  {
+    heading: "Which Money Transfer Companies Lead the Most Routes",
+    content: `<p>Counting the routes where each service most often delivers the most is the closest thing to a ranking that our data supports, because it rewards paying out more on real routes, day after day, rather than a feature list. Over the last 91 days:</p>
 <ul>
-<li>One flat fee per transfer, regardless of destination or amount</li>
-<li>No overdraft or monthly account fees</li>
-<li>Promotional offer: earn $30 in reward points after 3 international transfers</li>
-<li>Ideal for people who want banking + international transfers in one app</li>
+<li><strong><a href="/companies/taptap-send">TapTap Send</a></strong> leads {{LEADS_SHORT:taptap-send}} routes, {{LEAD_RANK:taptap-send}}. It has {{UNANIMOUS_LEAD:taptap-send}}.</li>
+<li><strong><a href="/companies/lemfi">LemFi</a></strong> leads {{LEADS_SHORT:lemfi}}, {{LEAD_RANK:lemfi}}, at a median markup of {{AVG_MARKUP_PCT:lemfi}}.</li>
+<li><strong><a href="/companies/wise">Wise</a></strong> leads {{LEADS_SHORT:wise}}, {{LEAD_RANK:wise}}. It has {{UNANIMOUS_LEAD:wise}}.</li>
+<li><strong><a href="/companies/western-union">Western Union</a></strong> leads {{LEADS_SHORT:western-union}}, {{LEAD_RANK:western-union}}: an agent network that also pays the most on some routes.</li>
+<li><strong>Paysend</strong> leads {{LEADS_SHORT:paysend}}, <strong>WorldRemit</strong> {{LEADS_SHORT:worldremit}} and <strong>Remitly</strong> {{LEADS_SHORT:remitly}}.</li>
+<li><strong>XE</strong> leads {{LEADS_SHORT:xe}}, <strong>MoneyGram</strong> {{LEADS_SHORT:moneygram}} and <strong>OFX</strong> {{LEADS_SHORT:ofx}}: services that quote fewer of these routes, or price above the leader on them.</li>
 </ul>
-<p><strong>Best for:</strong> US senders who want simplicity and a flat-fee structure with no hidden costs.</p>`,
-      },
-      {
-        heading: "2. XE — Rates Close to Mid-Market",
-        content: `<p>Where we quote XE, its median rate margin is {{AVG_MARKUP_PCT:xe}}. There are <strong>no minimum or maximum transfer limits</strong>, and transfers can arrive within minutes for supported corridors.</p>
-<ul>
-<li>Low fees with rates close to the mid-market rate</li>
-<li>No minimum or maximum transfer amounts</li>
-<li>Expert support available for larger transfers</li>
-<li>Transfers arrive within minutes for many corridors</li>
-</ul>
-<p><strong>Best for:</strong> Senders who want a rate close to mid-market and flexibility on transfer size.</p>
-<p>Read our full <a href="/companies/xe">XE review</a>.</p>`,
-      },
-      {
-        heading: "3. Currencies Direct — Best for Large Transfers Over $3,000",
-        content: `<p>Currencies Direct shines for larger transfers, offering <strong>dedicated account managers</strong> and competitive rates that improve with volume. Same-day transfers are available for many corridors.</p>
-<ul>
-<li>Dedicated account manager for personalized service</li>
-<li>Low fees and excellent exchange rates, especially for large amounts</li>
-<li>Same-day transfers available</li>
-<li>Minimum transfer: $100</li>
-</ul>
-<p><strong>Best for:</strong> Expats, property buyers, and businesses making transfers over $3,000.</p>`,
-      },
-      {
-        heading: "4. OnePay Cash Global Transfers — Best for Cash Pickup",
-        content: `<p class="blog-footnote"><strong>Not a measured cost ranking.</strong> Like SoFi above, OnePay does not publish quotes we can capture, so it is absent from our live dataset and from the <a href="/remittance-cost-index">Remittance Cost Index</a>. It is here for its cash-pickup reach, not for a cost we have verified. <a href="/companies/moneygram">MoneyGram</a>, whose network it uses, we do price.</p>
-<p>Powered by MoneyGram's network, OnePay offers <strong>cash pickup in minutes</strong> across 140+ countries — ideal when recipients don't have bank accounts.</p>
-<ul>
-<li>Cash pickup ready in minutes at 350,000+ locations</li>
-<li>140+ countries supported</li>
-<li>No minimum transfer amount</li>
-<li>Multiple payout options: cash, bank deposit, mobile wallet</li>
-</ul>
-<p><strong>Best for:</strong> Senders whose recipients need cash pickup rather than bank deposits.</p>`,
-      },
-      {
-        heading: "5. CurrencyFair — Best for Repeat Senders",
-        content: `<p>CurrencyFair's peer-to-peer exchange model and <strong>transparent flat-fee structure</strong> make it a strong choice for people who send money regularly, especially larger amounts.</p>
-<ul>
-<li>10 free transfers for new members</li>
-<li>Transparent, flat fee structure</li>
-<li>Peer-to-peer exchange for better rates</li>
-<li>Ideal for large and recurring transfers</li>
-</ul>
-<p><strong>Best for:</strong> Regular senders and expats making frequent large transfers who want to save on repeat costs.</p>`,
-      },
-      {
-        heading: "6. OFX — Best for Zero-Fee Transfers",
-        content: `<p>OFX charges <strong>$0 in transfer fees</strong> on all transfers, making its cost structure refreshingly simple. The trade-off is the rate: its median margin in our quotes is {{AVG_MARKUP_PCT:ofx}}, so a $0 fee does not make it cheap. Compare the amount delivered, not the fee line.</p>
-<ul>
-<li>$0 transfer fees on every transfer</li>
-<li>No maximum transfer limit</li>
-<li>24/7 online platform</li>
-<li>Dedicated dealers for large transfers</li>
-</ul>
-<p><strong>Best for:</strong> Senders who want no fee line and dealer support for large transfers, and who have checked the delivered amount.</p>
-<p>Read our full <a href="/companies/ofx">OFX review</a>.</p>`,
-      },
-      {
-        heading: "7. Remitly — Best for Speed and Small Transfers",
-        content: `<p>Remitly excels at <strong>fast, small-to-medium transfers</strong> to developing countries. Express transfers arrive in minutes, and the app experience is one of the best in the industry.</p>
-<ul>
-<li>Competitive exchange rates with low fees</li>
-<li>No minimum transfer amount</li>
-<li>Express delivery: instant to a few hours</li>
-<li>Economy delivery: 1–5 business days at lower cost</li>
-</ul>
-<p><strong>Best for:</strong> Migrants sending money home regularly in smaller amounts who value speed.</p>
-<p>Read our full <a href="/companies/remitly">Remitly review</a>.</p>`,
-      },
-      {
-        heading: "8. Western Union — Best for Global Coverage",
-        content: `<p>With <strong>200+ countries</strong> and 500,000+ agent locations, Western Union remains unmatched for global reach. The first online transfer is fee-free, and instant cash pickup is available almost everywhere.</p>
-<ul>
-<li>$0 fee on first online transfer</li>
-<li>200+ countries and territories</li>
-<li>Cash pickup, bank deposit, and mobile wallet options</li>
-<li>Credit builder feature to help build US credit</li>
-</ul>
-<p><strong>Best for:</strong> Senders who need to reach less common destinations or who need cash pickup worldwide.</p>
-<p>Read our full <a href="/companies/western-union">Western Union review</a>.</p>`,
-      },
-      {
-        heading: "Quick Comparison Table",
-        content: `<table>
-<thead>
-<tr><th>Provider</th><th>Best For</th><th>Fees</th><th>Speed</th></tr>
-</thead>
+<p>A lead is a habit, not a guarantee: on {{ROTATION_RATE}} of routes, today's top payout comes from a service other than the route's usual leader, and a count of routes says nothing about yours. The full table, with each provider's average shortfall on the days it does not lead, is our <a href="/provider-consistency">Provider Consistency Index</a>.</p>`,
+  },
+  {
+    heading: "Best Banks for Money Transfers: Wire Fees and Measured Margins",
+    content: `<p>A bank charges for an international transfer in two places: a flat wire fee, which it publishes, and a margin inside its exchange rate, which it describes but does not price. Every bank below says in its own documents that its rate carries one. The fee column comes from each bank's current schedule; the three measured columns come from our quotes of the bank's own transfers.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">Bank international transfers: published fee against measured cost</h3>
+<table>
+<thead><tr><th>Bank</th><th>Outgoing international transfer fee (bank's own schedule)</th><th>Median markup we measure</th><th>All-in cost on $1,000</th><th>Median gap to the top online payout</th></tr></thead>
 <tbody>
-<tr><td>SoFi</td><td>US senders, flat fees</td><td>Flat fee</td><td>1–3 days</td></tr>
-<tr><td>XE</td><td>Rates close to mid-market</td><td>Low</td><td>Minutes–1 day</td></tr>
-<tr><td>Currencies Direct</td><td>Large transfers ($3K+)</td><td>Low</td><td>Same day</td></tr>
-<tr><td>OnePay</td><td>Cash pickup</td><td>Varies</td><td>Minutes</td></tr>
-<tr><td>CurrencyFair</td><td>Repeat senders</td><td>Flat fee</td><td>1–2 days</td></tr>
-<tr><td>OFX</td><td>Zero-fee transfers</td><td>$0</td><td>1–2 days</td></tr>
-<tr><td>Remitly</td><td>Speed & small amounts</td><td>Low</td><td>Instant–5 days</td></tr>
-<tr><td>Western Union</td><td>Global coverage</td><td>$0 first transfer</td><td>Instant–5 days</td></tr>
+<tr><td><a href="/companies/chase">Chase</a></td><td>$40 online in US dollars; $50 with a banker; $5 online in a foreign currency, $0 from $5,000</td><td>{{AVG_MARKUP_PCT:chase}}</td><td>{{AVGCOST:chase}}</td><td>{{BANK_MEDIAN:chase}}</td></tr>
+<tr><td><a href="/companies/bank-of-america">Bank of America</a></td><td>$45 in US dollars; in a foreign currency "No wire fee, but exchange rate markups apply"</td><td>Not in our quotes</td><td>Not in our quotes</td><td>Not in our quotes</td></tr>
+<tr><td><a href="/companies/wells-fargo">Wells Fargo</a></td><td>$30 for a digital wire, $40 at a branch, in US dollars; no fee for a digital wire in a foreign currency</td><td>{{AVG_MARKUP_PCT:wells-fargo}}</td><td>{{AVGCOST:wells-fargo}}</td><td>{{BANK_MEDIAN:wells-fargo}}</td></tr>
+<tr><td><a href="/companies/hsbc">HSBC</a></td><td>HSBC UK: £5 outside the EEA, or to the EEA in a currency other than euros; not charged to Premier or Private Banking customers or from a Global Money Account</td><td>{{AVG_MARKUP_PCT:hsbc}}</td><td>{{AVGCOST:hsbc}}</td><td>{{BANK_MEDIAN:hsbc}}</td></tr>
+<tr><td><a href="/companies/barclays">Barclays</a></td><td>No Barclays fee in the app or Online Banking; conversion charge no greater than 2.75% for personal customers</td><td>{{AVG_MARKUP_PCT:barclays}}</td><td>{{AVGCOST:barclays}}</td><td>{{BANK_MEDIAN:barclays}}</td></tr>
+<tr><td><a href="/companies/natwest">NatWest</a></td><td>No fee to send; margin "will not be more than 3.25%"</td><td>{{AVG_MARKUP_PCT:natwest}}</td><td>{{AVGCOST:natwest}}</td><td>{{BANK_MEDIAN:natwest}}</td></tr>
 </tbody>
-</table>`,
-      },
-      {
-        heading: "How to Choose the Right Service",
-        content: `<p>The best provider depends on your specific situation. Ask yourself:</p>
+</table>
+<p class="blog-footnote">Fees read 13 December 2026 from <a href="https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf" target="_blank" rel="noopener noreferrer nofollow">Chase's fee schedule</a> (effective 15 November 2026), <a href="https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/" target="_blank" rel="noopener noreferrer nofollow">Bank of America's Personal Schedule of Fees</a> (effective 13 November 2026), <a href="https://www.wellsfargo.com/fetch-pdf?formNumber=CNS2013&amp;subProductCode=ANY" target="_blank" rel="noopener noreferrer nofollow">Wells Fargo's consumer fee schedule</a> (effective 28 July 2026), <a href="https://www.hsbc.co.uk/international/money-transfer/" target="_blank" rel="noopener noreferrer nofollow">HSBC UK</a>, <a href="https://www.barclays.co.uk/ways-to-bank/international-bank-transfers/" target="_blank" rel="noopener noreferrer nofollow">Barclays</a> and <a href="https://www.natwest.com/banking-with-natwest/how-to/send-money-abroad.html" target="_blank" rel="noopener noreferrer nofollow">NatWest</a>. Account tiers can waive a fee. "Median gap to the top online payout" is how much less the bank delivered than the best online service quoted beside it on the same route and amount, the median across its quotes. HSBC's measured figures include sends from Australia as well as the UK. "Not in our quotes": our comparison does not price that bank's own transfer.</p>
+</div>
+<p><strong>What each bank says about its rate.</strong> Chase: its rate "includes a spread", and customers "should expect that these foreign exchange rates will be less favorable than rates quoted online or in publications". Wells Fargo: the rate "includes a markup". HSBC UK applies "the HSBC Exchange Rate which includes a currency conversion charge". Barclays and NatWest publish a ceiling on the charge rather than the charge itself.</p>
+<p>So which bank is best for money transfers? On our data, the one whose payout sits closest to the top online service on your route, and that gap differs from bank to bank: HSBC's median gap is {{BANK_MEDIAN:hsbc}}, Chase's {{BANK_MEDIAN:chase}}. Chase's widest gap in our quotes was on {{BANK_WORST:chase}}. Set the fee beside the margin: Chase's $5 online foreign-currency fee is 0.5% of a $1,000 transfer, and its median markup in our quotes is {{AVG_MARKUP_PCT:chase}}. Our guide to <a href="/guides/bank-wire-transfer-fees-2026">international wire fees by bank</a> adds Citi, U.S. Bank, PNC, TD, Truist, Capital One and Canadian banks.</p>`,
+  },
+  {
+    heading: "International Wire Transfer Rates: Brokers and Banks on a 10,000 Transfer",
+    content: `<p>On a large transfer the margin is nearly the whole cost, and a fraction of a percent is real money: 1% of $10,000 is $100. This is what currency brokers and banks deliver on 10,000 units sent today, on two routes, against the amount the mid-market rate would deliver.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">A 10,000 transfer with a broker or a bank</h3>
+<table>
+<thead><tr><th>Service</th><th>$10,000 USD → GBP: recipient gets</th><th>All-in cost</th><th>£10,000 GBP → EUR: recipient gets</th><th>All-in cost</th></tr></thead>
+<tbody>
+<tr><td><strong>At the mid-market rate</strong></td><td>{{MID_RECEIVE:USD:GBP:10000}}</td><td>0%</td><td>{{MID_RECEIVE:GBP:EUR:10000}}</td><td>0%</td></tr>
+<tr><td colspan="5"><strong>Currency brokers and large-transfer services</strong></td></tr>
+<tr><td><a href="/companies/xe">XE</a></td><td>{{RECEIVE:xe:USD:GBP:10000}}</td><td>{{COST_PCT:xe:USD:GBP:10000}}</td><td>{{RECEIVE:xe:GBP:EUR:10000}}</td><td>{{COST_PCT:xe:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/currencyfair">CurrencyFair</a></td><td>{{RECEIVE:currencyfair:USD:GBP:10000}}</td><td>{{COST_PCT:currencyfair:USD:GBP:10000}}</td><td>{{RECEIVE:currencyfair:GBP:EUR:10000}}</td><td>{{COST_PCT:currencyfair:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/torfx">TorFX</a></td><td>{{RECEIVE:torfx:USD:GBP:10000}}</td><td>{{COST_PCT:torfx:USD:GBP:10000}}</td><td>{{RECEIVE:torfx:GBP:EUR:10000}}</td><td>{{COST_PCT:torfx:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/currencies-direct">Currencies Direct</a></td><td>{{RECEIVE:currencies-direct:USD:GBP:10000}}</td><td>{{COST_PCT:currencies-direct:USD:GBP:10000}}</td><td>{{RECEIVE:currencies-direct:GBP:EUR:10000}}</td><td>{{COST_PCT:currencies-direct:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/ofx">OFX</a></td><td>{{RECEIVE:ofx:USD:GBP:10000}}</td><td>{{COST_PCT:ofx:USD:GBP:10000}}</td><td>{{RECEIVE:ofx:GBP:EUR:10000}}</td><td>{{COST_PCT:ofx:GBP:EUR:10000}}</td></tr>
+<tr><td colspan="5"><strong>Banks</strong></td></tr>
+<tr><td><a href="/companies/hsbc">HSBC</a></td><td>{{RECEIVE:hsbc:USD:GBP:10000}}</td><td>{{COST_PCT:hsbc:USD:GBP:10000}}</td><td>{{RECEIVE:hsbc:GBP:EUR:10000}}</td><td>{{COST_PCT:hsbc:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/natwest">NatWest</a></td><td>{{RECEIVE:natwest:USD:GBP:10000}}</td><td>{{COST_PCT:natwest:USD:GBP:10000}}</td><td>{{RECEIVE:natwest:GBP:EUR:10000}}</td><td>{{COST_PCT:natwest:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/barclays">Barclays</a></td><td>{{RECEIVE:barclays:USD:GBP:10000}}</td><td>{{COST_PCT:barclays:USD:GBP:10000}}</td><td>{{RECEIVE:barclays:GBP:EUR:10000}}</td><td>{{COST_PCT:barclays:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/chase">Chase</a></td><td>{{RECEIVE:chase:USD:GBP:10000}}</td><td>{{COST_PCT:chase:USD:GBP:10000}}</td><td>{{RECEIVE:chase:GBP:EUR:10000}}</td><td>{{COST_PCT:chase:GBP:EUR:10000}}</td></tr>
+<tr><td><a href="/companies/wells-fargo">Wells Fargo</a></td><td>{{RECEIVE:wells-fargo:USD:GBP:10000}}</td><td>{{COST_PCT:wells-fargo:USD:GBP:10000}}</td><td>{{RECEIVE:wells-fargo:GBP:EUR:10000}}</td><td>{{COST_PCT:wells-fargo:GBP:EUR:10000}}</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">Live quotes collected every {{REFRESH_HOURS}} hours; all-in cost is fee plus margin as a share of the amount sent. Rows are grouped, not ranked; a dash means the service does not quote that route in our data. Where a bank quotes only smaller amounts, its row is estimated from its own fee and rate at those amounts, so a fee waived on large transfers can still show: Chase's schedule charges $0 for an online foreign-currency wire of $5,000 or more. Online services such as Wise, Remitly and TapTap Send also quote these amounts: <a href="/send-money#from=USD&amp;to=GBP&amp;amount=10000">compare every service on $10,000 →</a></p>
+</div>
 <ul>
-<li><strong>How much are you sending?</strong> For large transfers ($3,000+), Currencies Direct and OFX add a dealer and forward contracts. Check the live quote before you choose on service alone: on $5,000 USD → GBP today, {{BEST_PROVIDER:USD:GBP:5000}} delivers the most. For smaller, frequent sends, Remitly and SoFi are built around speed and convenience.</li>
-<li><strong>How fast do you need it?</strong> For instant delivery, Remitly Express or OnePay Cash are your best bets. For non-urgent transfers, CurrencyFair or OFX can save you money.</li>
-<li><strong>Does your recipient have a bank account?</strong> If not, Western Union or OnePay offer cash pickup at hundreds of thousands of locations.</li>
-<li><strong>How often do you send?</strong> Regular senders benefit from CurrencyFair's free transfer offers or SoFi's flat-fee model.</li>
+<li>On $10,000 to pounds, {{CHEAPER:currencies-direct:chase:USD:GBP:10000}} delivers {{RECEIVE_DIFF:currencies-direct:chase:USD:GBP:10000}} more than {{PRICIER:currencies-direct:chase:USD:GBP:10000}}.</li>
+<li>OFX's markup on that transfer is {{MARKUP:ofx:USD:GBP:10000}}, against its {{AVG_MARKUP_PCT:ofx}} median across every amount we quote: a broker's margin is not one number, so price the amount you will actually send.</li>
 </ul>
-<p>For a personalized comparison with real-time rates, use our <a href="/send-money">comparison tool</a> — it shows the exact cost for your corridor and amount. For popular routes, check our <a href="/send-money/usa-to-india">USA to India</a> and <a href="/send-money/usa-to-philippines">USA to Philippines</a> corridor pages. For a side-by-side breakdown, see our <a href="/compare/wise-vs-remitly">Wise vs Remitly comparison</a>.</p>`,
-      },
-      {
-        heading: "Sources & Methodology",
-        content: `<p>External sources include the <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">World Bank Remittance Prices Worldwide database</a>, provider-published fee schedules, and regulatory filings with the <a href="https://www.fca.org.uk/" target="_blank" rel="noopener noreferrer">FCA</a> and <a href="https://www.fincen.gov/" target="_blank" rel="noopener noreferrer">FinCEN</a>. The category picks are editorial; rate margins and cost figures are measured from our own quotes. The <a href="https://www.consumerfinance.gov/" target="_blank" rel="noopener noreferrer">CFPB</a> offers additional consumer guidance on choosing international money transfer services.</p>`,
-      },
-    ],
+<h3>What brokers sell beside the rate</h3>
+<p>Currency brokers say they earn their place on service, and their own pages say what that is. OFX says it does "not enforce maximum transfer limits", sets a minimum of US$150, offers "a real human specialist to help you, 24/7", and lets you "lock-in rates with Forward Contracts". TorFX says you get a "personal account manager", that a forward contract can fix "an exchange rate for up to two years in advance of making a transfer", and that a limit order sends automatically "if the market reaches that level". Currencies Direct offers "dedicated account managers and 24/7 support" and transfers that trigger at a target rate. XE says "high-value transfers come with a named Xe contact".</p>
+<p>App-based services reach large amounts too: for a personal account in most US states, Wise's help page allows up to 1 million USD per transfer, with ACH bank debits capped at 50,000 USD per 24 hours. Limits for every major provider are in our <a href="/guides/money-transfer-limits-by-provider-country">transfer limits guide</a>, and the steps for a house deposit or an inheritance in our guide to <a href="/guides/how-to-send-large-amounts-internationally">sending large amounts</a>.</p>`,
+  },
+  {
+    heading: "Cash Pickup Services: The Networks Each Provider Reports",
+    content: `<p>If your recipient collects cash, reach comes before price: the service needs an agent near them. These are the networks each provider describes on its own site.</p>
+<ul>
+<li><strong><a href="/companies/western-union">Western Union</a></strong> says it sends from the US to "over 200 countries and territories" and lists 600,000 agent locations worldwide, paying out to cash pickup, a bank account or a mobile wallet "(where available)".</li>
+<li><strong><a href="/companies/moneygram">MoneyGram</a></strong> lists "200+" countries and territories and "480K+" retail locations.</li>
+<li><strong><a href="/companies/ria">Ria</a></strong> says it has "over half a million locations" and lists cash pickup, bank deposit, mobile wallets and home delivery among its receiving options, with availability varying by country.</li>
+<li><strong><a href="/companies/remitly">Remitly</a></strong> says it serves "over 175 countries" and pays out to a bank account, a mobile wallet or cash pickup.</li>
+<li><strong><a href="/companies/worldremit">WorldRemit</a></strong> has four ways to receive, bank transfer, cash pickup, mobile money and airtime top-up, to "over 130 countries".</li>
+<li><strong><a href="/companies/taptap-send">TapTap Send</a></strong>, which works through its app, lists "bank deposits, mobile money, and cash pickups".</li>
+</ul>
+<p>Reach and price are separate questions. Western Union's median markup in our quotes is {{AVG_MARKUP_PCT:western-union}}. MoneyGram's is {{AVG_MARKUP_PCT:moneygram}}. Ria's is {{AVG_MARKUP_PCT:ria}}. Remitly's is {{AVG_MARKUP_PCT:remitly}}. Once you know which services reach your recipient, compare what each delivers for the payout method you pick: in the US you generally see the amount the recipient will get before you pay.</p>`,
+  },
+  {
+    heading: "Comparing Fees on International Transfers: Three Charges to Add Up",
+    content: `<p>A transfer's price has three parts, and only the first is easy to see.</p>
+<ol>
+<li><strong>The transfer fee.</strong> Published, and easy to compare. Among the published fees quoted on this page, it runs from nothing (Barclays and NatWest in their apps, OFX in the US) to $50 for a Chase international wire sent with a banker. Some providers add a charge for paying by card: XE says "card payments come with a small additional fee", while paying from a bank account "has no additional fees".</li>
+<li><strong>The exchange-rate margin.</strong> The gap between the rate you get and the mid-market rate: (mid-market rate − your rate) ÷ mid-market rate, multiplied by the amount you send. A 1% margin costs $10 on $1,000 and $100 on $10,000. Check the mid-market rate on our <a href="/exchange-rates">exchange rates</a> page at the moment you send, and read our <a href="/guides/exchange-rate-markup-explained">guide to exchange rate markups</a> for the working.</li>
+<li><strong>Charges taken on the way.</strong> A SWIFT wire can pass through other banks that deduct their own fees. Chase's schedule warns that financial institutions "may deduct processing fees and/or charges" from a wire, and OFX that "third-party banks may deduct a fee from your transfer before paying your recipient". Some banks let you prepay these: Barclays offers an optional overseas bank charge of £4 to £12, NatWest £10.</li>
+</ol>
+<p>In the US the adding is done for you. Before you send, you generally see the total cost including taxes and fees, the exchange rate, and the total amount expected to be delivered to your recipient, so, in the <a href="https://www.consumerfinance.gov/consumer-tools/sending-money/" target="_blank" rel="noopener">CFPB</a>'s words, "you can shop around and compare costs with other companies". That last figure is the one to compare.</p>
+<p>How you pay can add a tax. Since 1 January 2026, a 1% US remittance transfer tax applies when the sender pays with "cash, a money order, a cashier's check, or other similar physical instrument" (<a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill" target="_blank" rel="noopener">IRS</a>). Paying from a bank account is not on that list; our <a href="/guides/us-remittance-tax-2026">US remittance tax guide</a> covers the detail.</p>`,
+  },
+  {
+    heading: "How to Choose a Money Transfer Service: Four Questions",
+    content: `<ol>
+<li><strong>How will the money arrive?</strong> A bank account, a mobile wallet or cash. For cash, start from the networks above that have an agent near your recipient; for a bank account, every service in our table competes.</li>
+<li><strong>How much are you sending?</strong> A fixed fee weighs most on a small transfer and the margin on a large one, so the winner changes with the amount and the route. Today {{BEST_PROVIDER:USD:EUR:1000}} delivers the most on $1,000 from dollars to euros, and {{BEST_PROVIDER:GBP:INR:1000}} on £1,000 from pounds to rupees.</li>
+<li><strong>Do you need a person as well as a rate?</strong> Brokers sell account managers, forward contracts and limit orders, which matter when a payment date is fixed months ahead. That service is part of what their margin pays for, so set their quote beside the 10,000 table above.</li>
+<li><strong>Is it licensed, and what can you do if something goes wrong?</strong> In the US, you can generally cancel an international transfer within 30 minutes of sending it and report a problem up to 180 days from the date the funds are available, and the company must look into it within 90 days (<a href="https://www.consumerfinance.gov/consumer-tools/sending-money/" target="_blank" rel="noopener">CFPB</a>). If you give the wrong account number or bank code, a provider that meets the rule's conditions does not have to refund you (<a href="https://www.consumerfinance.gov/rules-policy/regulations/1005/33/" target="_blank" rel="noopener">12 CFR 1005.33</a>). In the UK, look the firm up on the <a href="https://www.fca.org.uk/firms/financial-services-register" target="_blank" rel="noopener">FCA's Financial Services Register</a>, "a public record of firms, individuals and other bodies" the FCA or PRA has authorised. TorFX, for example, says it is authorised by the FCA as an Electronic Money Institution.</li>
+</ol>
+<p>Then price your own route and amount on our <a href="/send-money">comparison</a>, which ranks every service by what your recipient gets. For an app-by-app ranking, see our <a href="/guides/best-apps-to-send-money-abroad-2027">best apps to send money abroad</a>; for the cheapest option at each transfer size, our <a href="/guides/cheapest-way-to-send-money-internationally">cheapest way to send money internationally</a>.</p>`,
+  },
+  {
+    heading: "Sources & Methodology",
+    content: `<p><strong>Our data.</strong> Markups, all-in costs, route leads and live payouts are SendMoneyCompare's own measurements: quotes collected every {{REFRESH_HOURS}} hours from providers' own calculators and comparison feeds, restated as what the recipient gets for the amount sent (<a href="/methodology">methodology</a>). Median markup is taken across every route and amount we quote a service on; all-in cost on $1,000 is the <a href="/remittance-cost-index">Remittance Cost Index</a> average; route leads come from the <a href="/provider-consistency">Provider Consistency Index</a> over the last 91 days; bank gaps compare each bank's quote with the best online service quoted beside it. Trustpilot scores are read from each provider's <a href="https://www.trustpilot.com" target="_blank" rel="noopener noreferrer nofollow">Trustpilot</a> profile.</p>
+<p><strong>Provider pages, read 13 December 2026.</strong> <a href="https://wise.com/us/pricing/" target="_blank" rel="noopener noreferrer nofollow">Wise pricing</a> and <a href="https://wise.com/help/articles/2932150/usd-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise USD transfers</a>; <a href="https://www.ofx.com/en-us/faqs/are-there-any-transfer-fees" target="_blank" rel="noopener noreferrer nofollow">OFX transfer fees</a>, <a href="https://www.ofx.com/en-us/faqs/what-is-the-maximum-amount-you-can-transfer/" target="_blank" rel="noopener noreferrer nofollow">maximum</a>, <a href="https://www.ofx.com/en-us/faqs/what-is-the-minimum-transfer-amount/" target="_blank" rel="noopener noreferrer nofollow">minimum</a> and <a href="https://www.ofx.com/en-us/" target="_blank" rel="noopener noreferrer nofollow">home page</a>; <a href="https://www.torfx.com/" target="_blank" rel="noopener noreferrer nofollow">TorFX</a>; <a href="https://www.currenciesdirect.com/en/personal" target="_blank" rel="noopener noreferrer nofollow">Currencies Direct</a>; <a href="https://www.xe.com/send-money/" target="_blank" rel="noopener noreferrer nofollow">XE</a>; <a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">Western Union</a>; <a href="https://corporate.moneygram.com/about" target="_blank" rel="noopener noreferrer nofollow">MoneyGram</a>; <a href="https://www.riamoneytransfer.com/en-us/" target="_blank" rel="noopener noreferrer nofollow">Ria</a>; <a href="https://www.remitly.com/us/en" target="_blank" rel="noopener noreferrer nofollow">Remitly</a>; <a href="https://www.worldremit.com/en-us" target="_blank" rel="noopener noreferrer nofollow">WorldRemit</a>; <a href="https://www.taptapsend.com/" target="_blank" rel="noopener noreferrer nofollow">TapTap Send</a>. LemFi's pages refused automated access, so this page states only what we measure for it.</p>
+<p><strong>Banks, read 13 December 2026.</strong> <a href="https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf" target="_blank" rel="noopener noreferrer nofollow">Chase Additional Banking Services and Fees</a>, <a href="https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/" target="_blank" rel="noopener noreferrer nofollow">Bank of America Personal Schedule of Fees</a>, <a href="https://www.wellsfargo.com/fetch-pdf?formNumber=CNS2013&amp;subProductCode=ANY" target="_blank" rel="noopener noreferrer nofollow">Wells Fargo Consumer Account Fee and Information Schedule</a>, <a href="https://www.hsbc.co.uk/international/money-transfer/" target="_blank" rel="noopener noreferrer nofollow">HSBC UK</a>, <a href="https://www.barclays.co.uk/ways-to-bank/international-bank-transfers/" target="_blank" rel="noopener noreferrer nofollow">Barclays</a>, <a href="https://www.natwest.com/banking-with-natwest/how-to/send-money-abroad.html" target="_blank" rel="noopener noreferrer nofollow">NatWest</a>.</p>
+<p><strong>Regulators and news.</strong> <a href="https://www.consumerfinance.gov/consumer-tools/sending-money/" target="_blank" rel="noopener">CFPB, sending money abroad</a>; <a href="https://www.consumerfinance.gov/rules-policy/regulations/1005/33/" target="_blank" rel="noopener">Regulation E, 12 CFR 1005.33</a>; <a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill" target="_blank" rel="noopener">IRS on the remittance transfer tax</a>; <a href="https://www.fca.org.uk/firms/financial-services-register" target="_blank" rel="noopener">FCA Financial Services Register</a>; <a href="https://sg.news.yahoo.com/instarem-suspends-services-freezes-amaze-102642532.html" target="_blank" rel="noopener">The Straits Times on Instarem</a>. Rates and fees change without notice; the quote a provider shows you before you pay is the one that applies.</p>`,
+  },
+],
     faqs: [
-      {
-        question: "What is the cheapest way to transfer money internationally?",
-        answer:
-          "Using an online money transfer specialist with transparent fees and mid-market exchange rates is typically the cheapest option. In our index, specialist providers cost {{BANK_SAVINGS_PCT}} less than banks on a $1,000 transfer ({{AVG_SPECIALIST_COST}} against {{AVG_BANK_COST}}), though a $0 fee can hide a wide rate — OFX's median margin is {{AVG_MARKUP_PCT:ofx}}. The cheapest option varies by corridor — use our <a href=\"/send-money\">comparison tool</a> to check real-time rates for your specific route.",
-      },
-      {
-        question: "How long does an international money transfer take?",
-        answer:
-          "Transfer times range from instant to 5 business days depending on the provider, destination, and payment method. Express services like <a href=\"/companies/remitly\">Remitly</a> can deliver in minutes, while bank transfers and economy options typically take 1–3 business days.",
-      },
-      {
-        question: "Can I send money abroad without a bank account?",
-        answer:
-          "Yes. Several services allow you to send using a debit card and have the recipient pick up cash. <a href=\"/companies/western-union\">Western Union</a> and OnePay (powered by MoneyGram) have the widest cash pickup networks with 500,000+ locations globally.",
-      },
-      {
-        question: "Why do transfer fees vary so much between providers?",
-        answer:
-          "Fees depend on the destination country, payment method (bank, card, cash), payout method (bank deposit, cash pickup, mobile wallet), transfer amount, and the provider's business model. Some charge flat fees, others take a margin on the exchange rate, and some do both.",
-      },
-      {
-        question: "Are online money transfer services safe?",
-        answer:
-          "Yes, reputable services are licensed and regulated by financial authorities (FCA, FinCEN, ASIC, etc.). They use bank-grade encryption, comply with anti-money laundering regulations, and offer fraud protection. Every provider we review lists its regulators on its review page — check them before you send.",
-      },
-    ],
+  {
+    question: "What is the best international money transfer service?",
+    answer:
+      "No single service delivers the most on every route. In the quotes we collect every {{REFRESH_HOURS}} hours, the service that most often pays the most is {{TOP_LEADER}}, the leader on {{TOP_LEADS}}, and on {{ROTATION_RATE}} of routes today's top payout comes from a different service. Wise says it uses only the mid-market rate; we measure its median markup at {{AVG_MARKUP_PCT:wise}}. The best service for you is the one that delivers the most on your route and amount, so compare that figure before each transfer.",
+  },
+  {
+    question: "Which banks are best for international money transfers?",
+    answer:
+      "The bank whose payout sits closest to the best online service on your route. In our quotes, HSBC's median gap to the top online payout is {{BANK_MEDIAN:hsbc}}, Barclays' {{BANK_MEDIAN:barclays}}, Wells Fargo's {{BANK_MEDIAN:wells-fargo}} and Chase's {{BANK_MEDIAN:chase}}. Fees differ too: Chase charges $40 for an online international wire in US dollars, Bank of America $45 and Wells Fargo $30 for a digital wire, and all three say their exchange rate includes a spread or markup. On average, banks cost {{AVG_BANK_COST}} per $1,000 sent in our index, against {{AVG_SPECIALIST_COST}} for specialist services.",
+  },
+  {
+    question: "Who has the best international wire transfer rates?",
+    answer:
+      "The rate on a wire is the margin over the mid-market rate, and it is usually a larger cost than the wire fee. We measure median markups of {{AVG_MARKUP_PCT:chase}} at Chase, {{AVG_MARKUP_PCT:wells-fargo}} at Wells Fargo and {{AVG_MARKUP_PCT:hsbc}} at HSBC, against {{AVG_MARKUP_PCT:wise}} at Wise. On a $10,000 transfer from US dollars to pounds, Chase's all-in cost today is {{COST_PCT:chase:USD:GBP:10000}}, against {{COST_PCT:currencies-direct:USD:GBP:10000}} with Currencies Direct.",
+  },
+  {
+    question: "How do I compare fees on international transfers?",
+    answer:
+      "Add three things: the transfer fee, the exchange-rate margin (the gap between your rate and the mid-market rate, times the amount), and any charges other banks deduct on the way. In the US you generally see the total cost, the exchange rate and the amount the recipient will get before you send, so compare that amount delivered across services rather than the fee.",
+  },
+  {
+    question: "Which money transfer service is best for large amounts?",
+    answer:
+      "Price the full amount, because a margin changes with size: OFX's markup on $10,000 from US dollars to pounds is {{MARKUP:ofx:USD:GBP:10000}}, against its {{AVG_MARKUP_PCT:ofx}} median across every amount we quote. On that transfer Chase's all-in cost is {{COST_PCT:chase:USD:GBP:10000}}. Brokers such as OFX, TorFX and Currencies Direct offer specialist support or a named account manager, forward contracts and limit orders, and OFX says it does not enforce maximum transfer limits. For a personal account in most US states, Wise allows up to 1 million USD per transfer, with ACH debits capped at 50,000 USD per 24 hours.",
+  },
+  {
+    question: "Are money transfer companies safe to use?",
+    answer:
+      "Use a licensed one and know your rights. In the US you can generally cancel an international transfer within 30 minutes and report an error up to 180 days after the funds are available, and the company must investigate within 90 days; if you give a wrong account number, the provider may not have to refund you. In the UK, check the firm on the FCA's Financial Services Register before you send.",
+  },
+],
     relatedSlugs: [
       "cheapest-way-to-send-money-internationally",
       "how-to-send-money-abroad",
@@ -3539,205 +3542,209 @@ const rawBlogPosts: BlogPost[] = [
     title: "Multi-Currency Accounts: Xe vs Wise vs Revolut",
     // Bing AI Topics (2026-10-18): "foreign currency" and "personal foreign
     // currency account" are cited queries we weren't cited for.
-    metaTitle: "Multi-Currency & Foreign Currency Accounts: Xe vs Wise vs Revolut",
+    metaTitle: "Multi-Currency Accounts: Xe vs Wise vs Revolut vs Banks",
     metaDescription:
-      "Compare multi-currency accounts from Xe, Wise and Revolut, and how they differ from a bank's foreign currency account. Learn when to hold and when to convert.",
+      "Wise, Revolut and Xe multi-currency accounts vs HSBC's foreign currency accounts: conversion fees, currencies, receiving fees, cards and protection.",
     excerpt:
-      "Opening a multi-currency account lets you convert money at the right moment — not when your bill is due. Here's how Xe, Wise, and Revolut compare for holding and exchanging foreign currency.",
+      "What Wise, Revolut, Xe and HSBC charge to hold, convert, receive and spend foreign currency, how each protects your balance, and how to set one up and manage it, read from each provider's own fee pages and terms.",
     category: "Education",
-    readTime: "10 min read",
+    readTime: "12 min read",
     publishedAt: "2026-03-15",
-    updatedAt: "2026-10-23",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["multi-currency account", "exchange rates", "Wise", "Revolut", "Xe", "forex"],
     featuredImage: "/images/blog/multi-currency-accounts-v3.jpg",
     sections: [
-      {
-        heading: "Why a Multi-Currency Account Beats a One-Off Transfer",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> Multi-currency accounts from <a href="/companies/wise">Wise</a> and <a href="/companies/revolut">Revolut</a> let you hold 40+ currencies and convert at near-mid-market rates, saving you money by timing conversions when rates are favourable. <a href="/compare/wise-vs-revolut">Compare Wise vs Revolut</a> to find the best account for you.</p></div>
-<p>A standard international transfer forces you to convert currency at the moment you send. If the rate is bad that day, you pay more — simple as that. A multi-currency account flips the equation: you hold money in multiple currencies and convert when the rate is in your favour.</p>
-<p>Think of it as a foreign-exchange savings account. You deposit pounds, dollars, or euros, watch the rates, and convert when the numbers work. The money sits in your account in the target currency until you're ready to spend it, send it, or withdraw it.</p>
-<p>Three platforms dominate this space in 2026: <strong><a href="/companies/xe">Xe</a></strong>, <strong><a href="/companies/wise">Wise</a></strong>, and <strong><a href="/companies/revolut">Revolut</a></strong>. Each takes a different approach to multi-currency holding and conversion — and the differences matter more than you'd expect.</p>`,
-      },
-      {
-        heading: "How Multi-Currency Accounts Work",
-        content: `<p>The core idea is straightforward:</p>
-<ol>
-<li><strong>Open the account</strong> — Sign up with Xe, Wise, or Revolut. Verification typically takes minutes with a passport or driving licence.</li>
-<li><strong>Deposit funds</strong> — Add money in your home currency via bank transfer, debit card, or direct deposit.</li>
-<li><strong>Hold multiple currencies</strong> — Your account can hold balances in several currencies simultaneously. Wise supports 40+, Revolut supports 36+, and Xe supports around 18 currencies for consumer accounts (20+ for business).</li>
-<li><strong>Convert when ready</strong> — When the exchange rate hits a level you're happy with, convert instantly within the app. All three platforms offer <strong>rate alerts</strong>. Revolut also offers <strong>auto-exchange</strong> — setting a target rate that converts automatically when the market hits it.</li>
-<li><strong>Spend or send</strong> — Use the converted balance to send money abroad, pay with a debit card (all three platforms issue their own cards), or hold it for later.</li>
-</ol>
-<p>The key advantage is <strong>timing</strong>. Currency conversion rates fluctuate based on interbank rates published by central banks. The <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">ECB publishes daily reference rates</a> for major currency pairs. GBP/EUR can swing 2–3% in a single month. Converting at the right moment on a £10,000 transfer could save you £200–£300.</p>
-
-<div class="blog-table-box">
-<h3 style="margin-top: 0;">Quick Comparison: Xe vs Wise vs Revolut for Multi-Currency Accounts</h3>
+  {
+    heading: "What a Multi-Currency Account Is, and Who Offers One",
+    content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> A multi-currency account holds several currencies at once, so you can convert when you choose and receive, send or spend money abroad without a conversion on every payment. Wise, Revolut and Xe open online with no monthly fee on their basic plans and differ mainly in what converting costs; banks such as HSBC offer foreign currency accounts to existing current-account customers, with deposit protection but a conversion charge built into the rate. Which suits you depends on the currencies you need, how much you convert each month and whether you want the balance protected as a bank deposit.</p></div>
+<p>There are two kinds. <strong>App-based multi-currency accounts</strong> keep every currency inside one account: Wise says you can keep 40+ currencies in one Wise account, and Revolut adds a currency account inside its app for each currency you open. <strong>Bank foreign currency accounts</strong> are usually an add-on for existing customers: HSBC UK's Currency Account offers 14 currencies, each as a separate account, and its Global Money Account holds up to 18 currency balances in the mobile app. Both need an HSBC UK current account.</p>
+<p>The legal difference matters as much as the price. Money held by an e-money firm or a US money transmitter is <strong>safeguarded</strong>: kept apart from the firm's own money, but not covered by a deposit insurance scheme. Money in a bank's currency account is a <strong>deposit</strong>. Revolut is now a bank in the UK, and says balances moved to Revolut Bank UK, including non-sterling ones, count toward FSCS protection. The sections below compare fees, conversion costs, receiving, protection and setup, each from the provider's own pages.</p>`,
+  },
+  {
+    heading: "Xe vs Wise vs Revolut vs HSBC: Fees, Currencies and Cards",
+    content: `<div class="blog-table-box">
+<h3 style="margin-top: 0;">Multi-currency accounts compared (UK pricing unless stated)</h3>
 <table>
-<thead><tr><th>Category</th><th>Provider</th><th>Why</th></tr></thead>
+<thead><tr><th></th><th>Wise</th><th>Revolut (Standard plan)</th><th>Xe (personal)</th><th>HSBC UK Global Money</th></tr></thead>
 <tbody>
-<tr class="blog-row-highlight"><td><strong>Mid-market rate</strong></td><td><a href="/companies/wise">Wise</a></td><td>Says it adds no markup (we measure a {{AVG_MARKUP_PCT:wise}} median), 40+ currencies, local bank details in 22 currencies</td></tr>
-<tr><td><strong>Best for Auto-Exchange</strong></td><td><a href="/companies/revolut">Revolut</a></td><td>Set a target rate; converts automatically — unique feature on free plan</td></tr>
-<tr><td><strong>Free conversions (small)</strong></td><td><a href="/companies/revolut">Revolut</a></td><td>Free conversions up to $1,000/month on weekdays with no markup</td></tr>
-<tr><td><strong>Best for Exotic Corridors</strong></td><td><a href="/companies/xe">Xe</a></td><td>Sends to 130+ currencies — more than Wise or Revolut</td></tr>
+<tr><td><strong>Who can open it</strong></td><td>Residents of the countries Wise lists; in the US, not Nevada</td><td>Revolut customers, in the app</td><td>On limited release; Xe listed the US, UK, Europe and New Zealand (Dec 2025)</td><td>HSBC UK current-account holders, in the HSBC app</td></tr>
+<tr><td><strong>Monthly fee</strong></td><td>None</td><td>None (Plus £3.99, Premium £8.99, Metal £16.99, Ultra £60 a month)</td><td>None</td><td>None listed</td></tr>
+<tr><td><strong>Currencies you can hold</strong></td><td>40+</td><td>One currency account per supported currency; list in the app</td><td>AUD, CAD, EUR, GBP, JPY, NZD, USD (varies by region)</td><td>18</td></tr>
+<tr><td><strong>Converting</strong></td><td>Mid-market rate, Wise says, plus a fee from 0.24% that varies by currency</td><td>Revolut's own rate; 1% fee above £1,000 a month and at weekends</td><td>No conversion fee; converts at Xe's send rate</td><td>HSBC Global Money rate, which includes a conversion charge</td></tr>
+<tr><td><strong>Convert at a target rate</strong></td><td>Auto Conversions</td><td>Limit and stop orders</td><td>Rate alerts (notify only); market orders for transfers</td><td>None described on HSBC's page</td></tr>
+<tr><td><strong>Your own account details</strong></td><td>Local details in 9 currencies, Swift in more (22 in all)</td><td>Local GBP, USD and PLN details; SWIFT for the rest</td><td>Not for personal accounts yet</td><td>Receives into all 18 balances</td></tr>
+<tr><td><strong>Card</strong></td><td>£7 one-off</td><td>First card free, delivery fee applies</td><td>None in Xe's account help pages</td><td>Debit card at no extra cost</td></tr>
+<tr><td><strong>Protection</strong></td><td>Safeguarded (e-money)</td><td>FSCS, once your account is with Revolut Bank UK</td><td>Safeguarded, not FSCS (Xe's UK terms)</td><td>FSCS</td></tr>
 </tbody>
 </table>
-<p class="blog-footnote">Based on published platform features. <a href="/send-money">Compare live transfer rates →</a></p>
-</div>`,
-      },
-      {
-        heading: "Xe vs Wise vs Revolut: Multi-Currency Account Comparison",
-        content: `<p>Here's how the three leading platforms compare across the features that matter most:</p>
-<table>
-<thead>
-<tr><th>Feature</th><th>Xe</th><th>Wise</th><th>Revolut</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>Currencies you can hold</strong></td><td>~18 (consumer) / 20+ (business)</td><td>40+</td><td>36+</td></tr>
-<tr><td><strong>Currencies you can send to</strong></td><td>130+</td><td>40+</td><td>36+</td></tr>
-<tr><td><strong>Exchange rate</strong></td><td>Margin built into rate (not mid-market)</td><td>Mid-market, Wise says (we measure a {{AVG_MARKUP_PCT:wise}} median markup)</td><td>Mid-market on weekdays (1% weekend surcharge on free plan)</td></tr>
-<tr><td><strong>Conversion fee</strong></td><td>Built into rate (varies by pair)</td><td>0.33–0.61% (transparent)</td><td>Free up to $1,000/mo, then 0.5%</td></tr>
-<tr><td><strong>Rate alerts</strong></td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-<tr><td><strong>Auto-exchange at target rate</strong></td><td>Business only (limit orders)</td><td>No</td><td>Yes (all plans)</td></tr>
-<tr><td><strong>Debit card</strong></td><td>Yes</td><td>Yes ($9 one-time fee)</td><td>Yes (free virtual card)</td></tr>
-<tr><td><strong>Local bank details</strong></td><td>No (consumer)</td><td>Yes (22 currencies)</td><td>Limited (USD, EUR primarily)</td></tr>
-<tr><td><strong>Monthly fee</strong></td><td>Free</td><td>Free</td><td>Free (Standard) / $9.99+ (Premium)</td></tr>
-</tbody>
-</table>
-
-<h3>Xe: Best for International Transfers and Rate Alerts</h3>
-<p>Xe can <strong>send</strong> to 130+ currencies — more than any other platform — but its multi-currency account for consumers holds around 18 currencies. The exchange rate includes a built-in margin (it's not the mid-market rate), and Xe doesn't offer auto-exchange for personal accounts. It does, however, offer a <strong>debit card</strong> for spending from your balance. Where Xe shines is its <strong>rate alert system</strong> and the sheer breadth of corridors it supports. If you send to exotic currencies that Wise and Revolut don't cover, Xe is often the only option. Business accounts unlock limit orders and forward contracts for larger sums.</p>
-
-<h3>Wise: Best for Transparent Pricing and Receiving Money</h3>
-<p>Wise says it uses the real mid-market rate with no markup; against our own mid-market snapshot we measure a median markup of {{AVG_MARKUP_PCT:wise}}. You pay a clear conversion fee (typically 0.33–0.61% depending on the currency pair), and what you see is what you get. Wise also gives you <strong>local bank details in 22 currencies</strong>, meaning you can receive payments as if you had a local bank account in the US, UK, EU, Australia, Singapore, and more. This makes Wise the strongest option for freelancers, remote workers, and anyone who needs to receive and hold foreign income. To see how Wise performs on specific corridors, see <a href="/compare/wise-vs-remitly">how Wise compares to Remitly</a> for international transfers.</p>
-
-<h3>Revolut: Best for Frequent Conversions and Auto-Exchange</h3>
-<p>Revolut's free plan converts at Revolut's own rate with no exchange fee on weekdays up to a monthly allowance, which suits regular, smaller conversions; above it a fair usage fee applies. The standout feature is <strong>auto-exchange</strong>: set a target rate for any currency pair, and Revolut converts automatically when the market hits it. The catch: <strong>weekend conversions carry a 1% surcharge</strong> on the free plan (eliminated on Premium and Metal plans). If you can time conversions to weekdays, Revolut's free tier is the cheapest option for amounts under $1,000/month.</p>
-
-<p class="blog-callout-blue-sm"><strong>🏦 Revolut in the US:</strong> Revolut is actively pursuing a US banking license — if approved, it could offer FDIC-insured multi-currency accounts to American customers. <a href="/guides/revolut-us-banking-license-2026">Read our analysis of what this means for US consumers →</a></p>
-
-<p class="blog-callout-green-sm"><strong>📊 2026 Update:</strong> FinecoBank, Wise, and Revolut are in an arms race for multi-currency dominance. See how the latest features compare in our <a href="/guides/multi-currency-account-wars-2026">Multi-Currency Account Wars 2026</a> breakdown.</p>`,
-      },
-      {
-        heading: "Foreign Currency Account at Your Bank, or a Multi-Currency Account?",
-        content: `<p>A <strong>personal foreign currency account</strong> is a bank account held in a currency other than your own: a US dollar or euro account at a UK bank, for example. Banks offered them long before the apps above existed. Both hold money in another currency until you need it, but they differ in three ways that decide which one suits you.</p>
+<p class="blog-footnote">Read 13 December 2026 from each provider's own pricing, help and terms pages, listed under Sources. On Revolut, Premium, Metal and Ultra remove the monthly limit and the weekend fee, and Plus halves both. Xe's UK multi-currency terms on its help centre are written for business customers. Fees change without notice; the figure in the app is the one that applies.</p>
+</div>
+<h3>If you live in the US</h3>
 <ul>
-<li><strong>How many currencies, and how many accounts.</strong> A bank usually opens a separate account for each currency, and only for its existing customers. <a href="https://www.hsbc.co.uk/international/currency-account/" target="_blank" rel="noopener noreferrer nofollow">HSBC UK's Currency Account</a>, for example, offers 14 major currencies, each as its own account, to customers who already hold an HSBC current account. Wise and Revolut keep dozens of balances inside one account.</li>
-<li><strong>What converting costs.</strong> HSBC says its exchange rate "includes a currency conversion charge", and paying a non-HSBC account abroad adds a fee per payment. With a bank or an app, the cost of converting is the gap between the rate you get and the mid-market rate, so check what specialists pay on our <a href="/send-money">comparison</a> before you convert a large sum.</li>
-<li><strong>What protects the balance.</strong> Money in a bank's foreign currency account is a deposit. In the UK the FSCS protects eligible deposits up to <a href="https://www.fscs.org.uk/what-we-cover/banks-building-societies/" target="_blank" rel="noopener noreferrer">£120,000 per person, per bank</a> (the limit since 1 December 2025), and pays out a foreign-currency deposit in sterling at <a href="https://prarulebook.co.uk/pra-rules/depositor-protection/8-currency-of-compensation/27-07-2024?p=1" target="_blank" rel="noopener noreferrer">the exchange rate on the compensation date</a>. In the US, <a href="https://www.law.cornell.edu/cfr/text/12/330.3" target="_blank" rel="noopener noreferrer">FDIC rules</a> insure foreign-currency deposits too, converted to dollars as of the day the bank fails. Wise is not a bank: it <a href="https://wise.com/help/articles/2949821/is-my-money-protected" target="_blank" rel="noopener noreferrer nofollow">says</a> it does not lend out customer money and safeguards it, kept apart from its own funds, rather than insuring it in a deposit scheme.</li>
+<li><strong>Wise:</strong> converting starts from 0.23%, the card costs $9, and ATM withdrawals are free up to $250 a calendar month, then $1.95 plus 1.95% each. You can't hold money with Wise if you live in Nevada.</li>
+<li><strong>Revolut:</strong> Standard customers can exchange up to $1,000 a month at Revolut's rate, then pay a 0.5% fair usage fee; outside foreign-exchange market hours (5pm Friday to 6pm Sunday Eastern Time) every exchange costs 1.0%. Revolut's US fees are set by its prepaid card Cardholder Agreement.</li>
+<li><strong>Xe and HSBC:</strong> Xe's US account is run by Dandelion Payments Inc. trading as Xe; HSBC's US Global Money Account is described in the bank section below.</li>
 </ul>
-<p>A bank foreign currency account suits a large balance kept in one currency for a long time, such as a deposit for a property abroad or a pension paid in euros, where deposit protection matters most. A multi-currency account suits frequent, smaller conversions and money received from abroad. Many people keep both: the bank account to hold, the app to convert and send.</p>`,
-      },
-      {
-        heading:
-          "How to Use Currency Volatility to Your Advantage",
-        content: `<p>Exchange rates don't move randomly — they respond to economic data, central bank decisions, and geopolitical events. You don't need to be a forex trader to take advantage of these patterns:</p>
-
-<h3>1. Set Rate Alerts for Your Key Corridors</h3>
-<p>All three platforms let you set alerts when a currency pair hits a certain level. If you regularly send GBP to INR, set an alert for a rate above your usual conversion point. When the alert fires, convert immediately.</p>
-
-<h3>2. Convert Before Major Economic Events</h3>
-<p>Central bank interest rate decisions, inflation reports, and employment data releases cause sharp currency movements. If you know you'll need euros next month, consider converting before the European Central Bank's rate announcement rather than after — when the outcome is uncertain, rates can swing 1–2% in either direction within hours.</p>
-
-<h3>3. Use Auto-Exchange for Large Sums</h3>
-<p>If you're converting £10,000+ (perhaps for a property purchase or university fees), use Revolut's auto-exchange feature to set a target rate. You pick the rate, and the app executes the conversion automatically when the market hits it. For business users, Xe offers limit orders and forward contracts on larger volumes. This removes the emotional element and ensures you convert at a price you've already decided you're happy with.</p>
-
-<h3>4. Don't Try to Time the Bottom</h3>
-<p>Even professional currency traders can't consistently predict short-term movements. A better strategy is <strong>averaging</strong>: convert a portion of your funds each week or month. This smooths out volatility and protects you from converting everything at a poor rate.</p>`,
-      },
-      {
-        heading: "Real-World Scenarios: Who Should Open a Multi-Currency Account",
-        content: `<p>Multi-currency accounts aren't just for forex enthusiasts. Here are the most common use cases:</p>
-
-<h3>Expats and Remote Workers</h3>
-<p>If you earn in one currency and spend in another, a multi-currency account eliminates constant conversion fees. A British developer earning USD from a US company can receive dollars into their Wise USD account, then convert to GBP when the rate is favourable.</p>
-
-<h3>Regular Remittance Senders</h3>
-<p>Sending money home every month? Instead of converting at whatever rate is available on payday, load your multi-currency account and convert when rates dip. Even a 1% improvement on a monthly $500 transfer saves $60 per year.</p>
-
-<h3>International Students and Parents</h3>
-<p>University tuition bills are large and predictable. Open an account months in advance, set rate alerts, and convert when the market cooperates. On Revolut, you can set an auto-exchange to trigger at your desired rate. On a $30,000 tuition bill, a 2% rate improvement saves $600.</p>
-
-<h3>Frequent Travellers</h3>
-<p>Convert spending money before your trip at the mid-market rate instead of paying airport bureau rates (which typically carry 5–8% markups). All three platforms offer debit cards that spend from your foreign currency balance with no additional conversion fee — a massive saving compared to using your regular bank card abroad.</p>
-
-<h3>Small Business Owners</h3>
-<p>If you invoice clients in foreign currencies or pay overseas suppliers, holding the foreign currency and converting strategically can materially improve your margins. Wise Business and Revolut Business offer additional features like batch payments, invoicing, and accounting integrations.</p>`,
-      },
-      {
-        heading: "How to Get Started: Step-by-Step",
-        content: `<ol>
-<li><strong>Choose your platform</strong> — Use Xe for exotic currency corridors and rate monitoring, Wise for transparent pricing and receiving foreign payments, or Revolut for free small conversions, auto-exchange, and everyday spending.</li>
-<li><strong>Sign up and verify</strong> — Download the app or visit the website. You'll need a government-issued ID. Approval is usually instant or within 24 hours.</li>
-<li><strong>Add funds</strong> — Transfer money from your existing bank account. Bank transfers are free on all three platforms; card top-ups may incur a small fee.</li>
-<li><strong>Set rate alerts</strong> — Pick your target currencies and set alerts for rates above the current level. All three apps send push notifications when your alert triggers.</li>
-<li><strong>Convert and hold</strong> — When the rate is right, tap to convert. The foreign currency stays in your account until you're ready to use it.</li>
-<li><strong>Send, spend, or save</strong> — Transfer the converted funds to a recipient, spend with your Xe, Wise, or Revolut debit card, or simply hold the balance for later.</li>
+<p>On Trustpilot, across all their services, Wise scores {{TRUSTPILOT:wise}}, Revolut {{TRUSTPILOT:revolut}} and Xe {{TRUSTPILOT:xe}} (collected {{RATINGS_DATE}}). For FinecoBank and Airwallex, see <a href="/guides/multi-currency-account-wars-2026">Wise, Revolut, FinecoBank or Airwallex</a>.</p>`,
+  },
+  {
+    heading: "What Converting Currency Costs in Each Account",
+    content: `<p>Every conversion has two possible costs: a fee you can see, and the gap between the rate you get and the mid-market rate (the midpoint between buying and selling prices, which our <a href="/currency-converter">currency converter</a> shows). Our <a href="/guides/exchange-rate-markup-explained">exchange rate markup guide</a> explains how to work out the second. Each provider prices them differently:</p>
+<ul>
+<li><strong>Wise</strong> says "We only use the mid-market rate" and charges a conversion fee that "varies by currency", from 0.24% in the UK and 0.23% in the US, with volume discounts on large conversions.</li>
+<li><strong>Revolut</strong> uses "our own Revolut exchange rate", which it says "is set by us", and adds an exchange fee "if one applies". On the UK Standard plan, exchanges over £1,000 in a rolling month cost 1% more, and so does every exchange from 17:00 Friday to 18:00 Sunday Eastern Time. Plus customers pay 0.5% over £3,000 and 0.5% at weekends; Premium, Metal and Ultra pay neither. The limit counts currency, crypto and commodity exchanges together.</li>
+<li><strong>Xe</strong> charges "no fees for adding money to your currency account or converting between one currency account and another", and converts "at the current send rate". Its rate alerts track the mid-market rate, and Xe's help centre is clear that "You won't receive the mid-market rate when you send money."</li>
+<li><strong>HSBC</strong> converts at its Global Money Exchange Rate, which it says "is made up of the cost to HSBC and a foreign currency conversion charge that we include."</li>
+</ul>
+<h3>What we measure</h3>
+<p>From the international transfer quotes we collect every {{REFRESH_HOURS}} hours, the median gap between each provider's exchange rate and the mid-market rate is:</p>
+<ul>
+<li>Wise: {{AVG_MARKUP:wise}} (Wise says it adds no markup)</li>
+<li>Xe: {{AVG_MARKUP:xe}}</li>
+<li>Revolut: {{AVG_MARKUP:revolut}}</li>
+</ul>
+<p>These are transfer quotes, which is how most balances leave the account. Converting between your own balances can be priced differently, and each median covers a different set of routes, so they are not a ranking. The fee and the markup together are what a transfer costs:</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">Total cost of sending 1,000 as euros, from our quotes</h3>
+<table>
+<thead><tr><th>Provider</th><th>£1,000 to euros</th><th>$1,000 to euros</th></tr></thead>
+<tbody>
+<tr><td>Wise</td><td>{{COST_PCT:wise:GBP:EUR:1000}}</td><td>{{COST_PCT:wise:USD:EUR:1000}}</td></tr>
+<tr><td>Xe</td><td>{{COST_PCT:xe:GBP:EUR:1000}}</td><td>{{COST_PCT:xe:USD:EUR:1000}}</td></tr>
+<tr><td>Revolut</td><td>{{COST_PCT:revolut:GBP:EUR:1000}}</td><td>{{COST_PCT:revolut:USD:EUR:1000}}</td></tr>
+<tr><td>HSBC (UK)</td><td>{{COST_PCT:hsbc:GBP:EUR:1000}}</td><td>n/a</td></tr>
+<tr><td>Barclays</td><td>{{COST_PCT:barclays:GBP:EUR:1000}}</td><td>n/a</td></tr>
+<tr><td>Chase</td><td>n/a</td><td>{{COST_PCT:chase:USD:EUR:1000}}</td></tr>
+<tr><td>Wells Fargo</td><td>n/a</td><td>{{COST_PCT:wells-fargo:USD:EUR:1000}}</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">Fee plus exchange-rate markup as a share of the amount sent, for a transfer to a bank account, from quotes collected every {{REFRESH_HOURS}} hours (latest {{QUOTE_DATE}}). n/a: we do not collect that provider's quotes in that currency. A dash means it gave no quote at the last collection. Revolut's price depends on plan and day of the week, as above.</p>
+</div>
+<p>On the same £1,000 to euros, {{BEST_PROVIDER:GBP:EUR:1000}} paid out the most of the {{ROUTE_PROVIDERS:GBP:EUR}} we compared at the last collection. A dedicated transfer service can beat an account you already hold, so <a href="/send-money">compare providers at your amount</a> before you convert a large sum.</p>`,
+  },
+  {
+    heading: "Receiving Money: Account Details in Each Currency",
+    content: `<p>If you are paid from abroad, the account details you can hand out matter more than how many currencies you can hold. A payment that arrives through a local scheme in its own currency avoids a conversion and, usually, a Swift fee.</p>
+<ul>
+<li><strong>Wise</strong> lists free account details to receive in 22 currencies. Local details, which payers can use like a domestic account, cover AUD, CAD, EUR, GBP, HKD, HUF, NZD, SGD and USD, though USD details are not available everywhere; currencies such as CHF, JPY and AED arrive by Swift only. Domestic payments in AUD, CAD, EUR, GBP, HUF, NZD, PHP, SGD and USD are free to receive. Swift payments cost a fixed 6.11 USD, 2.16 GBP or 2.39 EUR each. Receiving the same currency from another Wise customer is free.</li>
+<li><strong>Revolut</strong> gives UK customers local GBP details (sort code and account number), local USD details with ACH and wire routing numbers, a Polish IBAN for PLN, and SWIFT details "for international transfers in all supported currencies". Its help centre warns that holding a currency "doesn't necessarily mean you can send or receive transfers with them". Money arriving at the USD details by Fedwire costs £8.</li>
+<li><strong>Xe's</strong> personal account is loaded "from an account in your name". Its dedicated currency account details, which let third parties pay you, are so far "available to Australian based corporate customers".</li>
+<li><strong>HSBC's</strong> Global Money Account receives payments in its 18 currencies "without any fees or charges". A payment in any other currency is converted to sterling with a conversion charge that HSBC lists as 2.2% on amounts up to £50,000.</li>
+</ul>
+<p>Freelancers and remote workers choosing between these should read our guide to <a href="/guides/receive-international-payments-freelancer">receiving international payments as a freelancer</a>.</p>`,
+  },
+  {
+    heading: "Foreign Currency Accounts at a Bank: HSBC in the UK and US",
+    content: `<p>If you would rather keep everything with your own bank, ask whether it offers a currency account. HSBC publishes its currency-account terms in full, so it shows what the bank route offers; check your own bank's tariff for the same four things: which currencies, the conversion charge, payment fees and protection.</p>
+<h3>HSBC UK Currency Account</h3>
+<p>A separate account for each of 14 currencies, managed in online banking, with "no monthly fee for the account" and no debit card. HSBC pays no interest on it. Payments to other HSBC accounts are free, as are euro payments within the EEA; other payments out cost a flat fee in the account's currency, for example 7 USD or 9 AUD. Conversions use the HSBC Exchange Rate, which "includes a currency conversion charge". An account with no transactions for 24 months is marked dormant, so HSBC suggests moving money out of it at least twice a year.</p>
+<h3>HSBC UK Global Money Account</h3>
+<p>Up to 18 currency balances in the HSBC app, with a multi-currency debit card at no extra cost. You can withdraw cash abroad with no HSBC fees (other ATM charges may apply) up to £500 a day, and send up to £50,000 a day. When you spend in a currency you hold, there is no conversion; otherwise the GBP balance is converted. It pays no interest. HSBC says the balances are covered by the FSCS.</p>
+<h3>HSBC Global Money Account in the US</h3>
+<p>For customers with an HSBC Premier deposit account. It holds up to 8 currencies with no account or transfer fees from HSBC, but there is no card and you cannot withdraw cash: money moves to and from your other HSBC accounts. HSBC's terms say the foreign currencies "are insured in the aggregate by the Federal Deposit Insurance Corporation", and that exchange-rate risk can reduce what you get back in dollars.</p>
+<p>The bank route suits a large balance held in one currency for a long time, where deposit protection matters most. Our <a href="/guides/bank-wire-transfer-fees-2026">international wire fees by bank</a> table shows what other banks charge to send.</p>`,
+  },
+  {
+    heading: "Is Money in a Multi-Currency Account Protected?",
+    content: `<h3>UK: FSCS for bank deposits, safeguarding for e-money</h3>
+<p>The FSCS protects deposits at UK-authorised banks up to <a href="https://www.fscs.org.uk/what-we-cover/banks-building-societies/" target="_blank" rel="noopener">£120,000 per eligible person, per bank</a>, the limit since 1 December 2025. A deposit held in another currency is paid out in sterling: the PRA's rules tell the FSCS to <a href="https://www.prarulebook.co.uk/pra-rules/depositor-protection/8-currency-of-compensation/?p=1" target="_blank" rel="noopener">use the exchange rate applying on the compensation date</a>. HSBC says its Global Money balances are covered. Revolut lists current-account balances in sterling and other currencies among those counting toward FSCS protection at Revolut Bank UK, once your account has been moved there.</p>
+<p>E-money is different. The FSCS says it <a href="https://www.fscs.org.uk/news/protection/e-money-and-fscs-protection/" target="_blank" rel="noopener">can't protect the money you have with e-money institutions and payment providers</a>. Instead the firm must safeguard it, which the FCA defines as keeping customer money "separate from the firm's own money so that it is available to be returned if the firm fails"; the FCA adds that customers can still <a href="https://www.fca.org.uk/news/press-releases/payment-safeguarding-rules-changes" target="_blank" rel="noopener">lose money or experience delays</a> if the firm fails. Stricter FCA rules, including daily checks of safeguarded amounts and monthly reporting, apply from 7 May 2026. Wise <a href="https://wise.com/help/articles/2949821/is-my-money-protected" target="_blank" rel="noopener noreferrer nofollow">says</a> it does not lend out customer money and safeguards it, mostly in "secure liquid assets" such as government bonds. Xe's UK multi-currency terms say the balance is "not protected by the UK's Financial Services Compensation Scheme" and that Xe will "segregate and safeguard" the funds.</p>
+<h3>US: FDIC for bank deposits, pass-through for some apps</h3>
+<p>FDIC insurance covers deposits in a foreign currency at an insured bank, paid in the <a href="https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/section-330.3" target="_blank" rel="noopener">US dollar equivalent as of the day the bank fails</a>. HSBC's US Global Money Account is covered that way. Wise US is not a bank: balances are not FDIC-insured unless you opt into its interest feature, which sweeps USD into a program bank with up to $250,000 of FDIC pass-through insurance. Xe's US terms say its account "is not a bank account" and the funds "are not insured by the Federal Deposit Insurance Corporation".</p>
+<p>Pass-through cover has limits. The CFPB found such claims "extremely difficult to verify before a bank or credit union fails", and notes that deposit insurance <a href="https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-analysis-of-deposit-insurance-coverage-on-funds-stored-through-payment-apps/full-report/" target="_blank" rel="noopener">does not protect the customer against the failure of the nonbank company itself</a>.</p>`,
+  },
+  {
+    heading: "How to Set Up and Manage Multiple Currency Balances",
+    content: `<ol>
+<li><strong>List the currencies you receive, hold and spend</strong>, and check them against each provider's list in the table above. Revolut shows its list when you add a currency.</li>
+<li><strong>Open and verify.</strong> Wise asks for your email, phone number and country, then your legal name, date of birth and address, and may ask for documents. You can have only one personal Wise account, and no joint one. HSBC's accounts need an existing HSBC current account (Premier in the US).</li>
+<li><strong>Add a currency.</strong> In Revolut, go to Home, tap Accounts, then Add new and choose Currency account; you can hold one account per currency. In Xe, select Add funds, choose a currency and activate the currency account. In Wise, add currencies to your main account or to jars.</li>
+<li><strong>Fund it from an account in your name.</strong> Revolut UK takes bank transfers from your home country and UK or EEA cards free; Xe takes bank or wire transfers, bank debits and cards, depending on where you live.</li>
+<li><strong>Convert at a rate you choose.</strong> Wise's Auto Conversions convert "when your desired rate, or an even better rate, is met", up to 15 pending at once and not while the market is closed on Sundays. Revolut's limit and stop orders do the same, but fiat orders are not executed from 5pm Friday to 6pm Sunday Eastern Time. Xe's rate alerts only notify you; a market order books a transfer when Xe's send rate reaches your target.</li>
+<li><strong>Keep balances organised.</strong> Wise jars hold the same currency apart from your spending money. Revolut allows one currency account per currency and suggests Pockets for setting money aside; it removes a currency account only once its balance is zero, and never your main one. An HSBC Currency Account with no transactions for 24 months goes dormant.</li>
+<li><strong>Watch the cash allowances.</strong> Revolut UK Standard ATM withdrawals are free up to 5 or £200 a rolling month, then 2% (minimum £1). Wise UK withdrawals are free up to 250 GBP a month, then 2.69% of the amount above.</li>
 </ol>
-<p>There's no obligation to convert — you can hold your home currency indefinitely and wait for the right moment. The account itself is free on all three platforms.</p>
-<p>To learn how exchange rate markups affect the total cost of conversions and transfers, read our <a href="/guides/exchange-rate-markup-explained">exchange rate markup guide</a>. For more on choosing between apps, see our <a href="/guides/best-money-transfer-apps">best money transfer apps</a> guide. For understanding wire transfers and bank alternatives, see our <a href="/guides/wire-transfer-guide">wire transfer guide</a>.</p>
-<p>Wise is regulated as an electronic money institution: it is authorised by the <a href="https://www.fca.org.uk/" target="_blank" rel="noopener noreferrer">Financial Conduct Authority (FCA)</a> in the UK and registered with <a href="https://www.fincen.gov/" target="_blank" rel="noopener noreferrer">FinCEN</a> in the US. Revolut holds a UK banking licence, with restrictions lifted in March 2026, and an EU banking licence through Lithuania. The <a href="https://www.imf.org/" target="_blank" rel="noopener noreferrer">IMF</a> has highlighted digital payment platforms as a driver of financial inclusion globally.</p>`,
-      },
-      {
-        heading: "Sources & Methodology",
-        content: `<p>Data in this article is based on published platform features, exchange rate data, and real conversion quotes collected from provider websites. Exchange rates and fee structures change — visit each platform directly for current terms.</p>
-<p>External sources include published rate data from the <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener noreferrer">European Central Bank</a>, regulatory information from the <a href="https://www.fca.org.uk/" target="_blank" rel="noopener noreferrer">FCA</a>, and <a href="https://www.imf.org/" target="_blank" rel="noopener noreferrer">IMF</a> research on digital payment services.</p>`,
-      },
-    ],
+<p>Spending abroad on the card? Our guide to <a href="/guides/revolut-foreign-transaction-fees-2026">Revolut's foreign transaction fees</a> covers the card side in detail, and <a href="/guides/is-wise-the-cheapest">is Wise the cheapest?</a> tests Wise's pricing against other providers.</p>`,
+  },
+  {
+    heading: "Which Multi-Currency Account Fits Which Need",
+    content: `<p>This matches each need with the features each provider publishes; it is not a ranking. For price, compare quotes at your own amount.</p>
+<ul>
+<li><strong>Paid from abroad:</strong> look for local details in the currency you are paid in. Wise offers them in nine currencies, Revolut UK in GBP, USD and PLN, and HSBC's Global Money Account receives into all 18 of its currencies without a fee.</li>
+<li><strong>Converting often, in amounts over £1,000 a month:</strong> Revolut's Standard plan adds 1% above that, so weigh a paid plan's monthly fee or Wise's per-conversion fee against it.</li>
+<li><strong>Holding a large balance for months:</strong> a bank deposit is covered by the FSCS or the FDIC. In the UK that includes HSBC and Revolut Bank UK; in the US, HSBC's Global Money Account, or Wise's USD balance if you opt into interest.</li>
+<li><strong>Spending abroad by card:</strong> Wise, Revolut and HSBC's Global Money Account each come with a card (costs in the table above); Xe's account help pages describe none.</li>
+<li><strong>Booking conversions in advance:</strong> Wise and Revolut convert automatically at your target rate; Xe alerts you, and its market orders book transfers.</li>
+</ul>
+<p>Revolut's US plans are covered in <a href="/guides/revolut-us-banking-license-2026">Revolut and a US banking licence</a>.</p>`,
+  },
+  {
+    heading: "Sources & Methodology",
+    content: `<p>Provider terms were read on 13 December 2026 from each provider's own pages. <strong>Wise:</strong> <a href="https://wise.com/gb/pricing/" target="_blank" rel="noopener noreferrer nofollow">UK pricing</a>, <a href="https://wise.com/us/pricing/" target="_blank" rel="noopener noreferrer nofollow">US pricing</a>, <a href="https://wise.com/help/articles/2897238/which-currencies-can-i-add-keep-and-receive-in-my-wise-account" target="_blank" rel="noopener noreferrer nofollow">currencies you can add, keep and receive</a>, <a href="https://wise.com/help/articles/2897226/what-is-a-wise-account" target="_blank" rel="noopener noreferrer nofollow">what is a Wise account</a>, <a href="https://wise.com/help/articles/2813542/where-do-i-need-to-live-to-hold-money-with-wise" target="_blank" rel="noopener noreferrer nofollow">where you can hold money</a>, <a href="https://wise.com/help/articles/0QO88oPwfcCqgAX1fvN6D/what-are-auto-conversions" target="_blank" rel="noopener noreferrer nofollow">Auto Conversions</a>, <a href="https://wise.com/help/articles/2949821/is-my-money-protected" target="_blank" rel="noopener noreferrer nofollow">how Wise keeps your money safe</a> and <a href="https://wise.com/help/articles/5toCJQjm9MkTs8bEKSm30O/how-our-us-entity-wise-us-inc-protects-customer-funds" target="_blank" rel="noopener noreferrer nofollow">how Wise US protects customer funds</a>. <strong>Revolut:</strong> <a href="https://www.revolut.com/en-GB/legal/standard-fees/" target="_blank" rel="noopener noreferrer nofollow">UK Standard fees</a>, <a href="https://help.revolut.com/help/wealth/exchanging-money/how-much-does-it-cost-to-make-an-exchange/will-i-be-charged-for-exchanging-foreign-currencies/" target="_blank" rel="noopener noreferrer nofollow">currency exchange fees and limits</a>, <a href="https://help.revolut.com/help/wealth/exchanging-money/how-to-make-currency-exchanges/how-do-i-exchange-money-automatically/" target="_blank" rel="noopener noreferrer nofollow">exchange orders</a>, <a href="https://help.revolut.com/help/wealth/exchanging-money/what-currencies-are-available/how-do-i-open-a-currency-account/" target="_blank" rel="noopener noreferrer nofollow">currency accounts</a>, <a href="https://help.revolut.com/help/transfers/inbound-transfers/how-to-receive-money-from-another-bank/what-account-details-should-i-use-to-transfer-money-to-my-revolut-account/what-account-details-are-available-for-me" target="_blank" rel="noopener noreferrer nofollow">account details</a>, <a href="https://help.revolut.com/help/accounts/what-does-the-uk-bank-licence-mean-for-my-account/question-now-that-revolut-is-a-bank-in-the-uk-how-is-my-money-protected/" target="_blank" rel="noopener noreferrer nofollow">FSCS protection</a> and its <a href="https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_standard_plan_afde4ab2_0.4.6_1777558351_en.pdf" target="_blank" rel="noopener noreferrer nofollow">US Standard fees</a> (30 April 2026). <strong>Xe:</strong> help centre articles on the personal <a href="https://help.xe.com/hc/en-gb/articles/44731347593489-What-is-a-multi-currency-account" target="_blank" rel="noopener noreferrer nofollow">multi-currency account</a>, <a href="https://help.xe.com/hc/en-gb/articles/39797930917137-Which-currencies-can-I-add-to-my-Xe-currency-account" target="_blank" rel="noopener noreferrer nofollow">currencies</a>, <a href="https://help.xe.com/hc/en-gb/articles/41785275824657-What-are-the-fees-for-adding-or-converting-between-my-currency-accounts" target="_blank" rel="noopener noreferrer nofollow">fees</a>, <a href="https://help.xe.com/hc/en-gb/articles/39836219508241-How-do-I-convert-one-currency-balance-to-another" target="_blank" rel="noopener noreferrer nofollow">converting</a>, <a href="https://help.xe.com/hc/en-gb/articles/39865595475089-What-payment-methods-can-I-use-to-fund-a-currency-account" target="_blank" rel="noopener noreferrer nofollow">funding</a> and <a href="https://help.xe.com/hc/en-gb/articles/360019612078-Xe-Rate-Alerts" target="_blank" rel="noopener noreferrer nofollow">rate alerts</a>, its <a href="https://help.xe.com/hc/en-gb/articles/40081118617361-United-States-multi-currency-account-terms" target="_blank" rel="noopener noreferrer nofollow">US</a> and <a href="https://help.xe.com/hc/en-gb/articles/40988068841361-UK-multi-currency-account-terms" target="_blank" rel="noopener noreferrer nofollow">UK</a> multi-currency terms, and its <a href="https://www.xe.com/blog/money-transfer/send-money-abroad-with-a-multi-currency-account/" target="_blank" rel="noopener noreferrer nofollow">December 2025 launch post</a>. <strong>HSBC:</strong> <a href="https://www.hsbc.co.uk/global-money/" target="_blank" rel="noopener noreferrer nofollow">Global Money Account (UK)</a> and its <a href="https://www.hsbc.co.uk/content/dam/hsbc/gb/pdf/global-money-terms-conditions.pdf" target="_blank" rel="noopener noreferrer nofollow">terms</a>, <a href="https://www.hsbc.co.uk/international/currency-account/" target="_blank" rel="noopener noreferrer nofollow">Currency Account (UK)</a>, and the US <a href="https://www.us.hsbc.com/checking-accounts/products/global-money" target="_blank" rel="noopener noreferrer nofollow">Global Money Account</a> and its <a href="https://www.us.hsbc.com/content/dam/hsbc/us/en_us/international/global-money-us-terms-and-conditions.pdf" target="_blank" rel="noopener noreferrer nofollow">terms</a>.</p>
+<p>Protection rules: the <a href="https://www.fscs.org.uk/what-we-cover/banks-building-societies/" target="_blank" rel="noopener">FSCS deposit limit</a> and its note on <a href="https://www.fscs.org.uk/news/protection/e-money-and-fscs-protection/" target="_blank" rel="noopener">e-money</a>, the <a href="https://www.prarulebook.co.uk/pra-rules/depositor-protection/8-currency-of-compensation/?p=1" target="_blank" rel="noopener">PRA Rulebook on the currency of compensation</a>, the FCA's <a href="https://www.fca.org.uk/news/press-releases/payment-safeguarding-rules-changes" target="_blank" rel="noopener">safeguarding rules announcement</a> and <a href="https://www.fca.org.uk/publications/policy-statements/ps25-12-changes-safeguarding-regime-payments-and-e-money-firms" target="_blank" rel="noopener">PS25/12</a>, <a href="https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-330/section-330.3" target="_blank" rel="noopener">12 CFR 330.3</a> on foreign-currency deposits, and the <a href="https://www.consumerfinance.gov/data-research/research-reports/issue-spotlight-analysis-of-deposit-insurance-coverage-on-funds-stored-through-payment-apps/full-report/" target="_blank" rel="noopener">CFPB's analysis of deposit insurance on payment apps</a>.</p>
+<p>Our own figures: markups are the median gap between each provider's exchange rate and the mid-market rate across the transfer quotes we collect every {{REFRESH_HOURS}} hours; total costs add the fee to that gap for a single transfer; Trustpilot scores were collected on {{RATINGS_DATE}}. Fees and limits change without notice; the figure in your own account is the one that applies.</p>`,
+  },
+],
     faqs: [
-      {
-        question:
-          "Is a multi-currency account the same as a forex trading account?",
-        answer:
-          "No. A multi-currency account is designed for holding and converting currencies for real-world use — spending, sending, and receiving. You're not speculating with leverage or trading derivatives. Platforms like Wise, Xe, and Revolut are regulated as payment institutions, not forex brokers. There's no risk of losing more than you deposit.",
-      },
-      {
-        question: "What is a personal foreign currency account?",
-        answer:
-          "A bank account held in a currency other than your home currency, such as a euro or US dollar account at a UK bank. Banks usually open one account per currency, often only for customers who already hold a current account with them: HSBC UK's Currency Account offers 14 currencies on those terms. Unlike a Wise balance, money in a bank's foreign currency account is a deposit. In the UK the FSCS protects eligible deposits up to £120,000 per person, per bank, and pays a foreign-currency deposit out in sterling if the bank fails.",
-      },
-      {
-        question: "Which multi-currency account has the best exchange rate?",
-        answer:
-          "Wise says it converts at the mid-market exchange rate with no markup and charges a transparent conversion fee of 0.33–0.61% instead; against our own mid-market snapshot we measure its median markup at {{AVG_MARKUP_PCT:wise}}. Revolut converts at its own rate, without a weekday exchange fee inside its plan allowance. Xe builds a margin into the exchange rate (it is not the mid-market rate), but its rate alert system helps you monitor and convert at favourable moments.",
-      },
-      {
-        question: "Can I earn interest on foreign currency balances?",
-        answer:
-          "Wise offers interest on GBP, USD, and EUR balances held in its account (rates vary). Revolut offers savings vaults with interest on paid plans. Xe does not currently pay interest on held balances. Interest rates and availability vary by region and regulatory status.",
-      },
-      {
-        question: "Are multi-currency accounts safe?",
-        answer:
-          "Yes, though they are protected in different ways. Wise is authorised by the FCA (UK) and registered with FinCEN (US); it is not a bank, so it safeguards customer funds, kept apart from its own, rather than insuring them in a deposit scheme. Revolut's UK bank had the restrictions on its licence lifted in March 2026: eligible deposits with Revolut Bank UK are FSCS-protected up to £120,000, and deposits with its Lithuanian bank up to €100,000 under Lithuania's deposit insurance. Xe is regulated by multiple authorities globally. All three use bank-grade encryption and two-factor authentication.",
-      },
-    ],
+  {
+    question: "Which multi-currency account has the best exchange rate?",
+    answer:
+      "None wins everywhere. Wise says it converts at the mid-market rate and charges a separate fee from 0.24% in the UK, varying by currency. Revolut converts at its own rate; on the UK Standard plan it adds 1% on exchanges above £1,000 a month and at weekends. Xe charges no conversion fee but converts at its send rate. Across the transfer quotes we collect, the median gap between rate and mid-market is {{AVG_MARKUP_PCT:wise}} for Wise, {{AVG_MARKUP_PCT:xe}} for Xe and {{AVG_MARKUP_PCT:revolut}} for Revolut, each over a different set of routes. Compare the total cost at your own amount before converting a large sum.",
+  },
+  {
+    question: "What is a personal foreign currency account?",
+    answer:
+      "A bank account held in a currency other than your own, such as a euro or US dollar account at a UK bank. Banks usually offer them only to existing customers: HSBC UK's Currency Account gives a separate account for each of 14 currencies to holders of an HSBC current account. Unlike an e-money balance, money in a bank's foreign currency account is a deposit. In the UK the FSCS protects eligible deposits up to £120,000 per person, per bank, and pays a foreign-currency deposit out in sterling at the exchange rate on the compensation date.",
+  },
+  {
+    question: "Which banks offer multi-currency accounts?",
+    answer:
+      "In the UK, HSBC offers a Global Money Account (up to 18 currencies in its app, with a debit card) and a Currency Account (14 currencies, one account each), both for existing HSBC UK current-account customers. Revolut is also a UK bank, and its currency accounts sit inside the same app account. In the US, HSBC's Global Money Account holds up to 8 currencies for Premier customers. Banks build a conversion charge into their exchange rate, so compare it with a specialist's before converting.",
+  },
+  {
+    question: "Is my money protected in a multi-currency account?",
+    answer:
+      "It depends on who holds it. Bank deposits, including foreign-currency ones, are covered by the FSCS up to £120,000 in the UK and by the FDIC in the US. E-money firms such as Wise in the UK safeguard your money instead: it is kept apart from the firm's own funds, but the FSCS cannot compensate you, and the FCA warns customers can lose money or face delays if such a firm fails. Revolut balances count toward FSCS protection once the account has moved to Revolut Bank UK. Xe's US terms say its balance is not insured by the FDIC or any other deposit protection scheme.",
+  },
+  {
+    question: "Do multi-currency accounts pay interest?",
+    answer:
+      "Most do not on the balance itself. Xe's terms say it pays no interest, and neither of HSBC UK's currency accounts nor HSBC's US Global Money Account does. Wise UK offers Interest as a separate fund (capital at risk, from a 0.26% annual fee), and Wise US pays interest on USD if you opt in, which also brings FDIC pass-through insurance through its program bank. Revolut's savings accounts are a separate product held with partner banks.",
+  },
+  {
+    question: "How many currencies can I hold in a multi-currency account?",
+    answer:
+      "Wise says 40+. HSBC UK's Global Money Account holds 18, its Currency Account offers 14, and HSBC's US Global Money Account 8. Xe's personal account, on limited release, lists AUD, CAD, EUR, GBP, JPY, NZD and USD, varying by region. Revolut opens one currency account for each currency it supports and shows the list in its app, but warns that holding a currency does not always mean you can send or receive transfers in it.",
+  },
+  {
+    question: "Is a multi-currency account the same as a forex trading account?",
+    answer:
+      "No. A multi-currency account holds your own money in each currency for spending, sending and receiving; there is no leverage. Xe's account terms, for example, require you to agree not to use your balance for speculative trading. Converting at a target rate with Wise's Auto Conversions or Revolut's limit orders simply exchanges money you already hold.",
+  },
+],
     howToSteps: [
-      {
-        name: "Choose a multi-currency account provider",
-        text: "Compare Xe (sends to 130+ currencies, strong rate alerts), Wise (mid-market rate, local bank details in 22 currencies), and Revolut (free conversions up to $1,000/month, auto-exchange) based on your needs.",
-      },
-      {
-        name: "Sign up and verify your identity",
-        text: "Download the app or visit the provider's website. Complete registration with your email, phone number, and a government-issued ID. Verification typically takes minutes.",
-      },
-      {
-        name: "Add funds to your account",
-        text: "Transfer money from your existing bank account via bank transfer (free) or debit card (small fee may apply). The funds appear in your home currency balance.",
-      },
-      {
-        name: "Set rate alerts for your target currencies",
-        text: "Configure push notifications for when your desired currency pair reaches a favourable rate. All three platforms support customisable rate alerts.",
-      },
-      {
-        name: "Convert when the rate is right",
-        text: "When you receive an alert or spot a good rate, convert instantly within the app. The converted currency is held in your multi-currency balance.",
-      },
-      {
-        name: "Send, spend, or hold the converted funds",
-        text: "Use the foreign currency balance to send money abroad, spend with your Xe, Wise, or Revolut debit card, or hold it until you need it. There is no time limit on holding converted funds.",
-      },
-    ],
+  {
+    name: "List the currencies you need",
+    text: "Write down the currencies you receive, hold and spend, then check each provider's list: Wise keeps 40+, HSBC UK's Global Money Account 18 and Xe's personal account 7 for now.",
+  },
+  {
+    name: "Open and verify the account",
+    text: "Register with your email, phone number and country, then give your legal name, date of birth and address; the provider may ask for documents. A bank currency account, such as HSBC's, needs an existing current account with that bank.",
+  },
+  {
+    name: "Fund it from an account in your name",
+    text: "Add money by bank transfer from your own account. Revolut UK also takes UK or EEA cards free (except cash); Xe accepts bank transfers, bank debits and cards depending on where you live.",
+  },
+  {
+    name: "Set a target rate or an alert",
+    text: "Use Wise's Auto Conversions or Revolut's limit orders to convert automatically when the rate reaches your target, or Xe's rate alerts to be notified. Revolut's fiat orders do not run from 5pm Friday to 6pm Sunday Eastern Time.",
+  },
+  {
+    name: "Convert, hold, spend or send",
+    text: "Convert when the rate suits you, keep the balance until you need it, and spend it with the account's card or send it abroad. Check plan allowances such as Revolut Standard's £1,000 monthly exchange limit before large conversions.",
+  },
+],
     relatedSlugs: [
       "exchange-rate-markup-explained",
       "cheapest-way-to-send-money-internationally",
@@ -3753,172 +3760,137 @@ const rawBlogPosts: BlogPost[] = [
   {
     slug: "send-money-to-philippines-guide",
     title: "How to Send Money to the Philippines",
-    metaTitle: "How to Send Money to the Philippines: GCash, Banks & BSP Rules",
+    metaTitle: "Send Money to the Philippines from the USA: Rates & GCash",
     metaDescription:
-      "What a Philippine payout needs — account number, GCash number or ID — plus GCash limits, how fast pesos land, dollar accounts and the BSP rules.",
+      "Who pays the most pesos from the US today, how bank, GCash, Maya and cash pickup payouts work, the details you need, delivery times and BSP rules.",
     excerpt:
-      "What your recipient in the Philippines needs to give you, how GCash, bank and pawnshop payouts differ in limits and speed, and the rules on the Philippine side.",
+      "Which service pays the most pesos from the US today, how bank, GCash, Maya and cash pickup payouts differ, what your recipient must give you, how long a transfer takes, and the Philippine and US rules that apply.",
     category: "Corridors",
     readTime: "11 min read",
     publishedAt: "2026-03-15",
-    updatedAt: "2026-09-07",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Philippines", "PHP", "remittance", "USD to PHP", "GCash", "corridor guide", "send money to Philippines"],
     featuredImage: "/images/blog/send-money-to-philippines.jpg",
     sections: [
-      {
-        heading: "Philippines: A Major Remittance Destination",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> there is no single cheapest provider on this corridor — <strong>the winner changes with the amount</strong>, which is why a bare recommendation is worth so little here. Priced against {{PROVIDER_TALLY:USD:PHP:1000}} providers on {{QUOTE_DATE}}, the cheapest was <strong>{{BEST_PROVIDER:USD:PHP:200}}</strong> on $200 ({{BEST_RECEIVE:USD:PHP:200}}), <strong>{{BEST_PROVIDER:USD:PHP:1000}}</strong> on $1,000 ({{BEST_RECEIVE:USD:PHP:1000}}) and <strong>{{BEST_PROVIDER:USD:PHP:5000}}</strong> on $5,000 ({{BEST_RECEIVE:USD:PHP:5000}}). The mid-market rate was {{MID_RATE:USD:PHP}} PHP/USD. What stays constant is that choosing badly is expensive: the gap between the cheapest and dearest provider is {{SPREAD:USD:PHP:1000}} on $1,000 and {{SPREAD:USD:PHP:5000}} on $5,000. For cash pickup across 30,000+ locations including Cebuana Lhuillier and M Lhuillier, <a href="/companies/western-union">Western Union</a> has the widest network. <a href="/send-money/usa-to-philippines">Compare live USD to PHP rates for your amount</a>.</p></div>
-<p class="text-sm">Why the winner moves: providers price a flat fee and a rate margin differently, so a $0-fee provider with a wider margin wins on small amounts and loses on large ones. Across our whole dataset, the cheapest provider on a corridor today is not the one that usually wins on {{ROTATION_RATE}} of corridors — see <a href="/provider-consistency">provider consistency</a>. Quote your own amount rather than carrying a winner over from last month.</p>
-<p>The Philippines received <strong>$41.6 billion in personal remittances</strong> in 2025, about 8.5% of its GDP, by the <a href="https://data.worldbank.org/indicator/BX.TRF.PWKR.CD.DT?locations=PH" target="_blank" rel="noopener noreferrer">World Bank's</a> count. The United States is the largest source in the central bank's data, and about 5 million people in the US identify as Filipino (<a href="https://www.census.gov/newsroom/facts-for-features/2026/asian-american-pacific-islander.html" target="_blank" rel="noopener noreferrer">US Census Bureau</a>, 2024 American Community Survey).</p>`,
-      },
-      {
-        heading: "Best Providers for Sending Money to the Philippines",
-        content: `<div class="blog-table-box">
-<h3 style="margin-top: 0;">Quick Comparison: Best Providers for USD to PHP</h3>
-<table>
-<thead><tr><th>Category</th><th>Provider</th><th>Why</th></tr></thead>
-<tbody>
-<tr class="blog-row-highlight"><td><strong>Wallet delivery</strong></td><td><a href="/companies/remitly">Remitly</a></td><td>Pays into GCash in seconds</td></tr>
-<tr><td><strong>Fastest Transfer</strong></td><td><a href="/companies/remitly">Remitly</a></td><td>Express delivery via GCash or bank — typically under 1 hour</td></tr>
-<tr><td><strong>Mid-market rate (large amounts)</strong></td><td><a href="/companies/wise">Wise</a></td><td>Converts at the mid-market rate and charges its fee separately</td></tr>
-<tr><td><strong>Best for Cash Pickup</strong></td><td><a href="/companies/western-union">Western Union</a></td><td>30,000+ pickup points including Cebuana Lhuillier and M Lhuillier</td></tr>
-</tbody>
-</table>
-<p class="blog-footnote">Picked by payout feature, not price. <a href="/send-money/usa-to-philippines">Compare live rates →</a></p>
+  {
+    heading: "Send money to the Philippines from the USA: who pays the most pesos",
+    content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> On {{QUOTE_DATE}}, {{BEST_PROVIDER:USD:PHP:1000}} delivered the most pesos for a $1,000 transfer from the US: {{BEST_RECEIVE:USD:PHP:1000}}, among {{PROVIDER_TALLY:USD:PHP:1000}} providers we priced. For $100 the top payout came from {{BEST_PROVIDER:USD:PHP:100}}, at {{BEST_RECEIVE:USD:PHP:100}}. Picking the wrong service costs real money: on $1,000 the top payout beat the lowest by {{SPREAD:USD:PHP:1000}} ({{SPREAD_PCT:USD:PHP:1000}}). You can pay into a bank account, a GCash or Maya wallet or a cash pickup counter; you need the recipient's name and their account or wallet number, and a wallet's own limits can stop a transfer your provider accepted. <a href="/send-money#from=USD&to=PHP&amount=1000">Compare USD to PHP for your amount</a>.</p></div>
+<p>The United States is the largest source of money sent home by overseas Filipinos in the central bank's figures: US$14.1 billion of the US$35.6 billion in cash remittances in 2025, a 39.7% share, and 39.8% in the first nine months of 2026 (<a href="https://www.bsp.gov.ph/statistics/external/Table%2011.pdf" target="_blank" rel="noopener">Bangko Sentral ng Pilipinas, Table 11</a>). The BSP adds that the figure overstates the US, because money routed through US correspondent banks and US-headquartered couriers is booked there: "the US would show up to be the main source of OF remittances because banks attribute the origin of funds to the most immediate source."</p>
+<p>The mid-market rate in our latest data was {{MID_RATE:USD:PHP}} pesos per dollar. The peso has weakened this year: the BSP reports it closed September 2026 at ₱62.64 per dollar, 6.15% weaker than at the end of 2025, and notes that a weaker peso "increases the peso value of foreign-currency earnings, including remittances". It describes the rate as market-determined and says it does not target a specific level for the peso (<a href="https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/exchange.pdf" target="_blank" rel="noopener">BSP exchange-rate primer, September 2026</a>). Each provider then sets its own rate, which is one reason the payouts below differ.</p>`,
+  },
+  {
+    heading: "USD to PHP today: what $100 buys from each provider",
+    content: `<p>Each figure is what the recipient gets for a $100 transfer after the provider's fee and exchange rate, from our quote data, collected every {{REFRESH_HOURS}} hours. The live $1,000 ranking follows this section.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">USD to PHP on a $100 transfer, highest payout first</h3>
+{{QUOTE_TABLE:USD:PHP:100:10}}
+<p class="blog-footnote">Our quotes, {{QUOTE_DATE}}: the ten highest of {{PROVIDER_TALLY:USD:PHP:100}} ranked. Each is the provider's standard price for the route; a cash pickup or wallet payout, or paying by card, can be priced differently. <a href="/send-money/usa-to-philippines">Every USA to Philippines quote</a>.</p>
 </div>
-
-<p><strong>Tip:</strong> Provider rankings shift daily on this corridor. <a href="/send-money/usa-to-philippines">Compare live USD to PHP rates</a> before every transfer. Also see <a href="/compare/wise-vs-remitly">Wise vs Remitly</a> for a side-by-side comparison.</p>`,
-      },
-      {
-        heading: "Account number, GCash number or ID: what a Philippine payout needs",
-        content: `<h3>Bank Deposit</h3>
-<ul>
-<li><strong>Recipient's full name</strong> (as registered with their bank)</li>
-<li><strong>Bank name</strong> — BDO Unibank, BPI (Bank of the Philippine Islands), Metrobank, Landbank, PNB, or UnionBank</li>
-<li><strong>Account number</strong> — typically 10–12 digits</li>
-<li><strong>Bank branch</strong> (sometimes required)</li>
+<p><strong>Read the payout, not the fee.</strong> A quote has two prices: the fee you see and the exchange rate, which can sit below the mid-market rate. A provider can charge no fee and take its margin in the rate instead, so one with a visible fee can still deliver more. The amount the recipient gets folds both in, which is why the tables rank by it.</p>
+<p><strong>How far apart the providers are.</strong> On the median day of our history ({{PAYOUT_GAP_DAYS:USD:PHP}} days compared, {{PAYOUT_GAP_PERIOD:USD:PHP}}), the provider that delivered the most on a $100 send paid {{PAYOUT_GAP:USD:PHP}} more than the one that delivered the least. On today's $1,000 quotes the gap is {{SPREAD_PCT:USD:PHP:1000}}.</p>
+<p><strong>Check again before each transfer.</strong> Across the corridors we compare, today's top payout is not the route's usual leader on {{ROTATION_RATE}} of them (<a href="/provider-consistency">provider consistency</a>), so last month's winner is a guess this month. <a href="/send-money#from=USD&to=PHP&amount=1000">Price your own amount</a>.</p>`,
+  },
+  {
+    heading: "Bank account, GCash, Maya or cash pickup: how pesos can arrive",
+    content: `<p>Remitly, Xoom and Western Union each list bank deposit, mobile wallet and cash pickup for the Philippines, and the method can change the price. Remitly says the cost depends on "the amount you're sending, the payment method, and the delivery option you choose"; Western Union says its cheapest option varies "based on how you pay, how your receiver gets the money, and the exchange rate". Ask your recipient which methods they can use before you compare.</p>
+<h3>Bank deposit</h3>
+<p>Pesos go into the recipient's savings or current account. Xoom says a deposit "will typically arrive in minutes to BDO, Metrobank and PNB" and "typically in hours to all other banks in the Philippines" (<a href="https://www.xoom.com/philippines/send-money" target="_blank" rel="noopener noreferrer nofollow">Xoom</a>). Wise allows up to ₱70 million per transfer to a Philippine bank account (<a href="https://wise.com/help/articles/2932333/guide-to-php-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise PHP guide</a>). For a large one-off sum such as tuition or a property payment, a bank account avoids the wallet limits described below.</p>
+<h3>GCash or Maya wallet</h3>
+<p>Pesos land in the wallet registered to the recipient's mobile number. Remitly names GCash and Maya among its mobile wallet payouts (<a href="https://www.remitly.com/us/en/philippines" target="_blank" rel="noopener noreferrer nofollow">Remitly</a>), Xoom lists GCash and PayMaya with Coins, U-mobile and GrabPay, Western Union names "GCash, Maya, and many more", and Wise sends PHP to GCash or Maya. Xoom says wallet transfers "are typically completed in minutes". The catch is the cap: Wise allows ₱50,000 per wallet transfer, Western Union says "You can send up to 5k PHP to mobile wallets", and the wallet applies its own limits on top (see <a href="#gcash-and-maya-limits-that-can-stop-a-transfer-to-the-philippines">GCash and Maya limits</a>).</p>
+<h3>Cash pickup</h3>
+<p>The recipient collects pesos at a pawnshop or agent counter. Remitly lists Cebuana Lhuillier and Palawan Pawnshop among its pickup partners; Xoom lists Cebuana Lhuillier and M. Lhuillier and says the money is "typically available in minutes". To collect a Western Union transfer, receivers "typically need the tracking number (MTCN) and a valid ID"; Western Union says it no longer charges receivers for cash pickup, though "Receiver charges may still be applied at select agent locations" (<a href="https://www.westernunion.com/us/en/send-money-to-philippines.html" target="_blank" rel="noopener noreferrer nofollow">Western Union</a>).</p>
+<h3>Home delivery</h3>
+<p>Xoom delivers cash to an address through its partner Signed and Delivered and says it "will typically reach your recipient in 6 hours or less to Metro Manila if sent before 3 p.m."; Remitly offers home delivery in "select areas".</p>`,
+  },
+  {
+    heading: "Details your recipient in the Philippines must give you",
+    content: `<ul>
+<li><strong>Bank deposit:</strong> the recipient's full name, the bank's name and the account number. Wise asks for exactly these, with an account number of 6 to 18 digits. The BSP's InstaPay FAQ says a sender needs, at the minimum, the bank or e-money issuer holding the receiving account, the receiver's account number and the amount.</li>
+<li><strong>GCash or Maya:</strong> the recipient's name and the mobile number the wallet is registered to. Wise asks for "the recipient's name, e-wallet number, and address if prompted" (<a href="https://wise.com/ph/send-money/send-money-to-gcash" target="_blank" rel="noopener noreferrer nofollow">Wise</a>).</li>
+<li><strong>Cash pickup:</strong> the recipient's name exactly as it appears on the ID they will show at the counter. You pass on the tracking number once you have paid.</li>
+<li><strong>Any method with WorldRemit:</strong> "The receiver's full name, mobile number and email address are always required to send money" (<a href="https://www.worldremit.com/en-us/philippines" target="_blank" rel="noopener noreferrer nofollow">WorldRemit</a>).</li>
 </ul>
-<p>The Philippines does not use <a href="/guides/iban-numbers-explained">IBANs</a>. For international wire transfers, you may need the bank's <a href="/guides/swift-codes-explained">SWIFT/BIC code</a> — for example, BDO's SWIFT code is BNORPHMM and BPI's is BOPIPHMM.</p>
-
-<h3>GCash (Mobile Wallet)</h3>
+<p><strong>Sending from your US bank instead?</strong> A bank wire also needs the receiving bank's SWIFT code. In our SWIFT directory, BDO Unibank's is BNORPHMM, Bank of the Philippine Islands' is BOPIPHMM and Land Bank of the Philippines' is TLBPPHMM; other banks are on our <a href="/swift-codes/philippines">Philippines SWIFT code list</a>. Your US bank sets the wire's cost: see <a href="/guides/bank-wire-transfer-fees-2026">international wire fees by bank</a>.</p>
+<p><strong>Check every digit.</strong> The BSP says InstaPay transfers are credited "almost immediately and with finality", and tells anyone who sent to the wrong account to inform their bank or e-wallet as soon as possible (<a href="https://www.bsp.gov.ph/PaymentAndSettlement/FAQ_Instapay.pdf" target="_blank" rel="noopener">BSP InstaPay FAQ</a>).</p>`,
+  },
+  {
+    heading: "How long a transfer to the Philippines takes, and the ₱50,000 line",
+    content: `<p>Inside the Philippines, peso transfers between banks and e-wallets run on two systems the BSP oversees:</p>
 <ul>
-<li><strong>Recipient's full name</strong></li>
-<li><strong>GCash-registered mobile number</strong> (11 digits, starting with 09)</li>
+<li><strong>InstaPay</strong> moves pesos "almost instantly", 24 hours a day all year, up to ₱50,000 a transfer: "Customers can transfer funds up to PHP50,000 per transaction as many times during the day." The receiver pays nothing to receive (<a href="https://www.bsp.gov.ph/PaymentAndSettlement/FAQ_Instapay.pdf" target="_blank" rel="noopener">BSP InstaPay FAQ</a>).</li>
+<li><strong>PESONet</strong> has no per-transfer limit but works in batches on banking days, settled at 10 a.m., 1 p.m. and 4 p.m.; the BSP says funds are "credited typically within two hours" after the receiving bank gets the clearing advice (<a href="https://www.bsp.gov.ph/PaymentAndSettlement/FAQs_3MBS_of_the_PESONet.pdf" target="_blank" rel="noopener">BSP PESONet FAQ</a>).</li>
 </ul>
-<p>GCash is the Philippines' leading mobile wallet with over 90 million registered users. Transfers are typically instant.</p>
-
-<h3>Cash Pickup</h3>
+<p>The ₱50,000 line shows up in delivery promises. Wise's PHP page says "transfers to PHP are instant up to 50,000 PHP" and that larger transfers usually take 1–2 working days. In Wise's own estimates for USD to PHP, which we have archived since {{SPEED_WISE_FROM}}, a $100 transfer was promised within a minute on {{SPEED_PHP_SMALL:USD}} of quotes and a $1,000 transfer on {{SPEED_PHP_LARGE:USD}}, with a median promise of {{SPEED_PHP_LARGE_MEDIAN:USD}} (a one-working-day promise counts as 24 hours). $1,000 is about {{MID_RECEIVE:USD:PHP:1000}} at the mid-market rate, above the InstaPay cap. These are Wise's promises, not arrivals we timed, and providers route money their own way: Xoom says its bank deposits typically arrive in minutes at BDO, Metrobank and PNB and in hours at other banks.</p>
+<p>How you pay matters too. Remitly says "Express is paid by debit or credit card, while Economy is paid from a bank account, where offered", and that "Transfer speed is dependent on payment method, transaction review, and system availability". For a deadline such as a tuition payment, send a day early. More on speed: <a href="/guides/fastest-way-to-send-money-internationally">the fastest ways to send money abroad</a>.</p>`,
+  },
+  {
+    heading: "GCash and Maya limits that can stop a transfer to the Philippines",
+    content: `<p>A wallet transfer can be refused at the Philippine end even after your provider has accepted it, because the wallet enforces its own limits.</p>
 <ul>
-<li><strong>Recipient's full name</strong> (must match a valid government ID)</li>
-<li><strong>City</strong> where they'll collect</li>
+<li><strong>GCash:</strong> its terms give a Basic (unverified) account "limited access to GCash Services and lower Limits" and a Fully-verified account "full access to GCash Services as well as higher Limits". Limits apply "on a per-User basis and not on a per-wallet basis", and when they are reached GCash may "decline succeeding transactions" (<a href="https://gcash.com/terms-and-conditions" target="_blank" rel="noopener noreferrer nofollow">GCash terms and conditions</a>). Receiving from abroad is a listed service: "Cash-in from international remittance partners, banks, and global wallets."</li>
+<li><strong>Maya:</strong> its account-limits page sets the wallet balance limit at ₱50,000 for a Basic account and ₱100,000 for an Upgraded one, with higher tiers above. Upgrading takes a "Video selfie, Valid ID, Verified Address and Verified Personal Information", and Maya says it "may change/update the limits in compliance to BSP regulations" (<a href="https://www.maya.ph/account-limit" target="_blank" rel="noopener noreferrer nofollow">Maya account limits</a>).</li>
+<li><strong>Your provider's wallet cap:</strong> ₱50,000 per transfer with Wise; up to ₱5,000 with Western Union.</li>
 </ul>
-<p>Pickup locations include Cebuana Lhuillier (3,000+ branches), M Lhuillier (2,500+ branches), and bank branches nationwide.</p>`,
-      },
-      {
-        heading: "Top Banks in the Philippines for Receiving Transfers",
-        content: `<p>The largest banks in the Philippines handle the bulk of inbound remittances. Transfers to these banks are typically processed faster:</p>
-<table>
-<thead><tr><th>Bank</th><th>SWIFT Code</th><th>Notes</th></tr></thead>
-<tbody>
-<tr><td><strong>BDO Unibank</strong></td><td>BNORPHMM</td><td>Largest bank by assets. Widest ATM network.</td></tr>
-<tr><td><strong>BPI (Bank of the Philippine Islands)</strong></td><td>BOPIPHMM</td><td>Strong digital banking. Fast processing.</td></tr>
-<tr><td><strong>Metrobank</strong></td><td>MBTCPHMM</td><td>Large branch network. Accepts international wires.</td></tr>
-<tr><td><strong>Landbank</strong></td><td>TLBPPHMM</td><td>Government-owned. Popular in rural areas.</td></tr>
-<tr><td><strong>PNB (Philippine National Bank)</strong></td><td>PNBMPHMM</td><td>Extensive overseas branches for OFWs.</td></tr>
-<tr><td><strong>UnionBank</strong></td><td>UBPHPHMM</td><td>Digital-first. Fastest online processing.</td></tr>
-</tbody>
-</table>
-<p>For a complete list of SWIFT codes, see our <a href="/guides/swift-codes-explained">SWIFT codes guide</a>.</p>`,
-      },
-      {
-        heading: "Receiving on GCash: Limits, Verification and Failed Transfers",
-        content: `<p>GCash is the default way most Filipino recipients take money from abroad, and it is where transfers most often fail — almost always because of a limit the sender never sees. The caps below are GCash's own, from its <a href="https://help.gcash.com/hc/en-us/articles/360021112894" target="_blank" rel="noopener noreferrer nofollow">published wallet and transaction limits</a> (checked September 2026).</p>
-<div class="overflow-x-auto"><table>
-<thead><tr><th>Profile</th><th>Max held in wallet</th><th>Max received per <em>month</em></th></tr></thead>
-<tbody>
-<tr><td><strong>Basic</strong> (new or unverified)</td><td>₱10,000</td><td><strong>₱5,000</strong></td></tr>
-<tr><td>GCash Jr. (ages 7–17)</td><td>₱50,000</td><td>₱10,000</td></tr>
-<tr><td><strong>Fully Verified</strong></td><td>₱100,000</td><td><strong>₱100,000</strong></td></tr>
-<tr><td>GCash Plus (verified + linked bank or investment)</td><td>₱500,000</td><td>₱500,000</td></tr>
-<tr><td>GCash Platinum (eligible Globe Platinum subscribers)</td><td>₱1,000,000</td><td>₱1,000,000</td></tr>
-</tbody></table></div>
-<p><strong>The trap is that the incoming limit is monthly, not per transfer.</strong> It is widely repeated — including previously on this site — as a ₱100,000 per-transaction cap. It is neither per-transaction nor ₱100,000 for everyone. On a <strong>Basic</strong> profile the ceiling is ₱5,000 <em>for the whole month</em>, so even a $200 transfer (about {{BEST_RECEIVE:USD:PHP:200}} at today's best rate) exceeds it and will not land. If your recipient has just installed GCash, they are on Basic.</p>
-<p><strong>Before you send, ask your recipient to confirm three things:</strong></p>
-<ol>
-<li><strong>That they are Fully Verified</strong> — in the app, their profile shows the tier. Verification needs one government ID and a selfie, and is usually approved same-day. This single step moves the monthly ceiling from ₱5,000 to ₱100,000.</li>
-<li><strong>How much they have already received this month</strong>, from any source. The cap is cumulative across every incoming transfer, not per sender, so a second remittance can fail when the first succeeded.</li>
-<li><strong>That the name matches their ID exactly.</strong> GCash accounts are registered to the mobile number, but the receiving name is matched on verified transfers — a nickname or a missing middle name is a common rejection.</li>
-</ol>
-<p><strong>What you need to send:</strong> the recipient's 11-digit GCash mobile number (it begins 09, and is the account number) and their full registered name. You do not need a bank account, SWIFT code or address for a wallet transfer.</p>
-<p><strong>If a transfer does not arrive:</strong> the money is not lost. A transfer that breaches a GCash limit is rejected at the receiving end and returned to the sending provider, typically within 1–5 business days depending on who you sent with — you are refunded rather than charged. Do not resend the same amount until you know why the first one failed, or the second will breach the same cap. Check the status in your provider's app first, since the failure reason usually appears there before GCash notifies the recipient. If money left your account and neither side can account for it, see our guide on <a href="/guides/money-transfer-safety-guide">what to do when a transfer goes wrong</a>.</p>
-<p>Verified limits above the Fully Verified tier need a linked bank account or investment product inside GCash, which a recipient can add themselves — worth doing before a large one-off transfer such as tuition or a property deposit, where ₱100,000 a month is the binding constraint.</p>`,
-      },
-      {
-        heading: "GCash, bank or pawnshop counter: how fast pesos land",
-        content: `<ul>
-<li><strong>GCash</strong>: Instant. Supported by Remitly, WorldRemit and others. The recipient gets a notification and can spend or withdraw immediately. The binding constraint is the recipient's own <a href="#receiving-on-gcash-limits-verification-and-failed-transfers">GCash monthly incoming limit</a>, not the provider's — ₱5,000 a month on an unverified profile.</li>
-<li><strong>Bank deposit</strong>: Minutes to 1 business day for major banks (BDO, BPI, Metrobank). Smaller rural banks may take 2–3 days.</li>
-<li><strong>Cash pickup</strong>: Available within minutes at Cebuana Lhuillier, M Lhuillier, Palawan Pawnshop, and Western Union agent locations. Over 30,000 pickup points nationwide.</li>
-<li><strong>Maya (formerly PayMaya)</strong>: Instant delivery to Maya mobile wallet. Supported by select providers.</li>
-<li><strong>Door-to-door delivery</strong>: Available through some providers in Metro Manila and major cities.</li>
+<p><strong>Before a wallet transfer, ask the recipient to check three things in the app:</strong> that the account is fully verified (GCash) or upgraded (Maya), the limit the app shows for their account, and how much room is left under it. For a sum the wallet cannot take, send to a bank account instead. If a transfer is refused, contact your provider with the transfer reference before you send again, or the second attempt can hit the same limit.</p>`,
+  },
+  {
+    heading: "Philippine rules on money from abroad: BSP, AMLA and dollar accounts",
+    content: `<ul>
+<li><strong>No permit is needed to receive.</strong> The BSP "does not issue any approval or clearance for transfer of funds"; money coming in is subject to the bank's know-your-customer checks and to the Anti-Money Laundering Act (<a href="https://www.bsp.gov.ph/Lists/Download%20Section/Attachments/118/faqfxreg.pdf" target="_blank" rel="noopener">BSP foreign-exchange FAQ, September 2026</a>).</li>
+<li><strong>State the purpose.</strong> The same FAQ says banks may hold or defer a remittance whose purpose the client has not declared. When your provider asks, pick the purpose that fits, such as family support.</li>
+<li><strong>Large cash transactions are reported, not capped.</strong> Under the Anti-Money Laundering Act as amended by Republic Act 9194, a covered transaction is one "in cash or other equivalent monetary instrument involving a total amount in excess of Five hundred thousand pesos (P500,000.00) within one (1) banking day", which covered institutions report to the Anti-Money Laundering Council. Suspicious transactions are reported "regardless of the amounts involved" (<a href="https://www.bsp.gov.ph/Pages/Regulations/BankingLaws/RA9194.aspx" target="_blank" rel="noopener">RA 9194</a>). Neither is a limit on what your family can receive.</li>
+<li><strong>Dollars or pesos is the recipient's choice.</strong> Residents' foreign-currency receipts "may, at the option of the residents, be sold for pesos, retained or deposited in foreign currency accounts" (BSP foreign-exchange FAQ), and the Foreign Currency Deposit Act lets "any person, natural or juridical" deposit foreign currency with designated Philippine banks, with "no restriction on the withdrawal by the depositor" beyond the bank's own contract (<a href="https://www.bsp.gov.ph/Regulations/Banking%20Laws/RA6426.pdf" target="_blank" rel="noopener">RA 6426</a>).</li>
 </ul>
-<p><strong>Fastest option:</strong> GCash is the quickest way to get money to someone in the Philippines. <strong>Widest reach:</strong> Cash pickup has the best coverage, especially in rural areas.</p>`,
-      },
-      {
-        heading: "Where a USD to PHP transfer loses pesos",
-        content: `<p>The quick answer above covers the first cost — the winner changes with the amount, so <a href="/send-money/usa-to-philippines">price your own amount</a>. Two more come from how Filipino recipients collect:</p>
-<ol>
-<li><strong>One transfer instead of several — if the wallet can take it.</strong> A flat fee paid four times costs more than once, but a Basic GCash profile can receive only ₱5,000 a month, so one large transfer can bounce where two small ones would land. Check the recipient's tier in the table above first.</li>
-<li><strong>Turning a wallet balance into cash.</strong> A pawnshop or bank counter pays out what was sent; withdrawing a GCash or Maya balance at an ATM can carry a charge from the wallet or the ATM, not from your provider. Ask how the recipient will use the money.</li>
-</ol>`,
-      },
-      {
-        heading: "Pesos or dollars: sending to a Philippine dollar account",
-        content: `<p>A recipient with a dollar savings account does not have to take pesos. The central bank's foreign-exchange rules let residents sell foreign currency received from non-trade sources for pesos, keep it, or deposit it in a foreign currency account, "at the option of said residents" (<a href="https://www.bsp.gov.ph/Lists/Download%20Section/Attachments/118/faqfxreg.pdf" target="_blank" rel="noopener noreferrer">BSP foreign-exchange FAQ</a>), and the Foreign Currency Deposit Act lets anyone hold dollars with a designated Philippine bank, with no restriction on withdrawal beyond the bank's own terms (<a href="https://www.bsp.gov.ph/Regulations/Banking%20Laws/RA6426.pdf" target="_blank" rel="noopener noreferrer">RA 6426</a>).</p>
-<p>What that changes is who converts, not whether someone does. A USD to PHP quote on this page includes the provider's conversion; a dollar transfer into a dollar account leaves the conversion to the recipient's bank, at whatever rate it offers on the day — the BSP does not set it (<a href="https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/exchange.pdf" target="_blank" rel="noopener noreferrer">BSP</a>). Sending dollars suits a family that wants to hold dollars. If they need pesos, compare the provider's peso payout with the dollar amount times the bank's buying rate, and take the larger.</p>`,
-      },
-      {
-        heading: "BSP, AMLA and tax rules on the Philippine side",
-        content: `<p>Rules that apply once the money reaches the Philippines:</p>
-<ul>
-<li><strong>No inbound remittance limits:</strong> The <a href="https://www.bsp.gov.ph/" target="_blank" rel="noopener noreferrer">Bangko Sentral ng Pilipinas (BSP)</a> does not restrict inbound remittance amounts. However, amounts over ₱500,000 may require additional documentation from the receiving bank.</li>
-<li><strong>Tax-free for recipients:</strong> Remittances from OFWs (Overseas Filipino Workers) and their families are exempt from Philippine income tax.</li>
-<li><strong>Anti-money laundering:</strong> Philippine banks comply with AMLA (Anti-Money Laundering Act). Recipients may need to show valid ID for large cash pickups.</li>
+<p>Sending dollars to a dollar account moves the conversion rather than removing it: the recipient's bank converts later, at the rate it offers that day. If the family needs pesos, compare the peso payout above with the dollar amount at the bank's buying rate, and take the larger.</p>`,
+  },
+  {
+    heading: "US rules for senders to the Philippines: the 1% cash tax and your rights",
+    content: `<ul>
+<li><strong>The 1% remittance tax applies to cash-funded transfers.</strong> The IRS says that from 1 January 2026 "a 1% remittance transfer tax applies to remittances sent from the United States" when the sender provides "cash, a money order, a cashier's check, or other similar physical instrument" (<a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill" target="_blank" rel="noopener">IRS, IR-2026-48</a>). A transfer you fund from a bank account or card is not one the IRS names. More in our <a href="/guides/us-remittance-tax-2026">US remittance tax guide</a>.</li>
+<li><strong>The provider must show you the numbers first.</strong> For transfers of more than $15, the CFPB says US remittance providers must tell you the fees and taxes they collect, the exchange rate, "the amount of money expected to be delivered" and the date it will be available.</li>
+<li><strong>30 minutes to cancel, 180 days to report a mistake.</strong> The CFPB says "you have up to 30 minutes to cancel the remittance transfer at no charge", unless the money has been picked up or deposited, and "180 days to notify the remittance provider of a mistake" (<a href="https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-when-sending-money-internationally-en-1161/" target="_blank" rel="noopener">CFPB</a>). See also <a href="/guides/money-transfer-safety-guide">what to do when a transfer goes wrong</a>.</li>
+<li><strong>How much you can send</strong> depends on the provider, your verification level and how you pay: see <a href="/guides/money-transfer-limits-by-provider-country">transfer limits by provider</a>.</li>
 </ul>`,
-      },
-      {
-        heading: "Sources & Methodology",
-        content: `<p>The Philippines' remittance total cites the World Bank and <a href="https://www.bsp.gov.ph/" target="_blank" rel="noopener noreferrer">Bangko Sentral ng Pilipinas (BSP)</a> statistics; GCash limits cite GCash's own help centre, checked September 2026. Peso payouts come from our USD to PHP quotes, collected every six hours.</p>`,
-      },
-    ],
+  },
+  {
+    heading: "Sources & Methodology",
+    content: `<p><strong>Our data.</strong> Payouts, rates, fees and rankings come from our USD to PHP quotes, collected every {{REFRESH_HOURS}} hours and ranked by the amount the recipient gets (<a href="/methodology">methodology</a>). The payout gap is the median day of our quote history at a $100 send. Delivery promises are Wise's own estimates, archived since {{SPEED_WISE_FROM}}; they are promises, not measured arrivals.</p>
+<p><strong>Read 13 December 2026.</strong> Bangko Sentral ng Pilipinas: <a href="https://www.bsp.gov.ph/statistics/external/Table%2011.pdf" target="_blank" rel="noopener">OF cash remittances by country (Table 11)</a>, <a href="https://www.bsp.gov.ph/Media_and_Research/Primers%20Faqs/exchange.pdf" target="_blank" rel="noopener">exchange-rate primer</a>, <a href="https://www.bsp.gov.ph/PaymentAndSettlement/FAQ_Instapay.pdf" target="_blank" rel="noopener">InstaPay FAQ</a>, <a href="https://www.bsp.gov.ph/PaymentAndSettlement/FAQs_3MBS_of_the_PESONet.pdf" target="_blank" rel="noopener">PESONet FAQ</a>, <a href="https://www.bsp.gov.ph/Lists/Download%20Section/Attachments/118/faqfxreg.pdf" target="_blank" rel="noopener">foreign-exchange FAQ</a>, <a href="https://www.bsp.gov.ph/Pages/Regulations/BankingLaws/RA9194.aspx" target="_blank" rel="noopener">Republic Act 9194</a> and <a href="https://www.bsp.gov.ph/Regulations/Banking%20Laws/RA6426.pdf" target="_blank" rel="noopener">Republic Act 6426</a>. US rules: <a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill" target="_blank" rel="noopener">IRS</a> and <a href="https://www.consumerfinance.gov/ask-cfpb/what-are-my-rights-when-sending-money-internationally-en-1161/" target="_blank" rel="noopener">CFPB</a>. Providers' own pages: <a href="https://www.remitly.com/us/en/philippines" target="_blank" rel="noopener noreferrer nofollow">Remitly</a>, <a href="https://www.xoom.com/philippines/send-money" target="_blank" rel="noopener noreferrer nofollow">Xoom</a>, <a href="https://www.westernunion.com/us/en/send-money-to-philippines.html" target="_blank" rel="noopener noreferrer nofollow">Western Union</a>, <a href="https://www.worldremit.com/en-us/philippines" target="_blank" rel="noopener noreferrer nofollow">WorldRemit</a>, <a href="https://wise.com/help/articles/2932333/guide-to-php-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise</a>, <a href="https://gcash.com/terms-and-conditions" target="_blank" rel="noopener noreferrer nofollow">GCash terms</a> and <a href="https://www.maya.ph/account-limit" target="_blank" rel="noopener noreferrer nofollow">Maya account limits</a>. GCash's help-centre page of peso limits refused automated access, so its figures are not printed here; the limit shown in the recipient's app is the one that applies. Providers change their pages without notice.</p>`,
+  },
+],
     faqs: [
-      {
-        question: "What is the cheapest way to send money to the Philippines from the US?",
-        answer:
-          "The provider that actually delivered the most on USD to PHP was {{CORRIDOR_LEADER:USD:PHP}}. Wise says it uses the mid-market rate; we measure its median margin at {{AVG_MARKUP_PCT:wise}} on top of its visible fee. On $1,000 today {{BEST_PROVIDER:USD:PHP:1000}} delivers the most, and on $5,000 {{BEST_PROVIDER:USD:PHP:5000}}.",
-      },
-      {
-        question: "Can I send money directly to GCash from the US?",
-        answer:
-          "Yes. Remitly, WorldRemit, and several other providers support instant transfers to GCash wallets. You just need the recipient's GCash-registered mobile number. Delivery is typically within seconds.",
-      },
-      {
-        question: "How long does it take to send money to the Philippines?",
-        answer:
-          "GCash and Maya transfers arrive instantly. Bank deposits to major banks (BDO, BPI, Metrobank) take minutes to 1 business day. Cash pickup at Cebuana Lhuillier or M Lhuillier is usually available within minutes.",
-      },
-      {
-        question: "How much can a GCash wallet receive in a month?",
-        answer:
-          "It depends on the recipient's profile: ₱5,000 a month on a Basic (unverified) profile, ₱100,000 once Fully Verified, and more on GCash Plus or Platinum. The limit is cumulative across every incoming transfer, from any sender, so confirm the tier and what has already arrived this month before a large transfer.",
-      },
-      {
-        question: "What are the top banks in the Philippines for receiving money?",
-        answer:
-          "BDO Unibank, BPI, Metrobank, Landbank, PNB, and UnionBank are the largest banks. BDO and BPI process incoming transfers fastest. All major banks accept international remittances via SWIFT transfers and partnered services.",
-      },
-    ],
+  {
+    question: "What is the cheapest way to send money to the Philippines from the US?",
+    answer:
+      "The cheapest service for a transfer is the one that delivers the most pesos after its fee and exchange rate, and that can change between our quote collections. On {{QUOTE_DATE}}, among the {{ROUTE_PROVIDERS:USD:PHP}} we compare on this route, the top payout for $1,000 was {{BEST_RECEIVE:USD:PHP:1000}}, from {{BEST_PROVIDER:USD:PHP:1000}}. For $100 it was {{BEST_RECEIVE:USD:PHP:100}}, from {{BEST_PROVIDER:USD:PHP:100}}. On $1,000 the top payout beat the lowest by {{SPREAD:USD:PHP:1000}}. A cash pickup or wallet payout can be priced differently from a bank deposit, so compare for the method your recipient will use.",
+  },
+  {
+    question: "Can I send money from the US to a GCash or Maya wallet?",
+    answer:
+      "Yes. Remitly names GCash and Maya among its wallet payouts, Xoom lists GCash and PayMaya, Western Union names GCash and Maya, and Wise sends PHP to GCash or Maya. You need the recipient's name and the mobile number the wallet is registered to. Wise allows up to ₱50,000 per wallet transfer and Western Union up to ₱5,000, and the wallet's own limits apply on top: GCash gives unverified accounts lower limits, so ask the recipient to confirm their account is verified first.",
+  },
+  {
+    question: "How long does it take to send money to the Philippines?",
+    answer:
+      "Inside the Philippines, InstaPay credits pesos almost instantly, around the clock, up to ₱50,000 per transfer, while PESONet has no limit but settles in batches on banking days. Wise says PHP transfers are instant up to ₱50,000 and larger ones usually take 1–2 working days; in the Wise estimates we archived, a $1,000 USD to PHP transfer had a median promise of {{SPEED_PHP_LARGE_MEDIAN:USD}}. Xoom says its bank deposits typically arrive in minutes at BDO, Metrobank and PNB and in hours at other banks.",
+  },
+  {
+    question: "What details do I need to send money to a bank account in the Philippines?",
+    answer:
+      "The recipient's full name, the name of their bank and their account number; Wise expects an account number of 6 to 18 digits. A wire from a US bank also needs the receiving bank's SWIFT code, such as BNORPHMM for BDO Unibank or BOPIPHMM for Bank of the Philippine Islands. For a GCash or Maya payout you need the name and the wallet's mobile number instead.",
+  },
+  {
+    question: "Is there a limit on how much money can be sent to the Philippines?",
+    answer:
+      "The Philippine central bank requires no approval for money coming in; it is subject to the bank's know-your-customer checks and anti-money-laundering law. Banks and other covered institutions report cash or equivalent transactions above ₱500,000 in one banking day to the Anti-Money Laundering Council, which is a report, not a cap. The limits you will meet are your provider's sending limit and, for wallet payouts, the wallet's own limits, which are lower for unverified GCash and Basic Maya accounts.",
+  },
+  {
+    question: "Do I pay the 1% US remittance tax when sending money to the Philippines?",
+    answer:
+      "Only if you pay for the transfer with cash, a money order, a cashier's check or a similar physical instrument. The IRS says the 1% tax applies to remittances sent from the United States from 1 January 2026 when the sender provides one of those. Funding the transfer from a bank account or card is not on that list.",
+  },
+],
     relatedSlugs: ["business-payments-usa-to-philippines", "fastest-way-to-send-money-internationally", "send-money-to-pakistan-guide", "send-money-to-vietnam-guide", "send-money-usa-to-mexico-cost-guide"], // pinned 2026-10-09: QA-9 retitles reshuffled the auto top-up (rule 3)
   },
   // ============================
@@ -14754,122 +14726,165 @@ const rawBlogPosts: BlogPost[] = [
   // ============================
   {
     slug: "revolut-foreign-transaction-fees-2026",
+    metaTitle: "Revolut Foreign Transaction Fees 2026: Charges Abroad",
     title: "Revolut Foreign Transaction Fees Explained (2026)",
     metaDescription:
-      "Complete guide to Revolut foreign transaction fees in 2026. Weekday vs weekend markups, FX limits by plan, card fees abroad, and how to avoid hidden costs.",
+      "Does Revolut charge fees abroad? No card foreign transaction fee, but weekend, fair usage and ATM fees apply by plan. UK, US and EU, from Revolut's own pages.",
     excerpt:
-      "Revolut is famous for 'zero fee' foreign exchange — but there are hidden fees most users miss. We break down weekday vs weekend markups, plan limits, and how to use Revolut abroad without surprises.",
+      "Revolut adds no separate foreign transaction fee to card payments abroad, but its weekend fee, monthly exchange allowance and ATM allowance depend on your plan and your country. Every fee here is read from Revolut's own fee schedules and help pages for the UK, the US and Germany.",
     category: "Reviews",
-    readTime: "9 min read",
+    readTime: "12 min read",
     publishedAt: "2026-04-16",
-    updatedAt: "2026-10-18",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Revolut", "foreign transaction fees", "currency exchange", "travel money", "card fees"],
     featuredImage: "/images/blog/revolut-fx-fees.jpg",
     sections: [
       {
         heading: "Does Revolut Charge Foreign Transaction Fees?",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/revolut">Revolut</a> charges <strong>no separate foreign transaction fee on card payments abroad</strong>: it converts at its own Revolut exchange rate and, on weekdays within your plan's monthly limit, adds no exchange fee on top. What you can pay depends on your plan: (1) a <strong>weekend exchange fee</strong> of 1% on Standard and 0.5% on Plus (none on Premium, Metal or Ultra), (2) a <strong>monthly fair usage limit</strong> of £1,000 on Standard and £3,000 on Plus (no limit on Premium, Metal or Ultra), (3) a <strong>fair usage fee</strong> above that limit of 1% on Standard and 0.5% on Plus, and (4) <strong>ATM fees</strong> of 2% (minimum £1) once you pass the free allowance, which on Standard is 5 withdrawals or £200 a month. Spend on weekdays and stay under your plan's limit, and Revolut adds no fee of its own.</p></div>
-<p>Revolut is one of the most popular money apps for travelers and expats. The "no fees" marketing is mostly true — but the details matter. Here's exactly when you pay and when you don't.</p>
-<p class="text-sm"><strong>Where these figures come from.</strong> The plan prices, exchange limits, weekend fees and ATM allowances below are Revolut's UK figures, read from its plan comparison page, fee schedules and help centre on 18 October 2026. Revolut changes these without notice and they differ by country of registration, so check the fee schedule inside your own app before relying on a number here. Trustpilot: {{TRUSTPILOT:revolut}}.</p>
-<p class="text-sm">Card FX is separate from <em>sending</em> money, which is what we measure directly. On the Revolut transfers we price, its exchange-rate markup is {{AVG_MARKUP:revolut}}, its all-in cost on a 1,000-unit transfer averages {{AVGCOST:revolut}} across the {{COSTCORRIDORS:revolut}} corridors in our cost index, and it is cheapest on {{LEADS:revolut}} (<a href="/provider-consistency">how we measure that</a>). If you are moving money to someone else's account rather than spending on card, compare it against <a href="/companies/wise">Wise</a> and the rest on your <a href="/send-money">actual corridor</a>.</p>`,
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> No. Revolut adds no separate foreign transaction fee to card payments abroad: the cost is in the currency exchange behind each payment. On weekdays, within your plan's monthly exchange allowance, Revolut converts at its own exchange rate and adds no exchange fee on top. You pay extra in three cases. In the UK, these are: exchanging above the allowance (1% over £1,000 a month on Standard, 0.5% over £3,000 on Plus); exchanging at the weekend on those two plans (1% on Standard, 0.5% on Plus, from 17:00 Friday to 18:00 Sunday New York time); and ATM withdrawals past your free allowance (2%, minimum £1, after 5 withdrawals or £200 a month on Standard). Premium, Metal and Ultra pay no weekend or fair usage fee in the UK. US plans differ: Standard pays 0.5% above $1,000 in a rolling 30 days and 1% at weekends.</p></div>
+<p>Those figures come from Revolut's own fee schedules, cardholder agreement and help centre for the UK, the US and Germany, read on 13 December 2026 (sources at the end). Revolut sets fees country by country and changes them, so the figures in your app, under <strong>Your plan</strong> or <strong>Your limits</strong>, are the ones that apply to you.</p>
+<p><strong>"No fee" does not mean the mid-market rate.</strong> Revolut's UK fee schedule says it uses "our own Revolut exchange rate", which "is set by us"; it does not promise the mid-market rate. On the international transfers we price, Revolut's markup over the mid-market rate is {{AVG_MARKUP:revolut}}. We measure transfers, not card payments, so read those figures as a guide to Revolut's rate rather than as a card fee. If you are paying someone abroad rather than spending on a card, compare Revolut on your route against the {{PROVIDER_COUNT}} providers we track on <a href="/send-money">our comparison</a>.</p>`,
       },
       {
-        heading: "The Weekend Markup: Revolut's Biggest Hidden Cost",
-        content: `<p>From <strong>17:00 Friday to 18:00 Sunday, US Eastern Time</strong> (22:00 Friday to 23:00 Sunday in the UK for most of the year), currency markets are closed and Revolut charges an extra fee on every exchange. How much depends on your plan:</p>
-<div class="table-wrapper"><table>
-<thead><tr><th>Plan</th><th>Weekend exchange fee</th></tr></thead>
+        heading: "Revolut Exchange Fees by Plan in the UK",
+        content: `<p>Revolut has five UK plans. Here is what each pays to spend or exchange in another currency:</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">Revolut UK: exchange and ATM fees by plan</h3>
+<table>
+<thead><tr><th>Plan</th><th>Price</th><th>Exchange allowance, Mon to Fri</th><th>Fee above it</th><th>Weekend fee</th><th>Free ATM withdrawals a month</th></tr></thead>
 <tbody>
-<tr><td>Standard</td><td><strong>1%</strong></td></tr>
-<tr><td>Plus</td><td><strong>0.5%</strong></td></tr>
-<tr><td>Premium, Metal, Ultra</td><td>No weekend fee</td></tr>
-</tbody></table></div>
-<p><strong>Example:</strong> at today's mid-market rate, €1,000 is worth about {{MID_RECEIVE:EUR:USD:1000}}. Exchange it on a Saturday and the weekend fee takes:</p>
+<tr><td><strong>Standard</strong></td><td>Free</td><td>£1,000 a month</td><td>1%</td><td>1%</td><td>5 withdrawals or £200</td></tr>
+<tr><td><strong>Plus</strong></td><td>£3.99 a month</td><td>£3,000 a month</td><td>0.5%</td><td>0.5%</td><td>£200</td></tr>
+<tr><td><strong>Premium</strong></td><td>£8.99 a month</td><td>No limit</td><td>None</td><td>None</td><td>£400</td></tr>
+<tr><td><strong>Metal</strong></td><td>£16.99 a month</td><td>No limit</td><td>None</td><td>None</td><td>£800</td></tr>
+<tr><td><strong>Ultra</strong></td><td>£60 a month</td><td>No limit</td><td>None</td><td>None</td><td>£2,000</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">From Revolut's UK plan comparison (copy of 26 November 2026), its help page on currency exchange fees and limits (copy of 9 December 2026) and its UK Standard fee schedule (updated 11 December 2025). Past the ATM allowance, Revolut charges 2% per withdrawal, minimum £1.</p>
+</div>
+<h3>What uses up the allowance</h3>
+<p>Revolut counts "all fiat currency, cryptocurrency, and commodity exchanges, including exchanges made automatically at the time of a transaction". A card payment in euros from a pound balance therefore uses the allowance just as an in-app exchange does. Revolut's own example: a Standard customer who exchanges £500 of currency, £300 of crypto and £200 of commodities in a month has reached the £1,000 limit, and further exchanges carry the 1% fair usage fee. The allowance resets each rolling month, and the app shows your usage and reset date under Your plan.</p>
+<p><strong>Example:</strong> exchange £5,000 in a month on weekdays.</p>
 <ul>
-<li><strong>Standard (1%):</strong> about {{MID_RECEIVE:EUR:USD:10}}, leaving roughly {{MID_RECEIVE:EUR:USD:990}}</li>
-<li><strong>Plus (0.5%):</strong> about {{MID_RECEIVE:EUR:USD:5}}, leaving roughly {{MID_RECEIVE:EUR:USD:995}}</li>
-<li><strong>Premium, Metal, Ultra:</strong> nothing extra</li>
+<li><strong>Standard:</strong> the first £1,000 is inside the allowance; 1% on the other £4,000 is £40.</li>
+<li><strong>Plus:</strong> the first £3,000 is inside the allowance; 0.5% on the other £2,000 is £10.</li>
+<li><strong>Premium, Metal, Ultra:</strong> no fair usage fee.</li>
 </ul>
-<p>On Standard or Plus, exchange on a weekday. If you know you'll spend abroad over a weekend, top up your foreign currency balance during the week: a card payment taken from a balance you already hold needs no exchange, so no weekend fee applies.</p>`,
+<p>On exchange fees alone, Plus (£3.99) costs less than Standard once you would go about £400 over Standard's £1,000 allowance. Premium (£8.99) costs less than Plus once you exchange more than about £4,000 a month. Weekend exchanges tilt both comparisons further toward the paid plans.</p>
+<h3>When you see the cost</h3>
+<p>For an exchange you make in the app, Revolut shows "the rate, any fee and the total cost" before you confirm. A card payment in a currency you do not hold is converted in real time, so the fee schedule says the breakdown appears afterwards, in the transaction. Revolut's UK help page adds that there are "no currency exchange fees on credit card spending, including on weekends", which applies to Revolut's credit card, not its debit card.</p>`,
       },
       {
-        heading: "Monthly FX Limits by Plan",
-        content: `<p>Standard and Plus come with a monthly <strong>fair usage limit</strong> on exchanges. Go over it and Revolut charges a fair usage fee on the excess; Premium, Metal and Ultra have no limit. The limit resets each rolling month and counts currency, crypto and commodity exchanges together, including the conversion behind a card payment in a currency you don't hold.</p>
-<div class="table-wrapper"><table>
-<thead><tr><th>Plan</th><th>Monthly Price</th><th>Fair Usage Limit</th><th>Fee Above the Limit</th></tr></thead>
-<tbody>
-<tr><td><strong>Standard</strong> (free)</td><td>£0</td><td>£1,000</td><td>1%</td></tr>
-<tr><td><strong>Plus</strong></td><td>£3.99</td><td>£3,000</td><td>0.5%</td></tr>
-<tr><td><strong>Premium</strong></td><td>£8.99</td><td>No limit</td><td>None</td></tr>
-<tr><td><strong>Metal</strong></td><td>£16.99</td><td>No limit</td><td>None</td></tr>
-<tr><td><strong>Ultra</strong></td><td>£60</td><td>No limit</td><td>None</td></tr>
-</tbody></table></div>
-<p><strong>Example:</strong> exchange £5,000 in a month.</p>
+        heading: "Revolut's Weekend Fee: Hours and Amounts",
+        content: `<p>Revolut charges extra on exchanges while currency markets are closed: <strong>from 17:00 Friday to 18:00 Sunday, Eastern Time</strong> (New York). In the UK that is 22:00 Friday to 23:00 Sunday for most of the year. For about three weeks in March and one week at the turn of October and November, when US and UK clocks change on different dates, it is an hour earlier. In Central Europe the window runs from 23:00 Friday to midnight on Sunday.</p>
 <ul>
-<li>Standard: the first £1,000 is within the limit; 1% on the other £4,000 = £40</li>
-<li>Plus: the first £3,000 is within the limit; 0.5% on the other £2,000 = £10</li>
-<li>Premium, Metal, Ultra: no fair usage fee</li>
+<li><strong>UK and Germany:</strong> 1% on Standard, 0.5% on Plus, nothing on Premium, Metal or Ultra.</li>
+<li><strong>US:</strong> 1% on Standard. Premium and Metal have paid no fee outside market hours since 22 April 2025.</li>
 </ul>
-<p>On exchange fees alone, Plus (£3.99) pays for itself once a Standard user would go about £400 over the £1,000 limit, and Premium (£8.99) costs less than Plus once you exchange more than about £4,000 a month. Weekend fees tilt it further toward the paid plans.</p>`,
+<p>The fee applies to "all exchanges made on the weekend", and that includes card spending. Revolut's own list of fee triggers includes "a transaction that forces an exchange on the weekend", so a Saturday card payment in a currency you don't hold is charged, and so is cash from an ATM abroad. Revolut's help page on dynamic currency conversion says "ATM withdrawals and conversions are subject to fair-usage limits … and weekend markups". The fee also stacks: Revolut's UK plan page says the fair usage fee is charged "in addition to regular fees or weekend mark-ups". A Standard customer past the allowance at the weekend therefore pays both.</p>
+<p><strong>Example:</strong> convert £500 on a Saturday. Standard pays £5 (1%), Plus pays £2.50 (0.5%), and Premium, Metal and Ultra pay nothing extra.</p>
+<p><strong>How to avoid it:</strong> exchange into the currency you need before Friday evening, then spend from that balance. Revolut says that "if you have enough of the local currency, you shouldn't be charged any additional fees for exchanges by Revolut". Don't over-buy, though: Revolut also warns that exchanging unused money back to your main currency may carry fees.</p>
+<p>Whether transfer prices in general rise at weekends, across all providers and not just Revolut's plan fee, is a different question. Our <a href="/guides/best-day-to-send-money-abroad">day-of-week study</a> measures that.</p>`,
       },
       {
-        heading: "ATM Withdrawal Fees Abroad",
-        content: `<div class="table-wrapper"><table>
-<thead><tr><th>Plan</th><th>Free Each Rolling Month</th><th>Over Limit</th></tr></thead>
+        heading: "Revolut Charges Abroad for US Customers",
+        content: `<p>Revolut's US plans are Standard, Premium and Metal; the US plan page offers no Plus or Ultra. US fees are set out in the Revolut Prepaid Cardholder Agreement (effective 30 April 2026) and the plan fee pages.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">Revolut US: exchange and ATM fees by plan</h3>
+<table>
+<thead><tr><th>Plan</th><th>Price</th><th>Exchange allowance, rolling 30 days</th><th>Fee above it</th><th>Fee outside market hours</th><th>Out-of-network ATM</th></tr></thead>
 <tbody>
-<tr><td>Standard</td><td>5 withdrawals or £200, whichever comes first</td><td>2% (min £1)</td></tr>
-<tr><td>Plus</td><td>£200</td><td>2% (min £1)</td></tr>
-<tr><td>Premium</td><td>£400</td><td>2% (min £1)</td></tr>
-<tr><td>Metal</td><td>£800</td><td>2% (min £1)</td></tr>
-<tr><td>Ultra</td><td>£2,000</td><td>2% (min £1)</td></tr>
-</tbody></table></div>
-<p>Withdrawing £500 at an ATM abroad on Standard = £200 free + £6 fee on the excess. Use card payments instead whenever possible.</p>`,
+<tr><td><strong>Standard</strong></td><td>$0</td><td>$1,000</td><td>0.5%</td><td>1%</td><td>Up to 2% of each withdrawal</td></tr>
+<tr><td><strong>Premium</strong></td><td>$9.99 a month</td><td>$10,000</td><td>0.5%</td><td>None</td><td>Free to $800 a month, then 2%</td></tr>
+<tr><td><strong>Metal</strong></td><td>$16.99 a month</td><td>Unlimited</td><td>None</td><td>None</td><td>Free to $1,200 a month, then 2%</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">From Revolut's US Cardholder Agreement, Schedule A (effective 30 April 2026), its Standard and Metal fee schedules (updated 30 April 2026), its Premium fee schedule (updated 18 November 2025) and its US plan comparison (copy of 13 November 2026). Market hours are every hour except 5:00 pm Friday to 6:00 pm Sunday, Eastern Time. In-network (Allpoint) ATMs carry no Revolut fee on any plan.</p>
+</div>
+<p>The US agreement lists no per-purchase fee ("Per purchase $0.00" on every plan). During market hours, the Standard fee schedule charges "All currencies: No fee". When you pay by card in another currency, the agreement says the card network may convert it at a wholesale-market or government rate, "plus or minus any adjustment determined by us". Its foreign-exchange fees are the out-of-hours fee and the 0.5% fee on exchanges above your allowance.</p>
+<p>At an ATM outside the Allpoint network, Revolut's fee schedules warn that "you may be charged a fee by the ATM operator or any network used", on top of any Revolut fee.</p>`,
       },
       {
-        heading: "Revolut vs Traditional Bank Card Abroad",
-        content: `<p>Here's a real comparison. Spending £1,000 on a 2-week vacation in Spain (€, weekday):</p>
-<div class="table-wrapper"><table>
-<thead><tr><th>Provider</th><th>FX Markup</th><th>Card Fee</th><th>ATM Fee</th><th>Total Cost</th></tr></thead>
+        heading: "Revolut Fees in the EU Vary by Country",
+        content: `<p>Inside the EU, the same plan can carry different fees in different countries, and even depend on which Revolut entity holds your account. Germany shows how:</p>
+<ul>
+<li><strong>Fair usage:</strong> Standard pays 0.5% on exchanges above €1,000 a month. Plus pays 0.5% above €1,000 if your account is with Revolut Bank UAB, or above €3,000 if it is with Revolut's German branch. Premium, Metal and Ultra pay no fair usage fee.</li>
+<li><strong>Weekends:</strong> 1% on Standard and 0.5% on Plus, from 17:00 Friday to 18:00 Sunday Eastern Time. Premium, Metal and Ultra pay nothing extra.</li>
+<li><strong>ATMs:</strong> free up to €200 or 5 withdrawals a month on Standard, €200 on Plus, €400 on Premium, €800 on Metal and €2,000 on Ultra, then 2% per withdrawal, minimum €1.</li>
+</ul>
+<p>Ireland differs on the first point: Revolut's Irish plan page (March 2026) put Standard's fair usage fee at 1% above €1,000, not 0.5%. If you bank with Revolut anywhere in the EU, read the figure in your own app before relying on any published table, this one included.</p>`,
+      },
+      {
+        heading: "Revolut ATM Withdrawal Fees Abroad",
+        content: `<p>Cash costs more than card payments on every Revolut plan once you pass the monthly allowance (see the plan tables above). In the UK, the fee past the allowance is 2% of each withdrawal with a £1 minimum, so small withdrawals cost the most:</p>
+<ul>
+<li>A £100 withdrawal past the allowance costs £2 (2%).</li>
+<li>A £20 withdrawal past the allowance costs the £1 minimum, which is 5% of the cash.</li>
+</ul>
+<p>On Standard, the allowance is used up by whichever comes first, 5 withdrawals or £200, so five small withdrawals end it as surely as one large one. Cash in another currency is also an exchange, so it uses your exchange allowance and attracts the weekend fee on Standard and Plus.</p>
+<p><strong>Decline the ATM's conversion.</strong> If a machine offers to charge you in your home currency, Revolut's help centre says to choose the local currency: "If you choose 'With conversion', the ATM provider can apply their own exchange rate." The same applies at card terminals and online checkouts. Revolut's advice is to "choose to pay in the local currency and reject any exchanges".</p>
+<p>For comparison, Wise's UK card gives "free withdrawals each month up to a total of 250 GBP" and then charges 2.69% "only to the amount in excess of that 250 GBP allowance".</p>`,
+      },
+      {
+        heading: "Exotic Currencies: Does Revolut Charge More?",
+        content: `<p>Revolut's current UK and US personal fee schedules publish no separate surcharge for less-traded currencies. They word it differently:</p>
+<ul>
+<li><strong>UK:</strong> the exchange fee "is a variable fee … depending on the parameters of your exchange (like what you are exchanging and when)". The app shows it before an in-app exchange.</li>
+<li><strong>US:</strong> the Standard fee schedule lists "All currencies: No fee" during market hours and 1% outside them. The cardholder agreement names "rare currency" among the things that can add fees to a transfer, without giving a figure.</li>
+</ul>
+<p>Before converting into a currency such as Thai baht or Turkish lira, start the exchange in the app: it shows the rate and any fee before you confirm. For card payments, check the breakdown on the transaction afterwards.</p>`,
+      },
+      {
+        heading: "Revolut vs Wise vs a Bank Card Abroad",
+        content: `<div class="blog-table-box">
+<h3 style="margin-top: 0;">Spending abroad: what each card charges</h3>
+<table>
+<thead><tr><th>Card</th><th>Fee on a foreign-currency card payment</th><th>Exchange rate used</th><th>Cash abroad</th></tr></thead>
 <tbody>
-<tr><td><strong>Revolut Standard</strong></td><td>No added fee (Revolut rate)</td><td>0%</td><td>0% (first 5 withdrawals or £200)</td><td><strong>£0 in fees</strong></td></tr>
-<tr><td><strong><a href="/companies/wise">Wise</a> debit card</strong></td><td>0.35-0.5%</td><td>0%</td><td>£1.50 per ATM</td><td>£3-5</td></tr>
-<tr><td>Typical UK bank debit card</td><td>2.99%</td><td>£1 per transaction</td><td>£4 + 2.99%</td><td>£35-50</td></tr>
-<tr><td>Typical UK credit card</td><td>2.99%</td><td>0%</td><td>5% cash advance</td><td>£30-40</td></tr>
-</tbody></table></div>
-<p><strong>Verdict:</strong> For under £1,000 a month of weekday spending, Revolut Standard adds no fee of its own, against the 2.99% non-sterling fee typical of UK bank cards. Wise is a close alternative and often cleaner for business use.</p>`,
+<tr><td><strong>Revolut Standard</strong> (UK)</td><td>None on weekdays within £1,000 a month; 1% at weekends and 1% above the allowance (both can apply)</td><td>Revolut's own rate, "set by us"</td><td>5 withdrawals or £200 a month free, then 2% (minimum £1)</td></tr>
+<tr><td><strong>Wise card</strong> (UK)</td><td>Free from a balance you hold; a conversion fee if you don't</td><td>Wise says it spends at the mid-market rate with no markup</td><td>£250 a month free, then 2.69% on the excess</td></tr>
+<tr><td><strong>Barclays debit card</strong> (UK)</td><td>2.99% non-sterling transaction fee</td><td>Visa's reference rate</td><td>2.99% on cash withdrawals</td></tr>
+<tr><td><strong>Chase debit card</strong> (US)</td><td>3% Foreign Exchange Rate Adjustment</td><td>Not stated in the fee schedule</td><td>3%, plus $5 per withdrawal at a non-Chase ATM outside the US</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">Read 13 December 2026 from each provider's own pages: Revolut's UK fee schedule and plan comparison, <a href="https://wise.com/gb/pricing/card-fees" target="_blank" rel="noopener noreferrer nofollow">Wise card fees (UK)</a>, <a href="https://www.barclays.co.uk/content/dam/documents/personal/current-accounts/barclays-tariff-for-personal-customers.pdf" target="_blank" rel="noopener noreferrer nofollow">Barclays tariff for personal customers</a> (correct as at 1 June 2025) and <a href="https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf" target="_blank" rel="noopener noreferrer nofollow">Chase Additional Banking Services and Fees</a> (effective 15 November 2026). Chase waives the 3% on its Premier Plus and Private Client checking accounts.</p>
+</div>
+<p>A UK Standard customer spending £1,000 abroad on weekdays pays no Revolut fee. A Barclays debit card adds 2.99%, or £29.90, before any difference in the exchange rate each card uses. The picture changes once you pass Revolut's allowance or spend at the weekend, when Standard's 1% applies.</p>
+<p>On rates, both specialists price against the market, and we can measure them on the international transfers we collect every {{REFRESH_HOURS}} hours. Revolut's rate sits a median {{AVG_MARKUP_PCT:revolut}} from mid-market. Wise says it adds no markup and charges a separate fee; we measure its rate at a median {{AVG_MARKUP_PCT:wise}}. How we calculate a markup is in <a href="/guides/exchange-rate-markup-explained">our markup explainer</a>. For the two providers side by side, see our <a href="/compare/wise-vs-revolut">Wise vs Revolut comparison</a>; for how multi-currency accounts price conversions, see <a href="/guides/multi-currency-accounts-exchange-rates">multi-currency account exchange rates</a>. Revolut's Trustpilot rating is {{TRUSTPILOT:revolut}} (collected {{RATINGS_DATE}}).</p>`,
       },
       {
-        heading: "How to Use Revolut Abroad Without Fees",
+        heading: "How to Avoid Revolut Fees When You Travel",
         content: `<ol>
-<li><strong>Convert on weekdays (Standard and Plus).</strong> Exchanges from 17:00 Friday to 18:00 Sunday, US Eastern Time, cost 1% extra on Standard and 0.5% on Plus. Premium, Metal and Ultra pay no weekend fee.</li>
-<li><strong>Know your plan's FX limit.</strong> Standard = £1,000/month. If you're exchanging more, upgrade to Plus (£3,000 for £3.99/month) — it pays for itself at £400+ of overage.</li>
-<li><strong>Use card payments, not ATMs.</strong> ATM withdrawals are free only up to your plan's monthly allowance; card payments have no such allowance. On Standard and Plus, the conversion behind a card payment still counts toward your exchange limit.</li>
-<li><strong>Top up in bulk.</strong> If you know you're traveling for 2 weeks in Japan, convert £1,000 to JPY on a Wednesday before the trip. Spend from the JPY balance on the card.</li>
-<li><strong>Check the rate before you exchange.</strong> The app shows the rate, any fee and the total cost before you confirm an exchange. Compare that rate with the mid-market rate; on Standard or Plus at a weekend, the extra fee shows up here.</li>
-<li><strong>Avoid DCC (Dynamic Currency Conversion).</strong> If an ATM or card terminal asks "Do you want to pay in GBP or EUR?" — always choose the <strong>local currency (EUR)</strong>. If you choose GBP, the merchant converts at a terrible rate.</li>
+<li><strong>Pay in the local currency.</strong> Decline any offer at a terminal, ATM or checkout to charge you in your home currency. Revolut's advice is to "reject any exchanges" offered there.</li>
+<li><strong>On Standard or Plus, exchange before the weekend.</strong> Convert what you need before 17:00 Friday New York time (22:00 UK for most of the year), then spend from that balance.</li>
+<li><strong>Watch your allowance.</strong> Card payments in a currency you don't hold count toward it. Check Your plan in the app before a big purchase abroad; the allowance resets on a rolling month, or a rolling 30 days in the US.</li>
+<li><strong>Take out cash less often.</strong> Standard's allowance ends after 5 withdrawals, and the £1 minimum fee makes small withdrawals the dearest.</li>
+<li><strong>In the US, use Allpoint ATMs.</strong> They carry no Revolut fee on any plan, and other ATMs may add the operator's own charge.</li>
+<li><strong>Don't over-convert.</strong> Revolut warns that exchanging unused money back may carry fees.</li>
+<li><strong>Choose the plan on arithmetic.</strong> On UK exchange fees alone, Plus pays for itself once you would go about £400 over Standard's allowance, and Premium beats Plus above about £4,000 a month. The paid plans' other benefits are a separate decision.</li>
 </ol>`,
       },
       {
-        heading: "Revolut vs Wise: Which Is Better for International Fees?",
-        content: `<p>Both are excellent, but they're optimized for different use cases:</p>
-<ul>
-<li><strong>Revolut wins for:</strong> Travel card spending, multi-currency wallet holding, digital nomads, anyone in Europe</li>
-<li><strong>Wise wins for:</strong> Large transfers, transparent mid-market rate (no weekend markup ever), business payments, holding USD with a real US routing number</li>
-</ul>
-<p>For a detailed comparison, see our <a href="/compare/wise-vs-revolut">Wise vs Revolut comparison</a>. Or compare with other providers in our <a href="/guides/best-money-transfer-apps-expats-2026">best apps for expats</a> guide.</p>`,
-      },
-      {
         heading: "Sources & Methodology",
-        content: `<p>Revolut's fees, limits and plan prices here are its UK figures, checked on 18 October 2026 against its <a href="https://www.revolut.com/en-GB/our-pricing-plans/" target="_blank" rel="noopener noreferrer nofollow">plan comparison</a>, its <a href="https://www.revolut.com/en-GB/legal/standard-fees/" target="_blank" rel="noopener noreferrer nofollow">Standard</a> and <a href="https://www.revolut.com/en-GB/legal/plus-fees/" target="_blank" rel="noopener noreferrer nofollow">Plus</a> fee schedules, and its help page on <a href="https://help.revolut.com/en-GB/help/wealth/exchanging-money/how-much-does-it-cost-to-make-an-exchange/will-i-be-charged-for-exchanging-foreign-currencies/" target="_blank" rel="noopener noreferrer nofollow">currency exchange fees and limits</a>. Comparison rates come from live provider APIs collected every 6 hours. <a href="/send-money">Compare live rates</a> from {{PROVIDER_COUNT}} providers.</p>`,
+        content: `<p>Revolut's website refuses automated requests, so its pages were read on 13 December 2026 in two ways. Its fee schedules and cardholder agreement came as the PDFs Revolut publishes. Its plan and help pages came from Internet Archive copies, whose capture dates are given below.</p>
+<ul>
+<li><strong>UK:</strong> <a href="https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_standard_80e14d41_2.9.0_1765469852_en.pdf" target="_blank" rel="noopener noreferrer nofollow">Personal Fees (Standard)</a>, updated 11 December 2025, linked from Revolut's <a href="https://www.revolut.com/en-GB/legal/standard-fees/" target="_blank" rel="noopener noreferrer nofollow">Standard fees page</a>. Also its <a href="https://www.revolut.com/en-GB/our-pricing-plans/" target="_blank" rel="noopener noreferrer nofollow">plan comparison</a> (copy of 26 November 2026) and these help pages: <a href="https://help.revolut.com/help/wealth/exchanging-money/how-much-does-it-cost-to-make-an-exchange/will-i-be-charged-for-exchanging-foreign-currencies/" target="_blank" rel="noopener noreferrer nofollow">currency exchange fees and limits</a> (copy of 9 December 2026), <a href="https://help.revolut.com/help/card-payments-withdrawals/spending-abroad-or-in-different-currencies/tips-for-spending-in-a-foreign-currency/" target="_blank" rel="noopener noreferrer nofollow">tips for spending in a foreign currency</a> (copy of 9 February 2026) and <a href="https://help.revolut.com/help/card-payments-withdrawals/getting-started-with-card-payments/what-is-dynamic-currency-conversion-dcc/" target="_blank" rel="noopener noreferrer nofollow">dynamic currency conversion</a> (copy of 8 February 2026).</li>
+<li><strong>US:</strong> <a href="https://assets.revolut.com/legal/terms/%5B2026.1%5D%20Revolut%20Consumer%20Prepaid%20Cardholder%20Agreement%20Effective%20April%2030%2C%202026.pdf" target="_blank" rel="noopener noreferrer nofollow">Revolut Prepaid Cardholder Agreement</a>, effective 30 April 2026, with its Schedule A of fees. Also the fee schedules for <a href="https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_standard_plan_afde4ab2_0.4.6_1777558351_en.pdf" target="_blank" rel="noopener noreferrer nofollow">Standard</a> (30 April 2026), <a href="https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_premium_plan_768ea881_0.5.5_1763478142_en.pdf" target="_blank" rel="noopener noreferrer nofollow">Premium</a> (18 November 2025) and <a href="https://cdn.revolut.com/terms_and_conditions/pdf/personal_fees_metal_e8d7f74c_1.5.6_1777571264_en.pdf" target="_blank" rel="noopener noreferrer nofollow">Metal</a> (30 April 2026), and the <a href="https://www.revolut.com/en-US/our-pricing-plans/" target="_blank" rel="noopener noreferrer nofollow">US plan comparison</a> (copy of 13 November 2026).</li>
+<li><strong>EU:</strong> Revolut's German <a href="https://help.revolut.com/en-DE/help/wealth/exchanging-money/how-much-does-it-cost-to-make-an-exchange/will-i-be-charged-for-exchanging-foreign-currencies/" target="_blank" rel="noopener noreferrer nofollow">currency exchange help page</a> (copy of 25 August 2026), its <a href="https://www.revolut.com/de-DE/our-pricing-plans/" target="_blank" rel="noopener noreferrer nofollow">German plan comparison</a> (copy of 30 October 2026) and its <a href="https://www.revolut.com/en-IE/our-pricing-plans/" target="_blank" rel="noopener noreferrer nofollow">Irish plan comparison</a> (copy of 15 March 2026).</li>
+<li><strong>Other cards:</strong> <a href="https://wise.com/gb/pricing/card-fees" target="_blank" rel="noopener noreferrer nofollow">Wise card fees (UK)</a>, <a href="https://www.barclays.co.uk/content/dam/documents/personal/current-accounts/barclays-tariff-for-personal-customers.pdf" target="_blank" rel="noopener noreferrer nofollow">Barclays tariff for personal customers</a> and <a href="https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf" target="_blank" rel="noopener noreferrer nofollow">Chase Additional Banking Services and Fees</a>.</li>
+</ul>
+<p>Measured figures (Revolut's and Wise's median markups) come from the international transfer quotes we collect every {{REFRESH_HOURS}} hours. They describe transfers, not card payments; <a href="/methodology">our methodology</a> explains how they are calculated. Revolut changes fees by country and without notice, so the fee shown in your app is the one that applies.</p>`,
       },
     ],
     faqs: [
-      { question: "Does Revolut charge foreign transaction fees on card payments?", answer: "No separate fee. Card payments abroad convert at Revolut's own exchange rate, with no exchange fee added on weekdays while you stay within your plan's monthly limit (£1,000 on Standard, £3,000 on Plus, none on Premium, Metal or Ultra). You can pay extra at weekends (1% on Standard, 0.5% on Plus), above the limit (the same rates), and on ATM withdrawals past your free allowance (2%, minimum £1)." },
-      { question: "When does Revolut apply the weekend markup?", answer: "From 17:00 Friday to 18:00 Sunday, US Eastern Time (22:00 Friday to 23:00 Sunday UK time for most of the year), while currency markets are closed. Standard customers pay 1% extra on every exchange in that window and Plus customers 0.5%; Premium, Metal and Ultra pay no weekend fee. On Standard or Plus, exchange on weekdays." },
-      { question: "What is the monthly FX limit on Revolut?", answer: "Standard: £1,000 a month, then a 1% fair usage fee. Plus: £3,000, then 0.5%. Premium, Metal and Ultra: no limit and no fair usage fee. The limit resets each rolling month and counts currency, crypto and commodity exchanges together." },
-      { question: "Is Revolut cheaper than Wise for card spending abroad?", answer: "For weekday card spending within your plan's limit, Revolut adds no fee of its own, while Wise charges a conversion fee (0.35-0.5%). Above the limit on Standard or Plus, or at weekends on those plans, Wise can work out cheaper. For transfers to someone else's account, compare both on your actual corridor: Wise uses the mid-market rate with no weekend fee." },
-      { question: "How much can I withdraw from ATMs with Revolut Standard?", answer: "5 withdrawals or £200 a rolling month, whichever comes first, with no Revolut fee. After that, 2% per withdrawal (minimum £1). Plus allows £200, Premium £400, Metal £800 and Ultra £2,000. Metal's extra £600 a month of free withdrawals is worth £12 at 2%, less than its £16.99 monthly fee, so it rarely pays for itself on ATM fees alone unless you make many small withdrawals." },
-      { question: "What is DCC and why should I avoid it?", answer: "DCC (Dynamic Currency Conversion) is when an ATM or card terminal asks 'Do you want to pay in your home currency or the local currency?' Always choose the LOCAL currency. If you choose your home currency, the merchant applies a terrible exchange rate (typically 3-8% worse) on top of any other fees. Let Revolut handle the conversion at its much better rate." },
+      { question: "Does Revolut charge foreign transaction fees?", answer: "No separate fee. A card payment abroad converts at Revolut's own exchange rate, with no exchange fee on weekdays while you stay within your plan's monthly allowance: £1,000 on Standard and £3,000 on Plus in the UK, none on Premium, Metal or Ultra. You pay extra at weekends on Standard (1%) and Plus (0.5%), above the allowance (1% on Standard, 0.5% on Plus), and on ATM withdrawals past your free allowance (2%, minimum £1)." },
+      { question: "Does Revolut charge fees abroad at the weekend?", answer: "On the cheaper plans, yes. From 17:00 Friday to 18:00 Sunday New York time (22:00 Friday to 23:00 Sunday UK time for most of the year), UK and German customers pay 1% on Standard and 0.5% on Plus on every exchange, including the conversion behind a card payment or ATM withdrawal in a currency they don't hold. Premium, Metal and Ultra pay nothing extra. In the US, Standard pays 1%; Premium and Metal pay nothing." },
+      { question: "What is Revolut's monthly exchange limit?", answer: "In the UK: £1,000 a month on Standard (then a 1% fair usage fee), £3,000 on Plus (then 0.5%), and no limit on Premium, Metal or Ultra. In the US: $1,000 over a rolling 30 days on Standard and $10,000 on Premium (then 0.5%), unlimited on Metal. In Germany, Standard pays 0.5% above €1,000. The limit covers currency, crypto and commodity exchanges together, including conversions at the moment of a card payment." },
+      { question: "How much does Revolut charge for ATM withdrawals abroad?", answer: "In the UK, Standard gets 5 withdrawals or £200 a month free (whichever comes first), Plus £200, Premium £400, Metal £800 and Ultra £2,000. After that Revolut charges 2% per withdrawal, minimum £1, so a £20 withdrawal costs £1. In the US, Allpoint ATMs carry no Revolut fee; other ATMs cost up to 2% on Standard, while Premium gets $800 and Metal $1,200 a month free." },
+      { question: "Is Revolut's exchange rate the mid-market rate?", answer: "Revolut does not say so. Its UK fee schedule describes 'our own Revolut exchange rate', which 'is set by us'. On the international transfers we price, Revolut's rate sits a median {{AVG_MARKUP_PCT:revolut}} from mid-market, against {{AVG_MARKUP_PCT:wise}} for Wise, which says it adds no markup and charges a separate fee. These are transfer measurements, not card payments." },
+      { question: "Is Revolut cheaper than a bank card abroad?", answer: "On published fees, for weekday spending within your allowance, yes: Revolut Standard adds no fee, while a Barclays debit card adds a 2.99% non-sterling transaction fee and a Chase debit card a 3% Foreign Exchange Rate Adjustment. Past the allowance or at the weekend, Revolut Standard adds 1% (2% when both apply), still below those bank fees. The exchange rate each card uses also differs, so compare the total on your statement." },
+      { question: "Should I pay in my home currency or the local currency with a Revolut card?", answer: "The local currency. Revolut's help centre says to choose the local currency and reject any conversion an ATM, card terminal or checkout offers, because if you accept, the ATM or merchant can apply its own exchange rate." },
     ],
     relatedSlugs: ["wise-vs-remitly-comparison", "best-money-transfer-apps", "best-money-transfer-apps-expats-2026", "multi-currency-accounts-exchange-rates", "exchange-rate-markup-explained", "how-to-buy-spacex-nvidia-stock-using-revolut"],
   },
@@ -17561,7 +17576,7 @@ const rawBlogPosts: BlogPost[] = [
 <li><strong>Check the mid-market benchmark.</strong> Our <a href="/exchange-rates">live exchange rates</a> show the real rate so you can see how close the top app sits to it.</li>
 <li><strong>Fund it the cheap way.</strong> Bank transfer is usually cheapest; a credit card adds a 1.5&ndash;3% surcharge that erases a good rate.</li>
 </ol>
-<p>If you want features weighed alongside price rather than a pure cost ranking, read <a href="/guides/best-money-transfer-services">best money transfer services</a>; for the app-by-app detail behind these picks, see our <a href="/guides/best-money-transfer-apps">money transfer app reviews</a>.</p>`,
+<p>For banks and large-transfer brokers measured beside the apps, read <a href="/guides/best-money-transfer-services">best money transfer services</a>; for the app-by-app detail behind these picks, see our <a href="/guides/best-money-transfer-apps">money transfer app reviews</a>.</p>`,
       },
       {
         heading: "Sources & Methodology",

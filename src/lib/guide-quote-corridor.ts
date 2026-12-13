@@ -72,7 +72,9 @@ const SLUG_CORRIDOR_OVERRIDES: Record<string, InlineQuoteCorridor> = {
   // 2027 best-apps ranking: show the live field on a top remittance route so
   // readers can see which app wins their transfer today, as the guide advises.
   // USD → PHP keeps it off USD → INR (used by the sibling 2027 guide).
-  "best-apps-to-send-money-abroad-2027": { from: "USD", to: "PHP", amount: 1000, heading: "Which app wins today? Live USD → PHP rates" },
+  // 2026-12-13: four guides injected the same USD → PHP $1,000 table; the
+  // Philippines guide keeps it, these two take routes no other guide shows.
+  "best-apps-to-send-money-abroad-2027": { from: "USD", to: "MXN", amount: 500, heading: "Which app wins today? Live USD → MXN rates" },
   // "How to choose the right app": a top US remittance route so readers can see
   // who wins their transfer today. USD → MXN keeps it off the sibling guides'
   // USD → INR / USD → PHP.
@@ -80,7 +82,7 @@ const SLUG_CORRIDOR_OVERRIDES: Record<string, InlineQuoteCorridor> = {
   // "How much will my family receive" — show the live payout field so readers
   // see the received amount the guide is about. USD → PHP keeps it off the
   // sibling guides' USD → INR / USD → MXN.
-  "how-much-money-will-my-family-receive": { from: "USD", to: "PHP", amount: 1000, heading: "See what your family receives: live USD → PHP" },
+  "how-much-money-will-my-family-receive": { from: "GBP", to: "INR", amount: 500, heading: "See what your family receives: live GBP → INR" },
   // "Is Wise the cheapest?" — the field on the route most of its readers send.
   // The widget shows the top rows only, so the heading must not promise Wise
   // is among them.

@@ -31,6 +31,7 @@
  */
 import { readFileSync, writeFileSync } from "fs";
 import path from "path";
+import { HIDDEN_PROVIDER_SLUGS } from "../src/data/providers";
 
 const INSIGHTS = path.join("src/data/scraped/rate-insights.json");
 const OUTPUT = path.join("src/data/scraped/corridor-leaders.json");
@@ -55,7 +56,12 @@ for (const [pair, insight] of Object.entries(raw)) {
   const pc = insight?.providerConsistency;
   if (!pc?.leaders?.length) continue;
   if (pc.contestedDays < MIN_CONTESTED_DAYS) { skippedThin++; continue; }
-  const top = pc.leaders[0];
+  // A hidden provider is never named as a route's leader (2026-12-13): Instarem,
+  // suspended since 2026-12-03 and hidden everywhere, was still "InstaReM, which
+  // led on 60 of the last 91 days" on USD→PHP in guides and corridor copy. The
+  // next leader's count was measured with every provider present, so it stays
+  // a true record ("led on N of the last 91 days"), only never a hidden name.
+  const top = pc.leaders.find((l) => !HIDDEN_PROVIDER_SLUGS.has(l.providerSlug));
   if (!top || top.wins <= 0) continue;
   out[pair] = {
     name: String(top.providerName ?? top.providerSlug),
