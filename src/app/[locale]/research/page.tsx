@@ -19,6 +19,7 @@ import { DELIVERY_SPEED, DELIVERY_TESTS, speedStudyFinding } from "@/lib/deliver
 import { offerStudy } from "@/lib/first-transfer-offers";
 import { PageByline } from "@/components/PageByline";
 import { EDITORIAL_AUTHOR_SLUG, pageUpdated } from "@/lib/content-dates";
+import { WRAPPED, WRAPPED_PATH, climber, day as wrappedDay, millions, topLeader } from "@/lib/wrapped";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
@@ -80,7 +81,19 @@ interface Study {
 const DAILY = "Recomputed from the quote archive on every collection and published daily.";
 const AT_PUBLISH = "Recomputed from the latest quotes each time the site is published, which is daily.";
 
+const wrappedTop = topLeader().top;
+const wrappedClimber = climber();
+
 const STUDIES: Study[] = [
+  {
+    title: `${WRAPPED.year} Wrapped: the year in money transfers`,
+    href: WRAPPED_PATH,
+    finding: `${wrappedTop.name} delivered the most on ${wrappedTop.sharePct}% of the route-days we compared in ${WRAPPED.year}, ${wrappedClimber.name} ${wrappedClimber.moreThanDoubled ? "more than doubled" : "grew"} its share of top payouts (${wrappedClimber.firstHalfPct}% to ${wrappedClimber.secondHalfPct}%), and on ${WRAPPED.rotation.otherThanUsualPct}% of route-days the top payout came from a provider other than the route's usual leader.`,
+    basis: `${millions(WRAPPED.scale.quotesRecorded)} quotes recorded every six hours from ${wrappedDay(WRAPPED.window.quotesFrom, true)} to ${wrappedDay(WRAPPED.window.to, true)}, one 100-unit transfer per route, provider and day after the comparison's integrity checks; mid-market closes for the calendar year; readers' choices as shares from Google Analytics.`,
+    dataAsOf: WRAPPED.window.to,
+    updates: "One edition a year, built by hand from the quote archive; this edition does not change.",
+    csv: "/data/wrapped-2026.csv",
+  },
   {
     title: "First-transfer offers: value and payback",
     href: "/guides/are-money-transfer-promotions-worth-it",

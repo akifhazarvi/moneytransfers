@@ -189,6 +189,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // describes, so it cannot drift from the studies.
     // The hub's content date; each study's data date is printed on its card.
     entry("research", pageUpdated("/research")),
+    entry("wrapped/2026", pageUpdated("/wrapped/2026")),
     // Transfer cost by amount (added Sep 6 2026). Every ranking on the site is
     // priced at $1,000; this measures what that hides from anyone sending $100,
     // which is most remittance senders. No $10,000 tier — only 11 providers

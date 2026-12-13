@@ -147,6 +147,8 @@ const ALWAYS_INDEXABLE_TOP = new Set<string>([
   "about", "contact", "methodology", "how-we-review", "editorial-policy",
   "privacy-policy", "terms", "cookies", "disclaimer", "corrections", "for-ai",
   "currency-converter",
+  // the year-in-review editions (/wrapped/2026): original research, one page a year
+  "wrapped",
 ]);
 const HUB_ONLY = new Set<string>([
   "send-money", "compare", "companies", "exchange-rates", "business",

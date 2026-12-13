@@ -83,7 +83,8 @@
     "build:corridor-manifest": "npx tsx scripts/build-corridor-render-manifest.ts",
     "check:middleware": "npx tsx scripts/check-middleware-bundle.ts",
     "build:corridor-recent-providers": "npx tsx scripts/build-corridor-recent-providers.ts",
-    "build:payout-gaps": "npx tsx scripts/build-payout-gaps.ts"
+    "build:payout-gaps": "npx tsx scripts/build-payout-gaps.ts",
+    "build:wrapped": "npx tsx scripts/build-wrapped.ts"
   },
   "dependencies": {
     "@react-email/components": "^1.0.12",

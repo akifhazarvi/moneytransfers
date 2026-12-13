@@ -813,6 +813,9 @@ export const GOOGLE_HIDDEN_ROUTES: ReadonlySet<string> = new Set<string>([
   // (Bing); released to Google the same day in batch 5 (owner decision), which
   // outranks this entry — kept so the record shows where it started.
   "/news/instarem-suspended-taptap-send-outage-2026",
+  // 2026-12-13 Wrapped 2026 (scripts/build-wrapped.ts): open to Bing from launch,
+  // hidden from Google until a release batch lists it (rule 17, owner decision).
+  "/wrapped/2026",
   // cash-out
   "/cash-out/brazil",
   "/cash-out/kenya",

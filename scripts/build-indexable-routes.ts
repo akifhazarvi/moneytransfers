@@ -56,6 +56,8 @@ const ALWAYS_INDEXABLE_TOP = new Set<string>([
   "about", "contact", "methodology", "how-we-review", "editorial-policy",
   "privacy-policy", "terms", "cookies", "disclaimer", "corrections", "for-ai",
   "currency-converter", "news",
+  // the year-in-review editions (/wrapped/2026): original research, one page a year
+  "wrapped",
 ]);
 
 /** Hubs whose children are NOT automatically exempt. */

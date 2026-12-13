@@ -477,3 +477,12 @@ export function trackGoReviewShown(provider: string, corridorStr: string, partne
 export function trackGoReviewContinue(provider: string, corridorStr: string, origin: "on_site" | "external") {
   dual("go_review_continue", { provider, corridor: corridorStr, origin });
 }
+
+// ═════════════════════════════════════════════════════════════════
+// Wrapped (/wrapped/<year>) — a finding shared or a headline copied
+// ═════════════════════════════════════════════════════════════════
+
+/** `card`: the finding's anchor id; `method`: native share sheet, or the link/headline copied. */
+export function trackWrappedShare(card: string, method: "share" | "copy") {
+  dual("wrapped_share", { card, method });
+}
