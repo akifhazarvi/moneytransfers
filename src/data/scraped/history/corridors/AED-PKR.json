@@ -6369,5 +6369,28 @@
         "receiveAmount": 6751.43
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "providers": {
+      "western-union": {
+        "rate": 75.252,
+        "fee": 15,
+        "markup": -0.02,
+        "receiveAmount": 6396.42
+      },
+      "paysend": {
+        "rate": 74.1915,
+        "fee": 9,
+        "markup": 1.4,
+        "receiveAmount": 6751.43
+      },
+      "remitly": {
+        "rate": 75.51,
+        "fee": 7,
+        "markup": -0.36,
+        "receiveAmount": 7022.43
+      }
+    }
   }
 ]

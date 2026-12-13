@@ -28316,5 +28316,118 @@
         "receiveAmount": 35236.91
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "providers": {
+      "moneygram": {
+        "rate": 357.039,
+        "fee": 0.99,
+        "markup": 0.1,
+        "receiveAmount": 35350.39
+      },
+      "hsbc": {
+        "rate": 344.793,
+        "fee": 20.47,
+        "markup": 3.5,
+        "receiveAmount": 27421.37
+      },
+      "skrill": {
+        "rate": 340.286,
+        "fee": 0,
+        "markup": 4.79,
+        "receiveAmount": 34028.62
+      },
+      "western-union": {
+        "rate": 355.436,
+        "fee": 1.99,
+        "markup": 0.55,
+        "receiveAmount": 34836.26
+      },
+      "ofx": {
+        "rate": 325.885,
+        "fee": 0,
+        "markup": 8.79,
+        "receiveAmount": 32588.55
+      },
+      "transfergo": {
+        "rate": 358.83,
+        "fee": 0,
+        "markup": -0.43,
+        "receiveAmount": 35883.02
+      },
+      "worldremit": {
+        "rate": 357.993,
+        "fee": 0.99,
+        "markup": -0.17,
+        "receiveAmount": 35444.92
+      },
+      "xe": {
+        "rate": 356.624,
+        "fee": 1.5,
+        "markup": 0.19,
+        "receiveAmount": 35127.48
+      },
+      "mukuru": {
+        "rate": 335.05,
+        "fee": 0,
+        "markup": 6.23,
+        "receiveAmount": 33505
+      },
+      "paysend": {
+        "rate": 354.292,
+        "fee": 1,
+        "markup": 0.84,
+        "receiveAmount": 35074.9
+      },
+      "sendwave": {
+        "rate": 357.993,
+        "fee": 1.99,
+        "markup": -0.19,
+        "receiveAmount": 35086.92
+      },
+      "remitly": {
+        "rate": 356.99,
+        "fee": 2.99,
+        "markup": 0.12,
+        "receiveAmount": 34631.6
+      },
+      "revolut": {
+        "rate": 355.084,
+        "fee": 1.5,
+        "markup": 0.62,
+        "receiveAmount": 34975.81
+      },
+      "ria": {
+        "rate": 360.55,
+        "fee": 1.5,
+        "markup": -0.88,
+        "receiveAmount": 35514.18
+      },
+      "taptap-send": {
+        "rate": 360,
+        "fee": 0.99,
+        "markup": -0.73,
+        "receiveAmount": 35643.6
+      },
+      "xoom": {
+        "rate": 349.159,
+        "fee": 0,
+        "markup": 2.31,
+        "receiveAmount": 34915.93
+      },
+      "nationwide": {
+        "rate": 346.06,
+        "fee": 15,
+        "markup": 3.17,
+        "receiveAmount": 29415.1
+      },
+      "wise": {
+        "rate": 357.155,
+        "fee": 1.34,
+        "markup": 0.07,
+        "receiveAmount": 35236.91
+      }
+    }
   }
 ]
