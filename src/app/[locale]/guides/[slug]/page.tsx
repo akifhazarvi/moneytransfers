@@ -20,6 +20,7 @@ import Breadcrumb from "@/components/Breadcrumb";
 import { formatLocalDate } from "@/lib/format-date";
 import { sanitizeHtml } from "@/lib/sanitize";
 import { renderDataTokens } from "@/lib/ratings-tokens";
+import { suspendedProvidersNamedIn } from "@/data/suspended-providers";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
 import { seoTitle, seoDescription } from "@/lib/seo-title";
@@ -216,6 +217,29 @@ export default async function BlogPostPage({ params }: Props) {
     inlineQuoteCorridor.business
       ? html
       : routeBareCompareLinks(html, inlineQuoteCorridor.from, inlineQuoteCorridor.to, inlineQuoteCorridor.amount);
+  // Each section is sanitised on its own, so formatEditorialTables numbers a
+  // repeated table name only within one section: two sections whose tables had
+  // the same columns gave the page two regions of one name (axe
+  // landmark-unique). Number repeats across the whole article, and name an
+  // unnamed table after its section.
+  const regionNames = new Map<string, number>();
+  const sectionHtml = post.sections.map((s) =>
+    sanitizeHtml(routeCompareLinks(renderDataTokens(s.content))).replace(
+      /role="region" aria-label="([^"]*)"/g,
+      (_match, label: string) => {
+        const name = label === "Data table"
+          ? `Table: ${s.heading}`.replace(/<[^>]*>/g, "").replace(/"/g, "&quot;").replace(/</g, "&lt;")
+          : label.replace(/ \(\d+\)$/, "");
+        const seen = (regionNames.get(name) ?? 0) + 1;
+        regionNames.set(name, seen);
+        return `role="region" aria-label="${seen > 1 ? `${name} (${seen})` : name}"`;
+      },
+    ),
+  );
+  const faqHtml = (post.faqs ?? []).map((f) => sanitizeHtml(routeCompareLinks(renderDataTokens(f.answer))));
+  // A provider that stopped trading after the guide was written is still named
+  // in its prose; say so once, above the first section.
+  const suspendedNamed = suspendedProvidersNamedIn([post.excerpt, ...sectionHtml, ...faqHtml].join(" "));
   // Real count, so the denominator can separate "widget was thin" from "widget
   // was ignored". It was hard-coded to 0, which made the parameter useless.
   const inlineQuoteScoped = (() => {
@@ -348,23 +372,21 @@ export default async function BlogPostPage({ params }: Props) {
             <div className="guide-article-byline">
               <Link href={`/about/${getAuthorByName(post.author)?.slug || "awais-imran"}`} className="flex items-center gap-2 text-2sm font-semibold text-[var(--color-on-surface)] hover:text-[var(--color-primary)] transition-colors">
                 {getAuthorByName(post.author)?.photo ? (
-                  <Image src={getAuthorByName(post.author)!.photo!} alt={post.author} width={32} height={32} className="w-8 h-8 rounded-full object-cover" />
+                  <Image src={getAuthorByName(post.author)!.photo!} alt="" width={32} height={32} className="w-8 h-8 rounded-full object-cover" />
                 ) : (
-                  <span className="w-8 h-8 rounded-full bg-[var(--color-primary)] flex items-center justify-center text-white font-semibold text-xs">{getAuthorByName(post.author)?.initials || "AI"}</span>
+                  <span aria-hidden="true" className="w-8 h-8 rounded-full bg-[var(--color-primary)] flex items-center justify-center text-white font-semibold text-xs">{getAuthorByName(post.author)?.initials || "AI"}</span>
                 )}
                 {post.author}
               </Link>
-              <span className="w-1 h-1 rounded-full bg-[var(--color-outline)]" />
+              {/* No dot separators: in a wrapping row a dot ended or began a
+                  line on its own (UI audit 2026-12-13); the gap separates. */}
               <time dateTime={post.publishedAt} className="text-2sm text-[var(--color-on-surface-variant)]">
                 Published {formatLocalDate(post.publishedAt)}
               </time>
               {post.updatedAt !== post.publishedAt && (
-                <>
-                  <span className="w-1 h-1 rounded-full bg-[var(--color-outline)]" />
-                  <time dateTime={post.updatedAt} className="text-2sm text-[var(--color-on-surface-variant)]">
-                    Updated {formatLocalDate(post.updatedAt)}
-                  </time>
-                </>
+                <time dateTime={post.updatedAt} className="text-2sm text-[var(--color-on-surface-variant)]">
+                  Updated {formatLocalDate(post.updatedAt)}
+                </time>
               )}
               {/* Fact-checked badge — shown only where BlogPost records a real
                   reviewer and review date. See the reviewedBy/reviewedAt note on
@@ -389,6 +411,12 @@ export default async function BlogPostPage({ params }: Props) {
           <article id="guide-article" className="guide-article-body">
             <GuideContents sections={contents} mobile />
             <div className="guide-disclosure"><AffiliateDisclosure /></div>
+            {suspendedNamed.map((p) => (
+              <p key={p.slug} className="guide-suspension-note" role="note">
+                {p.name} suspended its service on {formatLocalDate(p.since)}.{" "}
+                <Link href={p.report}>What happened</Link>
+              </p>
+            ))}
             {/* The "Key takeaway" box repeated the excerpt the hero already
                 shows, word for word (removed 2026-09-25). */}
             {post.featuredImage && (
@@ -405,7 +433,7 @@ export default async function BlogPostPage({ params }: Props) {
                 </h2>
                 <div
                   className="prose-content prose-custom"
-                  dangerouslySetInnerHTML={{ __html: sanitizeHtml(routeCompareLinks(renderDataTokens(section.content))) }}
+                  dangerouslySetInnerHTML={{ __html: sectionHtml[i] }}
                 />
 
                 {/* Freelancer-cost calculator — only on the freelancer guide, after the "what it costs" section */}
@@ -503,7 +531,7 @@ export default async function BlogPostPage({ params }: Props) {
                       </summary>
                       <div
                         className="px-5 pb-5 pt-1 text-md text-[var(--color-on-surface-variant)] leading-relaxed border-t border-[var(--color-outline)] prose-custom"
-                        dangerouslySetInnerHTML={{ __html: sanitizeHtml(routeCompareLinks(renderDataTokens(faq.answer))) }}
+                        dangerouslySetInnerHTML={{ __html: faqHtml[i] }}
                       />
                     </details>
                   ))}

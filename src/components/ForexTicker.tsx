@@ -76,8 +76,12 @@ export default function ForexTicker() {
   const doubled = [...items, ...items];
 
   return (
+    // A landmark, so its links are not content outside every region (axe
+    // "region"). Not "live": the rates are a daily reference feed.
     <div
       data-forex-ticker=""
+      role="region"
+      aria-label="Exchange rate ticker"
       className="fixed left-0 right-0 z-50 border-t border-[var(--color-ticker-border)]"
       style={{
         bottom: 0,

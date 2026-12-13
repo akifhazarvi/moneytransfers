@@ -157,7 +157,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                   it delivers the best deal. You can read the full details in our{" "}
                   <Link
                     href="/editorial-policy"
-                    className="text-[var(--color-primary)] hover:underline"
+                    className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                   >
                     Editorial Policy
                   </Link>
@@ -175,7 +175,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                   SendMoneyCompare is built and maintained by a small team with backgrounds
                   in fintech, product management, and data engineering. Where we have sent money
                   with a provider ourselves, we publish the timings in our{" "}
-                  <Link href="/guides/fastest-way-to-send-money-internationally" className="text-[var(--color-primary)] hover:underline">transfer speed study</Link>.
+                  <Link href="/guides/fastest-way-to-send-money-internationally" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">transfer speed study</Link>.
                 </p>
               </div>
               <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-4">
@@ -226,7 +226,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                     legal entity, say plainly who operates the site. */}
                 <p>
                   SendMoneyCompare is not a registered company. It is operated by{" "}
-                  <Link href="/about/ahsan-mukhtar" className="text-[var(--color-primary)] hover:underline">Ahsan Mukhtar</Link>,
+                  <Link href="/about/ahsan-mukhtar" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">Ahsan Mukhtar</Link>,
                   its founder and CEO, from Denver, Colorado, United States. We are an
                   independent comparison platform — we are not a money transfer service
                   and do not hold or transmit funds.
@@ -280,7 +280,7 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
                 you. Visit our{" "}
                 <Link
                   href="/contact"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   Contact page
                 </Link>{" "}

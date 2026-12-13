@@ -15,7 +15,6 @@ import { getGoUrl } from "@/lib/affiliate";
 import { getCompareCanonicalSlug } from "@/lib/compare-canonical";
 import { trackCompareSelected } from "@/lib/analytics";
 import { useGeoSelection } from "@/lib/useGeoSelection";
-import LiveTimestamp from "@/components/LiveTimestamp";
 import trustpilotRatings from "@/data/scraped/trustpilot-ratings.json";
 
 /* Corridors sampled for the "who wins more often" strip. Kept short so the
@@ -163,21 +162,11 @@ export default function CompareShowdown({
    * and must not share a message.
    */
   const [quotesPending, setQuotesPending] = useState(!initialQuotes?.length);
-  /**
-   * Live upstream quotes for the headline corridor, overlaid on the embedded
-   * ones once they arrive.
-   *
-   * Everything else here reads /api/quotes, which serves the dataset baked in
-   * at deploy time — fetching it from the browser returns exactly what the
-   * server already rendered. /api/quotes/live goes upstream per request, so
-   * these are the only genuinely current numbers on the page.
-   *
-   * Kept as a separate overlay rather than replacing quoteCache so a failed or
-   * slow upstream leaves the rendered comparison intact. A stale real number
-   * beats an empty state, and the server-rendered values are what a crawler
-   * sees regardless.
-   */
-  const [live, setLive] = useState<{ bySlug: Record<string, number>; collectedAt: string } | null>(null);
+  // The verdict reads the same quotes as the table below it. A live overlay
+  // (/api/quotes/live, Wise's comparison API called per request) printed a
+  // different figure from the table for the same provider (₹92,050.00 vs
+  // ₹92,050.77, UI audit 2026-12-13) and broke the owner's 2026-11-20 rule:
+  // prices reach the site only through scraped files. Removed with its route.
 
   useEffect(() => {
     if (amount <= 0) return;
@@ -216,25 +205,6 @@ export default function CompareShowdown({
       // loading, so the no-data message becomes truthful rather than premature.
       if (!controller.signal.aborted) setQuotesPending(false);
     });
-    // Live overlay for the headline corridor only. The sampled corridors stay on
-    // embedded data: they are a "who wins more often" tally, not a live quote,
-    // and four more upstream calls per pageview would not earn their cost.
-    setLive(null);
-    fetch(`/api/quotes/live?from=${fromCurrency}&to=${toCurrency}&amount=${amount}`, {
-      signal: controller.signal,
-    })
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => {
-        if (!d?.quotes?.length || controller.signal.aborted) return;
-        const bySlug: Record<string, number> = {};
-        for (const q of d.quotes as { providerSlug: string; receiveAmount: number }[]) {
-          bySlug[q.providerSlug] = q.receiveAmount;
-        }
-        setLive({ bySlug, collectedAt: d.collectedAt });
-      })
-      .catch(() => {
-        /* upstream down — the embedded numbers already on screen still stand */
-      });
 
     return () => controller.abort();
   }, [amount, fromCurrency, toCurrency]);
@@ -242,12 +212,12 @@ export default function CompareShowdown({
   // ── Headline verdict on the user-chosen corridor ──
   const headline = useMemo(() => {
     if (!provA || !provB || amount <= 0) return null;
-    const ra = live?.bySlug[a] ?? receiveFrom(quoteCache, a, amount, fromCurrency, toCurrency);
-    const rb = live?.bySlug[b] ?? receiveFrom(quoteCache, b, amount, fromCurrency, toCurrency);
+    const ra = receiveFrom(quoteCache, a, amount, fromCurrency, toCurrency);
+    const rb = receiveFrom(quoteCache, b, amount, fromCurrency, toCurrency);
     if (ra == null || rb == null) return { winner: null as Provider | null, diff: 0, ra, rb };
     const winner = ra > rb ? provA : rb > ra ? provB : null;
     return { winner, diff: Math.abs(ra - rb), ra, rb };
-  }, [a, b, provA, provB, amount, fromCurrency, toCurrency, quoteCache, live]);
+  }, [a, b, provA, provB, amount, fromCurrency, toCurrency, quoteCache]);
 
   // ── Multi-corridor tally for the strip ──
   const corridorRows = useMemo(() => {
@@ -402,20 +372,9 @@ export default function CompareShowdown({
         <div className="px-5 sm:px-7 pt-3 pb-5">
           {headline && headline.winner ? (
             <>
-              {/* Only claim "live" when the upstream actually answered. Without
-                  the overlay these are the deploy-time numbers, and saying live
-                  either way would be the kind of unearned claim we removed
-                  everywhere else. */}
               <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-[var(--color-success-dark)] uppercase tracking-wider mb-2">
                 <Trophy className="w-3 h-3" strokeWidth={2.25} />
-                {live ? "Live verdict" : "Verdict"}
-                {live && (
-                  <span className="font-normal normal-case tracking-normal text-[var(--color-on-surface-variant)]">
-                    {/* LiveTimestamp already emits a space after its prefix, so
-                        the separator carries no trailing space of its own. */}
-                    <LiveTimestamp iso={live.collectedAt} prefix="·" />
-                  </span>
-                )}
+                Verdict
               </span>
               <p className="text-[clamp(1.5rem,4vw,2.25rem)] font-bold leading-[1.15] tracking-tight text-[var(--color-on-surface)]">
                 {headline.winner.name} sends{" "}
@@ -436,11 +395,11 @@ export default function CompareShowdown({
             </p>
           ) : quotesPending ? (
             <p className="text-md text-[var(--color-on-surface-variant)] py-2" aria-live="polite">
-              Fetching live {fromCurrency}→{toCurrency} rates…
+              Loading {fromCurrency}→{toCurrency} quotes…
             </p>
           ) : (
             <p className="text-md text-[var(--color-on-surface-variant)] py-2">
-              We don&apos;t have live {fromCurrency}→{toCurrency} data for one of these providers yet. Try another corridor, or compare features below.
+              We don&apos;t have {fromCurrency}→{toCurrency} quotes for one of these providers yet. Try another corridor, or compare features below.
             </p>
           )}
 
@@ -476,7 +435,7 @@ export default function CompareShowdown({
                     <RatingBadge rating={p.rating} label={p.ratingLabel} />
                   </div>
                   {win && (
-                    <span className="ml-auto inline-flex items-center gap-1 text-[10px] font-semibold text-[var(--color-success-dark)] bg-[var(--color-success-surface-dim)] px-2 py-1 rounded-full uppercase tracking-wider shrink-0">
+                    <span className="ml-auto inline-flex items-center gap-1 text-2xs font-semibold text-[var(--color-success-dark)] bg-[var(--color-success-surface-dim)] px-2 py-1 rounded-full uppercase tracking-wider shrink-0">
                       <Trophy className="w-2.5 h-2.5" strokeWidth={2.5} /> Wins
                     </span>
                   )}
@@ -516,10 +475,13 @@ export default function CompareShowdown({
         <table className="w-full text-2sm">
           <thead>
             <tr className="text-2xs text-[var(--color-on-surface-variant)] uppercase tracking-wide">
-              <th className="px-5 py-2 text-left font-medium">Corridor</th>
+              <th className="px-3 sm:px-5 py-2 text-left font-medium">Corridor</th>
               <th className="px-3 py-2 text-right font-medium">{provA.name}</th>
               <th className="px-3 py-2 text-right font-medium">{provB.name}</th>
-              <th className="px-5 py-2 text-right font-medium">Winner</th>
+              {/* Phones drop the Winner column (the table ran 422px in a 356px
+                  card and clipped it, UI audit 2026-12-13); the winning payout is
+                  already bold, and says so to screen readers. */}
+              <th className="hidden sm:table-cell px-5 py-2 text-right font-medium">Winner</th>
             </tr>
           </thead>
           <tbody className="divide-y divide-[var(--color-outline)]">
@@ -527,16 +489,18 @@ export default function CompareShowdown({
               const win = c.ra != null && c.rb != null ? (c.ra > c.rb ? provA.name : c.rb > c.ra ? provB.name : "Tie") : "—";
               return (
                 <tr key={`${c.from}-${c.to}`}>
-                  <td className="px-5 py-2.5 text-[var(--color-on-surface)]">
+                  <td className="px-3 sm:px-5 py-2.5 text-[var(--color-on-surface)] whitespace-nowrap">
                     {c.from} → {c.to}
                   </td>
                   <td className={`px-3 py-2.5 text-right tabular-nums ${c.ra != null && c.rb != null && c.ra >= c.rb ? "font-semibold text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
                     {c.ra != null ? `${c.sym}${fmt(c.ra)}` : "—"}
+                    {c.ra != null && c.rb != null && c.ra > c.rb && <span className="sr-only sm:hidden"> (more)</span>}
                   </td>
                   <td className={`px-3 py-2.5 text-right tabular-nums ${c.ra != null && c.rb != null && c.rb > c.ra ? "font-semibold text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
                     {c.rb != null ? `${c.sym}${fmt(c.rb)}` : "—"}
+                    {c.ra != null && c.rb != null && c.rb > c.ra && <span className="sr-only sm:hidden"> (more)</span>}
                   </td>
-                  <td className="px-5 py-2.5 text-right font-medium text-[var(--color-on-surface-variant)]">{win}</td>
+                  <td className="hidden sm:table-cell px-5 py-2.5 text-right font-medium text-[var(--color-on-surface-variant)]">{win}</td>
                 </tr>
               );
             })}

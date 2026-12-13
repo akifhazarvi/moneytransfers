@@ -314,7 +314,7 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
             <h2 className="text-2xl sm:text-3xl font-semibold text-[var(--color-on-surface)] tracking-[-0.025em] mb-4">
               How the comparison works
             </h2>
-            <div className="text-sm sm:text-base text-[var(--color-on-surface-variant)] leading-relaxed space-y-4">
+            <div className="text-sm sm:text-base text-[var(--color-on-surface-variant)] leading-relaxed space-y-4 max-w-[60ch]">
               <p>
                 Every international transfer has two costs: the <strong className="text-[var(--color-on-surface)]">fee</strong> you can see, and the <strong className="text-[var(--color-on-surface)]">exchange-rate markup</strong> you usually can&apos;t. The markup is the gap between the mid-market rate — the real interbank midpoint you can check on Google — and the weaker rate a provider actually gives you. Work it out as{" "}
                 <span className="font-medium text-[var(--color-on-surface)]">((mid-market rate − your quoted rate) ÷ mid-market rate) × 100</span>. If the mid-market is 1.30 and you&apos;re quoted 1.26, that&apos;s a 3.08% markup, and it&apos;s baked into the rate rather than shown as a line item.
@@ -443,7 +443,7 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
             <h2 id="measured-head-to-heads" className="text-2xl sm:text-3xl font-semibold text-[var(--color-on-surface)] tracking-[-0.025em] mb-2">
               Who pays more, pair by pair: our measured head-to-heads
             </h2>
-            <p className="text-sm text-[var(--color-on-surface-variant)] mb-5 leading-relaxed">
+            <p className="text-sm text-[var(--color-on-surface-variant)] mb-5 leading-relaxed max-w-[60ch]">
               {`Each comparison prices both providers on the same ${COMPARISON_CORRIDORS.length} routes: ${COMPARISON_CORRIDORS.map(routeLabel).join(", ")}. A route counts only where both quote it, and the winner is the one whose recipient gets more after the fee and the exchange rate. The gap is the median difference in what arrives across the routes both cover.`}
             </p>
             <div className="overflow-x-auto rounded-xl border border-[var(--color-outline)]">
@@ -476,7 +476,7 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
                 </tbody>
               </table>
             </div>
-            <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 leading-relaxed">
+            <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 leading-relaxed max-w-[60ch]">
               {`Quotes as of ${getDataFreshnessDate()}. A pair that wins most routes can still lose yours: open the comparison, or price your own amount in the tool above.`}
             </p>
           </div>
@@ -500,7 +500,7 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
                     </svg>
                   </summary>
                   <div className="px-5 pb-5 pt-1 text-sm text-[var(--color-on-surface-variant)] leading-relaxed border-t border-[var(--color-outline)]">
-                    {faq.a}
+                    <p className="max-w-[60ch]">{faq.a}</p>
                   </div>
                 </details>
               ))}

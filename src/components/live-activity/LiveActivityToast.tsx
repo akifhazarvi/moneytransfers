@@ -9,6 +9,7 @@ import type { ActivityItem, LiveActivity } from "@/lib/live-activity";
 import { trackLiveActivityClicked, trackLiveActivityDismissed, trackLiveActivityShown } from "@/lib/analytics";
 import styles from "./LiveActivity.module.css";
 import LiveActivityBanner from "./LiveActivityBanner";
+import { useSiteFooterInView } from "./shared";
 
 export interface RateUpdate {
   from: string;
@@ -299,6 +300,8 @@ export default function LiveActivityToast({ rates, vsBankPer1000 }: { rates: Rat
   const announced = useRef(false);
 
   const off = quiet || storedOff || closed;
+  // Phones: the banner watches the footer itself.
+  const { inView: footerInView, ref: footerRef } = useSiteFooterInView(!off && !narrow);
   const entries = useMemo(() => weave(feed?.items ?? [], rates, vsBankPer1000), [feed, rates, vsBankPer1000]);
   const hasEntries = entries.length > 0;
 
@@ -339,7 +342,8 @@ export default function LiveActivityToast({ rates, vsBankPer1000 }: { rates: Rat
       );
     };
     const show = () => {
-      if (blocked()) {
+      // Nor over the site footer: the next card waits until it scrolls away.
+      if (blocked() || footerRef.current) {
         timer = setTimeout(show, 3_000);
         return;
       }
@@ -363,7 +367,7 @@ export default function LiveActivityToast({ rates, vsBankPer1000 }: { rates: Rat
     };
     timer = setTimeout(show, FIRST_DELAY_MS);
     return () => clearTimeout(timer);
-  }, [off, hasEntries, placement, narrow]);
+  }, [off, hasEntries, placement, narrow, footerRef]);
 
   // A Send bar can appear after the activity bubble: keep their bounds apart.
   useEffect(() => {
@@ -416,6 +420,10 @@ export default function LiveActivityToast({ rates, vsBankPer1000 }: { rates: Rat
     ? `${countryName(entry.item.country)} · ${ago(entry.item.at, now, entry.item.hourly)}`
     : entry.type === "rate" ? `${entry.rate.from} → ${entry.rate.to} · collected quotes` : "Reader choices · last 30 days";
   const recentEntries = entries.slice(0, 3);
+  // A card showing when the footer scrolls into view slides out (and back if
+  // the reader scrolls up before its time is over). An opened panel stays: the
+  // reader asked for it.
+  const visible = open && (!footerInView || expanded);
   const toggleExpanded = (value: boolean) => {
     expandedRef.current = value;
     setExpanded(value);
@@ -429,10 +437,10 @@ export default function LiveActivityToast({ rates, vsBankPer1000 }: { rates: Rat
       ref={containerRef}
       aria-label="Live activity on SendMoneyCompare"
       data-nosnippet=""
-      data-open={open ? "" : undefined}
+      data-open={visible ? "" : undefined}
       data-expanded={expanded ? "" : undefined}
-      aria-hidden={open ? undefined : true}
-      inert={!open}
+      aria-hidden={visible ? undefined : true}
+      inert={!visible}
       className={styles.toast}
       style={lift != null ? ({ "--la-bottom": `${lift}px` } as CSSProperties) : undefined}
       onMouseEnter={() => { held.current = true; }}

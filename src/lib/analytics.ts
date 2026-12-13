@@ -116,8 +116,26 @@ export function trackProviderClicked(provider: string, corridorStr: string, rank
   sendActivity({ t: "chose", provider, from, to });
 }
 
-/** Partner placements are measured separately from ranked quote results. */
+/** Partner placements are measured separately from ranked quote results.
+ *
+ * One view per placement per page view. ConversionImpression re-subscribes its
+ * observer whenever the corridor changes, so a reader editing the /send-money
+ * form counted a fresh "view" per edit: 198 events from 21 users there in the
+ * 28 days to 2026-12-12, ~9 each. The set resets when the pathname changes
+ * (soft navigation), not on a query-only change. */
+const crossSellSeen = new Set<string>();
+let crossSellPath = "";
 export function trackCrossSellViewed(source: string, placement: string, providers: string, corridor: string) {
+  if (typeof window !== "undefined") {
+    const path = window.location.pathname;
+    if (path !== crossSellPath) {
+      crossSellSeen.clear();
+      crossSellPath = path;
+    }
+    const key = `${source}|${placement}|${providers}`;
+    if (crossSellSeen.has(key)) return;
+    crossSellSeen.add(key);
+  }
   dual("provider_cross_sell_viewed", { source, placement, providers, corridor });
 }
 

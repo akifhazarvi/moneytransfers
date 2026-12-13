@@ -42,7 +42,7 @@ export default function MajorPairsTable() {
       <h2 id="major-pairs-heading" className="text-xl font-semibold text-[var(--color-on-surface)] mb-1">
         Major currency pairs: mid-market rate and 30-day change
       </h2>
-      <p className="text-sm text-[var(--color-on-surface-variant)] mb-4 leading-relaxed">
+      <p className="max-w-[60ch] text-sm text-[var(--color-on-surface-variant)] mb-4 leading-relaxed">
         {`${rows.length} pairs that carry most of the world's currency trading and the remittance routes our readers use most. The rate is the mid-market rate on ${asOf}, the midpoint between buying and selling before any provider adds a margin; the 30-day columns show how far it has moved and the range it traded in, so a rate you are offered can be read against the month, not only against today.`}
       </p>
       <div className="overflow-x-auto rounded-2xl border border-[var(--color-outline)]">
@@ -76,7 +76,7 @@ export default function MajorPairsTable() {
           </tbody>
         </table>
       </div>
-      <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 leading-relaxed">
+      <p className="max-w-[60ch] text-xs text-[var(--color-on-surface-variant)] mt-3 leading-relaxed">
         {`Daily mid-market rates from XE, with earlier days from CurrencyAPI; one rate a day, so the latest is ${asOf}. `}
         For an official reference, the European Central Bank publishes{" "}
         <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html" target="_blank" rel="noopener" className={SOURCE_LINK}>euro reference rates</a>{" "}

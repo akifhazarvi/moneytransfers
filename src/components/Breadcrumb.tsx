@@ -22,9 +22,10 @@ export default function Breadcrumb({ items, className = "" }: Props) {
           <span key={i} className="flex items-center gap-1.5">
             {i > 0 && <span aria-hidden="true">/</span>}
             {item.href && !isLast ? (
+              // 32px tall to tap; the negative margin keeps the trail's 16px line.
               <Link
                 href={item.href}
-                className="hover:text-[var(--color-primary)] transition-colors"
+                className="inline-flex items-center min-h-8 -my-2 hover:text-[var(--color-primary)] transition-colors"
               >
                 {item.label}
               </Link>

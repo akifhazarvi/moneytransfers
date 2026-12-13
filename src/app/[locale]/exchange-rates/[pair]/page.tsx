@@ -195,11 +195,11 @@ const editorialContent: Record<string, PairEditorial> = {
     intro: "Australia's growing Indian community makes AUD to INR an increasingly busy corridor. The Australian dollar is a commodity currency, sensitive to iron ore prices and China's economic health, while the rupee follows RBI policy and India's trade balance. PayID and POLi make funding transfers from Australia straightforward.",
     bullets: [
       "PayID enables instant funding from most Australian banks",
-      "Instarem is a strong regional specialist on this corridor, alongside global players like Wise and Remitly",
+      "Global providers such as Wise and Remitly quote this corridor alongside regional specialists",
       "IMPS delivery in India means recipients can access funds within minutes",
       "The AUD/INR rate is more volatile than USD/INR due to Australia's commodity currency dynamics",
     ],
-    tip: "Instarem often has the best rates on AUD to INR specifically — it's worth including alongside the global providers when comparing.",
+    tip: "Compare what each provider delivers at your amount, not the advertised rate: a lower fee can hide a wider exchange-rate margin.",
   },
   "usd-to-gbp": {
     intro: "Sending US dollars to the UK is common for expats, businesses, and families with transatlantic ties. The USD/GBP rate (the inverse of the more commonly quoted GBP/USD) benefits from being one of the world's most liquid currency pairs, which keeps provider markups competitive.",

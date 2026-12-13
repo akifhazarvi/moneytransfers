@@ -196,22 +196,24 @@ const faqs = [
 // intuitive and stop a five-corridor bank outranking a 300-corridor specialist
 // on a technicality.
 function costTone(cost: number): string {
-  return cost < 15 ? "text-green-600" : cost < 30 ? "text-[var(--color-on-surface)]" : "text-orange-600";
+  return cost < 15 ? "text-[var(--color-success-dark)]" : cost < 30 ? "text-[var(--color-on-surface)]" : "text-orange-700 dark:text-orange-400";
 }
 
 function RankingTable({ rows, limit }: { rows: IndexRow[]; limit: number }) {
   const shown = rows.slice(0, limit);
   return (
-    <div className="overflow-x-auto rounded-2xl border border-[var(--color-outline)] shadow-[var(--shadow-sm)]">
-      <table className="w-full text-sm min-w-[560px]">
+    // Phones keep the sort column in view: Avg fee and Corridors drop below
+    // sm instead of pushing "Cost per $1,000" off-screen (UI audit 2026-12-13).
+    <div className="overflow-x-auto rounded-2xl border border-[var(--color-outline)] shadow-[var(--shadow-sm)]" tabIndex={0} role="region" aria-label="Providers ranked by cost per $1,000">
+      <table className="w-full text-sm sm:min-w-[560px]">
         <thead>
           <tr className="bg-[var(--color-surface-dim)] text-xs font-medium text-[var(--color-on-surface-variant)] uppercase tracking-wide">
-            <th className="px-5 py-3 text-left w-9">#</th>
-            <th className="px-5 py-3 text-left">Provider</th>
-            <th className="px-5 py-3 text-right">Avg fee</th>
-            <th className="px-5 py-3 text-right">Avg markup</th>
-            <th className="px-5 py-3 text-right">Cost per $1,000</th>
-            <th className="px-5 py-3 text-right">Corridors</th>
+            <th className="px-3 sm:px-5 py-3 text-left w-9">#</th>
+            <th className="px-3 sm:px-5 py-3 text-left">Provider</th>
+            <th className="hidden sm:table-cell px-5 py-3 text-right">Avg fee</th>
+            <th className="px-3 sm:px-5 py-3 text-right">Avg markup</th>
+            <th className="px-3 sm:px-5 py-3 text-right">Cost per $1,000</th>
+            <th className="hidden sm:table-cell px-5 py-3 text-right">Corridors</th>
           </tr>
         </thead>
         <tbody className="bg-[var(--color-surface)] divide-y divide-[var(--color-outline)]">
@@ -219,10 +221,10 @@ function RankingTable({ rows, limit }: { rows: IndexRow[]; limit: number }) {
             const tp = trustpilotMap.get(p.slug);
             return (
               <tr key={p.slug} className={i < 3 ? "bg-[var(--color-primary-surface)]/30" : ""}>
-                <td className={`px-5 py-3 font-bold ${i < 3 ? "text-[var(--color-primary)]" : "text-[var(--color-on-surface-variant)]"}`}>
+                <td className={`px-3 sm:px-5 py-3 font-bold ${i < 3 ? "text-[var(--color-primary)]" : "text-[var(--color-on-surface-variant)]"}`}>
                   {i + 1}
                 </td>
-                <td className="px-5 py-3">
+                <td className="px-3 sm:px-5 py-3">
                   <div className="flex items-center gap-3">
                     {p.logo && (
                       <Image src={p.logo} alt={`${p.name} logo`} width={28} height={28} className="rounded-full shrink-0 bg-white object-contain p-0.5 border border-[var(--color-outline)]/40" />
@@ -243,12 +245,12 @@ function RankingTable({ rows, limit }: { rows: IndexRow[]; limit: number }) {
                     </div>
                   </div>
                 </td>
-                <td className="px-5 py-3 text-right tabular-nums text-[var(--color-on-surface)]">{p.avgFeePct.toFixed(2)}%</td>
-                <td className="px-5 py-3 text-right tabular-nums text-[var(--color-on-surface)]">{p.avgMarkupPct.toFixed(2)}%</td>
-                <td className={`px-5 py-3 text-right tabular-nums font-semibold ${costTone(p.costPerAmount)}`}>
+                <td className="hidden sm:table-cell px-5 py-3 text-right tabular-nums text-[var(--color-on-surface)]">{p.avgFeePct.toFixed(2)}%</td>
+                <td className="px-3 sm:px-5 py-3 text-right tabular-nums text-[var(--color-on-surface)]">{p.avgMarkupPct.toFixed(2)}%</td>
+                <td className={`px-3 sm:px-5 py-3 text-right tabular-nums font-semibold ${costTone(p.costPerAmount)}`}>
                   ${p.costPerAmount.toFixed(2)}
                 </td>
-                <td className="px-5 py-3 text-right tabular-nums text-[var(--color-on-surface-variant)]">{p.corridors}</td>
+                <td className="hidden sm:table-cell px-5 py-3 text-right tabular-nums text-[var(--color-on-surface-variant)]">{p.corridors}</td>
               </tr>
             );
           })}
@@ -273,8 +275,8 @@ function TypeCard({
   cost: number;
   tone: "green" | "orange";
 }) {
-  const ring = tone === "green" ? "bg-green-100 text-green-600" : "bg-orange-100 text-orange-600";
-  const costColor = tone === "green" ? "text-green-600" : "text-orange-600";
+  const ring = tone === "green" ? "bg-green-100 text-green-700" : "bg-orange-100 text-orange-700";
+  const costColor = tone === "green" ? "text-[var(--color-success-dark)]" : "text-orange-700 dark:text-orange-400";
   return (
     <div className="bg-[var(--color-surface)] rounded-2xl border border-[var(--color-outline)] p-6 shadow-[var(--shadow-sm)]">
       <div className="flex items-center gap-3 mb-4">
@@ -391,7 +393,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             <h2 className="text-xl md:text-2xl font-bold text-[var(--color-on-surface)] mb-3">
               {t("keyFinding")}
             </h2>
-            <p className="text-md md:text-md text-[var(--color-on-surface-variant)] leading-relaxed">
+            <p className="text-md md:text-md text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch] mx-auto">
               On a $1,000 transfer, specialist providers cost an average of{" "}
               <strong className="text-[var(--color-on-surface)]">${idx.avgSpecialistCost.toFixed(2)}</strong> in total fees and markup, while banks charge{" "}
               <strong className="text-[var(--color-on-surface)]">${idx.avgBankCost.toFixed(2)}</strong> — a difference of{" "}
@@ -418,7 +420,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
               Remittance Cost Index: summary for journalists
             </h2>
             <p className="text-2xs uppercase tracking-wide text-[var(--color-on-surface-variant)] mb-4">{`Data as of ${dataAsOfLabel}`}</p>
-            <div className="space-y-3 text-sm text-[var(--color-on-surface-variant)] leading-relaxed">
+            <div className="space-y-3 text-sm text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch]">
               <p className="text-[var(--color-on-surface)] font-medium">
                 {`Sending $${INDEX_AMOUNT.toLocaleString("en-US")} abroad through a bank cost $${idx.avgBankCost.toFixed(2)} on average in fees and exchange-rate markup, against $${idx.avgSpecialistCost.toFixed(2)} through a specialist money transfer provider, according to SendMoneyCompare's Remittance Cost Index.`}
               </p>
@@ -455,7 +457,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
               </figcaption>
             </figure>
 
-            <div className="mt-6 space-y-2 text-sm text-[var(--color-on-surface-variant)] leading-relaxed">
+            <div className="mt-6 space-y-2 text-sm text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch]">
               <p>
                 <strong className="text-[var(--color-on-surface)]">Data and reuse.</strong>{" "}
                 The full ranking is a{" "}
@@ -489,16 +491,16 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             {/* Outside figures are cited where they are stated (rule 5/7). The
                 Okara draft (PR #109) said "$860 billion worldwide" and "6–7% for
                 years" unsourced; the press release gives $656 billion to LMICs. */}
-            <p>
+            <p className="max-w-[60ch]">
               Remittances, the money migrants send to family at home, reached an estimated $656 billion to low- and middle-income countries in 2023, according to the{" "}
               <a href={WB_REMITTANCES_2023} target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline underline-offset-2">World Bank</a>. That year they were larger than foreign direct investment or official development aid to those countries. A small difference in fees and exchange-rate markups means less money for a household that depends on it.
             </p>
-            <p>
+            <p className="max-w-[60ch]">
               The World Bank puts the global average cost of sending $200 at 6.49% in the first quarter of 2025 (
               <a href={WB_RPW_Q1_2025} target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline underline-offset-2">Remittance Prices Worldwide</a>), more than double the target of under 3% by 2030 (
               <a href={UN_SDG_10} target="_blank" rel="noopener noreferrer" className="text-[var(--color-primary)] underline underline-offset-2">Sustainable Development Goal 10.c</a>). Much of that cost is easy to miss: the fee is quoted up front, while the markup sits inside the exchange rate. For {markupOverFee} of the {idx.providers.length} providers ranked below, the markup cost more than the fee.
             </p>
-            <p>
+            <p className="max-w-[60ch]">
               We measure the <strong className="text-[var(--color-on-surface)]">total true cost</strong>: what the recipient receives compared with what they would receive at the mid-market rate with no markup and no fee. Comparing providers on the fee alone can hide most of that cost and put them in the wrong order.
             </p>
           </div>
@@ -512,12 +514,12 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             <h2 className="text-2xl md:text-h2 font-bold text-[var(--color-on-surface)] mb-2">
               Cheapest specialist providers
             </h2>
-            <p className="text-md text-[var(--color-on-surface-variant)] mb-8">
+            <p className="text-md text-[var(--color-on-surface-variant)] mb-8 max-w-[60ch]">
               Money transfer specialists ranked by average true cost to send $1,000 (fee + exchange rate markup, as a share of the amount sent). Lower is better. Averages are taken over every corridor the provider quoted at $1,000 on {dataAsOfLabel}.
             </p>
             <RankingTable rows={idx.specialists} limit={25} />
             {/* Round-4 brief §0.3: the method beside the data, not only at the foot of the page. */}
-            <p className="text-xs text-[var(--color-on-surface-variant)] mt-4 leading-relaxed max-w-3xl">
+            <p className="text-xs text-[var(--color-on-surface-variant)] mt-4 leading-relaxed max-w-[60ch]">
               {`How this is measured: each provider's average true cost is what the recipient loses against the mid-market rate on a ${INDEX_AMOUNT.toLocaleString("en-US")} transfer, fee and exchange-rate markup together, averaged over every corridor where it quoted that amount (at least ${MIN_CORRIDORS} corridors to be ranked). Quotes as of ${dataAsOfLabel}.`}{" "}
               <a href="#rci-methodology" className="text-[var(--color-primary)] underline underline-offset-2">Full methodology</a>{" · "}
               <a href="/data/remittance-cost-index.csv" className="text-[var(--color-primary)] underline underline-offset-2">Download the ranking (CSV)</a>
@@ -533,7 +535,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             <h2 className="text-2xl md:text-h2 font-bold text-[var(--color-on-surface)] mb-2">
               Cheapest banks
             </h2>
-            <p className="text-md text-[var(--color-on-surface-variant)] mb-8">
+            <p className="text-md text-[var(--color-on-surface-variant)] mb-8 max-w-[60ch]">
               Banks and bank-owned remittance products, same method. Bank fees are often quoted in the sender&apos;s currency, so they are shown here as a percentage of the amount sent to make them comparable.
             </p>
             <RankingTable rows={idx.banks} limit={20} />
@@ -548,7 +550,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             <h2 className="text-2xl md:text-h2 font-bold text-[var(--color-on-surface)] mb-2">
               {t("specialistsVsBanks")}
             </h2>
-            <p className="text-md text-[var(--color-on-surface-variant)] mb-8">
+            <p className="text-md text-[var(--color-on-surface-variant)] mb-8 max-w-[60ch]">
               Average cost by provider type on a $1,000 transfer, across every ranked provider in each group.
             </p>
 
@@ -582,7 +584,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
               <h2 className="text-2xl md:text-h2 font-bold text-[var(--color-on-surface)] mb-2">
                 {t("costByCorridor")}
               </h2>
-              <p className="text-md text-[var(--color-on-surface-variant)] mb-8">
+              <p className="text-md text-[var(--color-on-surface-variant)] mb-8 max-w-[60ch]">
                 The cheapest provider and number of options for the most popular transfer corridors.
               </p>
 
@@ -610,7 +612,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
                     <span className="text-2sm text-[var(--color-primary)] font-medium">
                       {c.cheapestProvider}
                     </span>
-                    <span className="text-sm font-semibold text-green-600 sm:text-right tabular-nums">
+                    <span className="text-sm font-semibold text-[var(--color-success-dark)] sm:text-right tabular-nums">
                       ${c.cheapestCost.toFixed(2)}
                     </span>
                     <span className="text-2sm text-[var(--color-on-surface-variant)] sm:text-right">
@@ -646,7 +648,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             <h2 className="text-2xl md:text-h2 font-bold text-[var(--color-on-surface)] mb-3">
               Where comparing matters most
             </h2>
-            <p className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed mb-6">
+            <p className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed mb-6 max-w-[60ch]">
               Across the {CORRIDOR_SPREAD.corridorsMeasured} corridors where at least{" "}
               {CORRIDOR_SPREAD.minProviders} providers quote a ${idx.amount.toLocaleString("en-US")} transfer, the
               median corridor costs{" "}
@@ -661,9 +663,12 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             </p>
 
             <div className="bg-[var(--color-surface)] border border-[var(--color-outline)] rounded-2xl overflow-hidden shadow-[var(--shadow-sm)]">
-              <div className="grid grid-cols-[1fr_60px_78px_78px_92px] gap-2 px-5 py-3 bg-[var(--color-surface-dim)] text-xs font-medium text-[var(--color-on-surface-variant)] uppercase tracking-wide">
+              {/* Phones drop the Quotes column: five fixed columns needed 340px of a
+                  316px row, and the Gap column — the point of the table — was
+                  clipped (UI audit 2026-12-13). */}
+              <div className="grid grid-cols-[1fr_64px_64px_56px] sm:grid-cols-[1fr_60px_78px_78px_92px] gap-2 px-4 sm:px-5 py-3 bg-[var(--color-surface-dim)] text-xs font-medium text-[var(--color-on-surface-variant)] uppercase tracking-wide">
                 <span>Corridor</span>
-                <span className="text-right">Quotes</span>
+                <span className="hidden sm:block text-right">Quotes</span>
                 <span className="text-right">Cheapest</span>
                 <span className="text-right">Median</span>
                 <span className="text-right">Gap</span>
@@ -671,12 +676,12 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
               {spreadRowsShown.map((r) => (
                 <div
                   key={r.corridor}
-                  className="grid grid-cols-[1fr_60px_78px_78px_92px] gap-2 items-center px-5 py-3 border-t border-[var(--color-outline)]"
+                  className="grid grid-cols-[1fr_64px_64px_56px] sm:grid-cols-[1fr_60px_78px_78px_92px] gap-2 items-center px-4 sm:px-5 py-3 border-t border-[var(--color-outline)]"
                 >
                   <span className="text-sm font-semibold text-[var(--color-on-surface)]">
                     {r.sendCurrency} &rarr; {r.receiveCurrency}
                   </span>
-                  <span className="text-2sm text-[var(--color-on-surface-variant)] text-right tabular-nums">
+                  <span className="hidden sm:block text-2sm text-[var(--color-on-surface-variant)] text-right tabular-nums">
                     {r.providers}
                   </span>
                   <span className="text-2sm text-[var(--color-on-surface)] text-right tabular-nums">
@@ -691,7 +696,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
                 </div>
               ))}
             </div>
-            <p className="text-2xs text-[var(--color-on-surface-muted)] mt-3">
+            <p className="text-2xs text-[var(--color-on-surface-muted)] mt-3 max-w-[60ch]">
               Widest gaps among corridors with {SPREAD_TABLE_MIN_PROVIDERS} or more providers quoting, so the median is
               taken over a real field. Cost is fee plus exchange-rate markup, as a share of the amount sent.{" "}
               <Link href="/provider-consistency" className="text-[var(--color-primary)] hover:underline">
@@ -714,7 +719,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
             <h2 className="text-2xl md:text-h2 font-bold text-[var(--color-on-surface)] mb-6">
               {t("methodology")}
             </h2>
-            <div className="space-y-4 text-sm text-[var(--color-on-surface-variant)] leading-relaxed">
+            <div className="space-y-4 text-sm text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch]">
               <p>
                 The SendMoneyCompare Remittance Cost Index is calculated from live quotes collected directly from provider APIs and websites. Our automated scrapers run every {SITE_STATS.refreshHours} hours across {COVERAGE.providers}; {idx.providersPriced} of them quoted a $1,000 transfer in the current dataset and {idx.providers.length} did so on at least {idx.minCorridors} corridors, the threshold for a ranking. The figures on this page are from quotes collected on {dataAsOfLabel}.
               </p>
@@ -779,7 +784,7 @@ export default async function RemittanceCostIndexPage({ params }: { params: Prom
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 9l-7 7-7-7" />
                     </svg>
                   </summary>
-                  <p className="mt-3 text-sm text-[var(--color-on-surface-variant)] leading-relaxed pr-8">
+                  <p className="mt-3 text-sm text-[var(--color-on-surface-variant)] leading-relaxed pr-8 max-w-[60ch]">
                     {faq.a}
                   </p>
                 </details>

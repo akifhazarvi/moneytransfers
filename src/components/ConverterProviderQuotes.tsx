@@ -133,7 +133,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
                 <div className="flex items-center gap-1.5 min-w-0">
                   <p className="text-sm font-semibold text-[var(--color-on-surface)] truncate">{name}</p>
                   {isBest && (
-                    <span className="shrink-0 text-2xs text-white bg-[var(--color-success-dark)] px-1.5 py-0.5 rounded font-semibold uppercase tracking-wide">
+                    <span className="shrink-0 text-2xs text-white bg-[var(--color-success-fill)] px-1.5 py-0.5 rounded font-semibold uppercase tracking-wide">
                       Best
                     </span>
                   )}
@@ -164,7 +164,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
                 onClick={() => trackConverterProviderClicked(q.providerSlug, corridor, i + 1)}
                 className={`shrink-0 inline-flex items-center gap-1.5 h-9 px-4 text-2sm font-semibold rounded-full transition-all shadow-sm hover:shadow ${
                   isBest
-                    ? "bg-[var(--color-success-dark)] text-white hover:bg-[var(--color-success-hover)]"
+                    ? "bg-[var(--color-success-fill)] text-white hover:bg-[var(--color-success-fill-hover)]"
                     : "bg-[var(--color-cta)] text-[var(--color-cta-text)] hover:bg-[var(--color-cta-hover)]"
                 }`}
               >

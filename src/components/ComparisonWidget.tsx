@@ -190,7 +190,7 @@ export default function ComparisonWidget({
         <div className="rounded-2xl border border-[var(--color-outline)] bg-[var(--color-surface)] shadow-[0_1px_6px_rgba(32,33,36,0.08)] overflow-hidden">
           <div className="flex items-stretch">
             <div className="flex-1 min-w-0 px-4 py-3">
-              <span className="block text-[10px] font-semibold text-[var(--color-on-surface-variant)] uppercase tracking-wider">{t("from")}</span>
+              <span className="block text-2xs font-semibold text-[var(--color-on-surface-variant)] uppercase tracking-wider">{t("from")}</span>
               <div className="mt-0.5">
                 <CurrencyPicker value={fromCurrency} onChange={setFromCurrency} currencyList={sendCurrencies} size="compact" />
               </div>
@@ -208,7 +208,7 @@ export default function ComparisonWidget({
               </button>
             </div>
             <div className="flex-1 min-w-0 px-4 py-3 border-l border-[var(--color-outline)]">
-              <span className="block text-[10px] font-semibold text-[var(--color-on-surface-variant)] uppercase tracking-wider">{t("to")}</span>
+              <span className="block text-2xs font-semibold text-[var(--color-on-surface-variant)] uppercase tracking-wider">{t("to")}</span>
               <div className="mt-0.5">
                 <CurrencyPicker value={toCurrency} onChange={setToCurrency} size="compact" />
               </div>

@@ -23,6 +23,12 @@
  * after a bot rewrote the characters as escapes (Okara #77, #82, #114,
  * 2026-10-15/16). Inside a JS string the escape is fine; in text, type the
  * character.
+ * And no lowercase word glued to "→" across a React text boundary —
+ * "Read full review<!-- -->→" (52 cards on /companies, "Check Airalo→" on
+ * /travel, "Find IBAN formats by country→" on /swift-codes; 2026-12-12 axe
+ * crawl): `{t("readFullReview")} &rarr;` at the end of a line is the same
+ * dropped space. Currency pairs ("USD<!-- -->→<!-- -->INR") are capitals and
+ * stay allowed.
  *
  * Usage: npx tsx scripts/check-rendered-text.ts   (needs a build; postbuild)
  */
@@ -60,6 +66,13 @@ const byText = new Map<string, { pages: number; example: string }>();
 const headingGlue = new Map<string, { pages: number; example: string }>();
 /** A JS escape printed as text: "—", "₹". Keyed by the escape. */
 const literalEscapes = new Map<string, { pages: number; example: string }>();
+/**
+ * A lowercase word glued to "→" across a text boundary: "review<!-- -->→".
+ * Only a word ending in a lowercase letter counts, so a currency pair rendered
+ * from two values ("USD<!-- -->→<!-- -->INR", every corridor page) passes.
+ * Keyed by the word, like `byText`.
+ */
+const arrowGlue = new Map<string, { pages: number; example: string }>();
 // The homepage is built beside the locale folder, as en.html.
 const HOME = `${APP}.html`;
 for (const file of [...(existsSync(HOME) ? [HOME] : []), ...walk(APP)]) {
@@ -84,6 +97,25 @@ for (const file of [...(existsSync(HOME) ? [HOME] : []), ...walk(APP)]) {
     const hit = byText.get(key) ?? { pages: 0, example: `${file.slice(APP.length)}: …${m[1]}${m[2]}…` };
     hit.pages++;
     byText.set(key, hit);
+  }
+  const arrowsSeen = new Set<string>();
+  for (const m of html.matchAll(/([A-Za-z]*[a-z])<!-- -->→/g)) {
+    const key = m[1].slice(-24);
+    if (arrowsSeen.has(key)) continue;
+    arrowsSeen.add(key);
+    const at = m.index ?? 0;
+    const hit = arrowGlue.get(key) ?? {
+      pages: 0,
+      example: `${file === HOME ? "/" : file.slice(APP.length)}: …${html
+        .slice(Math.max(0, at - 160), at + m[0].length)
+        .replace(/^[^<]*>/, "")
+        .replace(/<[^>]+>/g, "")
+        .replace(/\s+/g, " ")
+        .trim()
+        .slice(-50)}`,
+    };
+    hit.pages++;
+    arrowGlue.set(key, hit);
   }
   for (const h of html.matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/g)) {
     const text = h[2].replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ");
@@ -120,6 +152,15 @@ if (literalEscapes.size) {
   process.exitCode = 1;
 }
 
+if (arrowGlue.size) {
+  console.error(`check:rendered-text — ${arrowGlue.size} word(s) glued to "→":`);
+  for (const [, { pages, example }] of [...arrowGlue].sort((a, b) => b[1].pages - a[1].pages).slice(0, 30)) {
+    console.error(`  ${String(pages).padStart(4)} page(s)  ${example}`);
+  }
+  console.error('\n  Write `{value}{" "}→` in the JSX, with the character, not `&rarr;` — see the note at the top of this script.');
+  process.exitCode = 1;
+}
+
 if (byText.size) {
   console.error(`check:rendered-text — ${byText.size} word(s) glued to the value before them:`);
   for (const [, { pages, example }] of [...byText].sort((a, b) => b[1].pages - a[1].pages).slice(0, 30)) {
@@ -129,4 +170,4 @@ if (byText.size) {
   process.exit(1);
 }
 if (process.exitCode) process.exit(process.exitCode);
-console.log('check:rendered-text ok — no word glued to the value before it, no heading glued to "(", no literal \\u escape');
+console.log('check:rendered-text ok — no word glued to the value before it or to "→", no heading glued to "(", no literal \\u escape');

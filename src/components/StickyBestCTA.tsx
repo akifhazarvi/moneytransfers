@@ -35,7 +35,11 @@ export default function StickyBestCTA({
   fromCurrency,
   toCurrency,
 }: Props) {
-  const [visible, setVisible] = useState(false);
+  const [scrolledPast, setScrolledPast] = useState(false);
+  // The footer holds the affiliate disclosure and copyright: the bar steps
+  // aside when it comes into view instead of covering it (2026-12-13).
+  const [footerInView, setFooterInView] = useState(false);
+  const visible = scrolledPast && !footerInView;
   const [dismissed, setDismissed] = useState(false);
   const [hasFiredShown, setHasFiredShown] = useState(false);
   const corridor = `${fromCurrency}-${toCurrency}`;
@@ -49,11 +53,20 @@ export default function StickyBestCTA({
 
     const handler = () => {
       // Show after user scrolls 500px past the hero
-      setVisible(window.scrollY > 500);
+      setScrolledPast(window.scrollY > 500);
     };
     window.addEventListener("scroll", handler, { passive: true });
     handler();
-    return () => window.removeEventListener("scroll", handler);
+    // The site footer, not the <footer> inside an inline quotes block.
+    const footer = document.querySelector("footer[data-site-footer]");
+    const io = footer && "IntersectionObserver" in window
+      ? new IntersectionObserver(([entry]) => setFooterInView(entry.isIntersecting))
+      : null;
+    if (footer && io) io.observe(footer);
+    return () => {
+      window.removeEventListener("scroll", handler);
+      io?.disconnect();
+    };
   }, []);
 
   // Fire sticky_cta_shown once per session when it first becomes visible
@@ -83,14 +96,19 @@ export default function StickyBestCTA({
       : n.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
   return (
+    // The wrapper spans the viewport and pads clear of the WhatsApp pill; only
+    // the card takes taps, or the transparent band swallowed taps on the Send
+    // buttons scrolling beneath it (UI audit 2026-12-13). `inert` keeps a
+    // hidden bar's links out of the tab order.
     <div
       aria-hidden={!visible}
-      className={`pwa-lift fixed bottom-0 left-0 right-0 z-40 transition-transform duration-300 ease-out ${
+      inert={!visible}
+      className={`pwa-lift pointer-events-none fixed bottom-0 left-0 right-0 z-40 transition-transform duration-300 ease-out ${
         visible ? "translate-y-0" : "translate-y-full"
       }`}
     >
       <div className="mx-auto max-w-[1100px] px-3 sm:px-6 pb-20 sm:pb-4 pr-20 sm:pr-6">
-        <div className="bg-[var(--color-surface)] border border-[var(--color-outline)] shadow-[0_-4px_24px_rgba(0,0,0,0.08)] rounded-2xl flex items-center gap-3 p-3 sm:p-4 backdrop-blur-sm">
+        <div className="pointer-events-auto bg-[var(--color-surface)] border border-[var(--color-outline)] shadow-[0_-4px_24px_rgba(0,0,0,0.08)] rounded-2xl flex items-center gap-3 p-3 sm:p-4 backdrop-blur-sm">
           {/* Logo */}
           <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl overflow-hidden bg-[var(--color-surface-dim)] border border-[var(--color-outline)]/50 flex items-center justify-center shrink-0">
             <Image
@@ -112,7 +130,9 @@ export default function StickyBestCTA({
               {providerName}
             </p>
             <p className="text-2xs sm:text-xs text-[var(--color-on-surface-variant)] truncate tabular-nums">
-              Recipient gets {receiveSymbol}{formatAmount(receiveAmount)}
+              <span className="hidden sm:inline">Recipient gets </span>
+              <span className="sm:hidden">Gets </span>
+              {receiveSymbol}{formatAmount(receiveAmount)}
               {fee === 0 ? " · No fee" : ` · ${sendSymbol}${fee.toFixed(2)} fee`}
               {savingsVsWorst && savingsVsWorst > 0 && (
                 <span className="hidden sm:inline"> · <strong className="text-[var(--color-success-dark)]">+{receiveSymbol}{formatAmount(savingsVsWorst)} more vs worst</strong></span>
@@ -126,7 +146,7 @@ export default function StickyBestCTA({
             target="_blank"
             rel="nofollow sponsored noopener noreferrer"
             onClick={onClick}
-            className="inline-flex items-center gap-1.5 bg-[var(--color-success-dark)] hover:bg-[var(--color-success-hover)] text-white text-xs sm:text-sm font-semibold h-10 sm:h-11 px-3 sm:px-5 rounded-full shadow-sm transition-colors shrink-0 whitespace-nowrap"
+            className="inline-flex items-center gap-1.5 bg-[var(--color-success-fill)] hover:bg-[var(--color-success-fill-hover)] text-white text-xs sm:text-sm font-semibold h-10 sm:h-11 px-3 sm:px-5 rounded-full shadow-sm transition-colors shrink-0 whitespace-nowrap"
           >
             <span className="hidden sm:inline">Send with {providerName}</span>
             <span className="sm:hidden">Send</span>
@@ -136,7 +156,7 @@ export default function StickyBestCTA({
           <button
             onClick={onDismiss}
             aria-label="Dismiss"
-            className="w-7 h-7 shrink-0 rounded-full hover:bg-[var(--color-surface-dim)] text-[var(--color-on-surface-muted)] hover:text-[var(--color-on-surface)] transition-colors flex items-center justify-center text-lg leading-none"
+            className="w-9 h-9 sm:w-7 sm:h-7 -mr-1 sm:mr-0 shrink-0 rounded-full hover:bg-[var(--color-surface-dim)] text-[var(--color-on-surface-muted)] hover:text-[var(--color-on-surface)] transition-colors flex items-center justify-center text-lg leading-none"
           >
             ×
           </button>

@@ -99,13 +99,23 @@ const FORMAT_ROWS = ibanStructures
 const SHORTEST = [...FORMAT_ROWS].sort((a, b) => a.length - b.length)[0];
 const LONGEST = [...FORMAT_ROWS].sort((a, b) => b.length - a.length)[0];
 
+// Same rule as /iban/[slug]: the ISO list's official names ("United Kingdom
+// of Great Britain and Northern Ireland (the)") printed on the hub's cards,
+// re-cased word by word into "… Northern Ireland (the)" (UI audit 2026-12-13).
+const SHORT_COUNTRY_NAMES: Record<string, string> = {
+  GB: "United Kingdom",
+  MK: "North Macedonia",
+  VG: "British Virgin Islands",
+  VA: "Vatican City",
+  MD: "Moldova",
+  PS: "Palestine",
+};
+
 function getCountryName(code: string, slug: string): string {
+  if (SHORT_COUNTRY_NAMES[code]) return SHORT_COUNTRY_NAMES[code];
   const country = getCountryByAlpha2(code);
   if (country) {
-    return country.country
-      .split(" ")
-      .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
-      .join(" ");
+    return country.country.replace(/\s*\([^)]*\)/g, "").trim();
   }
   return slug
     .split("-")
@@ -174,7 +184,10 @@ export default async function IbanPage({ params }: { params: Promise<{ locale: s
           {/* Quick stats */}
           <div className="flex flex-wrap justify-center items-center gap-x-8 gap-y-3 text-2sm text-[var(--color-on-surface-variant)]">
             {[
-              `${wiseCountries.length} countries`,
+              // Country guides, not countries: the format table below lists every
+              // country that issues IBANs (89), and "69 countries" beside it read
+              // as a contradiction (UI audit 2026-12-13).
+              `${wiseCountries.length} country guides`,
               `${sepaCountries.length} SEPA members`,
               `${wiseCountries.reduce((s, c) => s + c.banks.length, 0)}+ banks listed`,
               "Real IBAN examples",
@@ -291,7 +304,7 @@ export default async function IbanPage({ params }: { params: Promise<{ locale: s
               return (
                 <div key={region}>
                   <h3 className="text-base font-medium text-[var(--color-on-surface)] mb-3">{region}</h3>
-                  <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3">
+                  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 [&>*]:min-w-0">
                     {regionCountries.map((country) => {
                       if (!country) return null;
                       const name = getCountryName(country.countryCode, country.slug);

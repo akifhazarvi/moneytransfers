@@ -1,5 +1,6 @@
 import { formatEditorialTables } from "./editorial-tables";
 import { gateBodyLinks } from "./link-eligibility";
+import { routeIneligibleCorridorLinks } from "./body-corridor-links";
 
 /**
  * Sanitizes HTML content to prevent XSS.
@@ -21,5 +22,5 @@ export function sanitizeHtml(html: string): string {
     .replace(/src\s*=\s*["']?\s*data:[^"'\s>]*/gi, "");
   // Internal links only to Google-eligible pages; affiliate links nofollow
   // sponsored (CLAUDE.md rule 14).
-  return gateBodyLinks(formatEditorialTables(clean));
+  return gateBodyLinks(routeIneligibleCorridorLinks(formatEditorialTables(clean)));
 }

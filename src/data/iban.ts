@@ -13,7 +13,19 @@ export interface IbanStructure {
 
 import rawData from "./scraped/iban-structures.json";
 
-export const ibanStructures: IbanStructure[] = rawData;
+// Normalised at read time: the source prints Yemen's code as "Ye" (the
+// /iban table showed it, and the checker, keyed by code, called a valid YE
+// IBAN an unknown country) and two names in registry form (UI audit
+// 2026-12-13). The scraped file is rewritten by the scraper, so fix it here.
+const DISPLAY_NAMES: Record<string, string> = {
+  VA: "Vatican City",
+  VG: "British Virgin Islands",
+};
+
+export const ibanStructures: IbanStructure[] = (rawData as IbanStructure[]).map((s) => {
+  const code = s.code.toUpperCase();
+  return { ...s, code, country: DISPLAY_NAMES[code] ?? s.country };
+});
 
 export function getIbanStructure(countryCode: string): IbanStructure | undefined {
   return ibanStructures.find(

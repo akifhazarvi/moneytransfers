@@ -63,7 +63,7 @@ export default function NewsTicker({ items }: { items: NewsTickerItem[] }) {
               href="/news"
               className="text-2sm font-medium text-[var(--color-primary)] hover:underline"
             >
-              {t("allNews")} &rarr;
+              {t("allNews")}{" "}→
             </Link>
             {totalPages > 1 && (
               <div className="flex items-center gap-1.5">
@@ -115,7 +115,7 @@ export default function NewsTicker({ items }: { items: NewsTickerItem[] }) {
                 {item.excerpt}
               </p>
               <span className="inline-block mt-3 text-2sm font-medium text-[var(--color-primary)]">
-                {t("readMore")} &rarr;
+                {t("readMore")}{" "}→
               </span>
             </Link>
           ))}

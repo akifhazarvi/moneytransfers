@@ -198,7 +198,7 @@ export default async function CashOutCountryPage({
                       <td className="px-4 py-3 font-semibold text-[var(--color-on-surface)]">
                         {offRamp}
                         {i === 0 && (
-                          <span className="ml-2 text-2xs font-bold uppercase tracking-wide bg-[var(--color-success-dark)] text-white px-1.5 py-0.5 rounded">
+                          <span className="ml-2 text-2xs font-bold uppercase tracking-wide bg-[var(--color-success-fill)] text-white px-1.5 py-0.5 rounded">
                             Cheapest
                           </span>
                         )}

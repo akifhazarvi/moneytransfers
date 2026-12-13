@@ -75,7 +75,11 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
             <p className="conversion-row-name">{name}</p>
             <p className="conversion-row-meta">
               {quote.ratingIsTrustpilot && quote.rating > 0 && <span className="conversion-row-tp" title="Trustpilot rating"><Star size={11} aria-hidden="true" />{quote.rating.toFixed(1)}<span className="sr-only"> on Trustpilot</span></span>}{" "}
-              {quote.unranked ? `${unrankedLabel(quote, "short")} · not ranked` : quote.isIndicative ? "Indicative" : quote.transferSpeed}
+              {/* Its own box: ellipsis applies to a block's text, not to a
+                  flex container's bare text run ("Minutes to 3-5 d"). */}
+              <span className="conversion-row-speed" title={quote.unranked || quote.isIndicative ? undefined : quote.transferSpeed}>
+                {quote.unranked ? `${unrankedLabel(quote, "short")} · not ranked` : quote.isIndicative ? "Indicative" : quote.transferSpeed}
+              </span>
             </p>
           </div>
         </div>
@@ -83,7 +87,7 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
           <strong>{payout}</strong>
           <span>{fee} · rate {quote.exchangeRate.toFixed(4)}</span>
         </div>
-        <ProviderLink href={href} provider={quote.providerSlug} source="comparison_result" corridor={`${quote.sendCurrency}-${quote.receiveCurrency}`} rank={rank} className="conversion-button conversion-row-send" ariaLabel={quote.isIndicative ? `Request a quote from ${name}` : `Continue with ${name}`}>
+        <ProviderLink href={href} provider={quote.providerSlug} source="comparison_result" corridor={`${quote.sendCurrency}-${quote.receiveCurrency}`} rank={rank} className="conversion-button conversion-row-send" ariaLabel={quote.isIndicative ? `Quote from ${name}` : `Send with ${name}`}>
           {quote.isIndicative ? "Quote" : "Send"}
         </ProviderLink>
         <button type="button" className="conversion-row-toggle" aria-expanded={expanded} aria-controls={detailsId} aria-label={`${expanded ? "Hide" : "Show"} ${name} transfer details`} onClick={toggle}>

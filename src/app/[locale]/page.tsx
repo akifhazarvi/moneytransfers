@@ -435,7 +435,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   </div>
                 </div>
                 <p className="text-2xs text-[var(--color-on-surface-variant)] line-clamp-2 mb-2">{provider.description}</p>
-                <div className="flex items-center gap-3 text-[10px] text-[var(--color-on-surface-variant)]">
+                <div className="flex items-center gap-3 text-2xs text-[var(--color-on-surface-variant)]">
                   <span>{provider.supportedCountries}+ countries</span>
                   <span className="text-[var(--color-outline)]">&middot;</span>
                   <span>{provider.transferSpeed}</span>
@@ -514,7 +514,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                   className="group flex flex-col p-3 sm:p-5 rounded-xl sm:rounded-2xl bg-[var(--color-surface)] shadow-[var(--shadow-sm)] hover:shadow-[var(--shadow-lg)] hover:-translate-y-0.5 transition-all"
                 >
                   <span
-                    className="inline-block self-start text-[10px] sm:text-2xs font-semibold uppercase tracking-wide px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full mb-2 sm:mb-3"
+                    className="inline-block self-start text-2xs sm:text-2xs font-semibold uppercase tracking-wide px-2 sm:px-2.5 py-0.5 sm:py-1 rounded-full mb-2 sm:mb-3"
                     style={{ background: `color-mix(in srgb, ${item.color} 12%, transparent)`, color: item.color }}
                   >
                     {item.badge}

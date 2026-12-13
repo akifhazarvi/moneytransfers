@@ -33,14 +33,18 @@ interface Props {
   corridorSlug: string;
 }
 
+/** A meta-line item with its "|" separator drawn in its left margin (see the meta line). */
+const metaItem =
+  "relative ml-7 before:absolute before:inset-y-0 before:-left-3.5 before:my-auto before:h-3.5 before:w-px before:bg-white/25";
+
 function formatReceive(n: number, symbol: string): string {
   return `${symbol}${n.toLocaleString(undefined, { maximumFractionDigits: 0 })}`;
 }
 
 function formatSavings(n: number, symbol: string): string {
-  // Display rounding: 100+ to nearest 10, 1000+ to nearest 100.
-  const rounded = n >= 1000 ? Math.round(n / 100) * 100 : n >= 100 ? Math.round(n / 10) * 10 : Math.round(n);
-  return `${symbol}${rounded.toLocaleString()}`;
+  // Whole units, never rounded up: "₹4,100 more" sat beside the quick answer's
+  // ₹4,080.33 for the same gap (UI audit 2026-12-13).
+  return `${symbol}${Math.floor(n).toLocaleString("en-US")}`;
 }
 
 /**
@@ -106,34 +110,43 @@ export default function CorridorHero({
                     PKR rates" for crawlers, screen readers and copy-paste
                     (rule 10). */}
                 {headingSuffix && <span className="sr-only">: </span>}
+                {/* "Compare USD → INR rates": no-break spaces around the arrow
+                    keep the pair on one line ("Compare USD →" / "INR …"). */}
                 {headingSuffix && (
                   <span className="block text-white/55 text-2xl sm:text-3xl lg:text-4xl font-medium mt-2">
-                    {headingSuffix}
+                    {headingSuffix.replace(/ → /g, "\u00a0→\u00a0")}
                   </span>
                 )}
               </h1>
 
-              {/* Meta line — single row, on the gradient */}
-              <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mt-6 text-sm text-white/70">
-                <span className="inline-flex items-center gap-1.5">
-                  <CircleFlag code={fromCurrencyCode} size={20} priority={true} />
-                  <span className="font-medium tabular-nums text-white/90">{fromCurrency}</span>
-                </span>
-                <ArrowRight className="w-3.5 h-3.5 text-white/50" strokeWidth={2} />
-                <span className="inline-flex items-center gap-1.5">
-                  <CircleFlag code={toCurrencyCode} size={20} priority={true} />
-                  <span className="font-medium tabular-nums text-white/90">{toCurrency}</span>
-                </span>
-                {/* A page priced only by an indicative estimate (computed from
-                    the mid-market rate, no collected quote) or by no quote at
-                    all printed "Pricing date unavailable" while the rate it
-                    shows has a known collection time (round-3 QA item 7:
-                    czech-republic-to-germany, switzerland-to-egypt,
-                    send-money-to-algeria). Say which date it is instead. */}
-                {(dataUpdatedISO || (midRateISO && midRate > 0)) && (
-                  <>
-                    <span className="text-white/25">|</span>
-                    <span className="inline-flex items-center gap-2">
+              {/* Meta line — on the gradient. Each "|" belongs to the item
+                  after it, drawn in that item's left margin; the row is pulled
+                  left by one margin inside a clipping box, so the bar of
+                  whichever item opens a line falls outside it. No line ends
+                  with "USD → INR |" or starts with "| Edited by". The box is
+                  padded by 4px (and pulled back by as much) so the live dot's
+                  ping and focus rings at its edges still show. */}
+              <div className="mt-5 -mx-1 -mb-1 overflow-hidden p-1">
+                <div className="-ml-7 flex flex-wrap items-center gap-y-2 text-sm text-white/70">
+                  <span className="ml-7 inline-flex items-center gap-x-3 whitespace-nowrap">
+                    <span className="inline-flex items-center gap-1.5">
+                      <CircleFlag code={fromCurrencyCode} size={20} priority={true} />
+                      <span className="font-medium tabular-nums text-white/90">{fromCurrency}</span>
+                    </span>
+                    <ArrowRight className="w-3.5 h-3.5 text-white/50" strokeWidth={2} />
+                    <span className="inline-flex items-center gap-1.5">
+                      <CircleFlag code={toCurrencyCode} size={20} priority={true} />
+                      <span className="font-medium tabular-nums text-white/90">{toCurrency}</span>
+                    </span>
+                  </span>
+                  {/* A page priced only by an indicative estimate (computed from
+                      the mid-market rate, no collected quote) or by no quote at
+                      all printed "Pricing date unavailable" while the rate it
+                      shows has a known collection time (round-3 QA item 7:
+                      czech-republic-to-germany, switzerland-to-egypt,
+                      send-money-to-algeria). Say which date it is instead. */}
+                  {(dataUpdatedISO || (midRateISO && midRate > 0)) && (
+                    <span className={`${metaItem} inline-flex items-center gap-2`}>
                       <span className="relative flex h-1.5 w-1.5 shrink-0">
                         <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-success)] opacity-60" />
                         <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-[var(--color-success)]" />
@@ -144,27 +157,23 @@ export default function CorridorHero({
                         <LiveTimestamp iso={midRateISO!} prefix="Mid-market rate collected" className="tabular-nums" />
                       )}
                     </span>
-                  </>
-                )}
-                {midRate > 0 && (
-                  <>
-                    <span className="text-white/25 hidden sm:inline">|</span>
-                    <span className="hidden sm:inline">
+                  )}
+                  {midRate > 0 && (
+                    <span className={`${metaItem} hidden sm:inline`}>
                       Mid-market <span className="font-medium text-white/90 tabular-nums">{midRate.toFixed(4)}</span>
                     </span>
-                  </>
-                )}
-                {/* Named editor — content brief §10-A step 6 ("a visible
-                    last-updated date and author") and §5.4. The pricing stamp
-                    beside it already carries the date; what was missing was
-                    anyone standing behind the ranking. */}
-                <span className="text-white/25 hidden sm:inline">|</span>
-                <span className="hidden sm:inline">
-                  Edited by{" "}
-                  <Link href="/about/ahsan-mukhtar" className="text-white/90 underline underline-offset-2 hover:text-white">
-                    Ahsan Mukhtar
-                  </Link>
-                </span>
+                  )}
+                  {/* Named editor — content brief §10-A step 6 ("a visible
+                      last-updated date and author") and §5.4. The pricing stamp
+                      beside it already carries the date; what was missing was
+                      anyone standing behind the ranking. */}
+                  <span className={`${metaItem} hidden sm:inline`}>
+                    Edited by{" "}
+                    <Link href="/about/ahsan-mukhtar" className="text-white/90 underline underline-offset-2 hover:text-white">
+                      Ahsan Mukhtar
+                    </Link>
+                  </span>
+                </div>
               </div>
             </div>
 
@@ -236,7 +245,7 @@ export default function CorridorHero({
                   rel="nofollow sponsored noopener noreferrer"
                   data-pc="1"
                   onClick={() => trackProviderClicked(best.providerSlug, `${fromCurrency}-${toCurrency}`, 1, "corridor_hero")}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--color-success-dark)] py-3 text-sm font-semibold text-white shadow-[var(--shadow-success)] hover:bg-[var(--color-success-hover)] hover:shadow-[var(--shadow-success-lg)] active:scale-[0.99] transition-all"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--color-success-fill)] py-3 text-sm font-semibold text-white shadow-[var(--shadow-success)] hover:bg-[var(--color-success-fill-hover)] hover:shadow-[var(--shadow-success-lg)] active:scale-[0.99] transition-all"
                 >
                   Send with {bestName}
                 </a>

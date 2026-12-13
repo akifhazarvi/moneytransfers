@@ -109,7 +109,7 @@ export default function DevelopersPage() {
             <h1 className="mt-2 text-4xl sm:text-5xl font-bold text-[var(--color-on-surface)]">
               Money transfer prices, as clean JSON
             </h1>
-            <p className="mt-4 text-lg text-[var(--color-on-surface-variant)]">
+            <p className="mt-4 text-lg text-[var(--color-on-surface-variant)] max-w-[60ch]">
               The quotes our comparison ranks, from {COVERAGE.providers} across {COVERAGE.corridors}, and daily
               mid-market history for every pair. Free to call today, with or without a key. A free key takes one email
               and lets us tell you before anything changes; paid plans with history and exports are coming.
@@ -144,7 +144,7 @@ export default function DevelopersPage() {
         <div className="py-10 sm:py-14 space-y-14 sm:space-y-20">
           <section id="demo" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-2">Try the Data API live</h2>
-            <p className="text-[var(--color-on-surface-variant)] mb-5">
+            <p className="text-[var(--color-on-surface-variant)] mb-5 max-w-[60ch]">
               Pick a route and an amount and send a real request to the public endpoint. What you see is exactly what
               your code would get back.
             </p>
@@ -184,7 +184,7 @@ export default function DevelopersPage() {
                     <td className="px-4 py-3 font-mono text-xs align-top break-all">GET /data/&lt;dataset&gt;.csv</td>
                     <td className="px-4 py-3 text-[var(--color-on-surface-variant)]">
                       The datasets behind our{" "}
-                      <Link href="/research" className="text-[var(--color-primary)] hover:underline">
+                      <Link href="/research" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                         research
                       </Link>
                       , listed below.
@@ -193,9 +193,9 @@ export default function DevelopersPage() {
                 </tbody>
               </table>
             </div>
-            <p className="mt-4 text-sm text-[var(--color-on-surface-variant)]">
+            <p className="mt-4 text-sm text-[var(--color-on-surface-variant)] max-w-[60ch]">
               {`JSON, CORS open, no cookies, ${API_REQUESTS_PER_MINUTE} requests a minute per IP. Optional free key: add &key=… to any request. Licence ${API_LICENCE.name}: credit “${API_LICENCE.attribution}” with a link. Machine-readable description:`}{" "}
-              <a href="/openapi.json" className="text-[var(--color-primary)] hover:underline">
+              <a href="/openapi.json" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                 openapi.json
               </a>
               .
@@ -213,18 +213,18 @@ export default function DevelopersPage() {
 
           <section id="quality" className="scroll-mt-24 max-w-3xl">
             <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-4">What clean means in our quotes</h2>
-            <p className="text-[var(--color-on-surface-variant)] mb-4">
+            <p className="text-[var(--color-on-surface-variant)] mb-4 max-w-[60ch]">
               Raw quotes from many sources disagree on what a fee includes and when a rate was taken. Before a quote
               reaches the comparison or the API:
             </p>
-            <ol className="list-decimal pl-6 space-y-2 text-[var(--color-on-surface-variant)]">
+            <ol className="list-decimal pl-6 space-y-2 text-[var(--color-on-surface-variant)] max-w-[60ch]">
               {CLEAN_STEPS.map((s) => (
                 <li key={s}>{s}</li>
               ))}
             </ol>
             <p className="mt-4 text-sm text-[var(--color-on-surface-variant)]">
               The full rules are in our{" "}
-              <Link href="/methodology" className="text-[var(--color-primary)] hover:underline">
+              <Link href="/methodology" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                 methodology
               </Link>
               .
@@ -233,7 +233,7 @@ export default function DevelopersPage() {
 
           <section id="pricing" className="scroll-mt-24">
             <h2 className="text-2xl font-bold text-[var(--color-on-surface)] mb-2">Data API plans and planned pricing</h2>
-            <p className="text-[var(--color-on-surface-variant)] mb-6">
+            <p className="text-[var(--color-on-surface-variant)] mb-6 max-w-[60ch]">
               Free works today. Paid plans are planned and their prices may change before launch.
             </p>
             <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
@@ -302,7 +302,7 @@ export default function DevelopersPage() {
               {FAQ.map((f) => (
                 <details key={f.q} className="group p-4">
                   <summary className="cursor-pointer font-medium text-[var(--color-on-surface)]">{f.q}</summary>
-                  <p className="mt-2 text-sm text-[var(--color-on-surface-variant)]">{f.a}</p>
+                  <p className="mt-2 text-sm text-[var(--color-on-surface-variant)] max-w-[60ch]">{f.a}</p>
                 </details>
               ))}
             </div>

@@ -88,9 +88,9 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
           <p>
             When the facts behind an item change, the item gets an update note; an item we can no longer stand behind is
             withdrawn rather than left up. Corrections are listed on our{" "}
-            <Link href="/corrections" className="text-[var(--color-primary)] hover:underline">corrections page</Link>, and the
+            <Link href="/corrections" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">corrections page</Link>, and the
             standards are in our{" "}
-            <Link href="/editorial-policy" className="text-[var(--color-primary)] hover:underline">editorial policy</Link>.
+            <Link href="/editorial-policy" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">editorial policy</Link>.
           </p>
         </div>
 
@@ -189,7 +189,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
               href="/guides"
               className="inline-flex items-center gap-2 h-10 px-6 text-2sm font-medium text-[var(--color-primary)] border border-[var(--color-primary)] rounded-full hover:bg-[var(--color-primary-surface)] transition-colors shrink-0"
             >
-              {t("browseGuides")} &rarr;
+              {t("browseGuides")}{" "}→
             </Link>
           </div>
         </div>

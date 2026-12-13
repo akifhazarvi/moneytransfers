@@ -5,7 +5,7 @@ import Link from "@/components/EligibleLink";
 import { Send, X } from "lucide-react";
 import type { LiveActivity } from "@/lib/live-activity";
 import { trackLiveActivityClicked, trackLiveActivityShown } from "@/lib/analytics";
-import { Flag, RECENT_MS, activityBlocked, countryName, hrefOf, kindOf, money, type Entry } from "./shared";
+import { Flag, RECENT_MS, activityBlocked, countryName, hrefOf, kindOf, money, useSiteFooterInView, type Entry } from "./shared";
 import styles from "./LiveActivityBanner.module.css";
 
 /**
@@ -14,7 +14,8 @@ import styles from "./LiveActivityBanner.module.css";
  * route between two flags (or from the reader's country to the provider they
  * chose), then the line slides in like a departure board. It sits at the
  * lowest spot nothing docked is using (Send bar, ticker, WhatsApp and back-to-
- * top pills, cookie banner), so it never covers them.
+ * top pills, cookie banner), so it never covers them, and it fades out while
+ * the site footer is on screen, so it never covers the footer's links.
  *
  * Always on, never replayed: each item shows once per visit (sessionStorage);
  * when every real item has been shown, the last one stays until the feed
@@ -187,6 +188,7 @@ export default function LiveActivityBanner({
   const [bottom, setBottom] = useState<number | null>(null);
   const latest = useRef(entries);
   const bar = useRef<HTMLElement>(null);
+  const { inView: footerInView, ref: footerRef } = useSiteFooterInView();
 
   useEffect(() => {
     // The 30-day line needs two lines to say honestly; the wide card carries it.
@@ -206,6 +208,12 @@ export default function LiveActivityBanner({
         return;
       }
       setHidden(false);
+      // The footer is on screen (the banner is faded out): keep this item's
+      // turn for when the reader scrolls back up.
+      if (footerRef.current) {
+        timer = setTimeout(tick, 2_000);
+        return;
+      }
       setNow(Date.now());
       const list = latest.current;
       const fresh = list.find((e) => !seen.has(keyOf(e)));
@@ -226,7 +234,7 @@ export default function LiveActivityBanner({
     };
     timer = setTimeout(tick, FIRST_MS);
     return () => clearTimeout(timer);
-  }, [placement]);
+  }, [placement, footerRef]);
 
   // The lowest free spot; docked bars come and go as the reader scrolls, and
   // the cookie banner and the WhatsApp pill arrive on their own.
@@ -261,7 +269,7 @@ export default function LiveActivityBanner({
       ref={bar}
       aria-label="Live activity on SendMoneyCompare"
       data-nosnippet=""
-      data-hidden={hidden || bottom == null ? "" : undefined}
+      data-hidden={hidden || bottom == null || footerInView ? "" : undefined}
       className={styles.banner}
       style={bottom != null ? ({ "--la-bottom": `${bottom}px` } as CSSProperties) : undefined}
     >

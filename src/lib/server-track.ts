@@ -28,6 +28,14 @@ import { gaServerEvent, type GeoHints } from "@/lib/ga4-server";
  * (`outcome: "redirect"`, e.g. a false-positived human who pressed Continue)
  * still goes to both.
  *
+ * The same holds for a tokenless hit that ends on the review page: it forwarded
+ * nothing, and the review page counts the people among them itself
+ * (`go_review_shown`, `interstitial_impression`). In the 28 days to 2026-12-12
+ * these were ~47K of 59.5K affiliate_redirect events (genuine_click=0, outcome
+ * interstitial), each a new GA4 user and a metered Vercel event, beside 62
+ * genuine clicks. A real on-site click (valid token) and every forwarded hit
+ * (TapTap's direct redirect, a pressed Continue) still go to both sinks.
+ *
  * Vercel gets one event per redirect: provider_clicked_server repeats
  * affiliate_redirect's params, so it goes to GA4 only.
  *
@@ -52,7 +60,10 @@ export async function serverTrack(
   request?: Request,
 ): Promise<void> {
   const unforwardedCrawler = params.is_bot === true && params.outcome !== "redirect";
-  if (unforwardedCrawler) return;
+  // Only the redirect routes send `outcome`; the review page's own beacons
+  // (interstitial_impression / _continue) carry none and are never dropped here.
+  const unforwardedTokenless = params.outcome !== undefined && params.outcome !== "redirect" && params.genuine_click !== true;
+  if (unforwardedCrawler || unforwardedTokenless) return;
   // Preserve an aggregate operational total without creating a visitor profile.
   if (eventName === "affiliate_redirect" && params.outcome === "redirect" && params.genuine_click === true && params.is_bot !== true) {
     await countConsentMetric("qualified_redirect");

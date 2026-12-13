@@ -62,7 +62,7 @@ export default function CurrencyAmountInput({
         <div className="border-t border-[var(--color-outline)] px-4 py-3 flex items-center gap-3">
           <label
             htmlFor={id}
-            className="text-[10px] font-semibold text-[var(--color-on-surface-variant)] uppercase tracking-wider shrink-0"
+            className="text-2xs font-semibold text-[var(--color-on-surface-variant)] uppercase tracking-wider shrink-0"
           >
             {label}
           </label>

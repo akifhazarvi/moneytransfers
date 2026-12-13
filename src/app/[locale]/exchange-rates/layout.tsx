@@ -12,6 +12,9 @@ const shareTechMono = Share_Tech_Mono({
   display: "swap",
   variable: "--font-mono-display",
   weight: "400",
+  // Only the hub's rates board uses it; the pair and history pages under this
+  // layout never did, yet every one preloaded it.
+  preload: false,
 });
 
 export default function ExchangeRatesLayout({ children }: { children: React.ReactNode }) {

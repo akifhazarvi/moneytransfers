@@ -433,7 +433,7 @@ const countryDetailsMap: Record<string, CountryDetails> = {
       importantNotes: [
         "SEPA transfers are capped at €999,999,999.99 per transaction — effectively unlimited for personal transfers.",
         "SEPA Instant is available at most major European banks but not all — check with the recipient's bank.",
-        "Post-Brexit, GBP→EUR transfers from the UK may no longer route via SEPA at some banks, resulting in higher fees.",
+        "The UK is still in SEPA, but SEPA carries euros only: pounds are converted first, and some UK banks do not send SEPA payments at all, so check what yours charges to convert and send.",
         "EU anti-money-laundering regulations require enhanced due diligence for transfers over €10,000.",
       ],
     },

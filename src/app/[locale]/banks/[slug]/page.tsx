@@ -168,16 +168,16 @@ export default async function BankPage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <Breadcrumb
-        items={[
-          { label: "Banks", href: "/banks" },
-          { label: bank.name },
-        ]}
-      />
-
       {/* ─── Hero ─── */}
       <section className="py-12 bg-gradient-to-b from-[var(--color-primary-surface)] to-[var(--color-surface)]">
         <Container>
+          <Breadcrumb
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Banks", href: "/banks" },
+              { label: bank.name },
+            ]}
+          />
           <div className="max-w-4xl">
             <div className="flex items-center gap-4 mb-6">
               <div className="relative w-16 h-16 bg-white rounded-2xl border border-[var(--color-outline)] p-2 shrink-0">

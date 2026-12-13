@@ -533,7 +533,7 @@
     "sendingMoneyAbroad": "Sending money abroad?",
     "compareProviders": "Compare providers",
     "findBestRates": "Find the best rates and lowest fees for your international transfer.",
-    "subheading": "Pick a country to see its banks, their bank codes and an example IBAN — {count}+ countries covered.",
+    "subheading": "Pick a country to see its banks, their bank codes and an example IBAN: guides for {count} countries.",
     "ctaHeading": "Sending money abroad?",
     "ctaDescription": "Compare exchange rates, fees, and delivery times from %PROVIDER_COUNT% providers.",
     "ctaButton": "Compare providers"
@@ -924,6 +924,8 @@
     "liveRates": "Live rates",
     "noProvidersMatch": "No providers match your filters.",
     "noQuotesForAmount": "No live quotes for this amount on this route.",
+    "noQuotesForRoute": "We don't hold quotes for {route} yet.",
+    "noQuotesForRouteHelp": "None of the providers we track quote this route, at any amount. Try the opposite direction or another route.",
     "noQuotesForAmountHelp": "Providers we track either don't serve this route at {amount}, or cap transfers below it. We only show amounts we hold real quote data for rather than estimate one.",
     "tryLowerAmount": "Compare {amount} instead",
     "clearAllFilters": "Clear all filters",

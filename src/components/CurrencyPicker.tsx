@@ -26,10 +26,16 @@ function FloatingDropdown({
   useLayoutEffect(() => {
     if (!open || !anchorRef.current) return;
     const rect = anchorRef.current.getBoundingClientRect();
+    // Keep the panel on screen. Opened at the button's left edge, the 280px
+    // panel ran 111px past a 390px phone's right edge on the To picker and the
+    // whole page scrolled sideways (UI audit 2026-12-13).
+    const width = dropdownRef.current?.offsetWidth ?? 280;
+    const viewport = document.documentElement.clientWidth;
+    const left = Math.max(8, Math.min(rect.left, viewport - width - 8)) + window.scrollX;
     if (position === "above") {
-      setCoords({ top: rect.top + window.scrollY - 4, left: rect.left + window.scrollX });
+      setCoords({ top: rect.top + window.scrollY - 4, left });
     } else {
-      setCoords({ top: rect.bottom + window.scrollY + 4, left: rect.left + window.scrollX });
+      setCoords({ top: rect.bottom + window.scrollY + 4, left });
     }
   }, [open, anchorRef, position]);
 
@@ -227,7 +233,7 @@ export default function CurrencyPicker({
       <FloatingDropdown anchorRef={btnRef} open={open} onClose={() => setOpen(false)} position={position}>
         <div
           id={portalId}
-          className="bg-[var(--color-surface)] rounded-xl border border-[var(--color-outline)] shadow-[0_4px_16px_rgba(32,33,36,0.18)] w-[280px] max-h-[320px] flex flex-col overflow-hidden"
+          className="bg-[var(--color-surface)] rounded-xl border border-[var(--color-outline)] shadow-[0_4px_16px_rgba(32,33,36,0.18)] w-[min(280px,calc(100vw-16px))] max-h-[320px] flex flex-col overflow-hidden"
         >
           <div className="p-2 border-b border-[var(--color-outline)]">
             <input
@@ -326,7 +332,7 @@ export function AddCurrencyPicker({
       <FloatingDropdown anchorRef={btnRef} open={open} onClose={() => setOpen(false)} position="above">
         <div
           id="add-currency-portal"
-          className="bg-[var(--color-surface)] rounded-xl border border-[var(--color-outline)] shadow-[0_4px_16px_rgba(32,33,36,0.18)] w-[280px] max-h-[320px] flex flex-col overflow-hidden"
+          className="bg-[var(--color-surface)] rounded-xl border border-[var(--color-outline)] shadow-[0_4px_16px_rgba(32,33,36,0.18)] w-[min(280px,calc(100vw-16px))] max-h-[320px] flex flex-col overflow-hidden"
         >
           <div className="p-2 border-b border-[var(--color-outline)]">
             <input

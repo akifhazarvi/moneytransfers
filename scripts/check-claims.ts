@@ -162,7 +162,9 @@ const HARD: Rule[] = [
   // BIC and the payer's address. ~30 passages said it had left (2026-09-29).
   {
     id: "uk-sepa",
-    re: /\b(?:UK|United Kingdom|British)\b[^.]{0,40}\b(?:no longer (?:a member of |part of |in )(?:the )?SEPA|left SEPA|lost (?:direct )?SEPA)|\bnot eligible for SEPA\b/gi,
+    // 2026-12-13: two more forms had slipped past — "UK banks no longer have
+    // SEPA access" and "Post-Brexit, GBP-to-EUR transfers can't use SEPA".
+    re: /\b(?:UK|United Kingdom|British)\b[^.]{0,40}\b(?:no longer (?:a member of |part of |in )(?:the )?SEPA|no longer (?:have|has) (?:direct )?SEPA|left SEPA|lost (?:direct )?SEPA)|\bnot eligible for SEPA\b|\b(?:post|after|since)[- ]Brexit\b[^.]{0,60}\b(?:can(?:'|’|no)t|cannot|no longer|lost|left)\b[^.]{0,20}\bSEPA\b/gi,
     allow: (before) => /incorrectly/i.test(before),
   },
   // The FSCS deposit limit rose from £85,000 to £120,000 on 1 December 2025

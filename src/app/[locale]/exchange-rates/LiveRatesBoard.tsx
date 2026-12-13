@@ -259,7 +259,9 @@ export default function LiveRatesBoard({ initialRates }: LiveRatesBoardProps = {
   };
 
   // SRC fits one bar per feed: 5 × 4px + 4 × 2px gaps = 28px; 5 × 6px + 8px = 38px from sm.
-  const gridCols = "grid-cols-[40px_56px_1fr_1fr_1fr_1fr_28px_28px]";
+  // A floor width on phones: four rate columns got ~45px each and clipped
+  // their figures; the board now scrolls sideways instead (UI audit 2026-12-13).
+  const gridCols = "grid-cols-[40px_56px_1fr_1fr_1fr_1fr_28px_28px] min-w-[520px] sm:min-w-0";
   const gridColsSm = "sm:grid-cols-[52px_76px_1fr_1fr_1fr_1fr_40px_36px]";
   const okSources = sources.filter((s) => s.status === "ok").length;
 
@@ -392,7 +394,7 @@ export default function LiveRatesBoard({ initialRates }: LiveRatesBoardProps = {
           )}
 
           {/* ── The Board ── */}
-          <div className="board-bezel scanlines overflow-hidden">
+          <div className="board-bezel scanlines overflow-x-auto overflow-y-hidden" tabIndex={0} role="region" aria-label="Live exchange-rate board">
             {/* Column headers */}
             <div className={`grid ${gridCols} ${gridColsSm} items-center px-3 sm:px-5 py-2.5 bg-[#0f0f0f] border-b-2 border-[#222]`}>
               <span />

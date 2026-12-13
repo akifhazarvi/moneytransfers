@@ -76,7 +76,7 @@ export default function SendScoreCard({ score, fromCurrency, toCurrency, compact
             >
               {score.score}
             </span>
-            <span className="text-[10px] mt-0.5" style={{ color: "var(--color-on-surface-variant)" }}>
+            <span className="text-2xs mt-0.5" style={{ color: "var(--color-on-surface-variant)" }}>
               / 100
             </span>
           </div>

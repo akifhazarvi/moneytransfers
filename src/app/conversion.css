@@ -49,6 +49,7 @@
 .conversion-row-meta svg { flex-shrink: 0; }
 .conversion-row-tp { display: inline-flex; align-items: center; gap: 3px; flex-shrink: 0; }
 .conversion-row-meta { display: flex; align-items: center; gap: 4px; font-size: 11px; color: var(--color-on-surface-variant); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.conversion-row-speed { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .conversion-row-payout { grid-area: payout; text-align: right; min-width: 0; }
 .conversion-row-payout strong { display: block; font-size: 17px; font-weight: 600; letter-spacing: -.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .conversion-row-payout span { display: block; font-size: 11px; color: var(--color-on-surface-variant); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -67,8 +68,10 @@
 .conversion-spotlight-namerow { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .conversion-spotlight .conversion-spotlight-title { font-size: 18px; font-weight: 600; letter-spacing: -.025em; line-height: 1.3; margin: 0; }
 .conversion-sponsored { font-size: 11px; line-height: 1.4; padding: 4px 9px; border-radius: 30px; font-weight: 600; color: var(--color-on-surface-variant); background: var(--color-surface-dim); border: 1px solid var(--color-outline); }
-.conversion-spotlight-proof { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; font-size: 12px; color: var(--color-on-surface-variant); margin-top: 6px; }
-.conversion-spotlight-proof svg { flex-shrink: 0; }
+/* No wrap: with wrap on, a long proof line dropped below the star and left it alone on its own line (UI audit 2026-12-13). */
+.conversion-spotlight-proof { display: flex; align-items: flex-start; gap: 5px; font-size: 12px; line-height: 1.4; color: var(--color-on-surface-variant); margin-top: 6px; }
+.conversion-spotlight-proof svg { flex-shrink: 0; margin-top: 2px; }
+.conversion-spotlight-proof span { min-width: 0; }
 .conversion-spotlight-payout { grid-area: pay; text-align: right; min-width: 0; }
 .conversion-spotlight-payout span, .conversion-spotlight-payout small { display: block; font-size: 12px; color: var(--color-on-surface-variant); }
 .conversion-spotlight-payout strong { display: block; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.3; letter-spacing: -.035em; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }

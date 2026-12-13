@@ -202,7 +202,7 @@ export default function SettlementRace() {
               <div className="absolute top-1/2 -translate-y-1/2 transition-none" style={{ left: `${r.dotPos * 90}%` }}>
                 {/* money pill above the dot, only while travelling */}
                 {!r.settled && (
-                  <span className="absolute -top-6 left-0 -translate-x-1/4 whitespace-nowrap rounded-md bg-[var(--color-on-surface)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--color-surface)] tabular-nums">
+                  <span className="absolute -top-6 left-0 -translate-x-1/4 whitespace-nowrap rounded-md bg-[var(--color-on-surface)] px-1.5 py-0.5 text-2xs font-semibold text-[var(--color-surface)] tabular-nums">
                     {money(r.received)}
                   </span>
                 )}

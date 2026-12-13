@@ -1,3 +1,4 @@
+import { useEffect, useRef, useState } from "react";
 import { getFlagUrl } from "@/components/CircleFlag";
 import type { ActivityItem, LiveActivity } from "@/lib/live-activity";
 import styles from "./LiveActivity.module.css";
@@ -109,6 +110,31 @@ export function bottomClearance(width: number, edge: number): number {
     clear = Math.max(clear, window.innerHeight - r.top);
   }
   return Math.round(clear);
+}
+
+/**
+ * Whether the site footer is on screen. The toast and the phone banner step
+ * aside while it is, so they never cover its links, disclosure or copyright
+ * (UI audit 2026-12-13: they covered footer links at the end of every page).
+ * `inView` drives the render; `ref` is for timers, which read it later.
+ * The site footer is marked `data-site-footer`: a bare `footer` selector
+ * also matches the <footer> inside InlineProviderQuotes on guides.
+ */
+export function useSiteFooterInView(enabled = true) {
+  const [inView, setInView] = useState(false);
+  const ref = useRef(false);
+  useEffect(() => {
+    if (!enabled) return;
+    const footer = document.querySelector("footer[data-site-footer]");
+    if (!footer || !("IntersectionObserver" in window)) return;
+    const io = new IntersectionObserver(([entry]) => {
+      ref.current = entry.isIntersecting;
+      setInView(entry.isIntersecting);
+    });
+    io.observe(footer);
+    return () => io.disconnect();
+  }, [enabled]);
+  return { inView, ref };
 }
 
 export function Flag({ code, size, className = "" }: { code: string; size: number; className?: string }) {

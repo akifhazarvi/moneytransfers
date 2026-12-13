@@ -135,7 +135,7 @@ export default function HomepageConverter() {
                   href={`/send-money#from=${from}&to=${to}&amount=${amount}`}
                   className="text-2sm font-medium text-[var(--color-primary)] hover:underline"
                 >
-                  {t("compareTransferProviders")} &rarr;
+                  {t("compareTransferProviders")}{" "}→
                 </a>
               </div>
             </div>

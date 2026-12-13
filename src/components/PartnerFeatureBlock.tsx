@@ -74,7 +74,7 @@ export default function PartnerFeatureBlock({ source, variant = "section", quote
           the top read to the round-2 SEO audit as templated structure. */}
       <div>
         <div className="conversion-spotlight-namerow"><p className="conversion-spotlight-title">TapTap Send</p><span className="conversion-sponsored">Sponsored</span></div>
-        {APP_PROOF && <p className="conversion-spotlight-proof"><Star size={12} aria-hidden="true" />{APP_PROOF}</p>}
+        {APP_PROOF && <p className="conversion-spotlight-proof"><Star size={12} aria-hidden="true" /><span>{APP_PROOF}</span></p>}
       </div>
     </div>
     {/* The live quote, where there is one — the same row the comparison ranks,

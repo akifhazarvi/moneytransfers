@@ -359,7 +359,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                   services. See our full{" "}
                   <Link
                     href="/companies"
-                    className="text-[var(--color-primary)] hover:underline"
+                    className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                   >
                     provider directory
                   </Link>{" "}
@@ -570,7 +570,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                         href="https://www.consumerfinance.gov/rules-policy/regulations/1005/31/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[var(--color-primary)] hover:underline"
+                        className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                       >
                         &sect;&nbsp;1005.31(b)(1)(iv)
                       </a>
@@ -590,7 +590,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                         href="https://eur-lex.europa.eu/eli/reg/2019/518/oj"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[var(--color-primary)] hover:underline"
+                        className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                       >
                         &quot;as a percentage mark-up over the latest available
                         euro foreign exchange reference rates issued by the
@@ -633,7 +633,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                   quotes rather than from mid-market rates, and each has a page setting out its method and its limits.
                 </p>
                 <p>
-                  <Link href="/sendscore" className="text-[var(--color-primary)] hover:underline">
+                  <Link href="/sendscore" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                     <strong>SendScore</strong>
                   </Link>{" "}
                   rates 0&ndash;100 whether today is a good day to send on a corridor, from four weighted components.
@@ -644,7 +644,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                 </p>
                 <p>
                   The{" "}
-                  <Link href="/provider-consistency" className="text-[var(--color-primary)] hover:underline">
+                  <Link href="/provider-consistency" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                     <strong>Provider Consistency Index</strong>
                   </Link>{" "}
                   measures how often each provider actually delivers the most, across{" "}
@@ -654,18 +654,18 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                 </p>
                 <p>
                   Every dataset we publish, with its method and its limits, is indexed on{" "}
-                  <Link href="/research" className="text-[var(--color-primary)] hover:underline">
+                  <Link href="/research" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                     the research hub
                   </Link>
                   . Provider-level cost averages are published separately as the{" "}
-                  <Link href="/remittance-cost-index" className="text-[var(--color-primary)] hover:underline">
+                  <Link href="/remittance-cost-index" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                     Remittance Cost Index
                   </Link>
                   .
                 </p>
                 <p>
                   The quotes themselves, ranked by these rules, are available as JSON through our{" "}
-                  <Link href="/developers" className="text-[var(--color-primary)] hover:underline">
+                  <Link href="/developers" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                     Data API
                   </Link>
                   , free under the same CC BY 4.0 licence.
@@ -802,7 +802,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                   provider&apos;s current pricing, please{" "}
                   <Link
                     href="/contact"
-                    className="text-[var(--color-primary)] hover:underline"
+                    className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                   >
                     let us know
                   </Link>{" "}
@@ -834,7 +834,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                   For full details, see our{" "}
                   <Link
                     href="/editorial-policy"
-                    className="text-[var(--color-primary)] hover:underline"
+                    className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                   >
                     Editorial Policy
                   </Link>
@@ -857,7 +857,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                 </div>
                 <div>
                   <p className="text-sm font-medium text-[var(--color-on-surface)]">
-                    <Link href="/about/ahsan-mukhtar" className="text-[var(--color-primary)] hover:underline">
+                    <Link href="/about/ahsan-mukhtar" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                       Ahsan Mukhtar
                     </Link>
                     , Founder &amp; CEO
@@ -865,7 +865,7 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                   <p className="text-2sm text-[var(--color-on-surface-variant)] mt-1">
                     Maintains the data collection method and the provider
                     evaluation criteria. Questions or errors:{" "}
-                    <Link href="/contact" className="text-[var(--color-primary)] hover:underline">
+                    <Link href="/contact" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                       contact us
                     </Link>
                     .
@@ -882,35 +882,35 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                 </strong>{" "}
                 <Link
                   href="/how-we-review"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   How We Review Providers
                 </Link>{" "}
                 — our scoring criteria and rating scale.{" "}
                 <Link
                   href="/editorial-policy"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   Editorial Policy
                 </Link>{" "}
                 — how we maintain independence.{" "}
                 <Link
                   href="/companies"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   Provider Directory
                 </Link>{" "}
                 — all tracked providers.{" "}
                 <Link
                   href="/compare"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   Head-to-head comparisons
                 </Link>{" "}
                 — two providers side by side, priced the same way.{" "}
                 <Link
                   href="/send-money"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   Compare Rates
                 </Link>{" "}

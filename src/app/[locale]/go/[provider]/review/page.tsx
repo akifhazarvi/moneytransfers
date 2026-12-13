@@ -7,6 +7,7 @@ import CircleFlag from "@/components/CircleFlag";
 import PartnerFeatureBlock, { tapTapSendsFrom } from "@/components/PartnerFeatureBlock";
 import ReviewContinue from "@/components/go-review/ReviewContinue";
 import StayConnected from "@/components/go-review/StayConnected";
+import { HIDDEN_PROVIDER_SLUGS } from "@/data/providers";
 import { isValidProviderSlug } from "@/lib/affiliate";
 import { partnerQuoteFrom } from "@/lib/partner-quote";
 import { providerLogo } from "@/lib/provider-logo";
@@ -67,6 +68,10 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
   const continueHref = `/${via}/${provider}?${forward}`;
 
   const name = providerDisplayName(provider);
+  // A provider withheld from every comparison (Instarem since 2026-12-07: its
+  // service is suspended) still has a /go route, because inbound and AI-cited
+  // links must resolve. Its readers are told before they leave, not after.
+  const withheld = HIDDEN_PROVIDER_SLUGS.has(provider);
   const code = (v?: string) => (v && /^[a-z]{3}$/i.test(v) ? v.toUpperCase() : undefined);
   const from = code(one("from"));
   const to = code(one("to"));
@@ -140,6 +145,12 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
                   </p>
                   {pick && <p className="go-review-transfer-note">{name}’s quote in our latest data. Confirm the final amount with {name}.</p>}
                 </div>
+              )}
+
+              {withheld && (
+                <p className="go-review-withheld" role="note">
+                  {name} is not in our comparison right now, so we have no current quote for it. Check that {name} is taking transfers before you send.
+                </p>
               )}
 
               <div className="go-review-actions">

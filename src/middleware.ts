@@ -119,8 +119,18 @@ function isLegitBot(request: NextRequest): boolean {
 // permanent redirect instead of next-intl's temporary prefix removal.
 const KILLED_LOCALE_PREFIXES = /^\/(en|es|fr|pt)(\/|$)/;
 
+// A retired URL still answers 410 (rule 15), but people reach these from old
+// links and AI citations (72 retired corridors held ~3,470 Copilot citations in
+// Nov 2026), and a bare "Gone" left them nowhere to go. The body names no
+// replacement page: a page-specific pointer reads to Google as a weak redirect
+// hint (see KILLED_LOCALE_PREFIXES), so it offers only the comparison and hubs.
+const GONE_HTML = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Page retired | SendMoneyCompare</title></head><body style="margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#202124;background:#fff"><main style="max-width:560px;margin:0 auto;padding:64px 24px;line-height:1.6"><p style="margin:0 0 8px;font-size:14px;color:#5f6368">SendMoneyCompare</p><h1 style="margin:0 0 12px;font-size:28px;line-height:1.25">This page has been retired</h1><p style="margin:0 0 24px;color:#5f6368">It is no longer published. You can still compare what providers charge on your route today.</p><p style="margin:0;display:flex;flex-wrap:wrap;gap:12px"><a href="/send-money" style="display:inline-block;padding:10px 20px;border-radius:999px;background:#1a73e8;color:#fff;text-decoration:none;font-weight:600">Compare money transfers</a><a href="/guides" style="display:inline-block;padding:10px 20px;border-radius:999px;border:1px solid #dadce0;color:#202124;text-decoration:none">Read our guides</a><a href="/" style="display:inline-block;padding:10px 20px;color:#1a73e8">Home</a></p></main></body></html>`;
+
 function gone(): NextResponse {
-  return new NextResponse("Gone", { status: 410 });
+  return new NextResponse(GONE_HTML, {
+    status: 410,
+    headers: { "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex" },
+  });
 }
 
 export default function middleware(request: NextRequest) {

@@ -159,10 +159,27 @@ export function eligibleHref(href: string | null | undefined, hub?: string): str
  * non-greedy match is exact.
  */
 export function unlinkIneligible(html: string): string {
-  return html.replace(/<a\b([^>]*?)\bhref=(["'])(.*?)\2([^>]*)>([\s\S]*?)<\/a>/gi, (whole, _pre, _q, href: string, _post, inner: string) =>
-    isLinkEligible(href) ? whole : inner,
-  );
+  return html
+    // A call to action alone in its paragraph ("Read our full Wise review →")
+    // means nothing without its link: the paragraph goes. Until 2026-12-13 it
+    // stayed as plain text with its arrow — 55 in guide bodies alone.
+    .replace(CTA_PARAGRAPH, (whole, _q, href: string, inner: string, after: string) =>
+      !isLinkEligible(href) && (CTA_ARROW.test(inner) || after) ? "" : whole,
+    )
+    // Any other unwrapped link keeps its words, but not an arrow that promised a link.
+    .replace(/<a\b([^>]*?)\bhref=(["'])(.*?)\2([^>]*)>([\s\S]*?)<\/a>(\s*(?:→|›|»|&rarr;|&rsaquo;|&raquo;))?/gi, (whole, _pre, _q, href: string, _post, inner: string) =>
+      isLinkEligible(href) ? whole : inner.replace(CTA_ARROW, ""),
+    );
 }
+
+const ARROW = String.raw`(?:→|›|»|&rarr;|&rsaquo;|&raquo;)`;
+/** A trailing arrow, as written inside a call-to-action anchor. */
+const CTA_ARROW = new RegExp(String.raw`\s*${ARROW}\s*$`);
+/** A paragraph holding one anchor and nothing else but an optional arrow after it. */
+const CTA_PARAGRAPH = new RegExp(
+  String.raw`<p\b[^>]*>\s*<a\b[^>]*?\bhref=(["'])(.*?)\1[^>]*>((?:(?!<\/a>)[\s\S])*?)<\/a>\s*(${ARROW})?\s*<\/p>\n?`,
+  "gi",
+);
 
 /**
  * The comparison for a currency pair — the eligible stand-in for a corridor

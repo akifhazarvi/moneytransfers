@@ -67,10 +67,9 @@ export default async function BanksHubPage() {
 
   return (
     <>
-      <Breadcrumb items={[{ label: "Banks" }]} />
-
       <section className="py-12 bg-gradient-to-b from-[var(--color-primary-surface)] to-[var(--color-surface)]">
         <Container>
+          <Breadcrumb items={[{ label: "Home", href: "/" }, { label: "Banks" }]} />
           <div className="max-w-3xl">
             <h1 className="text-h2 md:text-h1 font-normal text-[var(--color-on-surface)] leading-tight">
               Bank International Transfer Fees — Live Cost Data ({new Date().getFullYear()})

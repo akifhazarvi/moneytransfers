@@ -47,6 +47,33 @@ export default function Header() {
     };
   }, [open]);
 
+  // The open mobile menu holds the page still: nothing behind it scrolls. The
+  // scrollbar's width stays reserved so the page does not jump sideways on a
+  // narrow desktop window, and widening past the breakpoint closes the menu.
+  useEffect(() => {
+    if (open !== "mobile") return;
+    const root = document.documentElement;
+    const body = document.body;
+    const before = { overflow: root.style.overflow, gutter: root.style.scrollbarGutter, padding: body.style.paddingRight };
+    const scrollbar = window.innerWidth - root.clientWidth;
+    if (scrollbar > 0) {
+      if (CSS.supports("scrollbar-gutter", "stable")) root.style.scrollbarGutter = "stable";
+      else body.style.paddingRight = `${scrollbar}px`;
+    }
+    root.style.overflow = "hidden";
+    const wide = window.matchMedia("(min-width: 1200px)");
+    const closeWhenWide = () => {
+      if (wide.matches) setOpen(null);
+    };
+    wide.addEventListener("change", closeWhenWide);
+    return () => {
+      wide.removeEventListener("change", closeWhenWide);
+      root.style.overflow = before.overflow;
+      root.style.scrollbarGutter = before.gutter;
+      body.style.paddingRight = before.padding;
+    };
+  }, [open]);
+
   return (
     <header ref={header} className={`site-header ${styles.header}`}>
       <div className={styles.inner}>
@@ -86,6 +113,8 @@ export default function Header() {
             </button>
           </div>
         </div>
+        {/* Tapping the dimmed page closes the menu instead of reaching the page. */}
+        {open === "mobile" && <div className={styles.backdrop} aria-hidden="true" onClick={close} />}
         {open === "mobile" && (
           <nav id="header-mobile" aria-label="Mobile navigation" className={styles.mobile}>
             <div className={styles.mobileLinks}>
@@ -94,7 +123,9 @@ export default function Header() {
               ))}
             </div>
             <div className={styles.mobileProducts}>
-              <ExtensionDetailsButton placement="mobile_details" />
+              {/* Phones and tablets cannot install a browser extension; a narrow
+                  desktop window, which gets this menu too, can. */}
+              <ExtensionDetailsButton placement="mobile_details" className="pointer-coarse:hidden" />
               <InstallAppButton variant="menu" onClick={close} />
             </div>
           </nav>

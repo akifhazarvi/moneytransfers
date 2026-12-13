@@ -1202,7 +1202,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Reviews",
     readTime: "11 min read",
     publishedAt: "2026-02-20",
-    updatedAt: "2026-10-18",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["best apps", "comparison", "rankings", "reviews", "2026"],
     featuredImage: "/images/blog/best-money-transfer-apps.jpg",
@@ -1235,7 +1235,6 @@ const rawBlogPosts: BlogPost[] = [
 <tbody>
 <tr class="blog-row-highlight"><td><strong>Mid-market rate</strong></td><td><a href="/companies/wise">Wise</a></td><td>Fee shown upfront, {{AVG_MARKUP_PCT:wise}} median markup</td></tr>
 <tr><td><strong>Express delivery</strong></td><td><a href="/companies/remitly">Remitly</a></td><td>{{TRUSTPILOT:remitly}} on Trustpilot, Express in minutes</td></tr>
-<tr><td><strong>No transfer fee</strong></td><td><a href="/companies/instarem">Instarem</a></td><td>Zero fees, {{AVG_MARKUP_PCT:instarem}} median markup</td></tr>
 <tr><td><strong>Best for Diaspora Corridors</strong></td><td><a href="/companies/taptap-send">TapTap Send</a></td><td>{{COSTCORRIDORS:taptap-send}} corridors priced, fee-free at most amounts</td></tr>
 </tbody>
 </table>
@@ -1263,11 +1262,11 @@ const rawBlogPosts: BlogPost[] = [
 </div>`,
       },
 {
-        heading: "Instarem — Best Low-Cost Alternative",
-        content: `<p><strong>Trustpilot: {{TRUSTPILOT:instarem}} | Apps: {{APP_SCORES:instarem}} | Measured markup: {{AVG_MARKUP:instarem}} | Avg Fee: $0</strong></p>
-<p><a href="/companies/instarem">Instarem</a> consistently appears near the top of our comparisons with zero fees and very low markup. They're particularly strong for Asia-Pacific corridors (Singapore, Australia, India, Philippines).</p>
-<p><strong>Best for:</strong> Transfers within Asia-Pacific and from Australia/Singapore. Zero fees make them excellent for regular senders.</p>
-<p><strong>Drawbacks:</strong> Smaller company with fewer corridors than Wise or Remitly. Less brand recognition.</p>\n<p><a href="/go/instarem?src=best_apps_guide" target="_blank" rel="noopener noreferrer nofollow sponsored" class="smc-send">Send with Instarem</a></p>`,
+        heading: "Instarem — Suspended in December 2026",
+        content: `<p class="blog-footnote"><strong>Suspended since 3 December 2026.</strong> Instarem stopped transfers, account access and Amaze card payments on 3–5 December after it identified “irregular activity” in its systems, and on 7 December it had not said when service would return (<a href="/news/instarem-suspended-taptap-send-outage-2026">what happened</a>). We have removed it from our comparisons until it quotes again. Check that it is sending money before you choose it.</p>
+<p>Before the suspension, <a href="/companies/instarem">Instarem</a> focused on Asia-Pacific routes (Singapore, Australia, India, Philippines).</p>
+<p><strong>Suited:</strong> Transfers within Asia-Pacific and from Australia or Singapore, once it is sending money again.</p>
+<p><strong>Drawbacks:</strong> Smaller company with fewer corridors than Wise or Remitly. Less brand recognition.</p>`,
       },
 {
         heading: "XE — Best for Currency Tools",
@@ -1321,7 +1320,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "What is the best app to send money internationally?",
         answer:
-          "<a href=\"/companies/wise\">Wise</a> stands out for transparent pricing: a fee shown upfront and, by its own account, the mid-market rate. <a href=\"/companies/remitly\">Remitly</a> is best for remittances to developing countries. <a href=\"/companies/instarem\">Instarem</a> offers the lowest total cost in many Asia-Pacific corridors. The best app depends on where you're sending and how much.",
+          "<a href=\"/companies/wise\">Wise</a> stands out for transparent pricing: a fee shown upfront and, by its own account, the mid-market rate. <a href=\"/companies/remitly\">Remitly</a> is best for remittances to developing countries. The best app depends on where you're sending and how much.",
       },
       {
         question: "Is Wise better than Remitly?",
@@ -1358,7 +1357,7 @@ const rawBlogPosts: BlogPost[] = [
     sections: [
       {
         heading: "The Key Difference: Fee vs Markup",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/wise">Wise</a> is cheaper for large transfers with its 0% exchange rate markup and transparent fees, while <a href="/companies/remitly">Remitly</a> wins on speed and small remittances with $0 fees and express delivery in minutes. <a href="/compare/wise-vs-remitly">See our full head-to-head comparison</a>.</p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/wise">Wise</a> is cheaper for large transfers with its 0% exchange rate markup and transparent fees, while <a href="/companies/remitly">Remitly</a> wins on speed and small remittances with $0 fees and express delivery in minutes. <a href="/compare?a=wise&b=remitly">Compare their quotes side by side</a> on your route.</p></div>
 <p><a href="/companies/wise">Wise</a> and <a href="/companies/remitly">Remitly</a> use fundamentally different pricing models:</p>
 <ul>
 <li><strong>Wise</strong>: Charges the real mid-market exchange rate (0% markup) + a transparent fee (typically $5–$15 on $1,000). Wise is authorised by the <a href="https://www.fca.org.uk/" target="_blank" rel="noopener noreferrer">FCA</a> in the UK and regulated by <a href="https://www.fincen.gov/" target="_blank" rel="noopener noreferrer">FinCEN</a> in the US.</li>
@@ -1482,7 +1481,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "9 min read",
     publishedAt: "2026-03-01",
-    updatedAt: "2026-09-25",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["India", "INR", "remittance", "USD to INR", "GBP to INR", "corridor guide"],
     featuredImage: "/images/blog/send-money-to-india.jpg",
@@ -1535,7 +1534,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "What is the cheapest way to send money from US to India?",
         answer:
-          "Based on our data, <a href=\"/companies/xoom\">Xoom</a> and <a href=\"/companies/instarem\">Instarem</a> offer the best value for $1,000 USD to INR transfers with $0 fees and under 0.35% markup. <a href=\"/companies/wise\">Wise</a> is also excellent with 0% markup but charges a $7.33 fee. <a href=\"/send-money/usa-to-india\">Compare live USD to INR rates</a> at your exact amount.",
+          "No single provider is cheapest every day. Over the last 91 days, the one that most often delivered the most on USD to INR was {{CORRIDOR_LEADER:USD:INR}}. <a href=\"/companies/wise\">Wise</a> says it adds no markup to the exchange rate and charges a fee instead. <a href=\"/send-money/usa-to-india\">Compare live USD to INR rates</a> at your exact amount.",
       },
       {
         question: "How long does it take to send money to India?",
@@ -2176,7 +2175,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Education",
     readTime: "16 min read",
     publishedAt: "2026-03-18",
-    updatedAt: "2026-11-16",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["wire transfer", "wire transfer fees", "international wire transfer", "bank transfer", "SWIFT", "ACH", "SEPA", "wire transfer alternatives", "bank wire", "wire transfer services"],
     featuredImage: "/images/blog/wire-transfer-guide.jpg",
@@ -2297,7 +2296,7 @@ const rawBlogPosts: BlogPost[] = [
 <p>TapTap Send topped our comparison on {{LEADS_SHORT:taptap-send}} corridors over the last 91 days, mostly remittance routes into Africa and Asia. It is app-only, takes its price mostly through the rate (a {{AVG_MARKUP_PCT:taptap-send}} median markup in our quotes), and pays out to bank accounts and mobile wallets. Its own figures put 95% of India transfers under three minutes (<a href="https://www.taptapsend.com/en/send-money-to/india" target="_blank" rel="noopener noreferrer nofollow">December 2025</a>).</p>
 <h3>3. <a href="/companies/remitly">Remitly</a> \u2014 Best for Speed</h3>
 <p>Remitly specializes in transfers to developing countries with express delivery in minutes. Fees range from $0\u2013$4.99, and its median exchange-rate markup in our quotes is {{AVG_MARKUP_PCT:remitly}}. Excellent for sending money to India, Philippines, Mexico, and 100+ other countries.</p>
-<h3>4. <a href="/companies/instarem">Instarem</a> \u2014 Best for Asia-Pacific</h3>
+<h3>4. <a href="/companies/instarem">Instarem</a> \u2014 Suspended in December 2026</h3>
 <p>Instarem offers competitive rates with $0 fees on many corridors and a {{AVG_MARKUP_PCT:instarem}} median FX markup in our quotes. Strong coverage across Asia-Pacific including India, Singapore, Hong Kong, and Australia.</p>
 <h3>5. OFX \u2014 Forward Contracts and Limit Orders</h3>
 <p>OFX specializes in transfers over $10,000 and often charges no transfer fee, but we measure a {{AVG_MARKUP_PCT:ofx}} median margin on its rate, so compare the amount delivered. They offer forward contracts and limit orders, making them popular with businesses and property buyers.</p>
@@ -3907,14 +3906,14 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "13 min read",
     publishedAt: "2026-05-01",
-    updatedAt: "2026-05-01",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Brazil", "BRL", "Brazilian real", "PIX", "IOF", "remittance", "USD to BRL", "corridor guide", "send money to Brazil"],
     featuredImage: "/images/blog/send-money-to-brazil.jpg",
     sections: [
       {
         heading: "Sending Money to Brazil: PIX Made It Fast, IOF Made It Taxed",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/wise">Wise</a> uses the mid-market USD/BRL rate with 0% markup and a fee of USD 5–8 on USD 1,000, delivered via PIX — but on measured payouts the corridor's most frequent leader is {{CORRIDOR_LEADER:USD:BRL}}. <a href="/companies/remitly">Remitly</a> Express is competitive on smaller amounts (USD 100–500) with frequent zero-fee promotions. Brazil charges a <strong>0.38% IOF tax</strong> on every inbound foreign-currency conversion — automatically deducted by the receiving Brazilian bank, applied to all providers including Wise, Remitly, Xoom, and US bank wires alike. On USD 1,000 that is roughly <strong>BRL 19</strong> deducted unavoidably. PIX delivery (Brazil's instant payment rail launched 2020, now used by 160+ million Brazilians) means transfers settle within seconds 24/7. <a href="/send-money/usa-to-mexico">Compare live USD to BRL rates →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/wise">Wise</a> uses the mid-market USD/BRL rate with 0% markup and a fee of USD 5–8 on USD 1,000, delivered via PIX — but on measured payouts the corridor's most frequent leader is {{CORRIDOR_LEADER:USD:BRL}}. <a href="/companies/remitly">Remitly</a> Express is competitive on smaller amounts (USD 100–500) with frequent zero-fee promotions. Brazil charges a <strong>0.38% IOF tax</strong> on every inbound foreign-currency conversion — automatically deducted by the receiving Brazilian bank, applied to all providers including Wise, Remitly, Xoom, and US bank wires alike. On USD 1,000 that is roughly <strong>BRL 19</strong> deducted unavoidably. PIX delivery (Brazil's instant payment rail launched 2020, now used by 160+ million Brazilians) means transfers settle within seconds 24/7. <a href="/send-money#from=USD&to=BRL">Compare live USD to BRL rates →</a></p></div>
 <p>The US–Brazil corridor doesn't fit the typical "remittance to a developing country" template. Brazil isn't poor: it's the world's <strong>ninth-largest economy</strong> by GDP and operates one of the most modern domestic payment systems on the planet. <a href="https://www.bcb.gov.br/en/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil</a> launched <strong>PIX</strong> in November 2020, and within four years it became the dominant way Brazilians move money — over <strong>160 million users</strong> (roughly 80% of all adults) and over 5 billion transactions per month, more than the country's debit card and TED transfers combined.</p>
 <p>Two structural facts shape this corridor in 2026. First, PIX has changed receive-side delivery from "1–2 business days via TED" to "seconds, 24/7" for most US digital providers (Wise, Remitly, Xoom, Boss Money, Western Union all now route final-mile through PIX). Second, Brazil charges a 0.38% <strong>IOF</strong> (Imposto sobre Operações Financeiras) on every inbound USD→BRL conversion — a federal tax automatically deducted at the moment of FX. It's small in percentage terms but it's the single most-asked-about line item from first-time senders, because it appears as a deduction on the recipient's bank statement that doesn't show up in the provider's quote screen. <a href="/compare/remitly-vs-western-union">Remitly vs Western Union</a> sets two of them side by side.</p>
 <p>This guide covers exactly what to expect: which providers actually win on USD→BRL today, how PIX delivery works end-to-end, what the IOF tax is and why you can't avoid it, the diaspora-economics realities of the Florida-Massachusetts-New York Brazilian-American corridors, and the common mistakes that cost first-time senders BRL 50–200 per transfer.</p>`,
@@ -3933,7 +3932,7 @@ const rawBlogPosts: BlogPost[] = [
 <tr><td><strong>Cash pickup</strong></td><td><a href="/companies/western-union">Western Union</a> / <a href="/companies/moneygram">MoneyGram</a></td><td>Banco do Brasil, Caixa Econômica, Bradesco branches. 1.5–3% markup, useful if recipient unbanked</td></tr>
 <tr><td><strong>Avoid</strong></td><td>US bank wires</td><td>USD 40–50 fee + 3–5% FX markup = USD 70–90 total cost on USD 1,000 vs USD 5–8 with Wise</td></tr>
 </tbody></table>
-<p class="blog-footnote">Based on real scraped quotes collected every 6 hours. <a href="/send-money/usa-to-mexico">Compare live rates →</a></p>
+<p class="blog-footnote">Based on real scraped quotes collected every 6 hours. <a href="/send-money#from=USD&to=BRL">Compare live rates →</a></p>
 </div>
 
 <h3>Wise — The Default for Bank-Account Recipients</h3>
@@ -4077,7 +4076,7 @@ const rawBlogPosts: BlogPost[] = [
       },
       {
         heading: "Sources & Methodology",
-        content: `<p>Quote data is collected from each provider's public quote API or pricing widget every 6 hours. Mid-market USD/BRL reference rates from <a href="https://www.bcb.gov.br/en/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil</a> PTAX feed and exchangerate.host. PIX system documentation from Banco Central do Brasil's PIX information portal. IOF tax rate per Brazilian Federal Decree 6,306/2007 and current Receita Federal guidance. Brazilian-American population figures from Ministério das Relações Exteriores (Brazilian Foreign Ministry) consular registration data and US Census American Community Survey ancestry tabulations. Remittance flow figures from <a href="https://knomad.org/" target="_blank" rel="noopener noreferrer">KNOMAD/World Bank</a> and Banco Central do Brasil balance-of-payments data. <a href="/send-money/usa-to-mexico">Compare live USD to BRL rates →</a></p>`,
+        content: `<p>Quote data is collected from each provider's public quote API or pricing widget every 6 hours. Mid-market USD/BRL reference rates from <a href="https://www.bcb.gov.br/en/" target="_blank" rel="noopener noreferrer">Banco Central do Brasil</a> PTAX feed and exchangerate.host. PIX system documentation from Banco Central do Brasil's PIX information portal. IOF tax rate per Brazilian Federal Decree 6,306/2007 and current Receita Federal guidance. Brazilian-American population figures from Ministério das Relações Exteriores (Brazilian Foreign Ministry) consular registration data and US Census American Community Survey ancestry tabulations. Remittance flow figures from <a href="https://knomad.org/" target="_blank" rel="noopener noreferrer">KNOMAD/World Bank</a> and Banco Central do Brasil balance-of-payments data. <a href="/send-money#from=USD&to=BRL">Compare live USD to BRL rates →</a></p>`,
       },
     ],
     faqs: [
@@ -8008,7 +8007,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Education",
     readTime: "9 min read",
     publishedAt: "2026-03-16",
-    updatedAt: "2026-03-16",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: [
       "EU payments",
@@ -8050,7 +8049,7 @@ const rawBlogPosts: BlogPost[] = [
 </table>
 <p class="blog-footnote">Actual speeds depend on provider processing. <a href="/send-money/usa-to-europe">Compare live rates for UK to Europe transfers →</a></p>
 </div>
-<p>This is especially significant for the <a href="/send-money/usa-to-europe">UK to Europe corridor</a>, one of the world's busiest transfer routes. Post-Brexit, GBP-to-EUR transfers can't use SEPA directly, but providers like Wise and Revolut route through EU entities — and their EUR payouts now benefit from instant settlement.</p>`,
+<p>This is especially significant for the <a href="/send-money#from=GBP&to=EUR">UK to Europe route</a>, one of the world's busiest. The UK is still in SEPA, but SEPA carries euros only, so a GBP-to-EUR transfer is converted first; providers like Wise and Revolut convert the pounds and pay the euros out through SEPA, and those EUR payouts now benefit from instant settlement.</p>`,
       },
       {
         heading: "Instant Payments vs. Fintech Transfers: Who Wins?",
@@ -8315,7 +8314,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Education",
     readTime: "8 min read",
     publishedAt: "2026-03-16",
-    updatedAt: "2026-03-16",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: [
       "euribor",
@@ -8426,8 +8425,7 @@ const rawBlogPosts: BlogPost[] = [
 <p>For the latest rates on specific EUR corridors, check our dedicated pages:</p>
 <ul>
 <li><a href="/send-money/usa-to-europe">USA to Europe (USD → EUR)</a></li>
-<li><a href="/send-money/usa-to-europe">UK to Europe (GBP → EUR)</a></li>
-<li><a href="/send-money/usa-to-india">USA to India (USD → INR)</a></li>
+<li><a href="/send-money#from=GBP&to=EUR">UK to Europe (GBP → EUR)</a></li>
 </ul>`,
       },
       {
@@ -8495,7 +8493,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Business",
     readTime: "13 min read",
     publishedAt: "2026-03-16",
-    updatedAt: "2026-03-16",
+    updatedAt: "2026-12-13",
     author: "Ahsan Mukhtar",
     tags: ["business payments", "FX fees", "international transfers", "B2B payments", "exchange rate markup"],
     featuredImage: "/images/blog/lowest-fx-fees-business-2026.jpg",
@@ -8540,7 +8538,7 @@ const rawBlogPosts: BlogPost[] = [
 </ol>
 <blockquote class="blog-callout-blue-sm">
 <strong>Real example:</strong> A £50,000 GBP → EUR payment. Bank charges 2.5% markup = £1,250 cost. Wise Business charges 0.42% = £210 cost. Difference: <strong>£1,040 per payment</strong>. On 24 payments per year, that's £24,960 — enough to hire a part-time finance assistant.
-<a href="/send-money/usa-to-europe">Compare GBP to EUR rates live →</a>
+<a href="/send-money#from=GBP&to=EUR">Compare GBP to EUR rates live →</a>
 </blockquote>
 <p>The <a href="https://www.bis.org/cpmi/cross_border.htm" target="_blank" rel="noopener noreferrer">Bank for International Settlements (BIS)</a> tracks cross-border payment cost data and notes that opacity in FX pricing remains one of the primary barriers to reducing B2B payment costs — which is exactly the gap these five fintechs are designed to close.</p>`,
       },
@@ -11179,7 +11177,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "12 min read",
     publishedAt: "2026-03-27",
-    updatedAt: "2026-09-07",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Morocco", "MAD", "Dirham", "remittance", "send money to Morocco", "CashPlus", "corridor guide"],
     featuredImage: "/images/blog/send-money-to-morocco.jpg",
@@ -11377,7 +11375,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "What is the cheapest way to send money to Morocco?",
         answer:
-          "For bank deposits, Wise offers the best value with 0% exchange rate markup and a small transparent fee. For cash pickup, WorldRemit is usually cheaper than Western Union while still offering access to Wafacash locations. Always compare — EUR/MAD markups vary by 1–3% between providers.",
+          "It changes from day to day: on EUR to MAD, the provider that most often delivered the most dirhams in our quotes is {{CORRIDOR_LEADER:EUR:MAD}}. For bank deposits, Wise says it adds no markup to the exchange rate and charges a small fee instead. For cash pickup, WorldRemit pays out at Wafacash locations; compare it against Western Union at your amount. Always compare — EUR/MAD markups vary by 1–3% between providers.",
       },
       {
         question: "How long does it take to send money to Morocco?",
@@ -11429,7 +11427,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "11 min read",
     publishedAt: "2026-03-27",
-    updatedAt: "2026-03-27",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Romania", "RON", "EUR", "SEPA", "remittance", "send money to Romania", "corridor guide"],
     featuredImage: "/images/blog/send-money-to-romania.jpg",
@@ -11632,7 +11630,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "What is the cheapest way to send money to Romania?",
         answer:
-          "Send EUR via SEPA Instant transfer to your recipient's EUR account at a Romanian bank. This costs €0–€1 and arrives in seconds. If your recipient needs RON, Wise offers the best EUR→RON conversion rate with 0% markup. From the UK, Wise is the cheapest option since UK banks no longer have SEPA access.",
+          "Send EUR via SEPA Instant transfer to your recipient's EUR account at a Romanian bank. This costs €0–€1 and arrives in seconds. If your recipient needs RON, compare EUR→RON rates before you send: Wise says it adds no markup to the exchange rate, and the comparison shows what each provider delivers today. UK senders: the UK is still in SEPA, but not every UK bank sends SEPA payments; if yours does not, a provider such as Wise or Revolut converts your pounds and pays the euros out by SEPA.",
       },
       {
         question: "Can I send euros to a Romanian bank account?",
@@ -12028,7 +12026,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "13 min read",
     publishedAt: "2026-03-31",
-    updatedAt: "2026-03-31",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["South Africa", "ZAR", "remittance", "USD to ZAR", "GBP to ZAR", "AUD to ZAR", "corridor guide", "FNB", "Capitec", "Mukuru"],
     featuredImage: "/images/blog/send-money-to-south-africa.jpg",
@@ -12079,12 +12077,12 @@ const rawBlogPosts: BlogPost[] = [
 <li><strong>OFX</strong> (Australian-founded) is strong for large AUD transfers</li>
 <li><strong>WorldRemit</strong> supports AUD→ZAR with multiple delivery options</li>
 </ul>
-<p>Check our <a href="/send-money/usa-to-nigeria">GBP to ZAR comparison</a> for UK rates. <a href="/compare/wise-vs-remitly">See how Wise compares to Remitly</a> side by side.</p>`,
+<p>Check our <a href="/send-money#from=GBP&to=ZAR">GBP to ZAR comparison</a> for UK rates. <a href="/compare/wise-vs-remitly">See how Wise compares to Remitly</a> side by side.</p>`,
       },
       {
         heading: "Step-by-Step: How to Send Money to South Africa",
         content: `<ol>
-<li><strong>Choose a provider.</strong> Use our comparison tool (<a href="/send-money/send-money-to-south-africa">USD to ZAR</a> or <a href="/send-money/usa-to-nigeria">GBP to ZAR</a>) to compare live rates. Focus on total Rand received.</li>
+<li><strong>Choose a provider.</strong> Use our comparison tool (<a href="/send-money/send-money-to-south-africa">USD to ZAR</a> or <a href="/send-money#from=GBP&to=ZAR">GBP to ZAR</a>) to compare live rates. Focus on total Rand received.</li>
 <li><strong>Create an account.</strong> You'll need your government-issued ID, address, and basic personal details. Most providers verify within minutes.</li>
 <li><strong>Choose a delivery method:</strong>
 <ul>
@@ -12944,14 +12942,14 @@ const rawBlogPosts: BlogPost[] = [
     category: "Education",
     readTime: "16 min read",
     publishedAt: "2026-04-07",
-    updatedAt: "2026-04-07",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["large transfers", "property purchase", "inheritance", "relocation", "forward contract", "OFX", "Wise", "FX broker"],
     featuredImage: "/images/blog/large-transfers-internationally.jpg",
     sections: [
       {
         heading: "What Is the Best Way to Send Large Amounts of Money Internationally?",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> For transfers of $10,000–$50,000, <a href="/companies/wise">Wise</a> offers the best value with 0% exchange rate markup and transparent fees. For $50,000+, <a href="/companies/ofx">OFX</a> is typically cheapest — zero transfer fees, dedicated FX dealers who negotiate rates, and forward contracts to lock rates for up to 12 months. For UK property purchases, TorFX offers rate-matching guarantees. On a $100,000 transfer, the difference between a bank wire and a specialist provider is <strong>$2,000–$5,000</strong> — purely from the exchange rate markup. <a href="/send-money">Compare rates for your exact amount</a>.</p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> For transfers of $10,000–$50,000, <a href="/companies/wise">Wise</a> says it adds no markup to the exchange rate and charges a fee that weighs less as the amount grows. For $50,000+, <a href="/companies/ofx">OFX</a> is worth quoting — no transfer fee, dedicated FX dealers who negotiate rates, and forward contracts to lock rates for up to 12 months. For UK property purchases, TorFX offers rate-matching guarantees. On a $100,000 transfer, the difference between a bank wire and a specialist provider is <strong>$2,000–$5,000</strong> — purely from the exchange rate markup. <a href="/send-money">Compare rates for your exact amount</a>.</p></div>
 <div class="blog-callout-blue-sm"><p><strong>Key data:</strong> SendMoneyCompare analysis shows that on a $100,000 international transfer, OFX charges approximately $250 total while a typical bank wire costs $3,500 — a saving of $3,250. Forward contracts from OFX, TorFX, and XE let you lock today's rate for up to 12 months, eliminating exchange rate risk on large property and tuition payments.</p></div>
 <p>If you're sending $10,000 or more abroad — for a property purchase, inheritance distribution, university tuition, emigration, or business payment — the stakes are much higher than a regular $500 remittance. A 1% cost difference on $100,000 is $1,000. A 3% bank markup costs you $3,000.</p>
 <p>This guide shows you exactly how costs scale with amount, which providers specialise in large transfers, how forward contracts protect you, and what compliance rules apply in the US, UK, EU, and Australia.</p>`,
@@ -13149,7 +13147,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "11 min read",
     publishedAt: "2026-04-08",
-    updatedAt: "2026-04-08",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Vietnam", "VND", "remittance", "USD to VND", "AUD to VND", "corridor guide", "send money to Vietnam"],
     featuredImage: "/images/blog/send-money-to-vietnam.jpg",
@@ -13247,7 +13245,7 @@ const rawBlogPosts: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: "What is the cheapest way to send money to Vietnam?", answer: "Wise offers the best value with 0% exchange rate markup. Remitly is competitive for fast bank deposits. Always compare total VND received on our comparison tool." },
+      { question: "What is the cheapest way to send money to Vietnam?", answer: "In our quotes, the provider that most often delivered the most dong for US dollars is {{CORRIDOR_LEADER:USD:VND}}. Wise says it adds no markup to the exchange rate and charges a fee instead, and Remitly is competitive for fast bank deposits. Always compare total VND received on our comparison tool." },
       { question: "How long does a transfer to Vietnam take?", answer: "Bank deposits via specialist providers take 1-2 business days. Remitly can deliver in minutes to some banks. SWIFT bank wires take 3-5 days. Cash pickup is available within hours." },
       { question: "Do I need an IBAN for Vietnam?", answer: "No. Vietnam does not use IBANs. You need the recipient's account number, bank name, and the bank's SWIFT code for international wire transfers." },
       { question: "Can I send money to Vietnam from Australia?", answer: "Yes. Wise and WorldRemit both support AUD to VND with competitive rates. POLi and PayID funding available for Australian senders." },
@@ -13269,7 +13267,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "11 min read",
     publishedAt: "2026-04-08",
-    updatedAt: "2026-04-08",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Turkey", "TRY", "Turkish Lira", "EUR to TRY", "USD to TRY", "corridor guide", "volatility"],
     featuredImage: "/images/blog/send-money-to-turkey.jpg",
@@ -13361,7 +13359,7 @@ const rawBlogPosts: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: "What is the cheapest way to send money to Turkey?", answer: "Wise offers the best value with 0% exchange rate markup. Revolut is competitive for European senders on weekdays (free SEPA funding, and no Revolut exchange fee inside the plan's monthly allowance). Always compare total TRY received." },
+      { question: "What is the cheapest way to send money to Turkey?", answer: "From the euro area, the provider that most often delivered the most lira in our quotes is {{CORRIDOR_LEADER:EUR:TRY}}. Wise says it adds no markup to the exchange rate and charges a fee instead. Revolut is competitive for European senders on weekdays (free SEPA funding, and no Revolut exchange fee inside the plan's monthly allowance). Always compare total TRY received." },
       { question: "Why is the Turkish Lira so volatile?", answer: "The lira lost 50%+ against EUR/USD between 2023-2025 due to unconventional monetary policy (rate cuts during high inflation). It has stabilized somewhat in 2026 after rate hikes, but remains volatile. Set rate alerts before sending." },
       { question: "Can I send EUR to Turkey via SEPA?", answer: "No. Turkey is not a SEPA member. EUR transfers go via SWIFT or provider networks. However, if your recipient has a EUR account at a Turkish bank, sending EUR avoids TRY conversion risk." },
       { question: "Do I need a Turkish IBAN?", answer: "Yes. Turkey uses 26-character IBANs starting with TR. Your recipient can find their IBAN in their banking app or on their bank statement." },
@@ -13423,7 +13421,7 @@ const rawBlogPosts: BlogPost[] = [
         content: `<p class="citable-passage">A stablecoin transfer has no separate authorization and settlement. When a USDC payment is confirmed on-chain, the money has <em>actually moved</em> and the transfer is final — immediately, irreversibly, and verifiable by both sides on the same ledger. There is no clearing cycle, no interbank netting, and no multi-day recall window. The “promise” and the “payment” become the same event, which is why settlement drops from days to seconds.</p>
 <p>On the networks people actually use for payments in 2026, that finality lands fast: <strong>sub-second on Solana</strong>, around <strong>4–6 seconds on Polygon</strong>, and roughly <strong>12–15 seconds on Ethereum</strong> (per <a href="https://www.merge.money/glossary/stablecoin-settlement" target="_blank" rel="noopener noreferrer nofollow">settlement-infrastructure documentation</a>). Compare that to T+1–T+3 for cards and 2–5 days for wires.</p>
 <blockquote class="blog-callout-blue-sm">
-<strong>The catch:</strong> “Settled in seconds” only covers the on-chain hop. Your recipient still has to convert the stablecoin to local currency to spend it at the supermarket — and that off-ramp has its own fees, exchange spread, and sometimes KYC delays. The settlement is instant; the <em>cash-out</em> may not be. That’s the honest asterisk most hype leaves off.</p>
+<p><strong>The catch:</strong> “Settled in seconds” only covers the on-chain hop. Your recipient still has to convert the stablecoin to local currency to spend it at the supermarket — and that off-ramp has its own fees, exchange spread, and sometimes KYC delays. The settlement is instant; the <em>cash-out</em> may not be. That’s the honest asterisk most hype leaves off.</p>
 </blockquote>`,
       },
       {
@@ -13532,7 +13530,7 @@ const rawBlogPosts: BlogPost[] = [
 <li><strong>Your recipient doesn't have a crypto wallet</strong> — 95%+ of remittance recipients just want local currency in their bank</li>
 <li><strong>You need local currency delivery</strong> — Wise delivers directly to bank accounts in 80+ countries; stablecoins require an off-ramp</li>
 <li><strong>Regulatory clarity matters</strong> — Wise is regulated by FCA, FinCEN, ASIC etc. Stablecoin regulation is still emerging (GENIUS Act enforcement begins 2027)</li>
-<li><strong>The corridor is well-served</strong> — US→India, US→Mexico, US→Philippines have intense competition. Wise already costs <1% on these routes</li>
+<li><strong>The corridor is well-served</strong> — US→India, US→Mexico, US→Philippines have intense competition. Wise already costs &lt;1% on these routes</li>
 <li><strong>You send regularly</strong> — automated recurring transfers, rate alerts, and multi-currency accounts aren't available on crypto rails</li>
 </ol>`,
       },
@@ -13687,7 +13685,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Guides",
     readTime: "11 min read",
     publishedAt: "2026-04-11",
-    updatedAt: "2026-04-11",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["expat", "money transfer app", "multi-currency", "digital nomad", "best app", "send money abroad"],
     featuredImage: "/images/blog/expat-money-transfer.jpg",
@@ -13716,7 +13714,7 @@ const rawBlogPosts: BlogPost[] = [
 <p><strong>Why expats love it:</strong> No transfer fees, dedicated FX dealer for personalized service, forward contracts to lock rates. Ideal for expats sending large amounts (property purchases, inheritance, business payments).</p>
 <ul><li>Fees: Zero transfer fees</li><li>Rate: Competitive margin (negotiable for large amounts)</li><li>Minimum: $1,000 per transfer</li><li>Card: No card product</li><li>Best for: Expats managing property, business, or large transfers</li></ul>
 
-<h3>5. <a href="/companies/instarem">InstaReM (Nium)</a> — Best for Asia-Pacific Expats</h3>
+<h3>5. <a href="/companies/instarem">InstaReM (Nium)</a> — Suspended in December 2026</h3>
 <p><strong>Why expats love it:</strong> Singapore-based with deep Asia-Pacific expertise. Zero-fee transfers on select corridors. Strong for SGD, AUD, MYR, INR, PHP transfers.</p>
 <ul><li>Fees: Zero on select corridors, 0.25%–1% on others</li><li>Rate: Competitive</li><li>Corridors: 60+ countries (strongest in APAC)</li><li>Best for: Expats in/from Southeast Asia, India, Australia</li></ul>
 
@@ -14007,14 +14005,14 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "12 min read",
     publishedAt: "2026-04-11",
-    updatedAt: "2026-04-30",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["South Korea", "KRW", "Korean won", "remittance", "corridor guide", "send money to South Korea", "USD to KRW", "Toss", "KakaoBank"],
     featuredImage: "/images/blog/send-money-to-south-korea.jpg",
     sections: [
       {
         heading: "Sending Money to South Korea: Modern Banking, Variable Rates",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The cheapest way to send money to South Korea is <a href="/companies/wise">Wise</a> — mid-market USD/GBP/AUD to KRW rate with 0% markup and fees of $5–7 on $1,000. <a href="/companies/remitly">Remitly</a> Express delivers to a Korean bank in hours. <a href="/companies/instarem">InstaReM</a> wins on AUD/SGD → KRW from Australia and Singapore. Korean banks impose a <strong>USD $50,000 annual inbound personal limit</strong> (with reporting above USD $20,000 per transaction) — large amounts may need additional documentation. Bank deposit to KB Kookmin, Shinhan, Hana, or Woori arrives within 1–2 business days; mobile-bank-only accounts (Toss, KakaoBank, K-bank) work the same way for SWIFT inbound. <a href="/send-money/send-money-to-south-korea">Compare live KRW rates →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/wise">Wise</a> says it converts USD, GBP and AUD to KRW at the mid-market rate with no markup and charges a fee instead. <a href="/companies/remitly">Remitly</a> Express delivers to a Korean bank in hours. Korean banks impose a <strong>USD $50,000 annual inbound personal limit</strong> (with reporting above USD $20,000 per transaction) — large amounts may need additional documentation. Bank deposit to KB Kookmin, Shinhan, Hana, or Woori arrives within 1–2 business days; mobile-bank-only accounts (Toss, KakaoBank, K-bank) work the same way for SWIFT inbound. <a href="/send-money/send-money-to-south-korea">Compare live KRW rates →</a></p></div>
 <p>South Korea has one of Asia's most advanced banking systems. Mobile banking adoption is near-universal — apps like <strong>Toss</strong> (40M+ users), <strong>KakaoBank</strong> (24M+), and <strong>K-bank</strong> dominate younger demographics, while traditional incumbents (KB Kookmin, Shinhan, Hana, Woori, NH NongHyup) still hold most retail deposits. The Korean won (KRW) is freely traded on global markets and quoted by every major remittance provider.</p>
 <p>Despite the modern infrastructure, exchange rate markups between providers can vary by <strong>2–4%</strong> on KRW transfers. That's substantial: on a USD $5,000 transfer, the difference between the cheapest and most expensive option is roughly <strong>KRW 300,000–600,000</strong> (USD $220–$440). Compounded across multiple transfers — tuition payments, family support, business invoices — that gap is meaningful.</p>
 <p>The four largest inbound corridors are the <strong>US</strong> (1.8 million Korean-Americans, plus expats and students), <strong>Japan</strong> (long-standing Korean community + business flows), <strong>Australia</strong> (growing Korean diaspora since the early 2000s), and <strong>Canada</strong>. The UK and Germany are smaller but commercially active corridors. This guide covers each, plus the regulatory quirks unique to KRW transfers and the specific banks worth knowing.</p>`,
@@ -14183,14 +14181,14 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "12 min read",
     publishedAt: "2026-04-11",
-    updatedAt: "2026-04-30",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Australia", "AUD", "NPP", "PayID", "Osko", "remittance", "corridor guide", "send money to Australia", "GBP to AUD", "USD to AUD"],
     featuredImage: "/images/blog/send-money-to-australia.jpg",
     sections: [
       {
         heading: "Sending Money to Australia: Modern Infrastructure, Competitive Rates",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The cheapest way to send money to Australia is <a href="/companies/wise">Wise</a> — mid-market exchange rate with 0% markup and fees of £4–5 on £1,000 from the UK or $5–7 on $1,000 from the US. <a href="/companies/ofx">OFX</a> (Sydney-headquartered) is best for AU $10,000+ transfers with zero fees and dedicated dealer support. Delivery via Australia's <strong>New Payments Platform (NPP)</strong> with <strong>PayID</strong> or BSB + account number can arrive in seconds, 24/7 — including weekends. The big four Australian banks (Commonwealth, Westpac, ANZ, NAB) typically add a 3–5% FX markup on inbound conversions, so a £1,000 transfer through your bank loses you AU $50–80 versus a specialist. <a href="/send-money/send-money-to-australia">Compare live AUD rates from {{ROUTE_PROVIDERS:GBP,USD,NZD,INR:AUD}} →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> From the UK, the provider that most often delivered the most Australian dollars in our quotes is {{CORRIDOR_LEADER:GBP:AUD}}. <a href="/companies/wise">Wise</a> says it converts at the mid-market rate with no markup and charges a fee instead, and <a href="/companies/ofx">OFX</a> (Sydney-headquartered) charges no transfer fee and offers dealer support on AU $10,000+ transfers. Delivery via Australia's <strong>New Payments Platform (NPP)</strong> with <strong>PayID</strong> or BSB + account number can arrive in seconds, 24/7 — including weekends. The big four Australian banks (Commonwealth, Westpac, ANZ, NAB) typically add a 3–5% FX markup on inbound conversions, so a £1,000 transfer through your bank loses you AU $50–80 versus a specialist. <a href="/send-money/send-money-to-australia">Compare live AUD rates from {{ROUTE_PROVIDERS:GBP,USD,NZD,INR:AUD}} →</a></p></div>
 <p>Australia has one of the world's most modern domestic payment systems. The <strong>New Payments Platform (NPP)</strong>, launched in 2018 and operated by NPP Australia, enables instant AUD transfers <strong>24/7, including weekends, public holidays, and overnight</strong>. Most NPP transfers settle in under 30 seconds and use <strong>PayID</strong> — a recipient identifier linked to a phone number, email, or ABN, removing the need to remember a 16-digit BSB + account combination.</p>
 <p>For inbound international transfers, the picture is different: NPP doesn't directly handle cross-border payments, so all foreign currency conversions land in an Australian bank account via the partner bank's domestic AUD rails. Wise, OFX, Revolut, and most other specialists hold pre-positioned AUD in Australian partner banks, which means once the source funds clear, the AUD push to the recipient takes minutes — not days.</p>
 <p>Australia is the world's <strong>14th-largest remittance recipient</strong> by some measures, with major inbound corridors from the <strong>UK</strong> (1.2 million British-born residents and the strongest cultural-financial link outside the EU), the <strong>US</strong>, <strong>New Zealand</strong> (the trans-Tasman corridor — Australia and NZ have visa-free movement and significant cross-border employment), <strong>India</strong> (one of the fastest-growing migrant communities), <strong>China</strong>, and the <strong>Philippines</strong>. According to the <a href="https://www.abs.gov.au/" target="_blank" rel="noopener noreferrer">Australian Bureau of Statistics</a>, more than 30% of Australians were born overseas — driving consistent personal-remittance flows in both directions.</p>
@@ -16194,7 +16192,7 @@ const rawBlogPosts: BlogPost[] = [
       },
       {
         heading: "Before You Buy: Know the Risks of IPO and Hype Stocks",
-        content: `<div class="blog-answer-box-warning"><p><strong>This is not financial advice.</strong> SendMoneyCompare is a money transfer comparison site, not a financial adviser or broker. The information in this guide is for general informational purposes only. Stock prices can fall as well as rise, and you can get back less than you invest. Always do your own research, and consider speaking to a regulated financial adviser before investing — especially around newly listed or high-momentum stocks.</strong></p></div>
+        content: `<div class="blog-answer-box-warning"><p><strong>This is not financial advice.</strong> SendMoneyCompare is a money transfer comparison site, not a financial adviser or broker. The information in this guide is for general informational purposes only. Stock prices can fall as well as rise, and you can get back less than you invest. Always do your own research, and consider speaking to a regulated financial adviser before investing — especially around newly listed or high-momentum stocks.</p></div>
 <p>SpaceX's 19% first-day pop and Nvidia's Strong Buy ratings make for exciting headlines, but newly listed and high-momentum stocks carry real risks that are easy to overlook in the excitement:</p>
 <ul>
 <li><strong>IPO volatility.</strong> Newly listed stocks can swing sharply in either direction in their first days and weeks of trading, as the market works out a "fair" price with limited trading history to go on.</li>
@@ -16263,7 +16261,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Guides",
     readTime: "12 min read",
     publishedAt: "2026-06-16",
-    updatedAt: "2026-09-29",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["India", "INR", "USD to INR", "money transfer apps", "TapTap Send", "Remitly", "Wise", "Instarem", "Xoom", "send money to India", "UPI", "best apps 2026"],
     featuredImage: "/images/blog/send-money-to-india.jpg",
@@ -16312,7 +16310,7 @@ const rawBlogPosts: BlogPost[] = [
 <p><strong>Best for:</strong> Fast delivery, small-to-mid transfers, first-time senders. <strong>Watch out for:</strong> Standard (non-promo) rates carry a small markup, so compare once the promo expires.</p>`,
       },
       {
-        heading: "4. Instarem — No Fee, Near-Mid Rate",
+        heading: "4. Instarem — Suspended in December 2026",
         content: `<p><strong>Trustpilot: {{TRUSTPILOT:instarem}} · Delivery: same day to 2 days · Fee on $1,000: $0</strong></p>
 <p><a href="/companies/instarem">Instarem</a> combines a near-mid exchange rate with no transfer fee, which puts {{RECEIVE:instarem:USD:INR:1000}} in the account on $1,000 today. It's a Singapore-headquartered specialist that's especially strong on Asia-Pacific corridors, and it frequently runs zero-fee promotions plus a loyalty-points program on repeat transfers.</p>
 <p>The trade-offs are a smaller review base than the giants ({{TRUSTPILOT:instarem}} on Trustpilot) and slower delivery than Remitly Express.</p>
@@ -17063,7 +17061,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Guides",
     readTime: "8 min read",
     publishedAt: "2026-10-28",
-    updatedAt: "2026-10-30",
+    updatedAt: "2026-12-13",
     author: "Ahsan Mukhtar",
     contentStatus: "published",
     tags: [
@@ -17160,7 +17158,7 @@ const rawBlogPosts: BlogPost[] = [
 </tbody>
 </table>
 </div>
-<p>Over the last 91 days, the provider that delivered the most most often was {{CORRIDOR_LEADER_SHORT:USD:MXN}} on USD → MXN and {{CORRIDOR_LEADER_SHORT:USD:NGN}} on USD → NGN. Across every route we compare, <a href="/companies/wise">Wise</a> delivered the most on {{LEADS_SHORT:wise}} routes, and its median markup in our quotes is {{AVG_MARKUP_PCT:wise}} (Wise says it adds no markup). You can't know whether Wise wins <em>your</em> route today without seeing it beside the others. <a href="/guides/is-wise-the-cheapest">Is Wise the cheapest?</a> has the full answer, and <a href="/compare/wise-vs-remitly">Wise vs Remitly</a> is a good next read if you've narrowed it to two.</p>`,
+<p>Over the last 91 days, the provider that most often delivered the most was {{CORRIDOR_LEADER_SHORT:USD:MXN}} on USD → MXN and {{CORRIDOR_LEADER_SHORT:USD:NGN}} on USD → NGN. Across every route we compare, <a href="/companies/wise">Wise</a> delivered the most on {{LEADS_SHORT:wise}} routes, and its median markup in our quotes is {{AVG_MARKUP_PCT:wise}} (Wise says it adds no markup). You can't know whether Wise wins <em>your</em> route today without seeing it beside the others. <a href="/guides/is-wise-the-cheapest">Is Wise the cheapest?</a> has the full answer, and <a href="/compare/wise-vs-remitly">Wise vs Remitly</a> is a good next read if you've narrowed it to two.</p>`,
       },
       {
         heading: "Business senders: supplier payments and bulk payouts",
@@ -17239,7 +17237,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Guides",
     readTime: "6 min read",
     publishedAt: "2026-10-30",
-    updatedAt: "2026-10-30",
+    updatedAt: "2026-12-13",
     author: "Ahsan Mukhtar",
     contentStatus: "published",
     tags: [
@@ -17264,7 +17262,7 @@ const rawBlogPosts: BlogPost[] = [
       },
       {
         heading: "Who beat Wise on the biggest routes",
-        content: `<p>On the routes people send the most, these providers delivered the most most often over the last 91 days:</p>
+        content: `<p>On the routes people send the most, these providers most often delivered the most over the last 91 days:</p>
 <div class="blog-table-box">
 <table>
 <thead><tr><th>Route</th><th>Most frequent leader (days led of 91)</th></tr></thead>

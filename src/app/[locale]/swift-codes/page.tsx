@@ -371,7 +371,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
               </h3>
               <p>
                 A SWIFT code identifies the <em>bank</em>, while an{" "}
-                <Link href="/iban" className="text-[var(--color-primary)] hover:underline">IBAN</Link>{" "}
+                <Link href="/iban" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">IBAN</Link>{" "}
                 identifies the specific <em>account</em>. For international transfers, you typically need both —
                 the SWIFT code routes payment to the right bank, and the IBAN ensures it reaches the right account.
                 Some countries (like the US) don&apos;t use IBANs and rely on routing numbers instead.
@@ -406,7 +406,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
                   href="https://www.swift.com/standards/data-standards/bic-business-identifier-code"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-[var(--color-primary)] hover:underline"
+                  className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                 >
                   SWIFT
                 </a>
@@ -420,7 +420,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
                 deduct a charge from the amount, so the recipient can get less than you sent before any exchange
                 rate is applied. Many money transfer services pay out through the destination country&apos;s local
                 payment system instead, where no correspondent sits in the chain. Use our{" "}
-                <Link href="/send-money" className="text-[var(--color-primary)] hover:underline">
+                <Link href="/send-money" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                   comparison tool
                 </Link>{" "}
                 to see what the recipient gets from each provider, fees and exchange rate included, before you send.

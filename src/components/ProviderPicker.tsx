@@ -23,7 +23,12 @@ function FloatingDropdown({
   useLayoutEffect(() => {
     if (!open || !anchorRef.current) return;
     const rect = anchorRef.current.getBoundingClientRect();
-    setCoords({ top: rect.bottom + window.scrollY + 6, left: rect.left + window.scrollX, width: rect.width });
+    // On screen at any width: the panel is at least 280px and opened at the
+    // button's left edge (see CurrencyPicker, UI audit 2026-12-13).
+    const viewport = document.documentElement.clientWidth;
+    const width = Math.min(Math.max(rect.width, 280), viewport - 16);
+    const left = Math.max(8, Math.min(rect.left, viewport - width - 8)) + window.scrollX;
+    setCoords({ top: rect.bottom + window.scrollY + 6, left, width });
   }, [open, anchorRef]);
 
   useEffect(() => {
@@ -46,7 +51,7 @@ function FloatingDropdown({
       role="dialog"
       aria-modal="true"
       aria-label="Select provider"
-      style={{ position: "absolute", top: coords.top, left: coords.left, minWidth: Math.max(coords.width, 280) }}
+      style={{ position: "absolute", top: coords.top, left: coords.left, width: coords.width || undefined }}
       className="z-[9999]"
     >
       {children}

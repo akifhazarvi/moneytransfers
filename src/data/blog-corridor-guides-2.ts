@@ -75,7 +75,7 @@ export const corridorGuides2: BlogPost[] = [
 <tr><td><strong><a href="/companies/ace-money-transfer">ACE Money Transfer</a></strong></td><td>AED 0</td><td>~75.6–76.0</td><td>~226,800–228,000</td><td>Minutes–24h</td><td>Bank, JazzCash, Easypaisa, cash, SadaPay, NayaPay</td></tr>
 <tr><td><strong>Al Ansari Exchange</strong></td><td>AED 0 (above 740)</td><td>~75.2–75.8</td><td>~225,600–227,400</td><td>Instant–same day</td><td>TT, Instant Credit, cash pickup (280+ UAE branches)</td></tr>
 <tr><td><strong>Al Fardan Exchange / AlfaPay</strong></td><td>Variable (small)</td><td>Competitive</td><td>~225,000–227,000</td><td>Instant (AlfaPay)</td><td>Bank, cash, wallet (120+ countries; online cap AED 100k)</td></tr>
-<tr><td><strong>LuLu Money / LuLu Exchange</strong></td><td>AED 18.11+ VAT</td><td>~75.0</td><td>~223,500</td><td><30 min (LuLu Now)</td><td>Bank, cash, LuLu Now</td></tr>
+<tr><td><strong>LuLu Money / LuLu Exchange</strong></td><td>AED 18.11+ VAT</td><td>~75.0</td><td>~223,500</td><td>&lt;30 min (LuLu Now)</td><td>Bank, cash, LuLu Now</td></tr>
 <tr><td><strong><a href="/companies/xe">Xe</a> UAE</strong></td><td>AED 0</td><td>74.03</td><td>~222,000</td><td>Min–24h</td><td>Bank — strong on large amounts</td></tr>
 <tr><td>Skrill</td><td>AED 0</td><td>73.75</td><td>~221,235</td><td>0–1 day</td><td>Bank/wallet</td></tr>
 <tr><td>Paysend</td><td>AED 27</td><td>74.04</td><td>~220,123</td><td>~2 days</td><td>Card-funded only</td></tr>
@@ -198,7 +198,7 @@ export const corridorGuides2: BlogPost[] = [
 <ul>
 <li><strong>Interbank AED/PKR (May 2026):</strong> 75.86–76.65, 30-day range 75.78–76.24, average 75.92, 30-day volatility just 0.12%</li>
 <li><strong>Open market:</strong> Buy 76.05 / Sell 77.05 (Forex Association of Pakistan)</li>
-<li><strong>Interbank vs open-market spread:</strong> <1% — well inside the IMF program's 1.25% structural benchmark</li>
+<li><strong>Interbank vs open-market spread:</strong> &lt;1% — well inside the IMF program's 1.25% structural benchmark</li>
 <li><strong>Macro anchor:</strong> SBP policy rate 11%; SBP reserves $14.47B; total reserves $19.69B; IMF program progressing</li>
 </ul>
 <p>For senders: there's no rate-volatility "wait or send" dilemma right now. AED/PKR is the calmest it's been since 2022. <strong>The bigger lever is provider choice</strong> — the AED 3,000 cheapest-vs-most-expensive gap is 50–80× larger than typical daily AED/PKR movement.</p>`,
@@ -668,14 +668,14 @@ export const corridorGuides2: BlogPost[] = [
     category: "Corridors",
     readTime: "10 min read",
     publishedAt: "2026-03-18",
-    updatedAt: "2026-03-18",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: ["Sri Lanka", "LKR", "remittance", "USD to LKR", "corridor guide", "send money to Sri Lanka"],
     featuredImage: "/images/blog/send-money-to-sri-lanka.svg",
     sections: [
       {
         heading: "Sri Lanka: Why the 2022 Crisis Made Provider Comparison Essential",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The cheapest way to send money to Sri Lanka is <a href="/companies/wise">Wise</a> for bank transfers above $300 (0% exchange rate markup at 300+ LKR/USD) and <a href="/companies/worldremit">WorldRemit</a> for recipients without bank accounts via <strong>Dialog eZ Cash</strong> mobile wallet delivery. At current LKR rates, even a 1% markup on $500 costs LKR 1,500+ — provider comparison has never mattered more. <a href="/send-money">Compare live rates →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> No provider delivers the most rupees every day: on USD to LKR, the most frequent leader in our quotes is {{CORRIDOR_LEADER:USD:LKR}}. For bank transfers, <a href="/companies/wise">Wise</a> says it adds no markup to the exchange rate and charges a fee instead; for recipients without a bank account, <a href="/companies/worldremit">WorldRemit</a> delivers to the <strong>Dialog eZ Cash</strong> mobile wallet. At current LKR rates, even a 1% markup on $500 costs LKR 1,500+ — provider comparison has never mattered more. <a href="/send-money">Compare live rates →</a></p></div>
 <p>Sri Lanka's 2022 economic crisis changed everything about sending money to the island. The Sri Lankan Rupee <strong>lost over 50% of its value</strong>, and while it has partially recovered, the LKR remains at historically weak levels — meaning your dollars, pounds, or dirhams buy far more rupees than they did before the crisis.</p>
 <p>But here's the catch: at 300+ LKR per USD, even a <strong>small percentage markup translates to huge absolute losses</strong>. A 1% markup on a $500 transfer costs you LKR 1,500+. A 3% markup (typical of Western Union on small amounts) costs LKR 4,500+. Provider comparison has never mattered more on this corridor.</p>
 <p>Sri Lanka's diaspora spans the <strong>Gulf states, UK, Italy, South Korea, and North America</strong>, sending home approximately <strong>$6 billion annually</strong> — a critical lifeline for the country's foreign exchange reserves. See our <a href="/guides/cheapest-way-to-send-money-internationally">cheapest transfers guide</a>.</p>`,

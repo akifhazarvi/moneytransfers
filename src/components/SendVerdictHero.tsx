@@ -267,7 +267,7 @@ export default function SendVerdictHero({ initial, corridors, embedded = false }
               <p className="text-[13px] text-[var(--color-on-surface-variant)] mt-1.5">
                 via <strong className="text-[var(--color-on-surface)]">{getProviderName(data.bestProviderSlug)}</strong>
                 {moreThanWorst > 0 && (
-                  <> · <span className="text-[var(--color-success)] font-medium">{fmtInt(moreThanWorst)} {to} more</span> than the worst day this quarter</>
+                  <> · <span className="text-[var(--color-success)] font-medium">{fmtInt(moreThanWorst)} {to} more</span> than on the lowest day in {data.daysTracked}{" "}days</>
                 )}
               </p>
             </div>
@@ -281,9 +281,12 @@ export default function SendVerdictHero({ initial, corridors, embedded = false }
                   aria-hidden="true"
                 />
               </div>
-              <div className="flex justify-between text-[11px] text-[var(--color-on-surface-muted)] mt-1.5 tabular-nums">
-                <span>Worst {data.daysTracked}d · {fmtInt(data.receiveWorst)}</span>
-                <span>Best · {fmtInt(data.receiveBest)}</span>
+              {/* The bar's ends: the tracked days (data.daysTracked) with the
+                  lowest and the highest best payout. "Worst 266d" read as a code,
+                  not a range (UI audit 2026-12-13). */}
+              <div className="flex justify-between gap-x-3 text-[11px] text-[var(--color-on-surface-muted)] mt-1.5 tabular-nums">
+                <span>Lowest in {data.daysTracked}{" "}days · {fmtInt(data.receiveWorst)}</span>
+                <span>Highest · {fmtInt(data.receiveBest)}</span>
               </div>
             </div>
 
@@ -294,7 +297,7 @@ export default function SendVerdictHero({ initial, corridors, embedded = false }
               rel="noopener noreferrer nofollow sponsored"
               data-pc="1"
               onClick={() => trackProviderClicked(data.bestProviderSlug, `${from}-${to}`, 1, "verdict_hero")}
-              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--color-success-dark)] px-5 py-3.5 text-base font-semibold text-white shadow-[var(--shadow-success)] hover:bg-[var(--color-success-hover)] hover:shadow-[var(--shadow-success-lg)] active:scale-[0.99] transition-all"
+              className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--color-success-fill)] px-5 py-3.5 text-base font-semibold text-white shadow-[var(--shadow-success)] hover:bg-[var(--color-success-fill-hover)] hover:shadow-[var(--shadow-success-lg)] active:scale-[0.99] transition-all"
             >
               Send with {getProviderName(data.bestProviderSlug)}
             </a>

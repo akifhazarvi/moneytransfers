@@ -37,49 +37,52 @@ export function PageByline({
   // not happen (round-3 brief §4.3, /companies/wise). Same person → no line.
   const reviewer =
     reviewerSlug && reviewerSlug !== authorSlug ? authors.find((a) => a.slug === reviewerSlug) : undefined;
-  const dot = <span className="w-1 h-1 rounded-full bg-[var(--color-outline)]" />;
+  // The dot belongs to the item after it, drawn in that item's left margin.
+  // The row is pulled left by one margin inside a clipping box, so the dot of
+  // whichever item opens a line — the first, or one that wrapped — falls
+  // outside the box: no line ends or starts with a dot. The box is padded by
+  // 4px (and pulled back by as much) so focus rings at its edges still show.
+  const item =
+    "relative ml-9 before:absolute before:inset-y-0 before:-left-5 before:my-auto before:size-1 before:rounded-full before:bg-[var(--color-outline)]";
 
   return (
-    <div className="flex flex-wrap items-center gap-4 text-2sm text-[var(--color-on-surface-variant)]">
-      <span>
-        {author ? (
-          <>
-            By{" "}
-            <Link href={`/about/${author.slug}`} className="text-[var(--color-primary)] hover:underline">
-              {author.name}
-            </Link>
-          </>
-        ) : (
-          "SendMoneyCompare Editorial"
-        )}
+    <div className="-m-1 overflow-hidden p-1">
+      <div className="-ml-9 flex flex-wrap items-center gap-y-4 text-2sm text-[var(--color-on-surface-variant)]">
+        <span className="ml-9">
+          {author ? (
+            <>
+              By{" "}
+              <Link href={`/about/${author.slug}`} className="text-[var(--color-primary)] hover:underline">
+                {author.name}
+              </Link>
+            </>
+          ) : (
+            "SendMoneyCompare Editorial"
+          )}
+        </span>
         {reviewer && (
-          <>
-            {" · Reviewed by "}
+          <span className={item}>
+            Reviewed by{" "}
             <Link href={`/about/${reviewer.slug}`} className="text-[var(--color-primary)] hover:underline">
               {reviewer.name}
             </Link>
-          </>
+          </span>
         )}
-      </span>
-      {dot}
-      <time dateTime={updated}>
-        Updated{" "}
-        {new Date(updated + "T00:00:00").toLocaleDateString("en-US", {
-          month: "long",
-          day: "numeric",
-          year: "numeric",
-        })}
-      </time>
-      {cadence && (
-        <>
-          {dot}
-          <span>{cadence}</span>
-        </>
-      )}
-      {dot}
-      <Link href={sourcesHref} className="text-[var(--color-primary)] hover:underline">
-        {sourcesLabel}
-      </Link>
+        <time dateTime={updated} className={item}>
+          Updated{" "}
+          {new Date(updated + "T00:00:00").toLocaleDateString("en-US", {
+            month: "long",
+            day: "numeric",
+            year: "numeric",
+          })}
+        </time>
+        {cadence && <span className={item}>{cadence}</span>}
+        <span className={item}>
+          <Link href={sourcesHref} className="text-[var(--color-primary)] hover:underline">
+            {sourcesLabel}
+          </Link>
+        </span>
+      </div>
     </div>
   );
 }

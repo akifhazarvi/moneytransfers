@@ -409,7 +409,7 @@ export default async function TravelCountryPage({ params }: Props) {
                       rel="noopener noreferrer nofollow sponsored"
                       className="mt-4 inline-flex w-full justify-center items-center px-4 py-2 bg-[var(--color-cta)] text-[var(--color-cta-text)] text-2sm font-medium rounded-full hover:bg-[var(--color-cta-hover)] transition-colors"
                     >
-                      Check {plan.provider} &rarr;
+                      Check {plan.provider}{" "}→
                     </a>
                     {plan.placeholder && (
                       <p className="text-2xs text-[var(--color-on-surface-variant)] mt-2 text-center italic">
@@ -574,7 +574,7 @@ export default async function TravelCountryPage({ params }: Props) {
               href={linkableCorridor(guide.relatedCorridorSlug) ? `/send-money/${guide.relatedCorridorSlug}` : "/send-money"}
               className="inline-flex items-center px-6 py-3 bg-[var(--color-cta)] text-[var(--color-cta-text)] text-md font-medium rounded-full hover:bg-[var(--color-cta-hover)] transition-colors"
             >
-              Compare money transfers for {guide.countryName} &rarr;
+              Compare money transfers for {guide.countryName}{" "}→
             </Link>
             {/* Three neighbouring destinations, rotated by this guide's place
                 in the list, so each travel guide is linked from three others

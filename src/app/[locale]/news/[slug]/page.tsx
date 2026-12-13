@@ -414,7 +414,7 @@ export default async function NewsArticlePage({ params }: Props) {
 
               <Link
                 href="/send-money"
-                className="flex items-center justify-center rounded-full bg-[var(--color-success-dark)] px-5 py-3 text-sm font-semibold text-white hover:bg-[var(--color-success-hover)]"
+                className="flex items-center justify-center rounded-full bg-[var(--color-success-fill)] px-5 py-3 text-sm font-semibold text-white hover:bg-[var(--color-success-fill-hover)]"
               >
                 Compare transfer rates →
               </Link>

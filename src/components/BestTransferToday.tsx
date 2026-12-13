@@ -99,7 +99,7 @@ export default async function BestTransferToday({
                   <p className="text-2sm sm:text-sm font-medium text-[var(--color-on-surface)] truncate">
                     {name}
                     {isBest && (
-                      <span className="ml-1.5 text-2xs sm:text-2xs text-white bg-[var(--color-success-dark)] px-1.5 py-0.5 rounded font-semibold align-middle tracking-wide uppercase">
+                      <span className="ml-1.5 text-2xs sm:text-2xs text-white bg-[var(--color-success-fill)] px-1.5 py-0.5 rounded font-semibold align-middle tracking-wide uppercase">
                         {t("best")}
                       </span>
                     )}

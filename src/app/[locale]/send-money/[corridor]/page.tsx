@@ -1615,7 +1615,7 @@ export default async function CorridorPage({ params }: Props) {
                       provider={r.best.providerSlug}
                       source={`country_hub:${slug}`}
                       corridor={`${r.from}-${toCurrency}`}
-                      className="inline-flex items-center justify-center h-10 px-5 rounded-full bg-[var(--color-success-dark)] text-white text-sm font-semibold hover:opacity-90 whitespace-nowrap"
+                      className="inline-flex items-center justify-center h-10 px-5 rounded-full bg-[var(--color-success-fill)] text-white text-sm font-semibold hover:opacity-90 whitespace-nowrap"
                     >
                       Send with {getProviderName(r.best.providerSlug)}
                     </ProviderLink>
@@ -1740,7 +1740,7 @@ export default async function CorridorPage({ params }: Props) {
                           source="corridor_table_mobile"
                           className={`flex items-center justify-center w-full h-12 rounded-full text-sm font-semibold transition-colors ${
                             isBest
-                              ? "bg-[var(--color-success-dark)] text-white active:opacity-90"
+                              ? "bg-[var(--color-success-fill)] text-white active:opacity-90"
                               : "border border-[var(--color-success-dark)] text-[var(--color-success-dark)] active:bg-[var(--color-success-surface)]"
                           }`}
                         >
@@ -1848,7 +1848,7 @@ export default async function CorridorPage({ params }: Props) {
                         source="corridor_table"
                         className={`inline-flex items-center justify-center h-11 px-4 rounded-full text-2sm font-semibold transition-colors ${
                           isBest
-                            ? "bg-[var(--color-success-dark)] text-white hover:opacity-90"
+                            ? "bg-[var(--color-success-fill)] text-white hover:opacity-90"
                             : "border border-[var(--color-success-dark)] text-[var(--color-success-dark)] hover:bg-[var(--color-success-surface)]"
                         }`}
                       >

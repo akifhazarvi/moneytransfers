@@ -181,7 +181,7 @@ export default function HomeDynamicSection() {
                           <div className="flex-1 min-w-0">
                             <p className="text-sm font-semibold text-[var(--color-on-surface)] truncate flex items-center gap-1.5">
                               {name}
-                              {isBest && <span className="text-[10px] text-white bg-[var(--color-success-dark)] px-1.5 py-0.5 rounded font-bold uppercase tracking-wide">Best</span>}
+                              {isBest && <span className="text-2xs text-white bg-[var(--color-success-fill)] px-1.5 py-0.5 rounded font-bold uppercase tracking-wide">Best</span>}
                             </p>
                             <p className="text-xs text-[var(--color-on-surface-variant)] mt-0.5">
                               {q.fee === 0 ? <span className="text-[var(--color-success-dark)] font-medium">No transfer fee</span> : `${q.fee.toFixed(2)} ${fromCurrency} fee`}
@@ -194,7 +194,6 @@ export default function HomeDynamicSection() {
                           </p>
                         </div>
                         <a
-                          aria-label={`Continue with ${name}`}
                           href={sendUrl}
                           target="_blank"
                           rel="nofollow sponsored noopener noreferrer"
@@ -202,7 +201,7 @@ export default function HomeDynamicSection() {
                           onClick={() => trackProviderClicked(q.providerSlug, `${fromCurrency}-${toCurrency}`, i + 1, "home_live_example")}
                           className={`flex items-center justify-center gap-1.5 w-full min-h-12 text-sm font-bold rounded-full transition-all active:scale-95 ${
                             isBest
-                              ? "bg-[var(--color-success-dark)] text-white hover:bg-[var(--color-success-hover)] shadow-[var(--shadow-success)]"
+                              ? "bg-[var(--color-success-fill)] text-white hover:bg-[var(--color-success-fill-hover)] shadow-[var(--shadow-success)]"
                               : "bg-[var(--color-surface-container)] text-[var(--color-on-surface)] hover:bg-[var(--color-primary)] hover:text-white border border-[var(--color-outline)]"
                           }`}
                         >
@@ -219,7 +218,7 @@ export default function HomeDynamicSection() {
                           <div className="min-w-0">
                             <p className="text-sm font-semibold text-[var(--color-on-surface)] truncate flex items-center gap-1.5">
                               {name}
-                              {isBest && <span className="text-[10px] text-white bg-[var(--color-success-dark)] px-1.5 py-0.5 rounded font-bold uppercase tracking-wide">Best</span>}
+                              {isBest && <span className="text-2xs text-white bg-[var(--color-success-fill)] px-1.5 py-0.5 rounded font-bold uppercase tracking-wide">Best</span>}
                             </p>
                             <p className="text-2xs text-[var(--color-on-surface-variant)] truncate">{q.transferSpeed}</p>
                             {tiedAhead && <TiedNote rating={q.rating} />}
@@ -234,8 +233,10 @@ export default function HomeDynamicSection() {
                         <p className={`text-sm font-bold text-right tabular-nums ${isBest ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
                           {toSymbol}{q.receiveAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                         </p>
+                        {/* The name is the visible text plus the provider (WCAG 2.5.3,
+                            label in name): an aria-label "Continue with X" did not
+                            contain the visible "Continue →". */}
                         <a
-                          aria-label={`Continue with ${name}`}
                           href={sendUrl}
                           target="_blank"
                           rel="nofollow sponsored noopener noreferrer"
@@ -243,11 +244,13 @@ export default function HomeDynamicSection() {
                           onClick={() => trackProviderClicked(q.providerSlug, `${fromCurrency}-${toCurrency}`, i + 1, "home_live_example")}
                           className={`inline-flex items-center justify-center gap-1.5 w-full min-h-12 px-3 text-xs font-bold rounded-full transition-all active:scale-95 whitespace-nowrap ${
                             isBest
-                              ? "bg-[var(--color-success-dark)] text-white hover:bg-[var(--color-success-hover)] shadow-[var(--shadow-success)]"
+                              ? "bg-[var(--color-success-fill)] text-white hover:bg-[var(--color-success-fill-hover)] shadow-[var(--shadow-success)]"
                               : "bg-[var(--color-surface-container)] text-[var(--color-on-surface)] hover:bg-[var(--color-primary)] hover:text-white border border-[var(--color-outline)]"
                           }`}
                         >
-                          Continue →
+                          <span>
+                            Continue<span className="sr-only">{` with ${name}`}</span>{" "}<span aria-hidden="true">→</span>
+                          </span>
                         </a>
                       </div>
                     </div>

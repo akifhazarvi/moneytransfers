@@ -26,7 +26,7 @@ export default function CryptoVsBankIndexSection() {
           <h2 className="mt-2 text-2xl sm:text-3xl font-extrabold text-[var(--color-on-surface)] tracking-tight text-balance">
             Where the recipient earns a premium
           </h2>
-          <p className="mt-3 text-[var(--color-on-surface-variant)]">
+          <p className="mt-3 max-w-[60ch] text-[var(--color-on-surface-variant)]">
             We price stablecoin and Bitcoin rails against banks and fintechs across{" "}
             <strong>{totalCorridors} corridors</strong>, collected every 6 hours. On the corridors below, the cheapest
             crypto route <strong>beats the mid-market rate</strong> — meaning the recipient gets more local currency
@@ -77,7 +77,7 @@ export default function CryptoVsBankIndexSection() {
           </table>
         </div>
 
-        <p className="mt-3 text-xs text-[var(--color-on-surface-muted)] max-w-4xl">
+        <p className="mt-3 text-xs text-[var(--color-on-surface-muted)] max-w-[60ch]">
           &quot;Recipient gains&quot; is how far the cheapest crypto rail beats the mid-market rate, in percentage
           points, on a $1,000-equivalent transfer. Computed from live exchange order books and network fees. Crypto
           rails require exchange accounts and carry price/liquidity risk — see each{" "}

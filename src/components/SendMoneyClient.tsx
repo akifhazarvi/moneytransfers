@@ -45,16 +45,37 @@ function FilterDropdown({
   const [open, setOpen] = useState(false);
   const btnRef = useRef<HTMLButtonElement>(null);
   const dropdownRef = useRef<HTMLDivElement>(null);
-  const [coords, setCoords] = useState({ top: 0, left: 0 });
+  const [coords, setCoords] = useState<{ top: number; left: number; maxHeight?: number }>({ top: 0, left: 0 });
+  const openedAt = useRef(0);
+  const lastTop = useRef(0);
 
-  // Position dropdown below button using fixed positioning (avoids overflow clipping)
+  // Fixed positioning avoids the filter row's overflow clipping, so the menu
+  // must keep itself on screen: on a 390px phone five menus opened past the
+  // right edge and the 867px Provider list had options no one could reach
+  // (UI audit 2026-12-13). Clamp it sideways, cap its height to the room
+  // below the button, and open upwards when there is more room above.
   useLayoutEffect(() => {
     if (!open || !btnRef.current) return;
     const rect = btnRef.current.getBoundingClientRect();
-    setCoords({ top: rect.bottom + 4, left: rect.left });
+    openedAt.current = rect.top;
+    lastTop.current = rect.top;
+    const menu = dropdownRef.current;
+    const viewport = document.documentElement.clientWidth;
+    const width = menu?.offsetWidth ?? 200;
+    const left = Math.max(8, Math.min(rect.left, viewport - width - 8));
+    const below = window.innerHeight - rect.bottom - 12;
+    const above = rect.top - 12;
+    const height = menu?.scrollHeight ?? 0;
+    if (height > below && above > below) {
+      const maxHeight = Math.min(height, above);
+      setCoords({ top: rect.top - 4 - maxHeight, left, maxHeight });
+    } else {
+      setCoords({ top: rect.bottom + 4, left, maxHeight: Math.max(below, 160) });
+    }
   }, [open]);
 
-  // Close on outside click
+  // Close on outside click, on Escape, and when the page scrolls (a fixed
+  // menu otherwise stays put while its button scrolls away).
   useEffect(() => {
     if (!open) return;
     function handleClick(e: MouseEvent) {
@@ -63,8 +84,34 @@ function FilterDropdown({
       if (dropdownRef.current?.contains(target)) return;
       setOpen(false);
     }
+    function handleKey(e: KeyboardEvent) {
+      if (e.key !== "Escape") return;
+      setOpen(false);
+      btnRef.current?.focus();
+    }
+    // Page scroll only (no capture: tapping a half-visible chip scrolls the
+    // filter row sideways, and a captured listener closed the menu as it
+    // opened). A small scroll — a tap that nudges the page — carries the menu
+    // with its button; once the button has moved away, the menu closes.
+    function handleScroll() {
+      const top = btnRef.current?.getBoundingClientRect().top;
+      if (top === undefined) return;
+      if (Math.abs(top - openedAt.current) > 48) {
+        setOpen(false);
+        return;
+      }
+      const moved = top - lastTop.current;
+      lastTop.current = top;
+      setCoords((c) => ({ ...c, top: c.top + moved }));
+    }
     document.addEventListener("mousedown", handleClick);
-    return () => document.removeEventListener("mousedown", handleClick);
+    document.addEventListener("keydown", handleKey);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => {
+      document.removeEventListener("mousedown", handleClick);
+      document.removeEventListener("keydown", handleKey);
+      window.removeEventListener("scroll", handleScroll);
+    };
   }, [open]);
 
   return (
@@ -89,8 +136,8 @@ function FilterDropdown({
         <div
           ref={dropdownRef}
           role="listbox"
-          style={{ position: "fixed", top: coords.top, left: coords.left }}
-          className="bg-[var(--color-surface)] border border-[var(--color-outline)] rounded-xl shadow-lg z-[9999] min-w-[200px] py-1"
+          style={{ position: "fixed", top: coords.top, left: coords.left, maxHeight: coords.maxHeight }}
+          className="bg-[var(--color-surface)] border border-[var(--color-outline)] rounded-xl shadow-lg z-[9999] min-w-[200px] max-w-[calc(100vw-16px)] overflow-y-auto overscroll-contain py-1"
         >
           {children(() => setOpen(false))}
         </div>,
@@ -149,6 +196,19 @@ function SendMoneyContent() {
   const [toCurrency, setToCurrency] = useState("INR");
   const [amountStr, setAmountStr] = useState("1000");
   const amount = Number(amountStr) || 0;
+  // A cleared field restores the last amount the reader priced. It used to
+  // fall back to 1, re-pricing the whole list at $1 without saying so (UI
+  // audit 2026-12-13).
+  const lastValidAmount = useRef("1000");
+  // Out of focus the field reads like the payouts beside it ("1,000", not
+  // "1000"); in focus it holds the digits the reader types.
+  const [amountFocused, setAmountFocused] = useState(false);
+  const amountDisplay = amountFocused || !/^\d+(?:\.\d+)?$/.test(amountStr)
+    ? amountStr
+    : amountStr.replace(/^\d+/, (whole) => Number(whole).toLocaleString("en-US"));
+  useEffect(() => {
+    if (Number(amountStr) > 0) lastValidAmount.current = amountStr;
+  }, [amountStr]);
   // The visitor chose this comparison — through the URL (every widget routes
   // here with its pair) or the form — rather than seeing the geo default.
   // Only a chosen one is remembered for the welcome-back offer.
@@ -462,7 +522,7 @@ function SendMoneyContent() {
       }}>
         <div className="conversion-search-field">
           <label htmlFor="transfer-amount">You send</label>
-          <div className="conversion-amount"><span aria-hidden="true">{sendCurrency?.symbol}</span><input id="transfer-amount" type="text" inputMode="decimal" value={amountStr} required pattern="[0-9]*[.]?[0-9]+" onChange={event => { if (/^\d*\.?\d*$/.test(event.target.value)) { chosen.current = true; setAmountStr(event.target.value); } }} onBlur={() => { if (!amountStr || Number(amountStr) <= 0) setAmountStr("1"); }} /></div>
+          <div className="conversion-amount"><span aria-hidden="true">{sendCurrency?.symbol}</span><input id="transfer-amount" type="text" inputMode="decimal" value={amountDisplay} required pattern="[0-9,]*[.]?[0-9]+" onFocus={() => setAmountFocused(true)} onChange={event => { const typed = event.target.value.replace(/,/g, ""); if (/^\d*\.?\d*$/.test(typed)) { chosen.current = true; setAmountStr(typed); } }} onBlur={() => { setAmountFocused(false); if (!amountStr || Number(amountStr) <= 0) setAmountStr(lastValidAmount.current); }} /></div>
         </div>
         <div className="conversion-search-field"><span className="conversion-field-label">From currency</span><CurrencyPicker label="From currency" value={fromCurrency} onChange={(code) => { chosen.current = true; setFromCurrency(code); }} currencyList={sendCurrencies} size="large" /></div>
         <button type="button" className="conversion-swap" onClick={swap} aria-label="Swap currencies">⇄</button>
@@ -637,7 +697,7 @@ function SendMoneyContent() {
             </span>
           )}
           {isLive && (
-            <span className="inline-flex items-center gap-1 text-[10px] text-[var(--color-success)] font-medium">
+            <span className="inline-flex items-center gap-1 text-2xs text-[var(--color-success)] font-medium">
               <span className="w-1 h-1 rounded-full bg-[var(--color-success)] animate-pulse" />
               Live
             </span>
@@ -728,13 +788,21 @@ function SendMoneyContent() {
             <svg className="w-12 h-12 text-[var(--color-outline)] mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1} d="M12 9v2m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            <p className="text-base text-[var(--color-on-surface)] mb-2">{t("noQuotesForAmount")}</p>
-            <p className="text-2sm text-[var(--color-on-surface-variant)] mb-4 max-w-md mx-auto">
-              {t("noQuotesForAmountHelp", {
-                amount: `${sendCurrency?.symbol || ""}${amount.toLocaleString()}`,
-              })}
+            {/* At 1,000 units or less the amount is not the problem: every
+                scraper prices 100 and 1,000, so no quote there means no
+                provider serves the route (INR → USD after a swap read "No
+                live quotes for this amount", UI audit 2026-12-13). */}
+            <p className="text-base text-[var(--color-on-surface)] mb-2">
+              {amount <= 1000 ? t("noQuotesForRoute", { route: `${fromCurrency} → ${toCurrency}` }) : t("noQuotesForAmount")}
             </p>
-            {fallbackAmount !== null && (
+            <p className="text-2sm text-[var(--color-on-surface-variant)] mb-4 max-w-md mx-auto">
+              {amount <= 1000
+                ? t("noQuotesForRouteHelp")
+                : t("noQuotesForAmountHelp", {
+                    amount: `${sendCurrency?.symbol || ""}${amount.toLocaleString()}`,
+                  })}
+            </p>
+            {fallbackAmount !== null && amount > 1000 && (
               <button
                 onClick={() => { chosen.current = true; setAmountStr(String(fallbackAmount)); }}
                 className="text-2sm text-[var(--color-primary)] font-medium hover:underline"

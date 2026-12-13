@@ -22,9 +22,10 @@ import { companyPageRenders } from "@/lib/route-map";
 import { getGoUrl } from "@/lib/affiliate";
 import { MEASURED_MARKUPS, REMITTANCE_INDEX } from "@/lib/remittance-cost-index";
 import { CONSISTENCY_ROWS, CONSISTENCY_INDEX, TOP_LEADER, ROTATION_RATE } from "@/lib/consistency-index";
-import ibanStructures from "@/data/scraped/iban-structures.json";
+import { ibanStructures } from "@/data/iban";
 import { ibanPageRenders } from "@/lib/route-map";
 import { compareHashHref, gateBodyLinks, isLinkEligible } from "@/lib/link-eligibility";
+import { routeIneligibleCorridorLinks } from "@/lib/body-corridor-links";
 import { RECEIVING_BANK_DETAILS } from "@/data/receiving-bank-details";
 import { computeBusinessFxIndex, BUSINESS_FX_SLUGS, type BusinessFxIndex } from "@/lib/business-fx-index";
 import corridorLeaders from "@/data/scraped/corridor-leaders.json";
@@ -1431,6 +1432,7 @@ export function renderDataTokens(html: string): string {
   out = linkifyTableProviders(out);
 
   // Every body rendered through here links only to Google-eligible pages and
-  // marks affiliate links nofollow sponsored (CLAUDE.md rule 14).
-  return gateBodyLinks(out);
+  // marks affiliate links nofollow sponsored (CLAUDE.md rule 14). A corridor
+  // link that may not stay a link points at the same pair's comparison first.
+  return gateBodyLinks(routeIneligibleCorridorLinks(out));
 }

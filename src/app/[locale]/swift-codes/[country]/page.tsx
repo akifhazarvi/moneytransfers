@@ -743,7 +743,7 @@ export default async function SwiftCountryPage({ params }: Props) {
               const ibanHref = ibanPageRenders(swiftToIbanSlug[slug]) ? eligibleHref(`/iban/${swiftToIbanSlug[slug]}`) : null;
               return (
                 <Link href={ibanHref ?? "/iban"} className="text-2sm text-[var(--color-primary)] hover:underline">
-                  {ibanHref ? `${country.name} IBAN format` : t("findIbanFormats")} &rarr;
+                  {ibanHref ? `${country.name} IBAN format` : t("findIbanFormats")}{" "}→
                 </Link>
               );
             })()}

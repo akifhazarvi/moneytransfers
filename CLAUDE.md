@@ -558,7 +558,10 @@ and how it moved since they looked. `src/lib/last-search.ts` holds the rules;
 1. **Scrapers** (GitHub Actions, every 6hrs) collect quotes from provider APIs and websites.
    **Never a live fetch** (owner, 2026-11-20): no page, `/api/*` route or
    extension endpoint calls a provider at request time, partner keys included.
-   Prices reach the site only through scraped files.
+   Prices reach the site only through scraped files. `/api/quotes/live` (Wise's
+   comparison API per request, Sep 6) outlived the rule until 2026-12-13: the
+   /compare verdict printed its raw figure beside the table's restated one
+   (₹92,050.00 vs ₹92,050.77 for the same Remitly quote). Removed.
 2. **`src/lib/unified-quotes.ts`** merges sources by tier: 1 direct (first-party
    API/calculator) > 2 Wise Comparison API > 3 Monito > 4 Exiap > 5 RemitRoutes.
    A better tier wins a provider+amount **unless the other row is >24h fresher**;
@@ -936,9 +939,12 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   still runs; `check-scrape-health` treats its file as a known outage (a warning,
   not a failure) until 2027-01-07 (`KNOWN_OUTAGES`), and warns the first run it
   returns rows. To restore it: drop `"instarem"` from `HIDDEN_PROVIDER_SLUGS`,
-  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry, and
-  decide whether it returns to /guides/best-apps-to-send-money-abroad-2027 and
-  /guides/how-to-choose-the-right-money-transfer-app (taken out 2026-12-13).
+  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry and
+  its `SUSPENDED_PROVIDERS` entry (`src/data/suspended-providers.ts`: the
+  one-line "suspended its service" note on every guide that still names it), and
+  decide whether it returns to /guides/best-apps-to-send-money-abroad-2027,
+  /guides/how-to-choose-the-right-money-transfer-app (taken out 2026-12-13) and
+  the five headings retitled "Suspended in December 2026" the same day.
 - **Playwright** (`scrape-browsers.yml`, daily): `scrape-monito` (4 shards),
   `scrape-xoom`, `scrape-ria` (browser auth, then API); `scrape-reviews` +
   `scrape-app-ratings` in `scrape-reviews.yml`

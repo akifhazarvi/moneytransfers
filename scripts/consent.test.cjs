@@ -117,6 +117,24 @@ test('server redirects keep only aggregate totals without consent',async()=>{
   await sink.serverTrack('affiliate_redirect',params,'client',{},new Request('https://example.com',{headers:{cookie:'smc_consent=v2.granted.denied'}}));
   assert.equal(vendors.length,2);
 });
+test('a tokenless hit held on the review page reaches no analytics sink',async()=>{
+  const vendors=[];
+  const sink=moduleFrom('src/lib/server-track.ts',{
+    '@/lib/consent':consent,
+    '@/lib/consent-metrics':{countConsentMetric:async()=>{}},
+    '@/lib/ga4-server':{gaServerEvent:async (...args)=>vendors.push(['ga',...args])},
+    '@vercel/analytics/server':{track:async (...args)=>vendors.push(['vercel',...args])},
+  },{process:{env:{}}});
+  const granted=()=>new Request('https://example.com',{headers:{cookie:'smc_consent=v2.granted.denied'}});
+  await sink.serverTrack('affiliate_redirect',{outcome:'interstitial',genuine_click:false,is_bot:false},'c',{},granted());
+  assert.equal(vendors.length,0);
+  // An on-site click held on the review page, a forwarded tokenless hit, and the
+  // review page's own beacon (no outcome) are all still recorded.
+  await sink.serverTrack('affiliate_redirect',{outcome:'interstitial',genuine_click:true,is_bot:false},'c',{},granted());
+  await sink.serverTrack('affiliate_redirect',{outcome:'redirect',genuine_click:false,is_bot:false},'c',{},granted());
+  await sink.serverTrack('interstitial_impression',{provider:'wise'},'c',{},granted());
+  assert.equal(vendors.filter(v=>v[0]==='ga').length,3);
+});
 test('counter endpoint accepts only bounded same-origin consent actions',async()=>{
   const totals=[];
   const api=moduleFrom('src/app/api/consent-metrics/route.ts',{

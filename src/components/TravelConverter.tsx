@@ -128,7 +128,7 @@ export default function TravelConverter({ destinationCurrency, corridorHref, cou
               href={corridorHref ?? `/send-money#from=${from}&to=${to}&amount=${amount}`}
               className="text-2sm font-medium text-[var(--color-primary)] hover:underline"
             >
-              Compare providers for {countryName} &rarr;
+              Compare providers for {countryName}{" "}→
             </a>
           </div>
         </div>

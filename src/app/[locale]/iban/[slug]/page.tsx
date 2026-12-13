@@ -30,21 +30,23 @@ interface Props {
 
 // ISO long forms that read badly in titles and headings, and repeated an
 // eight-word run across every page whose related-countries rail listed the UK.
+// VG: stripping "(British)" from "Virgin Islands (British)" left a name the
+// US Virgin Islands share, and they issue no IBAN.
 const SHORT_COUNTRY_NAMES: Record<string, string> = {
   GB: "United Kingdom",
   MK: "North Macedonia",
+  VG: "British Virgin Islands",
+  PS: "Palestine",
+  VA: "Vatican City",
 };
 
 function getCountryName(code: string, slug: string): string {
   if (SHORT_COUNTRY_NAMES[code]) return SHORT_COUNTRY_NAMES[code];
   const country = getCountryByAlpha2(code);
   if (country) {
-    return country.country
-      .replace(/\s*\([^)]*\)/g, "")
-      .trim()
-      .split(" ")
-      .map((w) => w.charAt(0).toUpperCase() + w.slice(1).toLowerCase())
-      .join(" ");
+    // The ISO list is already cased as people write it; re-casing each word
+    // printed "Bosnia And Herzegovina" and "Timor-leste".
+    return country.country.replace(/\s*\([^)]*\)/g, "").trim();
   }
   return slug
     .split("-")

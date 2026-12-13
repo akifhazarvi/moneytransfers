@@ -14,7 +14,7 @@ export default function ProsConsList({ type, items }: Props) {
     : "bg-[var(--color-danger-surface)] border border-[var(--color-danger-surface)]";
 
   const iconBg = isPros
-    ? "bg-[var(--color-success)] text-white"
+    ? "bg-[var(--color-success-fill)] text-white"
     : "bg-[var(--color-danger)] text-white";
 
   const titleColor = isPros

@@ -179,6 +179,24 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
           </div>
         </header>
 
+        {/* "Start here" opens the page, above how guides are written: with the
+            four-paragraph section first, no guide reached the first screen at
+            390x844 or 1440x900 (UI audit 2026-12-13). */}
+        <section aria-labelledby="guides-start-here" className="guides-hub-basics">
+          <h2 id="guides-start-here" className="text-lg font-medium text-[var(--color-on-surface)] mb-1">Start here: the money transfer basics</h2>
+          <p className="text-2sm text-[var(--color-on-surface-variant)] mb-4">Seven guides to read before a route-specific one.</p>
+          <ol className="guide-basics-grid">
+            {START_HERE.map((g) => (
+              <li key={g.slug} className="guide-basic-card">
+                <Link href={`/guides/${g.slug}`}>
+                  <span className="guide-basic-title">{g.label}<ArrowUpRight size={17} aria-hidden="true" /></span>
+                  <span className="guide-basic-note">{g.note}</span>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+
         <section aria-labelledby="guides-how-written" className="guides-hub-written">
           <h2 id="guides-how-written" className="text-lg font-medium text-[var(--color-on-surface)]">How our money transfer guides are written and checked</h2>
           <p>
@@ -214,21 +232,6 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
             When something we published turns out to be wrong, we fix it and record the change on our{" "}
             <Link href="/corrections" className="text-[var(--color-primary)] underline underline-offset-2 hover:no-underline">corrections page</Link>.
           </p>
-        </section>
-
-        <section aria-labelledby="guides-start-here" className="guides-hub-basics">
-          <h2 id="guides-start-here" className="text-lg font-medium text-[var(--color-on-surface)] mb-1">Start here: the money transfer basics</h2>
-          <p className="text-2sm text-[var(--color-on-surface-variant)] mb-4">Seven guides to read before a route-specific one.</p>
-          <ol className="guide-basics-grid">
-            {START_HERE.map((g) => (
-              <li key={g.slug} className="guide-basic-card">
-                <Link href={`/guides/${g.slug}`}>
-                  <span className="guide-basic-title">{g.label}<ArrowUpRight size={17} aria-hidden="true" /></span>
-                  <span className="guide-basic-note">{g.note}</span>
-                </Link>
-              </li>
-            ))}
-          </ol>
         </section>
 
         <GuidesClientPage posts={[...guideCards.filter((post) => !researchCards.some((research) => research.slug === post.slug)), ...researchCards]} categories={blogCategories} featured={
@@ -313,8 +316,8 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
       </nav>
 
       {/* Sponsored: below the guide index (round-4 brief §0.3 — it sat above
-          the fold). The "how our guides are written" section near the top
-          replaced the two-paragraph introduction that closed this page. */}
+          the fold). The "how our guides are written" section, second from the
+          top, replaced the two-paragraph introduction that closed this page. */}
       <PartnerFeatureBlock source="taptap_spotlight:guides-hub" variant="card" />
 
       {/* The "Cross-links" block that closed this page (tools, top provider

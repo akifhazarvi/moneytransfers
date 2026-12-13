@@ -33,7 +33,7 @@ export const corridorGuidesIndia: BlogPost[] = [
     category: "Corridors",
     readTime: "18 min read",
     publishedAt: "2026-06-03",
-    updatedAt: "2026-10-18",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: [
       "india",
@@ -113,7 +113,7 @@ export const corridorGuidesIndia: BlogPost[] = [
 <h3><a href="/companies/remitly">Remitly</a> — Best for Speed and First-Timers</h3>
 <p>Remitly's Express option is the fastest way to get rupees into an Indian bank account — typically <strong>within minutes</strong> via IMPS, 24/7. Fees on many corridors are $0, with the profit coming from a small exchange rate markup (0.3–0.8%). They also support <strong>UPI delivery</strong> — useful if the recipient prefers their UPI ID over giving out full bank details. Remitly runs competitive first-transfer promotions that can beat Wise on smaller amounts. Read the <a href="/compare/wise-vs-remitly">Wise vs Remitly comparison</a> to see which wins for your amount.</p>
 
-<h3><a href="/companies/instarem">Instarem</a> — Best Zero-Fee Option</h3>
+<h3><a href="/companies/instarem">Instarem</a> — Suspended Since December 2026</h3>
 <p>Instarem is an Asia-Pacific specialist with strong banking rails into India. They charge <strong>zero transfer fees</strong> with an average markup of around 0.42% — very competitive. Their InstaPoints loyalty programme rewards regular senders with cashback on transfers. Good choice for people sending monthly remittances who want predictable, consistent pricing.</p>
 
 <h3><a href="/companies/ofx">OFX</a> — Best for Large Transfers ($5,000+)</h3>
@@ -534,7 +534,7 @@ export const corridorGuidesIndia: BlogPost[] = [
     category: "Corridors",
     readTime: "14 min read",
     publishedAt: "2026-03-22",
-    updatedAt: "2026-10-18",
+    updatedAt: "2026-12-13",
     author: "Awais Imran",
     tags: [
       "india",
@@ -587,7 +587,7 @@ export const corridorGuidesIndia: BlogPost[] = [
 <p><strong>Pros:</strong> Fastest delivery (minutes), $0 fees available, UPI support, strong app<br>
 <strong>Cons:</strong> Exchange rate markup (0.3–0.8%), promotional rates expire</p>
 
-<h3><a href="/companies/instarem">Instarem</a> — Best Zero-Fee Option</h3>
+<h3><a href="/companies/instarem">Instarem</a> — Suspended Since December 2026</h3>
 <p>Instarem charges <strong>zero transfer fees</strong> with a measured median markup of {{AVG_MARKUP_PCT:instarem}}. As an Asia-Pacific specialist, they have strong banking relationships in India, which means reliable delivery. Good for regular senders who want predictable pricing.</p>
 
 <h3><a href="/companies/xoom">Xoom</a> — Best for Cash Pickup Flexibility</h3>
@@ -865,7 +865,7 @@ export const corridorGuidesIndia: BlogPost[] = [
 <p><strong>Best option: <a href="/companies/western-union">Western Union</a> or <a href="/companies/xoom">Xoom</a> cash pickup</strong> — Money is available in minutes at thousands of agent locations across India. Your recipient just needs their ID and the tracking number. Yes, the markup is higher, but speed matters more in emergencies.</p>
 
 <h3>Student Sending Money Home from a Part-Time Job</h3>
-<p><strong>Best option: <a href="/companies/remitly">Remitly</a> or <a href="/companies/instarem">Instarem</a></strong> — Both offer $0 fees on smaller amounts ($100–$300). Remitly's app is easy to use, and Instarem's consistent pricing works well for regular small transfers.</p>
+<p><strong>Worth quoting: <a href="/companies/remitly">Remitly</a></strong> — it offers $0 fees on smaller amounts ($100–$300) on many routes, and its app is easy to use. Compare it against the others at your amount before you send.</p>
 
 <h3>Sending to a Recipient Without a Bank Account</h3>
 <p><strong>Best option: <a href="/companies/western-union">Western Union</a> cash pickup</strong> — The widest agent network in India, including Tier 2 and Tier 3 cities. <a href="/companies/xoom">Xoom</a> and <a href="/companies/moneygram">MoneyGram</a> also offer cash pickup but with fewer locations.</p>

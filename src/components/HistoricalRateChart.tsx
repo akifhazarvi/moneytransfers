@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useCallback, useMemo } from "react";
+import { useState, useRef, useCallback, useMemo, useEffect } from "react";
 import type { SparklinePoint } from "@/lib/rate-history";
 import { providers, getProviderName } from "@/data/providers";
 import { chartSeriesVar } from "@/lib/chart-palette";
@@ -59,6 +59,7 @@ export default function HistoricalRateChart({
   );
   const [tooltip, setTooltip] = useState<TooltipData | null>(null);
   const svgRef = useRef<SVGSVGElement>(null);
+  const scrollerRef = useRef<HTMLDivElement>(null);
 
   const [showMidMarket, setShowMidMarket] = useState(midMarketData.length >= 2);
 
@@ -146,10 +147,22 @@ export default function HistoricalRateChart({
   const xLabels = useMemo(() => {
     if (allDates.length <= 7) return allDates.map((d, i) => ({ date: d, x: xScale(i) }));
     const step = Math.ceil(allDates.length / 6);
+    const last = allDates.length - 1;
+    // A stepped label closer than half a step to the last one would be drawn
+    // on top of it.
     return allDates
-      .filter((_, i) => i % step === 0 || i === allDates.length - 1)
+      .filter((_, i) => i === last || (i % step === 0 && last - i >= step / 2))
       .map(d => ({ date: d, x: xScale(allDates.indexOf(d)) }));
   }, [allDates, xScale]);
+
+  // The chart is at least 500px wide, so a narrower card scrolls it sideways.
+  // Opened at scrollLeft 0 it showed the oldest days and hid the newest: the
+  // /exchange-rates chart read as ending on Nov 2 while it ran to Dec 12 (UI
+  // audit 2026-12-13). Open on the latest day; older ones scroll into view.
+  useEffect(() => {
+    const scroller = scrollerRef.current;
+    if (scroller) scroller.scrollLeft = scroller.scrollWidth;
+  }, [allDates.length]);
 
   // Hover handler
   const handleMouseMove = useCallback((e: React.MouseEvent<SVGSVGElement>) => {
@@ -228,7 +241,7 @@ export default function HistoricalRateChart({
   return (
     <div>
       {/* Chart */}
-      <div className="overflow-x-auto -mx-4 sm:mx-0">
+      <div ref={scrollerRef} className="overflow-x-auto -mx-4 sm:mx-0">
         <svg
           ref={svgRef}
           viewBox={`0 0 ${width} ${height}`}
@@ -250,8 +263,8 @@ export default function HistoricalRateChart({
           ))}
 
           {/* X-axis labels */}
-          {xLabels.map(({ date, x }) => (
-            <text key={date} x={x} y={height - 8} textAnchor="middle" className="text-[11px]" fill="var(--color-on-surface-variant)">
+          {xLabels.map(({ date, x }, i) => (
+            <text key={date} x={x} y={height - 8} textAnchor={i === xLabels.length - 1 && xLabels.length > 1 ? "end" : "middle"} className="text-[11px]" fill="var(--color-on-surface-variant)">
               {formatDate(date)}
             </text>
           ))}

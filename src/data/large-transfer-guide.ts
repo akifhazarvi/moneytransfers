@@ -24,7 +24,7 @@ export const largeTransferGuide: BlogPost = {
       heading: "Partner spotlight: Regency FX",
       content: `<aside class="smc-featured" data-badge="Partner"><p><strong>A large payment, with one person to call.</strong> Regency FX combines an online transfer account with a dedicated account manager. For someone planning an overseas property purchase, that means a place to discuss the payment date and whether fixing a rate fits the commitment.</p>
 <p>Our <a href="/companies/regencyfx">source-backed Regency FX review</a> follows the story from its Cornwall roots to completion, explains the payment partners and forward-contract terms, and includes an <a href="/companies/regencyfx#exchange-rates">interactive property-transfer illustration</a>.</p>
-<p>We earn a commission if you transfer with Regency FX. We do not hold comparable broker quotes and cannot establish that it is cheapest. <a href="/companies/regencyfx#company-brief">See the sources and evidence limits</a> before comparing a quote.</p>
+<p>We earn a commission if you transfer with Regency FX. We do not hold comparable broker quotes and cannot establish that it is cheapest. Ask Regency FX for a written quote and compare it with other providers before you commit.</p>
 <p><a class="smc-send" href="/go/regencyfx?src=guide_partner_feature" target="_blank" rel="noopener noreferrer nofollow sponsored">Get a Regency FX quote</a></p></aside>`,
     },
     {

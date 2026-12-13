@@ -104,7 +104,7 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
       </nav>
 
       <h1 className="text-h3 md:text-4xl font-normal text-[var(--color-on-surface)] mb-2">{t("heading")}</h1>
-      <p className="text-sm text-[var(--color-on-surface-variant)] mb-3">
+      <p className="text-sm text-[var(--color-on-surface-variant)] mb-3 max-w-[60ch]">
         {t("subheading")}
       </p>
       {/* Round-3 QA item 7: a named editor and the hub's content date (its
@@ -143,7 +143,7 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
             </div>
 
             <div className="mt-4 text-[var(--color-primary)] text-2sm font-medium group-hover:underline">
-              {t("readFullReview")} &rarr;
+              {t("readFullReview")}{" "}→
             </div>
           </Card>
         ))}
@@ -156,7 +156,7 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
         <h2 id="companies-measured" className="text-lg font-medium text-[var(--color-on-surface)] mb-2">
           Money transfer companies ranked by what we measured
         </h2>
-        <p className="text-sm text-[var(--color-on-surface-variant)] mb-4 max-w-3xl leading-relaxed">
+        <p className="text-sm text-[var(--color-on-surface-variant)] mb-4 max-w-[60ch] leading-relaxed">
           The major providers we review, ordered by how far their exchange rate sits from the mid-market rate. That margin
           is a cost you do not see as a fee: on $1,000, each 0.1% of margin is $1 less for your recipient. The last column
           shows how often a provider is the one paying out most, across the routes where several providers compete.
@@ -166,14 +166,14 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
             href, name, regulators, medianPct, led, leadPct,
           }))}
         />
-        <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 max-w-3xl leading-relaxed">
+        <p className="text-xs text-[var(--color-on-surface-variant)] mt-3 max-w-[60ch] leading-relaxed">
           Median margin: the middle of every gap between the provider&rsquo;s rate and the mid-market rate across the
           corridors we collect its quotes on, so one unusual route cannot skew it. Routes it pays most on: the corridors where
           it most often delivered the most, out of the corridors where it competes with others (our{" "}
-          <Link href="/provider-consistency" className="text-[var(--color-primary)] hover:underline">consistency index</Link>).
+          <Link href="/provider-consistency" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">consistency index</Link>).
           Transfer fees are not in either figure, because each provider charges them in its own currency. How the quotes are
           collected is set out in our{" "}
-          <Link href="/methodology" className="text-[var(--color-primary)] hover:underline">methodology</Link>.
+          <Link href="/methodology" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">methodology</Link>.
         </p>
       </section>
 
@@ -182,7 +182,7 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
         <h2 className="text-lg font-medium text-[var(--color-on-surface)] mb-4">
           How we review money transfer companies
         </h2>
-        <div className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed space-y-3">
+        <div className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed space-y-3 max-w-[60ch]">
           <p>
             We independently review every money transfer provider listed on this page. Each review covers exchange rate transparency, fee structures, transfer speed, supported corridors, regulatory status, and real customer ratings from Trustpilot. Our goal is to help you find the right provider for your specific needs — whether you send money regularly or just once.
           </p>

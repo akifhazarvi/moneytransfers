@@ -2,7 +2,7 @@
 
 import { useMemo, useCallback } from "react";
 import Link from "@/components/EligibleLink";
-import { getProviderName, currencies } from "@/data/providers";
+import { getProviderName, currencies, HIDDEN_PROVIDER_SLUGS } from "@/data/providers";
 import { useGeoSelection } from "@/lib/useGeoSelection";
 import {
   getRateInsight,
@@ -114,7 +114,13 @@ export default function HistoricalRateWidget({ defaultCorridor = "USD-INR" }: { 
 
   // Build chart data: provider sparklines + mid-market fallback
   const chartSparklines = useMemo(() => {
-    if (providerInsight) return providerInsight.sparklines;
+    // A hidden provider (Instarem, suspended 2026-12-03) is in the history
+    // but in no list or comparison, so it gets no line here either.
+    if (providerInsight) {
+      return Object.fromEntries(
+        Object.entries(providerInsight.sparklines).filter(([slug]) => !HIDDEN_PROVIDER_SLUGS.has(slug)),
+      ) as typeof providerInsight.sparklines;
+    }
     // Mid-market only — show as a single line
     if (midMarketSparkline && midMarketSparkline.length >= 2) {
       return { "__mid-market__": midMarketSparkline } as Record<string, SparklinePoint[]>;
@@ -163,7 +169,7 @@ export default function HistoricalRateWidget({ defaultCorridor = "USD-INR" }: { 
             </h2>
             <span className="text-2sm text-[var(--color-on-surface-variant)] hidden sm:inline">
               {totalDays > 0 ? `${totalDays} days of data` : ""}
-              {hasProviderData ? ` · ${Object.keys(providerInsight!.sparklines).length} providers` : " · Mid-market rate"}
+              {hasProviderData ? ` · ${Object.keys(chartSparklines ?? {}).length} providers` : " · Mid-market rate"}
             </span>
           </div>
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2">
@@ -214,15 +220,15 @@ export default function HistoricalRateWidget({ defaultCorridor = "USD-INR" }: { 
       {hasProviderData && (
         <div className="grid grid-cols-3 border-t border-[var(--color-outline)] bg-[var(--color-surface-dim)]">
           <div className="px-4 py-3 text-center border-r border-[var(--color-outline)]">
-            <p className="text-[10px] sm:text-2xs text-[var(--color-on-surface-muted)] uppercase tracking-wide">Avg Rate</p>
+            <p className="text-2xs sm:text-2xs text-[var(--color-on-surface-muted)] uppercase tracking-wide">Avg Rate</p>
             <p className="text-sm font-semibold text-[var(--color-on-surface)] tabular-nums mt-0.5">{providerInsight!.stats.avgRate.toFixed(4)}</p>
           </div>
           <div className="px-4 py-3 text-center border-r border-[var(--color-outline)]">
-            <p className="text-[10px] sm:text-2xs text-[var(--color-on-surface-muted)] uppercase tracking-wide">Best</p>
+            <p className="text-2xs sm:text-2xs text-[var(--color-on-surface-muted)] uppercase tracking-wide">Best</p>
             <p className="text-sm font-semibold text-[var(--color-success)] tabular-nums mt-0.5">{providerInsight!.stats.bestRate.toFixed(4)}</p>
           </div>
           <div className="px-4 py-3 text-center">
-            <p className="text-[10px] sm:text-2xs text-[var(--color-on-surface-muted)] uppercase tracking-wide">Worst</p>
+            <p className="text-2xs sm:text-2xs text-[var(--color-on-surface-muted)] uppercase tracking-wide">Worst</p>
             <p className="text-sm font-semibold text-[var(--color-danger)] tabular-nums mt-0.5">{providerInsight!.stats.worstRate.toFixed(4)}</p>
           </div>
         </div>
@@ -277,7 +283,7 @@ function CurrencySelect({
   const id = `currency-select-${label.toLowerCase()}`;
   return (
     <div className="flex-1">
-      <label htmlFor={id} className="text-[10px] font-semibold text-[var(--color-on-surface-muted)] uppercase tracking-wide mb-0.5 block">
+      <label htmlFor={id} className="text-2xs font-semibold text-[var(--color-on-surface-muted)] uppercase tracking-wide mb-0.5 block">
         {label}
       </label>
       <select

@@ -1,8 +1,29 @@
+const plain = (value: string) => value.replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+
+/**
+ * What each table's scroll region is called. Every one was "Data table", so a
+ * guide with four tables had four landmarks of one name (axe landmark-unique):
+ * the caption, else the heading the table sits under, else its column heads.
+ * A second table under the same heading is numbered.
+ */
+function regionName(offset: number, body: string, headings: { at: number; text: string }[]): string {
+  const caption = body.match(/<caption\b[^>]*>([\s\S]*?)<\/caption>/i)?.[1];
+  if (caption && plain(caption)) return plain(caption);
+  const heading = headings.filter((h) => h.at < offset).pop()?.text;
+  if (heading) return `Table: ${heading}`;
+  const firstRow = body.match(/<tr\b[^>]*>([\s\S]*?)<\/tr>/i)?.[1] ?? "";
+  const heads = [...firstRow.matchAll(/<(?:th|td)\b[^>]*>([\s\S]*?)<\/(?:th|td)>/gi)].map((c) => plain(c[1])).filter(Boolean);
+  return heads.length ? `Table: ${heads.slice(0, 4).join(", ")}` : "Data table";
+}
+
 /** Layout metadata for trusted editorial HTML; sanitation remains in sanitizeHtml. */
 export function formatEditorialTables(html: string): string {
-  return html.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/gi, (table, attrs: string, body: string) => {
+  const headings = [...html.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)]
+    .map((h) => ({ at: h.index ?? 0, text: plain(h[2]) }))
+    .filter((h) => h.text);
+  const named = new Map<string, number>();
+  return html.replace(/<table\b([^>]*)>([\s\S]*?)<\/table>/gi, (table, attrs: string, body: string, offset: number) => {
     if (/data-editorial-table/.test(attrs)) return table;
-    const plain = (value: string) => value.replace(/<[^>]*>/g, "").replace(/&nbsp;/g, " ").trim();
     const numeric = (value: string) => /^[\s\d.,+−–\-()%$€£¥₹₦₱≈<>/]+(?:\s*(?:USD|EUR|GBP|INR|PKR|PHP|BDT|CAD|AUD|%))?$/.test(value) && /\d/.test(value);
     const columns = new Map<number, boolean>();
     // Spanning tables are left-aligned: their column indices are ambiguous.
@@ -28,9 +49,10 @@ export function formatEditorialTables(html: string): string {
         return `<${tag}${cellAttrs}${alignment}${scope}>${value}</${tag}>`;
       })}</tr>`;
     });
-    const caption = body.match(/<caption\b[^>]*>([\s\S]*?)<\/caption>/i)?.[1];
-    const heading = caption ? plain(caption) : "Data table";
-    const label = heading.replace(/"/g, "&quot;").replace(/</g, "&lt;");
+    const name = regionName(offset, body, headings).slice(0, 120);
+    const seen = (named.get(name) ?? 0) + 1;
+    named.set(name, seen);
+    const label = (seen > 1 ? `${name} (${seen})` : name).replace(/"/g, "&quot;").replace(/</g, "&lt;");
     // The hint's words live in CSS (::before), not the HTML: the same sentence
     // above every wide table was counted as duplicate text on each guide.
     const hint = columns.size > 3 ? '<p class="editorial-table-hint" aria-hidden="true"></p>' : "";

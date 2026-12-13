@@ -591,7 +591,7 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
             <h1 className="text-3xl sm:text-[2.6rem] font-bold text-[var(--color-on-surface)] tracking-tight leading-[1.1]">
               Exchange Rates Today: Is Now a Good Time to Send?
             </h1>
-            <p className="mt-3 text-[15px] sm:text-base text-[var(--color-on-surface-variant)] leading-relaxed">
+            <p className="mt-3 text-[15px] sm:text-base text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch]">
               Today&apos;s exchange rates across {COVERAGE.corridorsTracked}, tracked daily. Pick yours and we&apos;ll tell you if
               today beats the last few months — and exactly how much your recipient gets.
             </p>
@@ -611,8 +611,10 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
               </div>
               {/* Right: the trend chart */}
               <div className="p-5 sm:p-6 border-t lg:border-t-0 border-[var(--color-outline)] flex flex-col">
+                {/* Not "12-month": the series covers what our rate history holds,
+                    which was 266 days on 2026-12-13. */}
                 <h2 id="trends-heading" className="text-sm font-semibold text-[var(--color-on-surface)] mb-3">
-                  12-month trend
+                  Exchange rate trend
                 </h2>
                 <div className="flex-1">
                   <LazyHistoricalRateWidget defaultCorridor="USD-INR" />
@@ -715,7 +717,7 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
                 How mid-market rates work
                 <Chevron />
               </summary>
-              <div className="px-5 pb-5 pt-1 space-y-4 text-[14px] text-[var(--color-on-surface-variant)] leading-relaxed">
+              <div className="px-5 pb-5 pt-1 space-y-4 text-[14px] text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch]">
                 <p>
                   <strong className="text-[var(--color-on-surface)]">Mid-market rate vs. transfer rate.</strong> The mid-market
                   rate is the &ldquo;real&rdquo; rate — the midpoint of global currency markets. Providers add a markup on top; that
@@ -730,7 +732,7 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
                 </p>
                 <p>
                   Sending money on this pair?{" "}
-                  <Link href="/send-money" className="text-[var(--color-primary)] hover:underline font-medium">Compare every provider</Link>{" "}
+                  <Link href="/send-money" className="text-[var(--color-primary)] underline underline-offset-2 font-medium">Compare every provider</Link>{" "}
                   to find the best real rate.
                 </p>
               </div>
@@ -743,7 +745,7 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
                   {faq.question}
                   <Chevron />
                 </summary>
-                <div className="px-5 pb-4 text-[14px] text-[var(--color-on-surface-variant)] leading-relaxed">{faq.answer}</div>
+                <div className="px-5 pb-4 text-[14px] text-[var(--color-on-surface-variant)] leading-relaxed max-w-[60ch]">{faq.answer}</div>
               </details>
             ))}
 
@@ -767,7 +769,7 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
           </section>
 
           {/* ── Disclaimer ── */}
-          <p className="text-[12px] text-[var(--color-on-surface-muted)] mt-8 leading-relaxed max-w-[760px]">
+          <p className="text-[12px] text-[var(--color-on-surface-muted)] mt-8 leading-relaxed max-w-[60ch]">
             Rates shown are mid-market rates aggregated from independent sources for informational purposes only. Provider
             payouts are indicative and based on recent tracking — confirm the live quote before sending. Not financial advice.
           </p>

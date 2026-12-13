@@ -308,7 +308,7 @@ function DefaultReview({
                   href={getGoUrl(provider.slug)}
                   provider={provider.slug}
                   source="company_review_hero"
-                  className="inline-flex items-center justify-center font-semibold rounded-full transition-colors bg-[var(--color-success-dark)] text-white hover:opacity-90 h-12 sm:h-11 px-6 text-sm sm:text-2sm w-full sm:w-auto"
+                  className="inline-flex items-center justify-center font-semibold rounded-full transition-colors bg-[var(--color-success-fill)] text-white hover:opacity-90 h-12 sm:h-11 px-6 text-sm sm:text-2sm w-full sm:w-auto"
                 >
                   {slug === "regencyfx" ? "Get a Regency FX quote" : `Send with ${provider.name}`}
                 </ProviderLink>
@@ -601,7 +601,7 @@ function DefaultReview({
               href={getGoUrl(provider.slug)}
               provider={provider.slug}
               source="company_review_footer"
-              className="inline-flex items-center justify-center h-12 sm:h-11 px-6 rounded-full bg-[var(--color-success-dark)] text-white text-sm font-semibold hover:opacity-90 transition-colors whitespace-nowrap"
+              className="inline-flex items-center justify-center h-12 sm:h-11 px-6 rounded-full bg-[var(--color-success-fill)] text-white text-sm font-semibold hover:opacity-90 transition-colors whitespace-nowrap"
             >
               Send with {provider.name}
             </ProviderLink>

@@ -109,6 +109,13 @@ export default function Footer() {
     },
   ];
 
+  const columns = primaryColumns.map((section) => ({ ...section, links: section.links.filter((link) => isLinkEligible(link.href)) }));
+  // First grid row of each column on phones (two columns): a pair starts below
+  // the title + links of the longer column in the pair above.
+  const phoneRow = columns.map((_, i) =>
+    1 + columns.slice(0, i - (i % 2)).reduce((sum, c, j, above) => (j % 2 ? sum : sum + 1 + Math.max(c.links.length, above[j + 1]?.links.length ?? 0)), 0),
+  );
+
   // ── IBAN and SWIFT country pages (Bing data, May 26) ─────────────────
   // Listed in src/data/footer-reference-links.ts, which seo-indexing.ts also
   // reads: a page in the footer is an index candidate.
@@ -129,10 +136,14 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="text-white bg-[var(--color-footer)]">
+    // data-site-footer: what docked widgets watch to step aside (live activity).
+    <footer data-site-footer="" className="text-white bg-[var(--color-footer)]">
       <Container className="py-14 sm:py-20">
-        <div className="mb-12 grid gap-4 md:grid-cols-2">
-          <div className="rounded-2xl border border-white/15 bg-white/5 p-6 sm:p-8">
+        {/* One column per card shown: phones and tablets cannot install the
+            extension, so its card is hidden there by CSS (no shift after
+            hydration) and the Data API card takes the row. */}
+        <div className="mb-12 grid gap-4 md:grid-flow-col md:auto-cols-fr">
+          <div className="rounded-2xl border border-white/15 bg-white/5 p-6 sm:p-8 pointer-coarse:hidden">
             <p className="text-xs font-semibold uppercase tracking-widest text-white/65">Browser extension</p>
             <p className="mt-3 text-2xl font-semibold">Compare before you send.</p>
             <p className="mt-3 text-sm leading-relaxed text-white/75">Keep comparisons and rate alerts in your toolbar. Enable optional price checks on supported provider sites.</p>
@@ -147,19 +158,28 @@ export default function Footer() {
         </div>
         <div className="mb-6"><CookieSettingsButton className="min-h-11 text-sm text-white/80 hover:text-white" /></div>
         {/* ── Layer 1 — 4 lean columns ─────────────────────────────────── */}
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-10 mb-10 sm:mb-14">
-          {primaryColumns.map((section) => ({ ...section, links: section.links.filter((link) => isLinkEligible(link.href)) })).map((section) => (
-            <div key={section.titleKey}>
-              <p className="text-xs font-semibold text-white/55 uppercase tracking-[0.12em] mb-5">
+        {/* Every link is a row of one shared grid (subgrid), so a label that
+            wraps in one column moves the row beside it too and the columns stay
+            level. Phones stack the columns two by two: each pair starts below
+            the longer column above it (--row); wider screens start all four on
+            row 1. Links are 32px tall to tap, at today's 40px rhythm. */}
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-8 gap-y-2 mb-10 sm:mb-14">
+          {columns.map((section, i) => (
+            <div
+              key={section.titleKey}
+              style={{ "--row": String(phoneRow[i]), "--rows": String(section.links.length + 1), "--links": String(section.links.length) } as React.CSSProperties}
+              className="grid grid-rows-subgrid [grid-row:var(--row)/span_var(--rows)] sm:[grid-row:1/span_var(--rows)]"
+            >
+              <p className={`text-xs font-semibold text-white/55 uppercase tracking-[0.12em] mb-2 ${i > 1 ? "mt-8 sm:mt-0" : ""}`}>
                 {t(section.titleKey)}
               </p>
-              <ul className="space-y-3.5">
+              <ul className="grid grid-rows-subgrid [grid-row:span_var(--links)]">
                 {section.links.map((link) => (
-                  <li key={link.labelKey}>
+                  <li key={link.labelKey} className="flex">
                     <Link
                       href={link.href}
                       {...(link.noFollow && { rel: "nofollow" })}
-                      className="text-sm text-white/70 hover:text-white transition-colors"
+                      className="py-1.5 text-sm text-white/70 hover:text-white transition-colors"
                     >
                       {link.label ?? t(link.labelKey)}
                     </Link>
@@ -177,10 +197,10 @@ export default function Footer() {
             link equity on the pages that actually rank organically. */}
         <div className="border-t border-white/10 pt-6 mb-10 sm:mb-12 grid sm:grid-cols-2 gap-x-8 sm:gap-y-0">
           <FooterDisclosure label={`IBAN formats by country (${ibanCountries.length})`}>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 pt-3">
+            <ul className="flex flex-wrap gap-x-5 pt-1.5">
               {ibanCountries.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-2sm text-white/65 hover:text-white transition-colors">
+                  <Link href={link.href} className="block py-1.5 text-2sm text-white/65 hover:text-white transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -189,10 +209,10 @@ export default function Footer() {
           </FooterDisclosure>
 
           <FooterDisclosure label={`SWIFT codes by country (${swiftCountries.length})`}>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 pt-3">
+            <ul className="flex flex-wrap gap-x-5 pt-1.5">
               {swiftCountries.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-2sm text-white/65 hover:text-white transition-colors">
+                  <Link href={link.href} className="block py-1.5 text-2sm text-white/65 hover:text-white transition-colors">
                     {link.label}
                   </Link>
                 </li>
@@ -219,12 +239,12 @@ export default function Footer() {
             </Link>
 
             {/* Legal — inline, separated by dots (Apple style) */}
-            <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs text-white/55">
+            <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-1.5 text-xs text-white/55">
               {legalLinks.filter((link) => isLinkEligible(link.href)).map((link, i, shown) => (
                 <span key={link.labelKey} className="flex items-center gap-1.5">
                   <Link
                     href={link.href}
-                    className="hover:text-white transition-colors"
+                    className="py-1.5 hover:text-white transition-colors"
                   >
                     {t(link.labelKey)}
                   </Link>

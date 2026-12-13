@@ -206,7 +206,7 @@ export default function WhatsAppInlineCTA({
                     {msg.link}
                   </p>
                 )}
-                <span className="mt-1 flex items-center justify-end gap-1 text-[10px] text-[var(--wa-bubble-ink)] opacity-70">
+                <span className="mt-1 flex items-center justify-end gap-1 text-2xs text-[var(--wa-bubble-ink)] opacity-70">
                   {msg.time}
                   <svg className="h-3.5 w-3.5 text-[var(--wa-tick)]" viewBox="0 0 18 18" fill="none" aria-hidden="true">
                     <path

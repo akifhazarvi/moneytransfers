@@ -76,6 +76,11 @@
   --color-success-surface: #ECF6EF;
   --color-success-surface-dim: #D4ECDC;
   --color-success-hover:   #0F4F2C;
+  /* Filled green buttons under white text. success-dark is also green TEXT on
+     dark surfaces (#6DC898 there), and as a button fill it read 2.03:1 under
+     white in dark mode (axe, 2026-12-13); the fill tokens stay dark in both. */
+  --color-success-fill:    #166138;   /* 7.5:1 under white */
+  --color-success-fill-hover: #0F4F2C;
 
   --color-danger:          #B43C27;   /* WCAG AA on every light surface: 5.81:1 on white, 5.14:1 on canvas, 4.83:1 on container, 5.12:1 on danger-surface, 4.65:1 on success-surface-dim (the best-provider row). #C4452F passed on white only. */
   --color-danger-surface:  #FBEEEA;
@@ -109,7 +114,7 @@
   --tile-mint-bg:   #DCEDE2;  --tile-mint-ink:   #2E6B47;
   --tile-lavender-bg:#E6E1F4; --tile-lavender-ink:#5A4B8A;
   --tile-sage-bg:   #E4E9D4;  --tile-sage-ink:   #5C6B33;
-  --tile-butter-bg: #F4ECCF;  --tile-butter-ink: #8A6D1E;
+  --tile-butter-bg: #F4ECCF;  --tile-butter-ink: #7D6219;  /* 4.88:1; #8A6D1E read 4.14:1 on 11px tags (axe, 2026-12-13) */
   --tile-sky-bg:    #DCE7F4;  --tile-sky-ink:    #355C8A;
   --tile-blush-bg:  #F2E0DC;  --tile-blush-ink:  #8A4A3D;
 
@@ -196,6 +201,8 @@
   --color-success-surface: #0D2018;
   --color-success-surface-dim: #122B20;
   --color-success-hover:   #8DDBB0;
+  --color-success-fill:    #1F7A4D;   /* 5.32:1 under white */
+  --color-success-fill-hover: #1A6B43;
 
   /* Danger — muted red */
   --color-danger:          #E06C6C;
@@ -633,6 +640,12 @@ h1 { letter-spacing: -0.028em; }
 }
 
 /* Editorial data: preserve values; scroll the region, never squeeze digits. */
+/* Positioned, so an absolutely positioned child (the sr-only "Send" header
+   of a quote table) is clipped by the scroll box instead of widening the
+   page: /guides/bank-wire-transfer-fees-2026 rendered 543px wide on a 390px
+   phone (UI audit 2026-12-13). */
+.editorial-table-scroll,
+:is(.prose-content, .prose-custom) .overflow-x-auto { position: relative; }
 .editorial-table-scroll {
   max-width: 100%;
   overflow-x: auto;
@@ -764,7 +777,7 @@ h1 { letter-spacing: -0.028em; }
   top: 0;
   left: 1.25rem;
   transform: translateY(-50%);
-  background: var(--color-success-dark);
+  background: var(--color-success-fill);
   color: #fff;
   font-size: 0.6875rem;
   font-weight: 700;
@@ -776,7 +789,7 @@ h1 { letter-spacing: -0.028em; }
 }
 .smc-featured > p:last-child { margin-bottom: 0; }
 .smc-featured .smc-send {
-  background: var(--color-success-dark);
+  background: var(--color-success-fill);
   color: #fff;
   width: 100%;
   margin-top: 0.25rem;
@@ -807,7 +820,7 @@ h1 { letter-spacing: -0.028em; }
 }
 .smc-send:hover,
 .smc-send:focus-visible {
-  background: var(--color-success-dark);
+  background: var(--color-success-fill);
   color: #fff;
   text-decoration: none;
 }
@@ -818,7 +831,7 @@ h1 { letter-spacing: -0.028em; }
    and it usually also carries .blog-row-highlight — so filling the pill green
    put a green button on a green row and the action disappeared. */
 tbody tr:first-child .smc-send:not(.smc-send-sm) {
-  background: var(--color-success-dark);
+  background: var(--color-success-fill);
   color: #fff;
 }
 tbody tr:first-child .smc-send:not(.smc-send-sm):hover,
