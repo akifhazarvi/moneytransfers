@@ -31,6 +31,7 @@ import { trackProviderClicked } from "@/lib/analytics";
 export default function ProviderClickDelegate() {
   useEffect(() => {
     function onClick(e: MouseEvent) {
+      if (e.type === "auxclick" && e.button !== 1) return;
       const target = e.target as Element | null;
       const a = target?.closest?.("a[href]") as HTMLAnchorElement | null;
       if (!a) return;
@@ -63,7 +64,11 @@ export default function ProviderClickDelegate() {
     }
 
     document.addEventListener("click", onClick, true);
-    return () => document.removeEventListener("click", onClick, true);
+    document.addEventListener("auxclick", onClick, true);
+    return () => {
+      document.removeEventListener("click", onClick, true);
+      document.removeEventListener("auxclick", onClick, true);
+    };
   }, []);
 
   return null;

@@ -44,6 +44,7 @@ export default function ProviderLink({
       rel="noopener noreferrer nofollow sponsored"
       data-pc="1"
       onClick={() => trackProviderClicked(provider, corridor, rank, source)}
+      onAuxClick={event => { if (event.button === 1) trackProviderClicked(provider, corridor, rank, source); }}
       className={className}
       aria-label={ariaLabel}
     >

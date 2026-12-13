@@ -410,13 +410,13 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
             {t("headToHeadHeading")}
           </h2>
           <p className="text-sm text-[var(--color-on-surface-variant)] mb-8">In-depth, hand-written breakdowns — fees, rates, speed and our verdict.</p>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
             {matchups.map((c) => (
               <Link
                 key={c.slug}
                 href={`/compare/${c.slug}`}
                 hub="/compare"
-                className="group flex items-center justify-between p-3.5 rounded-xl border border-[var(--color-outline)] bg-[var(--color-surface)] hover:border-[var(--color-on-surface)]/30 transition-colors"
+                className="group flex min-w-0 items-center justify-between gap-2 p-3.5 rounded-xl border border-[var(--color-outline)] bg-[var(--color-surface)] hover:border-[var(--color-on-surface)]/30 transition-colors"
               >
                 <div className="flex items-center gap-3 min-w-0">
                   <div className="flex -space-x-1.5 shrink-0">

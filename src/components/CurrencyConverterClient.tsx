@@ -306,7 +306,7 @@ export default function CurrencyConverterClient() {
               <div className={`mx-5 md:mx-6 transition-all ${isDragOver ? "h-[3px] bg-[var(--color-primary)] rounded-full shadow-[var(--shadow-primary)]" : `h-[2px] rounded-full ${isFirst ? "bg-[var(--color-primary)]" : "bg-[var(--color-primary)]/40"}`}`} />
 
               <div className="px-5 md:px-6 py-3.5 bg-[var(--color-surface-dim)] transition-all">
-                <div className="flex items-center gap-3">
+                <div className="flex flex-wrap items-center gap-2 sm:gap-3">
                   {/* Drag handle — visible dots */}
                   <div
                     className="cursor-grab active:cursor-grabbing shrink-0 touch-none"
@@ -328,7 +328,7 @@ export default function CurrencyConverterClient() {
                     excludeCodes={[fromCurrency, ...targets.filter((t) => t.id !== target.id).map((t) => t.code)]}
                   />
 
-                  <div className="flex-1 text-right">
+                  <div className="order-last w-full min-w-0 text-right sm:order-none sm:w-auto sm:flex-1">
                     <span className={`font-medium text-[var(--color-on-surface)] ${isFirst ? "text-2xl md:text-h3" : "text-h4 md:text-h4-plus"}`}>
                       {targetInfo?.symbol}{converted.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                     </span>

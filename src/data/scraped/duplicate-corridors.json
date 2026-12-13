@@ -1,10 +1,10 @@
 {
- "generated": "2026-10-23T11:11:36.750Z",
+ "generated": "2026-12-13T20:22:35.735Z",
  "rationale": "Corridor pages whose currency pair is already represented by a stronger page. Quotes are keyed on currency pair, not country pair, so these restate a twin verbatim. Content brief Sep 2026, §4 / §10-A generation threshold.",
- "renderedBefore": 817,
- "distinctCurrencyPairs": 380,
- "retiring": 416,
- "renderedAfter": 401,
+ "renderedBefore": 812,
+ "distinctCurrencyPairs": 381,
+ "retiring": 410,
+ "renderedAfter": 402,
  "keptPerPair": {
   "AED-ARS": "aed-to-ars",
   "AED-BDT": "uae-to-bangladesh",
@@ -28,9 +28,13 @@
   "AED-PEN": "aed-to-pen",
   "AED-PHP": "uae-to-philippines",
   "AED-PKR": "uae-to-pakistan",
+  "AED-PLN": "aed-to-pln",
+  "AED-SGD": "aed-to-sgd",
   "AED-THB": "aed-to-thb",
   "AED-TRY": "aed-to-try",
+  "AED-UAH": "aed-to-uah",
   "AED-UGX": "aed-to-ugx",
+  "AED-VND": "aed-to-vnd",
   "AED-ZAR": "aed-to-zar",
   "AUD-ARS": "aud-to-ars",
   "AUD-BDT": "aud-to-bdt",
@@ -283,18 +287,16 @@
   "HKD-UAH": "hkd-to-uah",
   "HKD-VND": "hkd-to-vnd",
   "HKD-ZAR": "hkd-to-zar",
-  "INR-AED": "india-to-uae",
   "INR-CAD": "india-to-canada",
-  "INR-EUR": "india-to-croatia",
   "INR-GBP": "india-to-uk",
-  "INR-SGD": "india-to-singapore",
   "INR-USD": "india-to-usa",
-  "JPY-USD": "japan-to-ecuador",
+  "KWD-BDT": "kuwait-to-bangladesh",
   "KWD-INR": "kuwait-to-india",
+  "KWD-PHP": "kuwait-to-philippines",
+  "KWD-PKR": "kuwait-to-pakistan",
   "NOK-PHP": "norway-to-philippines",
   "NZD-AUD": "new-zealand-to-australia",
   "NZD-GBP": "new-zealand-to-uk",
-  "OMR-PHP": "oman-to-philippines",
   "SAR-BDT": "saudi-arabia-to-bangladesh",
   "SAR-EGP": "saudi-arabia-to-egypt",
   "SAR-INR": "saudi-arabia-to-india",
@@ -356,7 +358,6 @@
   "USD-JPY": "send-money-to-japan",
   "USD-KES": "send-money-to-kenya, usa-to-kenya",
   "USD-KRW": "send-money-to-south-korea",
-  "USD-KZT": "send-money-to-kazakhstan",
   "USD-LKR": "send-money-to-sri-lanka, usa-to-sri-lanka",
   "USD-MAD": "send-money-to-morocco",
   "USD-MGA": "send-money-to-madagascar",
@@ -370,12 +371,12 @@
   "USD-PHP": "send-money-to-philippines, usa-to-philippines",
   "USD-PKR": "send-money-to-pakistan, usa-to-pakistan",
   "USD-PLN": "send-money-to-poland",
+  "USD-PYG": "send-money-to-paraguay",
   "USD-RON": "send-money-to-romania",
   "USD-RWF": "send-money-to-rwanda",
   "USD-SGD": "send-money-to-singapore",
   "USD-THB": "send-money-to-thailand",
   "USD-TRY": "send-money-to-turkey",
-  "USD-TWD": "send-money-to-taiwan",
   "USD-TZS": "send-money-to-tanzania",
   "USD-UAH": "send-money-to-ukraine",
   "USD-UGX": "send-money-to-uganda",
@@ -1583,66 +1584,6 @@
    "redirectTo": "hkd-to-zar"
   },
   {
-   "slug": "india-to-ecuador",
-   "pair": "INR-USD",
-   "keptInstead": "india-to-usa",
-   "redirectTo": "india-to-usa"
-  },
-  {
-   "slug": "india-to-el-salvador",
-   "pair": "INR-USD",
-   "keptInstead": "india-to-usa",
-   "redirectTo": "india-to-usa"
-  },
-  {
-   "slug": "india-to-europe",
-   "pair": "INR-EUR",
-   "keptInstead": "india-to-croatia",
-   "redirectTo": "india-to-croatia"
-  },
-  {
-   "slug": "india-to-france",
-   "pair": "INR-EUR",
-   "keptInstead": "india-to-croatia",
-   "redirectTo": "india-to-croatia"
-  },
-  {
-   "slug": "india-to-germany",
-   "pair": "INR-EUR",
-   "keptInstead": "india-to-croatia",
-   "redirectTo": "india-to-croatia"
-  },
-  {
-   "slug": "india-to-panama",
-   "pair": "INR-USD",
-   "keptInstead": "india-to-usa",
-   "redirectTo": "india-to-usa"
-  },
-  {
-   "slug": "india-to-spain",
-   "pair": "INR-EUR",
-   "keptInstead": "india-to-croatia",
-   "redirectTo": "india-to-croatia"
-  },
-  {
-   "slug": "inr-to-aed",
-   "pair": "INR-AED",
-   "keptInstead": "india-to-uae",
-   "redirectTo": "india-to-uae"
-  },
-  {
-   "slug": "inr-to-eur",
-   "pair": "INR-EUR",
-   "keptInstead": "india-to-croatia",
-   "redirectTo": "india-to-croatia"
-  },
-  {
-   "slug": "inr-to-sgd",
-   "pair": "INR-SGD",
-   "keptInstead": "india-to-singapore",
-   "redirectTo": "india-to-singapore"
-  },
-  {
    "slug": "ireland-to-brazil",
    "pair": "EUR-BRL",
    "keptInstead": "italy-to-brazil",
@@ -1745,22 +1686,28 @@
    "redirectTo": "austria-to-uganda"
   },
   {
-   "slug": "japan-to-el-salvador",
-   "pair": "JPY-USD",
-   "keptInstead": "japan-to-ecuador",
-   "redirectTo": "japan-to-ecuador"
-  },
-  {
-   "slug": "japan-to-panama",
-   "pair": "JPY-USD",
-   "keptInstead": "japan-to-ecuador",
-   "redirectTo": "japan-to-ecuador"
+   "slug": "kwd-to-bdt",
+   "pair": "KWD-BDT",
+   "keptInstead": "kuwait-to-bangladesh",
+   "redirectTo": "kuwait-to-bangladesh"
   },
   {
    "slug": "kwd-to-inr",
    "pair": "KWD-INR",
    "keptInstead": "kuwait-to-india",
    "redirectTo": "kuwait-to-india"
+  },
+  {
+   "slug": "kwd-to-php",
+   "pair": "KWD-PHP",
+   "keptInstead": "kuwait-to-philippines",
+   "redirectTo": "kuwait-to-philippines"
+  },
+  {
+   "slug": "kwd-to-pkr",
+   "pair": "KWD-PKR",
+   "keptInstead": "kuwait-to-pakistan",
+   "redirectTo": "kuwait-to-pakistan"
   },
   {
    "slug": "netherlands-to-cameroon",
@@ -1827,12 +1774,6 @@
    "pair": "NZD-GBP",
    "keptInstead": "new-zealand-to-uk",
    "redirectTo": "new-zealand-to-uk"
-  },
-  {
-   "slug": "omr-to-php",
-   "pair": "OMR-PHP",
-   "keptInstead": "oman-to-philippines",
-   "redirectTo": "oman-to-philippines"
   },
   {
    "slug": "portugal-to-cameroon",
@@ -2327,6 +2268,18 @@
    "redirectTo": "aed-to-pen"
   },
   {
+   "slug": "uae-to-poland",
+   "pair": "AED-PLN",
+   "keptInstead": "aed-to-pln",
+   "redirectTo": "aed-to-pln"
+  },
+  {
+   "slug": "uae-to-singapore",
+   "pair": "AED-SGD",
+   "keptInstead": "aed-to-sgd",
+   "redirectTo": "aed-to-sgd"
+  },
+  {
    "slug": "uae-to-south-africa",
    "pair": "AED-ZAR",
    "keptInstead": "aed-to-zar",
@@ -2367,6 +2320,18 @@
    "pair": "AED-UGX",
    "keptInstead": "aed-to-ugx",
    "redirectTo": "aed-to-ugx"
+  },
+  {
+   "slug": "uae-to-ukraine",
+   "pair": "AED-UAH",
+   "keptInstead": "aed-to-uah",
+   "redirectTo": "aed-to-uah"
+  },
+  {
+   "slug": "uae-to-vietnam",
+   "pair": "AED-VND",
+   "keptInstead": "aed-to-vnd",
+   "redirectTo": "aed-to-vnd"
   },
   {
    "slug": "uae-to-zimbabwe",

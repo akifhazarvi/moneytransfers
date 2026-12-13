@@ -90,13 +90,24 @@ export default function AiSourceInjector() {
     }
 
     function handleClick(e: MouseEvent) {
+      if (e.type === "auxclick" && e.button !== 1) return;
       const target = closestAnchor(e);
       if (!target) return;
 
       const href = target.getAttribute("href");
       if (!href || !href.includes("/go/") && !href.includes("/out/")) return;
-      // Already augmented (e.g. a second click on the same element) — skip.
-      if (href.includes("click_id=")) return;
+      const url = new URL(href, window.location.origin);
+      if (url.origin !== window.location.origin) return;
+      // A review-page confirmation completes the original provider choice.
+      // Keep its signed token and click ID so the redirect and beacon reconcile.
+      if (url.searchParams.get("continue") === "1" && url.searchParams.has("click_id")) {
+        if (!analyticsAllowed()) {
+          url.searchParams.delete("cid");
+          url.searchParams.delete("ai_src");
+          target.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
+        }
+        return;
+      }
 
       let aiSrc: string | null = null;
       try { if (analyticsAllowed()) aiSrc = sessionStorage.getItem("first_ai_src"); } catch { /* unavailable */ }
@@ -122,8 +133,10 @@ export default function AiSourceInjector() {
       // Mutate the href in place rather than forcing window.location — this
       // preserves the anchor's native behavior (target="_blank", modifier-key
       // open-in-new-tab, middle-click) instead of hijacking every navigation.
-      const sep = href.includes("?") ? "&" : "?";
-      target.setAttribute("href", `${href}${sep}${extra.toString()}`);
+      // Refresh per activation, including removal after consent withdrawal.
+      for (const key of ["click_id", "cid", "ai_src", "t"]) url.searchParams.delete(key);
+      extra.forEach((value, key) => url.searchParams.set(key, value));
+      target.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
     }
 
     // pointerdown fires before click on every device (mouse, touch, pen), giving
@@ -131,11 +144,13 @@ export default function AiSourceInjector() {
     document.addEventListener("pointerdown", handlePointerDown, true);
     document.addEventListener("pointerenter", handlePointerDown, true);
     document.addEventListener("click", handleClick);
+    document.addEventListener("auxclick", handleClick);
     return () => {
       window.removeEventListener(CONSENT_EVENT, resolveClientId);
       document.removeEventListener("pointerdown", handlePointerDown, true);
       document.removeEventListener("pointerenter", handlePointerDown, true);
       document.removeEventListener("click", handleClick);
+      document.removeEventListener("auxclick", handleClick);
     };
   }, []);
 

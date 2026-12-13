@@ -126,6 +126,8 @@ export function trackProviderClicked(provider: string, corridorStr: string, rank
 const crossSellSeen = new Set<string>();
 let crossSellPath = "";
 export function trackCrossSellViewed(source: string, placement: string, providers: string, corridor: string) {
+  // A discarded event must not consume the impression's deduplication key.
+  if (!analyticsAllowed()) return;
   if (typeof window !== "undefined") {
     const path = window.location.pathname;
     if (path !== crossSellPath) {

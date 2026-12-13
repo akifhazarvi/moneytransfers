@@ -122,13 +122,13 @@
 .guide-article-heading h1 { font-size: clamp(35px, 4.5vw, 60px); font-weight: 400; line-height: 1.08; letter-spacing: -.025em; text-wrap: pretty; }
 .guide-article-deck { max-width: 770px; font-size: 16px; line-height: 1.85; margin: 22px 0 26px; color: var(--color-on-surface-variant); }
 .guide-article-byline { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 18px; }
-.guide-article-byline time { font-size: 11px; }
+.guide-article-byline time { font-size: 13px; }
 .guide-article-byline > a { font-size: 12px; }
 .guide-article-layout { padding-top: 40px; padding-bottom: 48px; }
 .guide-reading-grid { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 40px; }
 .guide-article-body { min-width: 0; }
 .guide-disclosure { margin-bottom: 32px; }
-.guide-disclosure > div { background: transparent; border: 0; border-left: 2px solid var(--guide-line); border-radius: 0; padding: 0 0 0 14px; font-size: 11px; }
+.guide-disclosure > div { background: transparent; border: 0; border-left: 2px solid var(--guide-line); border-radius: 0; padding: 0 0 0 14px; font-size: 13px; line-height: 1.7; }
 .guide-article-image { position: relative; aspect-ratio: 2 / 1; overflow: hidden; border-radius: 12px; margin-bottom: 36px; }
 .guide-article-section { margin-bottom: 48px; }
 .guide-article-section > h2 { font-size: 26px; font-weight: 500; line-height: 1.3; letter-spacing: -.025em; padding-top: 10px; margin-bottom: 20px; }

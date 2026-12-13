@@ -65,7 +65,7 @@ export default function PartnerFeatureBlock({ source, variant = "section", quote
   const corridor = context ? `${context.from}-${context.to}` : "";
   const money = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
   const feeText = quote ? (quote.fee === 0 ? "No transfer fee" : `${money(quote.fee)} ${quote.fromCurrency} fee`) : "";
-  const cta = context ? `Send ${money(context.amount)} ${context.from} with TapTap` : "Get TapTap Send";
+  const cta = context ? `Check TapTap rates for ${money(context.amount)} ${context.from}` : "Check TapTap Send rates";
   const card = <aside className="conversion-spotlight" aria-label="Sponsored: TapTap Send">
     <ConversionImpression source={source} corridor={corridor} />
     <div className="conversion-spotlight-heading">
@@ -88,7 +88,7 @@ export default function PartnerFeatureBlock({ source, variant = "section", quote
       <ProviderLink href={href} provider="taptap-send" source={source} corridor={corridor} className="conversion-button conversion-button--accent">{cta}</ProviderLink>
       <Link href="/companies/taptap-send" unlinked="hide" className="conversion-text-link">Read our TapTap Send review</Link>
     </div>
-    <p className="conversion-disclosure">Sponsored: TapTap Send pays us when you sign up. Payment never moves a provider up our comparison.</p>
+    <p className="conversion-disclosure">Paid placement — we may earn a commission. Check the final rate and delivery time with TapTap Send. Sponsorship does not affect comparison rankings.</p>
   </aside>;
   return variant === "section" ? <section className="py-8"><Container>{card}</Container></section> : card;
 }

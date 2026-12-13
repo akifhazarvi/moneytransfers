@@ -4,6 +4,8 @@ import createNextIntlPlugin from "next-intl/plugin";
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
 const nextConfig: NextConfig = {
+  // Keep local audit builds separate from another build/dev session.
+  distDir: process.env.SMC_BUILD_DIR || ".next",
   trailingSlash: false,
   productionBrowserSourceMaps: false,
   turbopack: {

@@ -313,7 +313,7 @@ export default function CompareShowdown({
   );
 
   return (
-    <div className="space-y-4">
+    <div className="min-w-0 space-y-4">
       {/* ── Selector bar: A · swap · B ── */}
       <div className="grid grid-cols-1 sm:grid-cols-[1fr_auto_1fr] gap-3 items-center">
         <div>
@@ -472,6 +472,7 @@ export default function CompareShowdown({
             {provA.name} {tally.wa} · {tally.wb} {provB.name}
           </span>
         </div>
+        <div className="relative overflow-x-auto focus-visible:outline-2 focus-visible:outline-offset-2" tabIndex={0} role="region" aria-label="Provider payouts across popular corridors">
         <table className="w-full text-2sm">
           <thead>
             <tr className="text-2xs text-[var(--color-on-surface-variant)] uppercase tracking-wide">
@@ -506,6 +507,7 @@ export default function CompareShowdown({
             })}
           </tbody>
         </table>
+        </div>
       </div>
 
       {/* ── Feature diff ── */}

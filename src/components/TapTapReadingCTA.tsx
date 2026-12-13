@@ -7,6 +7,7 @@ import ProviderLink from "@/components/ProviderLink";
 import { getGoUrl } from "@/lib/affiliate";
 import { trackCrossSellViewed } from "@/lib/analytics";
 import { tapTapReadingPlacement } from "@/lib/taptap-placement";
+import { useAnalyticsConsent } from "@/lib/use-analytics-consent";
 
 const DISMISSED_KEY = "smc-taptap-reading-dismissed";
 
@@ -15,6 +16,7 @@ function ReadingCTA({ source, hasTicker }: { source: string; hasTicker: boolean 
   const [dismissed, setDismissed] = useState(false);
   const seen = useRef(false);
   const rail = useRef<HTMLElement>(null);
+  const allowed = useAnalyticsConsent();
 
   useEffect(() => {
     let closed = false;
@@ -30,8 +32,8 @@ function ReadingCTA({ source, hasTicker }: { source: string; hasTicker: boolean 
         const rect = link.getBoundingClientRect();
         return rect.width > 0 && rect.height > 0 && rect.bottom > 0 && rect.top < window.innerHeight && rect.left < window.innerWidth && rect.right > 0;
       });
-      const cookieBanner = document.querySelector('[aria-label="Cookie consent"]');
-      setVisible(window.scrollY > Math.min(500, window.innerHeight * 0.5) && !editing && !cookieBanner && !competingCTA);
+      const overlay = document.querySelector('[aria-label="Cookie consent"], dialog[open], [aria-modal="true"]');
+      setVisible(window.scrollY > Math.min(500, window.innerHeight * 0.5) && !editing && !overlay && !competingCTA);
     };
     const schedule = () => { if (!frame) frame = requestAnimationFrame(update); };
     window.addEventListener("scroll", schedule, { passive: true });
@@ -40,7 +42,7 @@ function ReadingCTA({ source, hasTicker }: { source: string; hasTicker: boolean 
     document.addEventListener("focusout", schedule);
     // Includes consent dismissal and dynamically inserted comparison buttons.
     const observer = new MutationObserver(schedule);
-    observer.observe(document.body, { childList: true, subtree: true });
+    observer.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["open", "aria-modal"] });
     update();
     return () => {
       cancelAnimationFrame(frame);
@@ -53,11 +55,11 @@ function ReadingCTA({ source, hasTicker }: { source: string; hasTicker: boolean 
   }, [dismissed]);
 
   useEffect(() => {
-    if (visible && !dismissed && !seen.current) {
+    if (allowed && visible && !dismissed && !seen.current) {
       trackCrossSellViewed(source, "reading-bar", "taptap-send", "");
       seen.current = true;
     }
-  }, [visible, dismissed, source]);
+  }, [visible, dismissed, source, allowed]);
 
   const show = visible && !dismissed;
   return <>

@@ -80,6 +80,19 @@ jobs:
       - name: Run e2e suite against production
         run: npx playwright test
 
+      - name: Audit main-page layouts and provider links
+        run: node scripts/audit-ui.mjs
+        env:
+          UI_AUDIT_OUTPUT: test-results/ui-audit
+
+      - name: Upload UI audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-audit
+          path: test-results/ui-audit/
+          retention-days: 14
+
       - name: Upload report
         if: failure()
         uses: actions/upload-artifact@v4

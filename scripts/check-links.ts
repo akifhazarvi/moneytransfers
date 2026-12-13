@@ -23,7 +23,7 @@ import { readFileSync, readdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 
 const ROOT = join(__dirname, "..");
-const APP = join(ROOT, ".next/server/app");
+const APP = join(ROOT, process.env.SMC_BUILD_DIR || ".next", "server/app");
 const REPORT_ONLY = process.argv.includes("--report");
 
 if (!existsSync(APP)) {

@@ -67,7 +67,7 @@ export default async function CookiePolicyPage({ params }: Props) {
                   localStorage and sessionStorage, which work similarly.
                 </p>
                 <p>
-                  In the EU, the EEA, the UK and Switzerland, and whenever we cannot tell where you are, optional analytics and session replay stay off until you choose. Elsewhere they are on by default, and you can turn either off under Cookie settings. Allow turns on Google Analytics, Vercel Analytics, our first-party activity counter and Microsoft Clarity session replay; Settings lets you choose each one. Advertising consent is never granted by this notice.
+                  In the EU, the EEA, the UK and Switzerland, and whenever we cannot tell where you are, optional analytics and session replay stay off until you choose. Elsewhere they are on by default, and you can turn either off under Cookie settings. Allow all turns on Google Analytics, Vercel Analytics, our first-party activity counter and Microsoft Clarity session replay. Analytics only enables usage analytics without session replay; Settings lets you choose each category. Advertising consent is never granted by this notice.
                 </p>
               </div>
             </div>

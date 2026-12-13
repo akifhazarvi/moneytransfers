@@ -25,6 +25,19 @@ const rows=dates.map((date,i)=>{
 console.table(rows.filter(r=>Object.entries(r).some(([k,v])=>k!=='date'&&v)));
 const total=rows.reduce((a,r)=>{for(const k of Object.keys(a))a[k]+=r[k];return a;},{page_views:0,page_views_ex_cn_sg_hk:0,landings_ex_cn_sg_hk:0,shown:0,accepted:0,rejected:0,updated:0,qualified_redirect:0,from_extension:0});
 console.log({total,acceptanceAmongDecisions:total.accepted+total.rejected?total.accepted/(total.accepted+total.rejected):null});
+const funnelFields = ['settings_opened','reopened','closed','choice_all','choice_analytics','choice_replay','choice_none','update_all','update_analytics','update_replay','update_none'];
+const funnel = dates.map((date,i)=>{
+  const values=hash(result[2*i]);
+  return {date,...Object.fromEntries(funnelFields.map(field=>[field,values[field]||0]))};
+});
+console.table(funnel.filter(row=>funnelFields.some(field=>row[field])));
+const choices=Object.fromEntries(funnelFields.map(field=>[field,funnel.reduce((sum,row)=>sum+row[field],0)]));
+const decisions=choices.choice_all+choices.choice_analytics+choices.choice_replay+choices.choice_none;
+console.log({consentFunnel:choices,detailedDecisions:decisions,
+  analyticsAcceptanceAmongDetailedDecisions:decisions?(choices.choice_all+choices.choice_analytics)/decisions:null,
+  replayAcceptanceAmongDetailedDecisions:decisions?(choices.choice_all+choices.choice_replay)/decisions:null,
+  legacyDecisionActionsPerDisplay:total.shown?(total.accepted+total.rejected)/total.shown:null});
+console.log('Detailed choice/update counters start with the December consent UI release. Compare like-for-like periods; displays and decisions are actions, not a linked unique-person funnel. Replay-only choices are no longer labelled as rejections.');
 const today=hash(result[2*(days-1)+1]);
 console.log('Today by country (views incl. landings):',Object.entries(Object.entries(today).reduce((a,[f,n])=>{const cc=f.split(':')[0];a[cc]=(a[cc]||0)+n;return a;},{})).sort((a,b)=>b[1]-a[1]).slice(0,12));
 console.log('page_views: engaged page views (first pointer/touch/key/scroll), no consent needed, automation and crawlers excluded; tally starts 2026-10-18.');

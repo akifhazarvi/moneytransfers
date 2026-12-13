@@ -148,6 +148,10 @@ test('counter endpoint accepts only bounded same-origin consent actions',async()
   await api.POST(request('a'.repeat(200)));
   assert.equal(totals.length,0);
   await api.POST(request('accepted'));assert.deepEqual(totals,['accepted']);
+  for (const event of ['settings_opened','reopened','closed','choice_all','choice_analytics','choice_replay','choice_none','update_all','update_analytics','update_replay','update_none']) {
+    await api.POST(request(event));
+    assert.equal(totals.at(-1), event);
+  }
 });
 test('page-view tally accepts only bounded same-origin beacons from browsers', async () => {
   const views = [];

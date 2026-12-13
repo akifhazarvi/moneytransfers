@@ -63,7 +63,6 @@ export default function CookieConsentBanner() {
       } else if (consentPending()) {
         clearOptionalStorage();
         setVisible(true);
-        if (!counted.current) { count("shown"); counted.current = true; }
       } else if (stored && !stored.analytics && !stored.replay) clearOptionalStorage();
     }, 0);
     function open() {
@@ -72,12 +71,30 @@ export default function CookieConsentBanner() {
       setSettings(true);
       setReopened(true);
       setVisible(true);
+      count("reopened");
     }
     window.addEventListener(CONSENT_OPEN_EVENT, open);
     return () => { window.clearTimeout(timer); window.removeEventListener(CONSENT_OPEN_EVENT, open); };
   }, []);
 
   useEffect(() => { if (visible && reopened) heading.current?.focus(); }, [visible, reopened]);
+
+  // Count a rendered notice, not a scheduled state update in a background tab.
+  useEffect(() => {
+    if (!visible || reopened || counted.current || !root.current) return;
+    const element = root.current;
+    let inView = false;
+    const record = () => {
+      if (inView && document.visibilityState === "visible" && !counted.current) {
+        count("shown");
+        counted.current = true;
+      }
+    };
+    const observer = new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; record(); });
+    observer.observe(element);
+    document.addEventListener("visibilitychange", record);
+    return () => { observer.disconnect(); document.removeEventListener("visibilitychange", record); };
+  }, [visible, reopened]);
 
   // Docked bars slide in and out as the reader scrolls; follow them.
   useEffect(() => {
@@ -120,7 +137,11 @@ export default function CookieConsentBanner() {
   function finish(next: ConsentChoice) {
     const old = current();
     saveConsent(next);
-    count(reopened ? "updated" : next.analytics ? "accepted" : "rejected");
+    if (reopened) count("updated");
+    else if (next.analytics) count("accepted");
+    else if (!next.replay) count("rejected");
+    const outcome = next.analytics ? next.replay ? "all" : "analytics" : next.replay ? "replay" : "none";
+    count(`${reopened ? "update" : "choice"}_${outcome}`);
     setVisible(false);
     previousFocus.current?.focus();
     // Removing a script tag alone does not stop an already-running SDK.
@@ -138,13 +159,14 @@ export default function CookieConsentBanner() {
       <div style={{ maxHeight: `calc(100dvh - ${lift + 24}px)` }}
         className="mx-auto max-w-3xl overflow-y-auto rounded-2xl border border-[var(--color-outline)] bg-[var(--color-surface)] p-3 shadow-[0_8px_40px_rgba(0,0,0,0.18)] sm:p-5">
         <div className="flex items-start justify-between gap-4">
-          <p ref={heading} tabIndex={-1} className="text-sm font-semibold text-[var(--color-on-surface)] outline-none sm:text-base">Help us make these comparisons better</p>
-          {reopened && <button type="button" className="-my-2 min-h-11 px-2 text-sm underline" onClick={() => { setVisible(false); previousFocus.current?.focus(); }}>Close</button>}
+          <p ref={heading} tabIndex={-1} className="text-base font-semibold text-[var(--color-on-surface)] outline-none">Help improve your comparisons</p>
+          {reopened && <button type="button" className="-my-2 min-h-11 px-2 text-sm underline" onClick={() => { count("closed"); setVisible(false); previousFocus.current?.focus(); }}>Close</button>}
         </div>
-        <p id="consent-description" className="mt-1 text-xs leading-relaxed text-[var(--color-on-surface-variant)] sm:text-sm">
-          Allow analytics and session replay (Google Analytics, Microsoft Clarity) and we can see which routes and amounts people compare, cover the ones you need and fix what&apos;s confusing. It never changes the rates you see, and nothing is used for ads.{" "}
+        <p id="consent-description" className="mt-2 text-sm leading-relaxed text-[var(--color-on-surface-variant)]">
+          Optional analytics help us understand which comparisons are useful and fix confusing pages. Allow all also enables Microsoft Clarity session replay, which records clicks, scrolling and pointer movement.{" "}
           <Link href="/cookies" className="underline underline-offset-2">Cookie policy</Link>
         </p>
+        <p className="mt-2 text-xs leading-relaxed text-[var(--color-on-surface-variant)]">Your choice won&apos;t change the rates or limit access. Change it anytime in Cookie settings.</p>
         {signal && <p className="mt-3 text-sm" role="status">Your browser&apos;s Global Privacy Control signal is on. Optional tracking is disabled.</p>}
         {settings && <div id="consent-options" className="mt-3 space-y-3 border-t border-[var(--color-outline)] pt-3 text-sm">
           <p><strong>Essential storage — always on.</strong> Remembers your choices and keeps requested site features working.</p>
@@ -155,10 +177,11 @@ export default function CookieConsentBanner() {
           <p>Advertising consent is not requested or granted here. Change your choice anytime using Cookie settings in the footer. We remember it for six months.</p>
         </div>}
         <div className="mt-3 flex flex-wrap items-center gap-2">
-          <button type="button" className={`${button} flex-1 sm:flex-none sm:min-w-40`} disabled={signal} onClick={() => finish({ analytics: true, replay: true })}>Allow</button>
+          <button type="button" className={`${button} flex-1 sm:flex-none sm:min-w-40`} disabled={signal} onClick={() => finish({ analytics: true, replay: true })}>Allow all</button>
           <button type="button" className={`${button} flex-1 sm:flex-none sm:min-w-40`} onClick={() => finish({ analytics: false, replay: false })}>No thanks</button>
+          <button type="button" className={`${button} basis-full sm:basis-auto`} disabled={signal} onClick={() => finish({ analytics: true, replay: false })}>Analytics only</button>
           {settings ? <button type="button" className={`${button} basis-full sm:basis-auto`} onClick={() => finish(choice)}>Save choices</button> :
-            <button type="button" className="min-h-11 px-1 text-sm underline underline-offset-4 focus-visible:outline-2" aria-expanded={settings} aria-controls="consent-options" onClick={() => setSettings(true)}>Settings</button>}
+            <button type="button" className="min-h-11 px-1 text-sm underline underline-offset-4 focus-visible:outline-2" aria-expanded={settings} aria-controls="consent-options" onClick={() => { setSettings(true); setChoice(current()); count("settings_opened"); }}>Settings</button>}
         </div>
       </div>
     </section>

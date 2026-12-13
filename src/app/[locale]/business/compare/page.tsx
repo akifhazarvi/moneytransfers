@@ -16,6 +16,8 @@ import {
   type Support,
 } from "@/data/business-providers";
 import BusinessCompareTool from "@/components/BusinessCompareTool";
+import ProviderLink from "@/components/ProviderLink";
+import { getGoUrl } from "@/lib/affiliate";
 
 const SITE_URL = "https://sendmoneycompare.com";
 const PATH = "business/compare";
@@ -295,14 +297,14 @@ export default async function BusinessComparePage({ params }: { params: Promise<
 
                 {p.sources && <p className="mt-4 text-sm text-[var(--color-on-surface-variant)]">Sources checked {p.reviewedAt}: {p.sources.map((source, index) => <span key={source.url}>{index > 0 && " · "}<a href={source.url} target="_blank" rel="noopener noreferrer" className="underline">{source.label}</a></span>)}</p>}
                 <div className="mt-4">
-                  <Link
-                    href={`/go/${p.slug}`}
-                    target="_blank"
-                    rel="nofollow sponsored noopener noreferrer"
+                  <ProviderLink
+                    href={getGoUrl(p.slug, { clickref: "business_provider_details" })}
+                    provider={p.slug}
+                    source="business_provider_details"
                     className="conversion-button conversion-button--accent"
                   >
                     Visit {p.name}
-                  </Link>
+                  </ProviderLink>
                 </div>
               </div>
             ))}

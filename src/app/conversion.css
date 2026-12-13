@@ -76,8 +76,8 @@
 .conversion-spotlight-payout span, .conversion-spotlight-payout small { display: block; font-size: 12px; color: var(--color-on-surface-variant); }
 .conversion-spotlight-payout strong { display: block; font-size: clamp(24px, 2.6vw, 32px); line-height: 1.3; letter-spacing: -.035em; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
 .conversion-spotlight-actions { grid-area: act; display: flex; flex-direction: column; align-items: flex-end; gap: 2px; }
-.conversion-spotlight-actions .conversion-text-link { font-size: 12px; min-height: 36px; }
-.conversion-spotlight > .conversion-disclosure { grid-area: note; align-self: end; font-size: 11px; line-height: 1.6; color: var(--color-on-surface-variant); margin: 0; max-width: 560px; }
+.conversion-spotlight-actions .conversion-text-link { font-size: 14px; min-height: 44px; }
+.conversion-spotlight > .conversion-disclosure { grid-area: note; align-self: end; font-size: 13px; line-height: 1.6; color: var(--color-on-surface-variant); margin: 0; max-width: 560px; }
 .provider-cross-sell .partner-primary { border-radius: 14px; min-height: 48px; }
 @media (max-width: 900px) {
  .conversion-search { grid-template-columns: 1fr 44px 1fr; }
@@ -108,6 +108,9 @@
 
 .provider-cross-sell .partner-card { border-radius: 24px; }
 .provider-cross-sell .partner-primary { font-size: 14px; background: #166344; color: #fff; }
+.provider-cross-sell .partner-review { font-size: 13px; min-height: 44px; }
+.provider-cross-sell .partner-section-footer p { font-size: 12px; }
+.provider-cross-sell .partner-label, .provider-cross-sell .partner-eyebrow { font-size: 12px; }
 .conversion-results .conversion-spotlight { margin: 0 0 8px; }
 
 /* Persistent, dismissible reading action. It never covers an active form or consent dialog. */
@@ -116,14 +119,14 @@
 .taptap-reading-cta--ticker { bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
 .taptap-reading-cta > img { border-radius: 10px; background: #fff; flex-shrink: 0; }
 .taptap-reading-copy { display: grid; gap: 3px; }
-.taptap-reading-copy span { font-size: 10px; color: var(--color-on-surface-variant); }
+.taptap-reading-copy span { font-size: 12px; color: var(--color-on-surface-variant); }
 .taptap-reading-copy strong { font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
-.taptap-reading-copy small { font-size: 11px; color: var(--color-on-surface-variant); }
+.taptap-reading-copy small { font-size: 13px; color: var(--color-on-surface-variant); }
 .taptap-reading-dismiss { width: 44px; height: 44px; flex-shrink: 0; cursor: pointer; font-size: 24px; color: var(--color-on-surface-variant); border-radius: 12px; }
 .taptap-reading-dismiss:focus-visible { outline: 2px solid var(--color-on-surface); outline-offset: 2px; }
 .taptap-reading-reserve { height: 120px; }
 .provider-cross-sell .partner-card[data-partner="taptap-send"] { border-color: #328362; }
-.provider-cross-sell .partner-card[data-partner="taptap-send"] .partner-name::before { content: "Sponsored"; display: block; font-size: 10px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 5px; color: var(--color-on-surface-variant); }
+.provider-cross-sell .partner-card[data-partner="taptap-send"] .partner-name::before { content: "Sponsored"; display: block; font-size: 12px; font-weight: 500; letter-spacing: .04em; margin-bottom: 5px; color: var(--color-on-surface-variant); }
 @media (max-width: 600px) {
  .taptap-reading-cta { left: 12px; right: 12px; max-width: none; gap: 10px; padding: 12px; flex-wrap: wrap; }
  .taptap-reading-copy { flex: 1; }

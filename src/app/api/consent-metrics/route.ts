@@ -2,7 +2,7 @@ import { NextResponse } from "next/server";
 import { countConsentMetric, type ConsentMetric } from "@/lib/consent-metrics";
 import { checkRateLimit } from "@/lib/rate-limit";
 
-const EVENTS = new Set(["shown", "accepted", "rejected", "updated"]);
+const EVENTS = new Set(["shown", "accepted", "rejected", "updated", "settings_opened", "reopened", "closed", "choice_all", "choice_analytics", "choice_replay", "choice_none", "update_all", "update_analytics", "update_replay", "update_none"]);
 
 export async function POST(request: Request) {
   const done = () => new NextResponse(null, { status: 204, headers: { "Cache-Control": "no-store" } });

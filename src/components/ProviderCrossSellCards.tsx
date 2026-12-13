@@ -8,6 +8,7 @@ import ProviderLink from "@/components/ProviderLink";
 import { getGoUrl } from "@/lib/affiliate";
 import { trackCrossSellViewed, trackCrossSellNavigation, trackGuideSidebarCTA } from "@/lib/analytics";
 import { crossSellComparisonHref, type CrossSellPartner, type TransferContext, type TransferIntent } from "@/lib/provider-cross-sell";
+import { useAnalyticsConsent } from "@/lib/use-analytics-consent";
 
 export interface ProviderCrossSellCardsProps {
   partners: CrossSellPartner[];
@@ -20,6 +21,7 @@ export interface ProviderCrossSellCardsProps {
 
 export default function ProviderCrossSellCards({ partners, source, placement, intent = "personal", context, title }: ProviderCrossSellCardsProps) {
   const ref = useRef<HTMLElement>(null);
+  const allowed = useAnalyticsConsent();
   const attribution = `partner_${placement}:${source}`;
   const corridor = context ? `${context.from}-${context.to}` : "";
   const compact = placement === "inline" || placement === "sidebar";
@@ -27,19 +29,18 @@ export default function ProviderCrossSellCards({ partners, source, placement, in
 
   useEffect(() => {
     const element = ref.current;
-    if (!element || !providerIds || typeof IntersectionObserver === "undefined") return;
-    // Observe the small section heading, not the entire card grid: a full
-    // three-card stack can be taller than a phone's viewport.
-    const marker = element.querySelector("[data-partner-heading]");
-    if (!marker) return;
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting || entry.intersectionRatio < 0.5) return;
-      trackCrossSellViewed(source, placement, providerIds, corridor);
-      observer.disconnect();
+    if (!element || !providerIds || !allowed || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting || entry.intersectionRatio < 0.5) continue;
+        const provider = entry.target.closest("[data-partner]")?.getAttribute("data-partner");
+        if (provider) trackCrossSellViewed(attribution, placement, provider, corridor);
+        observer.unobserve(entry.target);
+      }
     }, { threshold: 0.5 });
-    observer.observe(marker);
+    element.querySelectorAll(".partner-actions").forEach(action => observer.observe(action));
     return () => observer.disconnect();
-  }, [source, placement, providerIds, corridor]);
+  }, [attribution, placement, providerIds, corridor, allowed]);
 
   const compareHref = crossSellComparisonHref(intent, context);
   if (!partners.length) return (
@@ -47,7 +48,7 @@ export default function ProviderCrossSellCards({ partners, source, placement, in
       <p className="partner-name">Find a provider for your transfer.</p>
       <p className="partner-description">Choose your destination and compare {intent === "business" ? "business payment services" : "the available options"}.</p>
       <div className="partner-section-footer"><Link href={compareHref} onClick={() => {
-        trackCrossSellNavigation("compare", source, placement, "", corridor);
+        trackCrossSellNavigation("compare", attribution, placement, "", corridor);
         if (placement === "sidebar" && source.startsWith("guide:")) trackGuideSidebarCTA(source.slice(6));
       }}>Compare providers <ArrowRight size={15} aria-hidden="true" /></Link></div>
     </aside>
@@ -83,7 +84,7 @@ export default function ProviderCrossSellCards({ partners, source, placement, in
               {/* Not on the page-end module: that one closes 118+ pages, and
                   three identical review links were most of its words. */}
               {placement !== "page-end" && (
-              <Link className="partner-review" unlinked="hide" href={`/companies/${partner.slug}`} onClick={() => trackCrossSellNavigation("review", source, placement, partner.slug, corridor)}>
+              <Link className="partner-review" unlinked="hide" href={`/companies/${partner.slug}`} onClick={() => trackCrossSellNavigation("review", attribution, placement, partner.slug, corridor)}>
                 Read {partner.name} review <ArrowRight size={14} aria-hidden="true" />
               </Link>
               )}
@@ -94,7 +95,7 @@ export default function ProviderCrossSellCards({ partners, source, placement, in
       <div className="partner-section-footer">
         <p>Paid placement — we may earn a commission.</p>
         <Link href={compareHref} onClick={() => {
-          trackCrossSellNavigation("compare", source, placement, "", corridor);
+          trackCrossSellNavigation("compare", attribution, placement, "", corridor);
           if (placement === "sidebar" && source.startsWith("guide:")) trackGuideSidebarCTA(source.slice(6));
         }}>Compare {intent === "business" ? "business providers" : "all providers"}<ArrowRight size={15} aria-hidden="true" /></Link>
       </div>

@@ -89,7 +89,59 @@ test('privacy signal keeps optional tracking disabled',async({page,context,baseU
   await page.getByRole('button',{name:'Cookie settings'}).first().click();
   const notice=page.getByRole('dialog',{name:'Cookie consent'});
   await expect(notice.getByRole('button',{name:'Allow'})).toBeDisabled();
+  await expect(notice.getByRole('button',{name:'Analytics only',exact:true})).toBeDisabled();
   await expect(notice.getByRole('checkbox',{name:/Usage analytics/})).toBeDisabled();
+});
+
+test('analytics-only consent excludes replay and can be changed later', async ({page,context,baseURL}) => {
+  await inRegion('GB')({context,baseURL});
+  await page.goto(pagePath);
+  const notice = page.getByRole('dialog',{name:'Cookie consent'});
+  await notice.getByRole('button',{name:'Analytics only',exact:true}).click();
+  expect((await context.cookies()).find(c=>c.name==='smc_consent')?.value).toBe('v2.granted.denied');
+  await expect(notice).toBeHidden();
+  await page.getByRole('button',{name:'Cookie settings'}).first().click();
+  await expect(notice.getByRole('checkbox',{name:/Usage analytics/})).toBeChecked();
+  await expect(notice.getByRole('checkbox',{name:/Session replay/})).not.toBeChecked();
+});
+
+test('all consent choices fit a narrow phone and retain equal accept/reject treatment', async ({page,context,baseURL},testInfo) => {
+  await inRegion('DE')({context,baseURL});
+  await page.setViewportSize({width:320,height:568});
+  await page.goto(pagePath);
+  const notice = page.getByRole('dialog',{name:'Cookie consent'});
+  for (const name of ['Allow all','No thanks','Analytics only','Settings']) {
+    await expect(notice.getByRole('button',{name,exact:true})).toBeInViewport();
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.screenshot({path:`test-results/consent-narrow-${testInfo.project.name}.png`});
+});
+
+test('consent counters distinguish initial choices from settings changes without identifiers', async ({page,context,baseURL}) => {
+  await inRegion('DE')({context,baseURL});
+  // Exercise the operational counter only; vendor requests remain intercepted.
+  await page.addInitScript(()=>Object.defineProperty(navigator,'webdriver',{get:()=>false}));
+  const events: string[] = [];
+  await page.route('**/api/consent-metrics', async route => {
+    const body = route.request().postDataJSON();
+    expect(Object.keys(body)).toEqual(['event']);
+    expect(route.request().headers()['cookie']).toBeUndefined();
+    expect(route.request().headers()['referer']).toBeUndefined();
+    events.push(body.event);
+    await route.fulfill({status:204});
+  });
+  await page.goto(pagePath);
+  const notice = page.getByRole('dialog',{name:'Cookie consent'});
+  await expect.poll(()=>events.filter(e=>e==='shown').length).toBe(1);
+  await notice.getByRole('button',{name:'Settings',exact:true}).click();
+  await notice.getByRole('button',{name:'Analytics only',exact:true}).click();
+  await expect.poll(()=>events).toContain('choice_analytics');
+  await page.getByRole('button',{name:'Cookie settings'}).first().click();
+  await notice.getByRole('button',{name:'Allow all',exact:true}).click();
+  await expect.poll(()=>events).toContain('update_all');
+  expect(events).toEqual(expect.arrayContaining(['settings_opened','accepted','reopened','updated']));
+  expect(events.filter(e=>e==='shown')).toHaveLength(1);
+  expect(events).not.toContain('choice_all');
 });
 
 test('the notice never covers the Send bar',async({page,context,baseURL})=>{
