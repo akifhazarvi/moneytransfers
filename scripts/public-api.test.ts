@@ -14,7 +14,7 @@ test("waitlist: only a valid email is required", () => {
   assert.equal(r.ok, true);
   if (r.ok !== true) return;
   assert.equal(r.entry.email, "person@example.com");
-  assert.equal(r.entry.plan, "developer"); // default
+  assert.equal(r.entry.plan, "free"); // default since 2026-12-07 (free keys)
   assert.equal(r.entry.useCase, "");
   assert.equal(r.entry.suspect, "");
 });
@@ -30,7 +30,7 @@ test("waitlist: unknown plan or use case never loses the lead", () => {
   const r = parseSignup({ email: "x@y.io", plan: "platinum", useCase: "spying", company: "A".repeat(300), note: "B".repeat(900) });
   assert.equal(r.ok, true);
   if (r.ok !== true) return;
-  assert.equal(r.entry.plan, "developer");
+  assert.equal(r.entry.plan, "free");
   assert.equal(r.entry.useCase, "");
   assert.equal(r.entry.company.length, 100);
   assert.equal(r.entry.note.length, 500);

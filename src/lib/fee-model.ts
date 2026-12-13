@@ -152,6 +152,18 @@ function classifyFeeModels(): Record<string, FeeModel> {
  */
 const PUBLISHED_FEE_MODELS: Record<string, FeeModel> = {
   ofx: "flat",
+  // Wise prices "a fixed fee and a variable percentage" (wise.com/pricing),
+  // the percentage falling at volume: USD→GBP observed 2026-12-12 at $1.42 on
+  // $100, $5.89 on $1,000 (its own API) and $33.46 on $10,000 (exiap, same
+  // -0.09% markup as Wise's API, so a fee, not a total cost). The classifier
+  // read it as "flat" — 155 aggregator corridors report Wise with no separate
+  // fee, and a fixed-plus-percentage fee (4× for 10× the amount) never meets
+  // its proportional test — so the engine charged the $1,000 fee at every
+  // larger amount: $5.89 on $10,000, which priced Wise ABOVE mid-market and
+  // first on USD→GBP/EUR/MXN at $10,000+ (11 of 50 route×amount cells).
+  // Non-flat pricing uses an exact observation, interpolates between two, and
+  // follows the last two points' slope beyond them.
+  wise: "proportional",
 };
 
 // KNOWN REMAINING GAP: OFX's flat charge applies only BELOW the threshold, so
