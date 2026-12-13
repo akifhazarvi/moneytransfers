@@ -15634,6 +15634,36 @@
         "fee": 2.97,
         "markup": -0.02,
         "receiveAmount": 14348.8
+      },
+      "moneygram": {
+        "rate": 147,
+        "fee": 6.5,
+        "markup": 0.63,
+        "receiveAmount": 13744.5
+      },
+      "boss-money": {
+        "rate": 148.02,
+        "fee": 2.49,
+        "markup": -0.06,
+        "receiveAmount": 14433.43
+      },
+      "worldremit": {
+        "rate": 145.887,
+        "fee": 0.99,
+        "markup": 1.38,
+        "receiveAmount": 14444.31
+      },
+      "xe": {
+        "rate": 146.256,
+        "fee": 4,
+        "markup": 1.13,
+        "receiveAmount": 14040.59
+      },
+      "paysend": {
+        "rate": 147.468,
+        "fee": 1.99,
+        "markup": 0.31,
+        "receiveAmount": 14453.38
       }
     }
   }

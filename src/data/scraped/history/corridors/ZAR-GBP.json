@@ -4124,5 +4124,28 @@
         "receiveAmount": 3.25
       }
     }
+  },
+  {
+    "date": "2026-12-13",
+    "providers": {
+      "skrill": {
+        "rate": 0.0422,
+        "fee": 0,
+        "markup": 4.78,
+        "receiveAmount": 4.22
+      },
+      "worldremit": {
+        "rate": 0.04344,
+        "fee": 7.5,
+        "markup": 1.98,
+        "receiveAmount": 4.02
+      },
+      "mukuru": {
+        "rate": 0.043499,
+        "fee": 25,
+        "markup": 1.85,
+        "receiveAmount": 3.26
+      }
+    }
   }
 ]

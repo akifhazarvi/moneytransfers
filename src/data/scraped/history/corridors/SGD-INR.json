@@ -14598,6 +14598,36 @@
         "fee": 1.07,
         "markup": 0.17,
         "receiveAmount": 7037.26
+      },
+      "moneygram": {
+        "rate": 70.9384,
+        "fee": 6,
+        "markup": 0.48,
+        "receiveAmount": 6668.21
+      },
+      "western-union": {
+        "rate": 70.9405,
+        "fee": 1.5,
+        "markup": 0.47,
+        "receiveAmount": 6987.63
+      },
+      "currencyfair": {
+        "rate": 70.717,
+        "fee": 1.7,
+        "markup": 0.79,
+        "receiveAmount": 6951.48
+      },
+      "remitly": {
+        "rate": 70.32,
+        "fee": 2.49,
+        "markup": 1.35,
+        "receiveAmount": 6856.9
+      },
+      "revolut": {
+        "rate": 71.1326,
+        "fee": 1.55,
+        "markup": 0.21,
+        "receiveAmount": 7003
       }
     }
   }

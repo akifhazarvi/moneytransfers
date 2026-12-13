@@ -14332,6 +14332,30 @@
         "fee": 12.35,
         "markup": -0.05,
         "receiveAmount": 5437.37
+      },
+      "moneygram": {
+        "rate": 60.4919,
+        "fee": 1.99,
+        "markup": 2.35,
+        "receiveAmount": 5928.81
+      },
+      "boss-money": {
+        "rate": 60.6082,
+        "fee": 2.49,
+        "markup": 2.16,
+        "receiveAmount": 5909.91
+      },
+      "paysend": {
+        "rate": 59.7037,
+        "fee": 1.99,
+        "markup": 3.62,
+        "receiveAmount": 5851.56
+      },
+      "remitly": {
+        "rate": 60.3,
+        "fee": 4.99,
+        "markup": 2.66,
+        "receiveAmount": 5729.1
       }
     }
   }

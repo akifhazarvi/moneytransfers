@@ -20251,33 +20251,33 @@
         "receiveAmount": 1274.56
       },
       "profee": {
-        "rate": 13.1085,
+        "rate": 13.1193,
         "fee": 2.05,
         "markup": -2.75,
-        "receiveAmount": 1283.98
+        "receiveAmount": 1285.04
       },
       "worldremit": {
         "rate": 12.873,
         "fee": 0.99,
-        "markup": -0.9,
+        "markup": -0.82,
         "receiveAmount": 1274.56
       },
       "xe": {
         "rate": 12.7622,
         "fee": 4,
-        "markup": -0.04,
+        "markup": 0.05,
         "receiveAmount": 1225.17
       },
       "paysend": {
         "rate": 13.1589,
         "fee": 0,
-        "markup": -3.15,
+        "markup": -3.06,
         "receiveAmount": 1315.89
       },
       "sendwave": {
         "rate": 12.873,
         "fee": 0,
-        "markup": -0.9,
+        "markup": -0.82,
         "receiveAmount": 1287.3
       },
       "remitly": {
@@ -20289,7 +20289,7 @@
       "revolut": {
         "rate": 12.7961,
         "fee": 2.5,
-        "markup": -0.3,
+        "markup": -0.22,
         "receiveAmount": 1247.62
       },
       "wise": {
@@ -20315,6 +20315,12 @@
         "fee": 0,
         "markup": 1.73,
         "receiveAmount": 1256.11
+      },
+      "skrill": {
+        "rate": 12.1653,
+        "fee": 0,
+        "markup": 4.72,
+        "receiveAmount": 1216.53
       }
     }
   }

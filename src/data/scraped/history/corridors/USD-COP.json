@@ -17775,19 +17775,19 @@
       "moneygram": {
         "rate": 3444.99,
         "fee": 1.99,
-        "markup": -0.45,
+        "markup": 1.42,
         "receiveAmount": 337643.7
       },
       "ria": {
-        "rate": 3417.13,
+        "rate": 3441.58,
         "fee": 2.99,
-        "markup": 2.41,
-        "receiveAmount": 331495.98
+        "markup": 1.71,
+        "receiveAmount": 333867.87
       },
       "boss-money": {
         "rate": 3454.86,
         "fee": 1.99,
-        "markup": -0.74,
+        "markup": 1.13,
         "receiveAmount": 338611.22
       },
       "xoom": {
@@ -17799,14 +17799,14 @@
       "worldremit": {
         "rate": 3449.72,
         "fee": 1.99,
-        "markup": -0.59,
+        "markup": 1.28,
         "receiveAmount": 338106.92
       },
       "xe": {
-        "rate": 3342.72,
+        "rate": 3457.63,
         "fee": 0.99,
-        "markup": 2.53,
-        "receiveAmount": 330962.71
+        "markup": 1.06,
+        "receiveAmount": 342339.55
       },
       "remitly": {
         "rate": 3377.31,
@@ -17831,6 +17831,12 @@
         "fee": 3.29,
         "markup": 0.39,
         "receiveAmount": 337289.66
+      },
+      "paysend": {
+        "rate": 3480.08,
+        "fee": 0,
+        "markup": 0.41,
+        "receiveAmount": 348007.51
       }
     }
   }

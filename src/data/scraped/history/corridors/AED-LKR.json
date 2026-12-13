@@ -6243,6 +6243,24 @@
         "fee": 0,
         "markup": 0.77,
         "receiveAmount": 8995
+      },
+      "skrill": {
+        "rate": 86.2281,
+        "fee": 0,
+        "markup": 4.86,
+        "receiveAmount": 8622.81
+      },
+      "paysend": {
+        "rate": 88.9484,
+        "fee": 9,
+        "markup": 1.86,
+        "receiveAmount": 8094.3
+      },
+      "wise": {
+        "rate": 90.5336,
+        "fee": 9.76,
+        "markup": 0.11,
+        "receiveAmount": 8169.75
       }
     }
   }
