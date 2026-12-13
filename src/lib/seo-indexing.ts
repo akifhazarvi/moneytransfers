@@ -108,7 +108,7 @@ import indexableRoutes from "@/data/scraped/indexable-routes.json";
 import { RANKING_CORRIDOR_SLUGS } from "./ranking-corridors";
 import { REVIEWED_INDEXABLE_ROUTES } from "@/data/reviewed-indexable-routes";
 import { FOOTER_IBAN_LINKS, FOOTER_SWIFT_LINKS } from "@/data/footer-reference-links";
-import { BING_DEMAND_ROUTES, GOOGLE_HIDDEN_PREFIXES, GOOGLE_HIDDEN_ROUTES, GOOGLE_RELEASED_ROUTES, GOOGLE_WITHDRAWN_ROUTES } from "@/data/search-engine-routes";
+import { BING_CLOSED_ROUTES, BING_DEMAND_ROUTES, GOOGLE_HIDDEN_PREFIXES, GOOGLE_HIDDEN_ROUTES, GOOGLE_RELEASED_ROUTES, GOOGLE_WITHDRAWN_ROUTES } from "@/data/search-engine-routes";
 
 /**
  * 2026-09-26: the IBAN and SWIFT pages the footer links on every page.
@@ -247,6 +247,8 @@ export function googleIndexable(pathname: string): boolean {
 /** Index candidate for Bing and every engine that reads the generic robots tag. */
 export function bingIndexable(pathname: string): boolean {
   const path = cleanPath(pathname);
+  // A pruning decision (BING_PRUNE_TEST, 2026-12-13) closes a page to every engine.
+  if (BING_CLOSED_ROUTES.has(path)) return false;
   // A page withdrawn from Google stays open to Bing (round-4 brief §0.1: "Keep
   // them in sitemap.xml, with the general meta robots set to index, follow").
   return routeIsIndexable(path) || BING_DEMAND_ROUTES.has(path) || GOOGLE_WITHDRAWN_ROUTES.has(path);

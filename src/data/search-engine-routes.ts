@@ -322,6 +322,158 @@ export const BING_NEW_PAGES: readonly string[] = [
   "/developers", // 2026-11-15: Data API docs, live demo, waitlist; Google: release batch 4 the same day
 ];
 
+/**
+ * Bing pruning test — owner "do all", 2026-12-13 (Bing readout of that day).
+ *
+ * BING_DEMAND_WAVE_4 opened 102 generic-noindex pages to Bing on 2026-11-11.
+ * Bing crawled 86 of them by Dec 13 and showed them 11 times in four weeks,
+ * while the rest of the site fell from 115 to 58 Bing clicks a week and Bing's
+ * index of the site fell 2,784 → 1,152 (Oct 13 → Dec 11). The 18 thinnest
+ * /companies pages (305–426 words, providers and banks we do not review) sit
+ * in the same place. Bing's webmaster guidelines name thin and duplicate pages
+ * as a site-level quality signal.
+ *
+ * The test closes half of those pages to Bing (generic noindex, out of
+ * sitemap.xml; they still render, and the /companies hub still links its
+ * cards) and leaves the other half open: a staged rollout that also shows
+ * whether the open half earns anything. Split by a stable hash within each
+ * family; kept out of it: the four substantive reviews in wave 4 (PayPal,
+ * Revolut, TorFX, Regency FX), ranking-rescue corridors, Google release
+ * batches, and the two pages with any Bing click since Oct 15
+ * (/send-money/germany-to-india, /companies/skyremit).
+ *
+ * Judge on 2027-01-10: site-wide Bing clicks and impressions against the
+ * Nov 16–Dec 13 trend (~70 clicks/wk, falling), and the open half's own
+ * impressions. Rest of the site steadier or up → close the open half too.
+ * Site down faster than the trend → reopen the closed half. Never edit the
+ * lists in place; record the decision as a new entry.
+ */
+export const BING_PRUNE_TEST = {
+  started: "2026-12-13",
+  judgeOn: "2027-01-10",
+  closed: [
+    "/alternatives/paypal",
+    "/alternatives/remitly",
+    "/alternatives/western-union",
+    "/alternatives/worldremit",
+    "/companies/currencies-direct",
+    "/companies/currencyfair",
+    "/companies/deutsche-bank",
+    "/companies/gme-remit",
+    "/companies/mukuru",
+    "/companies/panda-remit",
+    "/companies/scotiabank",
+    "/companies/singx",
+    "/companies/united-overseas-bank",
+    "/compare/chase-vs-hsbc",
+    "/compare/chase-vs-wells-fargo",
+    "/compare/lloyds-vs-nationwide",
+    "/compare/moneygram-vs-worldremit",
+    "/compare/ofx-vs-moneygram",
+    "/compare/paypal-vs-moneygram",
+    "/compare/remitly-vs-worldremit",
+    "/send-money/australia-to-china",
+    "/send-money/australia-to-france",
+    "/send-money/australia-to-india",
+    "/send-money/canada-to-philippines",
+    "/send-money/denmark-to-malaysia",
+    "/send-money/germany-to-malaysia",
+    "/send-money/germany-to-ukraine",
+    "/send-money/italy-to-brazil",
+    "/send-money/new-zealand-to-uk",
+    "/send-money/norway-to-philippines",
+    "/send-money/saudi-arabia-to-bangladesh",
+    "/send-money/send-money-to-australia",
+    "/send-money/send-money-to-canada",
+    "/send-money/send-money-to-chile",
+    "/send-money/send-money-to-china",
+    "/send-money/send-money-to-costa-rica",
+    "/send-money/send-money-to-france",
+    "/send-money/send-money-to-gambia",
+    "/send-money/send-money-to-georgia",
+    "/send-money/send-money-to-germany",
+    "/send-money/send-money-to-ghana",
+    "/send-money/send-money-to-hong-kong",
+    "/send-money/send-money-to-japan",
+    "/send-money/send-money-to-madagascar",
+    "/send-money/send-money-to-malaysia",
+    "/send-money/send-money-to-peru",
+    "/send-money/send-money-to-senegal",
+    "/send-money/send-money-to-singapore",
+    "/send-money/send-money-to-tanzania",
+    "/send-money/send-money-to-thailand",
+    "/send-money/send-money-to-uzbekistan",
+    "/send-money/send-money-to-vietnam",
+    "/send-money/uk-to-china",
+    "/send-money/uk-to-egypt",
+    "/send-money/uk-to-france",
+    "/send-money/uk-to-kenya",
+    "/send-money/usa-to-kenya",
+    "/send-money/usa-to-sri-lanka",
+  ] as readonly string[],
+  open: [
+    "/alternatives/moneygram",
+    "/alternatives/revolut",
+    "/alternatives/wise",
+    "/alternatives/xoom",
+    "/companies/bank-of-america",
+    "/companies/boss-money",
+    "/companies/dahabshiil",
+    "/companies/koho",
+    "/companies/monese",
+    "/companies/paysend",
+    "/companies/sbi",
+    "/companies/skrill",
+    "/compare/moneygram-vs-taptap-send",
+    "/compare/paypal-vs-xoom",
+    "/compare/remitly-vs-xe",
+    "/compare/remitly-vs-xoom",
+    "/compare/western-union-vs-bank-of-america",
+    "/compare/wise-vs-xe",
+    "/send-money/austria-to-cameroon",
+    "/send-money/bahrain-to-india",
+    "/send-money/china-to-canada",
+    "/send-money/denmark-to-colombia",
+    "/send-money/denmark-to-france",
+    "/send-money/germany-to-nigeria",
+    "/send-money/india-to-singapore",
+    "/send-money/ireland-to-bangladesh",
+    "/send-money/new-zealand-to-australia",
+    "/send-money/portugal-to-bangladesh",
+    "/send-money/send-money-to-argentina",
+    "/send-money/send-money-to-bangladesh",
+    "/send-money/send-money-to-czech-republic",
+    "/send-money/send-money-to-haiti",
+    "/send-money/send-money-to-israel",
+    "/send-money/send-money-to-kazakhstan",
+    "/send-money/send-money-to-kenya",
+    "/send-money/send-money-to-mozambique",
+    "/send-money/send-money-to-nepal",
+    "/send-money/send-money-to-new-zealand",
+    "/send-money/send-money-to-paraguay",
+    "/send-money/send-money-to-poland",
+    "/send-money/send-money-to-rwanda",
+    "/send-money/send-money-to-south-africa",
+    "/send-money/send-money-to-south-korea",
+    "/send-money/send-money-to-spain",
+    "/send-money/send-money-to-sri-lanka",
+    "/send-money/send-money-to-uganda",
+    "/send-money/send-money-to-ukraine",
+    "/send-money/send-money-to-uruguay",
+    "/send-money/uk-to-bangladesh",
+    "/send-money/uk-to-mexico",
+    "/send-money/uk-to-zimbabwe",
+    "/send-money/usa-to-bangladesh",
+    "/send-money/usa-to-nigeria",
+    "/send-money/usa-to-uae",
+    "/send-money/usa-to-uk",
+    "/send-money/usa-to-vietnam",
+  ] as readonly string[],
+};
+
+/** Pages closed to Bing (and every engine) by a pruning decision; bingIndexable() reads it first. */
+export const BING_CLOSED_ROUTES: ReadonlySet<string> = new Set<string>(BING_PRUNE_TEST.closed);
+
 export const BING_DEMAND_ROUTES: ReadonlySet<string> = new Set<string>([
   ...BING_DEMAND_WAVE_1,
   ...BING_DEMAND_WAVE_2,

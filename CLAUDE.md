@@ -102,6 +102,13 @@ what enforces it. Where a rule is not automated, it says how to check it.
    citations while closed. A new rendered page joins Bing by default; the
    evidence and duplication procedure above now gates Google only. Still
    closed to every engine: unlaunched pages (`/tools/fee-impact`), 410s, 301s.
+   **Pruning test, owner 2026-12-13:** Bing crawled 86 of the 102 wave-4 pages
+   and showed them 11 times in four weeks while its index of the site halved,
+   so `BING_PRUNE_TEST` closes half of them plus half of the 18 thinnest
+   /companies pages (generic noindex via `BING_CLOSED_ROUTES`, read first by
+   `bingIndexable()`); the other half stays open. Judge 2027-01-10 against the
+   site-wide Bing trend; record the outcome as a new entry, never by editing
+   the lists.
    *Not automated* — the procedure is the check.
 4. **A heading names its page; a widget has no heading.** No H2 may appear on
    10+ indexable pages. Template headings take the subject
