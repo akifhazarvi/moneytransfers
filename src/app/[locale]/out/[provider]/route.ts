@@ -37,6 +37,7 @@ export async function GET(
   const amount = Number.isFinite(amountParam) && amountParam > 0 ? amountParam : undefined;
   const src = searchParams.get("src") || undefined;
   const page = searchParams.get("page") || undefined; // provider page to land on (validated in affiliate.ts)
+  const site = searchParams.get("site") || undefined; // which of the provider's sites that page is on (validated in affiliate.ts)
   const aiSrc = searchParams.get("ai_src") || undefined;
   const referer = request.headers.get("referer") || "";
   const userAgent = request.headers.get("user-agent") || "";
@@ -132,6 +133,7 @@ export async function GET(
     corridor,
     source,
     page,
+    site,
   });
 
   const redirect = NextResponse.redirect(url, {

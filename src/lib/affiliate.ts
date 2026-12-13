@@ -14,6 +14,7 @@ export interface AffiliateParams {
   corridor?: string; // e.g. "USD-INR" — stamped as smc_corridor
   source?: string;   // originating surface — stamped as utm_content
   page?: string;     // a path on the provider's own site to land on (/go?page=); see PROVIDER_SITES
+  site?: string;     // which of the provider's sites that path is on (/go?site=), e.g. "help"; "" = its main site
 }
 
 // ── Links to a provider's own pages ─────────────────────────────────────────
@@ -31,27 +32,64 @@ export interface AffiliateParams {
 // Only providers whose affiliate link can deep-link to an arbitrary page on
 // their site belong here (Impact's `u=` parameter can; Partnerize's
 // /destination: can too, but Wise and Instarem are not wired yet).
+//
+// TapTap Send (owner, 2026-12-13: "making sure all AI agents [reading] our
+// links for taptap have our referral link"): its referral is the
+// `ref=sendmoneycompare` parameter, which rides on whichever page we land the
+// reader on. Its country pages, licence page, business site and help centre
+// were cited as plain links (34 anchors on 18 pages, plus the Sponsored
+// business button), so neither a reader nor an AI agent reading the page got
+// a link that carries the referral.
 export const PROVIDER_SITES: Record<string, string> = {
   "remitly.com": "remitly",
   "www.remitly.com": "remitly",
+  "taptapsend.com": "taptap-send",
+  "www.taptapsend.com": "taptap-send",
+  "business.taptapsend.com": "taptap-send",
+  "help.taptapsend.com": "taptap-send",
+  "support.taptapsend.com": "taptap-send",
 };
 
-// A page path we will hand to the provider: lowercase path segments only, no
-// query, fragment or host — the host is fixed below, so this is never an open
-// redirect. "/us/en/landing/remitly-card", "/gb/en/home/agreement", "/us/en/".
-const PROVIDER_PAGE_PATH = /^\/[a-z]{2}\/[a-z]{2}(?:\/[a-z0-9-]+)*\/?$/;
+// Where a provider's pages may land: its sites (by /go?site= label; "" is the
+// main site) and the page paths we will hand it. Paths are lowercase segments
+// only, no query, fragment or host, and the host comes from this table, so a
+// /go link is never an open redirect.
+const PROVIDER_PAGES: Record<string, { sites: Record<string, string>; path: RegExp }> = {
+  // "/us/en/landing/remitly-card", "/gb/en/home/agreement", "/us/en/".
+  remitly: { sites: { "": "www.remitly.com" }, path: /^\/[a-z]{2}\/[a-z]{2}(?:\/[a-z0-9-]+)*\/?$/ },
+  // "/en/send-money-to/india", "/licenses", help "/en/fees-and-pricing/…".
+  "taptap-send": {
+    sites: { "": "www.taptapsend.com", business: "business.taptapsend.com", help: "help.taptapsend.com", support: "support.taptapsend.com" },
+    path: /^(?:\/[a-z0-9-]+)+\/?$/,
+  },
+};
 
-function providerPageUrl(slug: string, page: string | undefined): string | null {
-  if (!page || !PROVIDER_PAGE_PATH.test(page)) return null;
-  if (slug === "remitly") return `https://www.remitly.com${page}`;
-  return null;
+/** The /go?site= label for a hostname in PROVIDER_SITES ("" = the main site, apex or www). */
+function providerSiteLabel(slug: string, hostname: string): string | null {
+  const sites = PROVIDER_PAGES[slug]?.sites;
+  if (!sites) return null;
+  const main = sites[""];
+  if (hostname === main || hostname === main.replace(/^www\./, "")) return "";
+  const label = Object.keys(sites).find((k) => sites[k] === hostname);
+  return label ?? null;
+}
+
+/** The provider page a /go?page=&site= pair names, or null when it is not one we allow. */
+function providerPageUrl(slug: string, page: string | undefined, site = ""): string | null {
+  const rule = PROVIDER_PAGES[slug];
+  const host = rule?.sites[site];
+  if (!host) return null;
+  // A sub-site's front page ("https://business.taptapsend.com/") has no path.
+  if (!page) return site ? `https://${host}/` : null;
+  if (!rule.path.test(page)) return null;
+  return `https://${host}${page}`;
 }
 
 /**
- * The tracked href for a link to a provider's own site: /go/<slug>?page=<path>
- * (+ src). Null when the URL is not on a site in PROVIDER_SITES, or its path is
- * not one we can deep-link (the caller keeps the plain URL, and
- * check:link-eligibility reports it).
+ * The tracked href for a link to a provider's own site:
+ * /go/<slug>?page=<path>&site=<label> (+ src). Null when the URL is not on a
+ * site in PROVIDER_SITES, or its path is not one we can deep-link (the caller
+ * keeps the plain URL, and check:link-eligibility reports it).
  */
 export function trackedProviderHref(url: string | null | undefined, src = "content_link"): string | null {
   if (!url) return null;
@@ -61,12 +99,16 @@ export function trackedProviderHref(url: string | null | undefined, src = "conte
   } catch {
     return null;
   }
-  const slug = PROVIDER_SITES[u.hostname.toLowerCase()];
+  const hostname = u.hostname.toLowerCase();
+  const slug = PROVIDER_SITES[hostname];
   if (!slug || u.protocol !== "https:") return null;
+  const site = providerSiteLabel(slug, hostname);
+  if (site === null) return null;
   const page = u.pathname === "/" ? "" : u.pathname;
-  if (page && !providerPageUrl(slug, page)) return null;
+  if ((page || site) && !providerPageUrl(slug, page, site)) return null;
   const qs = new URLSearchParams();
   if (page) qs.set("page", page);
+  if (site) qs.set("site", site);
   qs.set("src", src);
   return `/go/${slug}?${qs.toString()}`;
 }
@@ -589,7 +631,28 @@ export function getAffiliateUrl(
     return appendClickref(appendUtms(url, params?.clickId, { corridor: params?.corridor, amount: params?.sourceAmount, source: params?.source, from: params?.sourceCurrency, to: params?.targetCurrency }), params?.clickref);
   }
 
-  return appendClickref(appendUtms(url, params?.clickId, { corridor: params?.corridor, amount: params?.sourceAmount, source: params?.source, from: params?.sourceCurrency, to: params?.targetCurrency }), params?.clickref);
+  // A ref-parameter partner (TapTap Send) linked to one of its own pages: that
+  // page, carrying the same ref parameter its homepage link carries.
+  const deep = providerSlug === "taptap-send" ? providerPageUrl(providerSlug, params?.page, params?.site) : null;
+  const target = deep ? withQueryOf(url, deep) : url;
+
+  return appendClickref(appendUtms(target, params?.clickId, { corridor: params?.corridor, amount: params?.sourceAmount, source: params?.source, from: params?.sourceCurrency, to: params?.targetCurrency }), params?.clickref);
+}
+
+/**
+ * A provider's website as we publish it in machine-readable data (JSON-LD
+ * `url`): for a ref-parameter partner (TapTap Send) its referral link, so an
+ * AI agent that takes the provider's URL from our page keeps our referral.
+ */
+export function publishedProviderWebsite(slug: string, website: string, source: string): string {
+  return slug === "taptap-send" ? getAffiliateUrl(slug, { source }) : website;
+}
+
+/** `page` with every query parameter of `link` (TapTap's `ref=sendmoneycompare`). */
+function withQueryOf(link: string, page: string): string {
+  const u = new URL(page);
+  for (const [k, v] of new URL(link).searchParams) u.searchParams.set(k, v);
+  return u.toString();
 }
 
 export function getGoUrl(providerSlug: string, params?: AffiliateParams): string {

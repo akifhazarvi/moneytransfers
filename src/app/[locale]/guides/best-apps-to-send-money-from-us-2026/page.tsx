@@ -11,6 +11,7 @@ import corridorLeaders from "@/data/scraped/corridor-leaders.json";
 import trustpilotRatings from "@/data/scraped/trustpilot-ratings.json";
 import ProviderLink from "@/components/ProviderLink";
 import { getGoUrl } from "@/lib/affiliate";
+import { trackedProviderLinkProps } from "@/lib/link-eligibility";
 import { companyPageRenders } from "@/lib/company-route";
 import { MEASURED_MARKUPS } from "@/lib/remittance-cost-index";
 import { generateQuotes } from "@/lib/quotes-engine";
@@ -676,7 +677,7 @@ export default async function BestAppsFromUSPage({
             {TAPTAP_SPEED_SOURCES.map((src, i) => (
               <span key={src.href}>
                 {i > 0 && "; "}
-                <a href={src.href} target="_blank" rel="noopener noreferrer nofollow" className="text-[var(--color-primary)] hover:underline">{src.label}</a>
+                <a {...(trackedProviderLinkProps(src.href, "guide_sources") ?? { href: src.href, target: "_blank", rel: "noopener noreferrer nofollow" })} className="text-[var(--color-primary)] hover:underline">{src.label}</a>
               </span>
             ))}
             . Markups are medians across every quote we hold for each app.

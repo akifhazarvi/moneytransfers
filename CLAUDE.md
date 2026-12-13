@@ -259,11 +259,17 @@ what enforces it. Where a rule is not automated, it says how to check it.
     `affiliateRel()`). **A link to a provider's own site goes through `/go`**
     (owner, 2026-11-15): a plain `https://www.remitly.com/…` citation sent
     Remitly readers with no Impact click and, under `noreferrer`, no referrer.
-    For every site in `PROVIDER_SITES` (affiliate.ts; Remitly so far)
-    `gateBodyLinks()` rewrites the anchor to `/go/<slug>?page=<path>`, which
-    counts the click and deep-links through the affiliate link (Impact `u=`);
+    For every site in `PROVIDER_SITES` (affiliate.ts; Remitly, and TapTap Send
+    since 2026-12-13 incl. its business/help/support sites)
+    `gateBodyLinks()` rewrites the anchor to `/go/<slug>?page=<path>`
+    (`&site=<label>` for a sub-site), which counts the click and deep-links
+    through the affiliate link (Remitly: Impact `u=`; TapTap: its
+    `ref=sendmoneycompare` on the cited page itself);
     JSX source lists use `trackedProviderLinkProps()`. Write the provider's
     real URL in content (check:sources still verifies it); the build tags it.
+    TapTap's JSON-LD `url` is its referral link too (`publishedProviderWebsite()`,
+    owner 2026-12-13: every TapTap link an AI agent reads from us carries our
+    referral).
     **Bing-only pages may link each other** (owner decision
     2026-11-15, Bing readout): a page in sitemap.xml but not
     sitemap-google.xml may link any other such page, so the ~350 Bing-only

@@ -2,7 +2,7 @@
  * Every internal link points at a Google-eligible page; every affiliate link
  * is `nofollow sponsored`; no link goes straight to a provider site that has a
  * tracked route (PROVIDER_SITES in affiliate.ts: remitly.com → /go/remitly?page=,
- * 2026-11-15). Checked against the built HTML.
+ * 2026-11-15; taptapsend.com and its sub-sites → /go/taptap-send?page=&site=, 2026-12-13). Checked against the built HTML.
  *
  * WHY (round-3 freelance brief, 2026-10-08)
  * §5.1/5.2: the October 8 link crawl found 5,389 in-content links and 103 menu

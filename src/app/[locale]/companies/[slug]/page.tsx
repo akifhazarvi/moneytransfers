@@ -21,7 +21,7 @@ import RatingBadge from "@/components/RatingBadge";
 import ComparisonWidget from "@/components/ComparisonWidget";
 import CrossLinks from "@/components/CrossLinks";
 import { ScrollTracker } from "@/components/ScrollTracker";
-import { getGoUrl } from "@/lib/affiliate";
+import { getGoUrl, publishedProviderWebsite } from "@/lib/affiliate";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { trustpilotIndex } from "@/lib/unified-quotes";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
@@ -633,7 +633,7 @@ function DefaultReview({
         // id; without it declared here the reference resolved to nothing and
         // both pages shipped full duplicate entities.
         "@id": `https://sendmoneycompare.com/companies/${slug}#financialservice`,
-        name: provider.name, description: provider.description, url: provider.website,
+        name: provider.name, description: provider.description, url: publishedProviderWebsite(provider.slug, provider.website, "structured_data"),
         // Trustpilot ratings remain attributed in the visible review. Google's
         // review-snippet guidelines exclude ratings sourced from other sites.
         ...(postalAddress(provider.headquarters) && { address: postalAddress(provider.headquarters) }),
