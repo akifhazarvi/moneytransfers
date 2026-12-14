@@ -18,6 +18,12 @@
 # So a data commit is skipped ONLY when we can prove production already
 # deployed one today: the last deployment's commit (VERCEL_GIT_PREVIOUS_SHA)
 # must be in the clone and dated today in UTC. Anything uncertain builds.
+#
+# A redeploy does not get past this script: Vercel runs it inside every build,
+# `vercel redeploy` included (2026-12-14: a forced redeploy of the data commit
+# carrying TapTap's first partner-API quotes since Nov 18 was canceled like the
+# push). To publish data the same UTC day, push a code commit on top of it;
+# otherwise the first data commit after 00:00 UTC deploys it.
 
 PREV="$VERCEL_GIT_PREVIOUS_SHA"
 
