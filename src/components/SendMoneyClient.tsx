@@ -16,6 +16,7 @@ import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import CurrencyPicker from "@/components/CurrencyPicker";
 import CryptoRailSectionClient from "@/components/CryptoRailSectionClient";
 import { currencies, providers, getProviderName, type TransferQuote } from "@/data/providers";
+import { FEE_NOT_PUBLISHED } from "@/lib/unranked-quotes";
 import { fetchQuotes } from "@/lib/fetch-quotes";
 import { APPLY_SEARCH_EVENT, rememberSearch, type SearchPick } from "@/lib/last-search";
 import type { RateInsight, ProviderInsight } from "@/lib/rate-history-types";
@@ -294,7 +295,7 @@ function SendMoneyContent() {
     if (!routeReady) return;
     const controller = new AbortController();
     queueMicrotask(() => { if (!controller.signal.aborted) setQuotesLoading(true); });
-    fetchQuotes(amount, fromCurrency, toCurrency, controller.signal, rates).then(
+    fetchQuotes(amount, fromCurrency, toCurrency, controller.signal, rates, { rateOnly: true }).then(
       (q) => {
         if (controller.signal.aborted) return;
         setQuotes(q);
@@ -403,9 +404,10 @@ function SendMoneyContent() {
     if (feeFilter) {
       result = result.filter((q) => {
         switch (feeFilter) {
-          case "free": return q.fee === 0;
-          case "under-5": return q.fee < 5;
-          case "under-10": return q.fee < 10;
+          // A rate-only row's fee is unknown, not 0: no fee filter matches it.
+          case "free": return q.fee === 0 && !q.feeUnknown;
+          case "under-5": return q.fee < 5 && !q.feeUnknown;
+          case "under-10": return q.fee < 10 && !q.feeUnknown;
           default: return true;
         }
       });
@@ -452,7 +454,8 @@ function SendMoneyContent() {
 
     // Sort
     const sorted = [...result];
-    if (sortBy === "fee") sorted.sort((a, b) => a.fee - b.fee);
+    // An unknown fee (rate-only row) is not a low one: it sorts last.
+    if (sortBy === "fee") sorted.sort((a, b) => Number(!!a.feeUnknown) - Number(!!b.feeUnknown) || a.fee - b.fee);
     else if (sortBy === "rating") sorted.sort((a, b) => b.rating - a.rating);
     else if (sortBy === "deals") {
       sorted.sort((a, b) => {
@@ -738,7 +741,9 @@ function SendMoneyContent() {
             buttonClassName="flex w-full items-center justify-center gap-1.5 rounded-xl border border-[var(--color-outline)] bg-[var(--color-surface)] py-3 text-sm font-medium text-[var(--color-primary)] hover:bg-[var(--color-primary-surface)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-primary)]"
           >
             {(() => {
-              const worstReceive = filteredQuotes[filteredQuotes.length - 1]?.receiveAmount ?? 0;
+              // A rate-only row's amount is before any fee: never the yardstick.
+              const priced = filteredQuotes.filter((q) => !q.feeUnknown);
+              const worstReceive = priced[priced.length - 1]?.receiveAmount ?? 0;
               // Only meaningful under the default "Best value" order, which is
               // the one rankQuotes produces. An explicit sort (rate, fee, speed)
               // legitimately puts smaller payouts higher and needs no excuse.
@@ -756,7 +761,7 @@ function SendMoneyContent() {
                   onCompareToggle={toggleCompare}
                   compareDisabled={compareList.length >= 2}
                   midMarketRate={midMarketRate ?? undefined}
-                  extraReceiveVsWorst={index === 0 && filteredQuotes.length >= 2 ? quote.receiveAmount - worstReceive : undefined}
+                  extraReceiveVsWorst={index === 0 && priced.length >= 2 && !quote.feeUnknown ? quote.receiveAmount - worstReceive : undefined}
                   providerInsight={providerInsights[quote.providerSlug] ?? null}
                   sparklineData={insight?.sparklines[quote.providerSlug]}
                   tiedAhead={tiedMarks.has(quote.providerSlug)}
@@ -856,7 +861,8 @@ function SendMoneyContent() {
             label: "Recipient gets",
             a: `${receiveCurrency?.symbol}${quoteA.receiveAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`,
             b: `${receiveCurrency?.symbol}${quoteB.receiveAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`,
-            winner: quoteA.receiveAmount > quoteB.receiveAmount ? "a" : quoteA.receiveAmount < quoteB.receiveAmount ? "b" : "tie",
+            // A rate-only amount is before any fee: not comparable, no winner.
+            winner: quoteA.feeUnknown || quoteB.feeUnknown ? undefined : quoteA.receiveAmount > quoteB.receiveAmount ? "a" : quoteA.receiveAmount < quoteB.receiveAmount ? "b" : "tie",
           },
           {
             label: "Exchange rate",
@@ -866,9 +872,9 @@ function SendMoneyContent() {
           },
           {
             label: "Transfer fee",
-            a: quoteA.fee === 0 ? "Free" : `${sendCurrency?.symbol}${quoteA.fee.toFixed(2)}`,
-            b: quoteB.fee === 0 ? "Free" : `${sendCurrency?.symbol}${quoteB.fee.toFixed(2)}`,
-            winner: quoteA.fee < quoteB.fee ? "a" : quoteA.fee > quoteB.fee ? "b" : "tie",
+            a: quoteA.feeUnknown ? FEE_NOT_PUBLISHED : quoteA.fee === 0 ? "Free" : `${sendCurrency?.symbol}${quoteA.fee.toFixed(2)}`,
+            b: quoteB.feeUnknown ? FEE_NOT_PUBLISHED : quoteB.fee === 0 ? "Free" : `${sendCurrency?.symbol}${quoteB.fee.toFixed(2)}`,
+            winner: quoteA.feeUnknown || quoteB.feeUnknown ? undefined : quoteA.fee < quoteB.fee ? "a" : quoteA.fee > quoteB.fee ? "b" : "tie",
           },
           {
             label: "Speed",

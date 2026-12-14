@@ -18,13 +18,16 @@ export async function fetchQuotes(
   from: string,
   to: string,
   signal?: AbortSignal,
-  liveRates?: Record<string, number>
+  liveRates?: Record<string, number>,
+  /** Also list rate-only rows (no published fee); the caller must print FEE_NOT_PUBLISHED for `feeUnknown`. */
+  opts?: { rateOnly?: boolean },
 ): Promise<TransferQuote[]> {
   try {
     let url = `/api/quotes?from=${encodeURIComponent(from)}&to=${encodeURIComponent(to)}&amount=${amount}`;
     const rFrom = liveRates?.[from];
     const rTo = liveRates?.[to];
     if (rFrom && rTo) url += `&rateFrom=${rFrom}&rateTo=${rTo}`;
+    if (opts?.rateOnly) url += "&rateOnly=1";
     const res = await fetch(url, { signal });
     if (!res.ok) return [];
     const data = await res.json();

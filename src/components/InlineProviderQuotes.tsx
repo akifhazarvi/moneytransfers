@@ -13,7 +13,7 @@ import { crossSellComparisonHref } from "@/lib/provider-cross-sell";
 import { getCorridorSlug } from "@/data/corridors";
 import { corridorPageRenders } from "@/lib/route-map";
 import { quoteFreshness } from "@/lib/quote-freshness";
-import { unrankedLabel } from "@/lib/unranked-quotes";
+import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 import { shortListRows } from "@/lib/comparison-cap";
 
 interface Props {
@@ -121,7 +121,7 @@ export default function InlineProviderQuotes({
                       this pair — SiteLiner counted each row as duplicate
                       text on 40–135 pages. Speed is the provider's own claim
                       and lives on its profile; the column is labelled once. */}
-                  <p>{q.isIndicative && !q.unranked ? "Fee confirmed by provider" : `Fee ${sendSymbol}${formatAmount(q.fee)}`}</p>
+                  <p>{q.feeUnknown ? FEE_NOT_PUBLISHED : q.isIndicative && !q.unranked ? "Fee confirmed by provider" : `Fee ${sendSymbol}${formatAmount(q.fee)}`}</p>
                 </div>
               </div>
               <div className="inline-quotes-payout">

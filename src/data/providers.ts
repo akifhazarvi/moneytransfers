@@ -50,8 +50,12 @@ export interface TransferQuote {
   /** Shown as collected but never ranked (isIndicative is set too, so every
    *  "best" surface skips it): above-market, implausible or stale. Renderers
    *  label it with unrankedLabel() (src/lib/unranked-quotes.ts) instead of
-   *  "indicative". */
-  unranked?: "above-market" | "implausible" | "stale";
+   *  "indicative". "rate-only": the source gives a rate and no fee. */
+  unranked?: "above-market" | "implausible" | "stale" | "rate-only";
+  /** The source publishes no fee: `fee` is a 0 placeholder and `receiveAmount`
+   *  is before any fee. Print FEE_NOT_PUBLISHED (unranked-quotes.ts) in a fee
+   *  cell, never "Free" / "No fee"; fee filters must not match it. */
+  feeUnknown?: boolean;
   /** True for unranked === "above-market" (kept for the token renderer). */
   aboveMarket?: boolean;
   /** How many percent better than mid-market an above-market row is (positive). */

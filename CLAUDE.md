@@ -950,7 +950,16 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   API, secret `REMITLY_PRICES_API_KEY`, for that same method), `scrape-pandaremit`, `scrape-skyremit`,
   `scrape-lemfi`, `scrape-remitroutes`, `scrape-gulf` (Gulf senders:
   Western Union SA/AE/KW/BH, e& money, Al Ansari — rate-only operators need a
-  published fee in `PUBLISHED_FEES` or they are not shown)
+  published fee in `PUBLISHED_FEES` or they are not shown), `scrape-nala`
+  (2026-12-14: NALA's public rate feed, its own rates plus its readings of
+  competitors' sites. **No fee**, and NALA publishes none, so every row is
+  `feePublished: false` → unranked `rate-only`, printed "Fee not published",
+  amount before any fee. `generateQuotes()` lists these rows only with
+  `{ rateOnly: true }`, which only /send-money, the corridor page's main list
+  and the converter pass; counts, guides, articles and the v1 APIs never see
+  them. Written to `nala-rates.json`, not `*-quotes.json`, so history and
+  leaders never count them. Once NALA's fees are known, add them in the
+  scraper and drop the flag for its own rows: they rank as tier 1)
 - **Cheerio**: `scrape-exiap` (JSON-LD); `scrape-ace` works but is disabled in CI
   (403 from datacenter IPs)
 - **Removed from CI:** `scrape-unplex` (2026-11-10). Runners were refused from

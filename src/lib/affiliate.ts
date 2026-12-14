@@ -313,6 +313,9 @@ const affiliateLinks: Record<string, string> = {
   // official site for the country its rows send from. Every one answered 200
   // to a GET on 2026-10-06 except where noted.
   lemfi: "https://lemfi.com/?ref=sendmoneycompare",
+  // NALA (2026-12-14): rate-only rows from its public rate feed
+  // (scripts/scrape-nala.ts). No commercial deal; its official site.
+  nala: "https://www.nala.com/?ref=sendmoneycompare",
   skyremit: "https://skyremit.cn/?ref=sendmoneycompare",
   "currency-solutions": "https://www.currencysolutions.com/?ref=sendmoneycompare",
   "hdfc-bank": "https://www.hdfc.bank.in/",

@@ -11,6 +11,10 @@
  *      BMO, NAB, Crédit Agricole, …) on corridors we thinly cover, gap-fill only.
  *      Crypto rails from the same source are handled separately in crypto-rails.ts.
  *
+ * Plus rate-only rows (NALA's feed: its own rates and its readings of
+ * competitors, no fee): never ranked, shown labelled where a provider has no
+ * priced quote on the route. See scripts/scrape-nala.ts.
+ *
  * Also loads XE mid-market rates and Trustpilot ratings.
  */
 
@@ -33,6 +37,7 @@ import lemfiQuotes from "@/data/scraped/lemfi-quotes.json";
 import unplexQuotes from "@/data/scraped/unplex-quotes.json";
 import remitroutesQuotes from "@/data/scraped/remitroutes-quotes.json";
 import gulfQuotes from "@/data/scraped/gulf-quotes.json";
+import nalaRates from "@/data/scraped/nala-rates.json";
 import xeRatesData from "@/data/scraped/xe-midmarket-rates.json";
 import trustpilotData from "@/data/scraped/trustpilot-ratings.json";
 
@@ -57,6 +62,10 @@ export interface NormalizedQuote {
   promoNote?: string;
   /** Set on rows in unrankedByCorridor: why the row is shown but not ranked. */
   unranked?: UnrankedReason;
+  /** The source gave a rate but no fee (`feePublished: false`): `fee` is a 0
+   * placeholder, `receiveAmount` is before any fee. Never ranked ("rate-only"),
+   * and every renderer prints "fee not published" instead of "free". */
+  feeUnknown?: boolean;
 }
 
 // --- Trustpilot ratings ---
@@ -261,6 +270,7 @@ function normalizeQuote(
     sourcePriority,
     dateCollected: typeof raw.dateCollected === "string" ? raw.dateCollected : undefined,
     ...(promoNote ? { promoNote } : {}),
+    ...(raw.feePublished === false ? { feeUnknown: true } : {}),
   };
 }
 
@@ -281,10 +291,13 @@ export const quarantineCounts: Record<string, number> = {};
  *   above-market  priced better than mid-market (quote-integrity beats-interbank)
  *   implausible   a fee or markup far outside any real price (fee-/markup-absurd)
  *   stale         more than 72h behind the freshest row (a scraper that stopped)
+ *   rate-only     a rate with no fee (feeUnknown): a rate is not a price until
+ *                 the fee is known, so it is never ranked (failure mode 13:
+ *                 a missing fee is never priced at 0)
  * Not kept, because they are not quotes: rows with no rate, and the
  * mid-rate placeholders a scraper wrote when the provider gave no quote.
  */
-export type UnrankedReason = "above-market" | "implausible" | "stale";
+export type UnrankedReason = "above-market" | "implausible" | "stale" | "rate-only";
 export const unrankedByCorridor: Record<string, NormalizedQuote[]> = {};
 
 function keepUnranked(q: NormalizedQuote, unranked: UnrankedReason): void {
@@ -345,6 +358,15 @@ function addQuotes(
       continue;
     }
 
+    // A rate without a fee is shown, labelled, never ranked: it cannot enter
+    // quotesByCorridor, which every leader, median and ranking reads.
+    if (q.feeUnknown) {
+      if (q.provider && !providerNames[q.providerSlug]) providerNames[q.providerSlug] = q.provider;
+      quarantineCounts["rate-only"] = (quarantineCounts["rate-only"] ?? 0) + 1;
+      keepUnranked(q, "rate-only");
+      continue;
+    }
+
     allProviderSlugs.add(q.providerSlug);
     if (q.provider && !providerNames[q.providerSlug]) {
       providerNames[q.providerSlug] = q.provider;
@@ -369,7 +391,7 @@ const ALL_SOURCE_ROWS: unknown[][] = [
   ofxQuotes, instaremQuotes, xoomQuotes, taptapsendQuotes, wiseDirectQuotes,
   aceQuotes, riaQuotes, remitlyQuotes, pandaremitQuotes, skyremitQuotes,
   lemfiQuotes, unplexQuotes, wiseComparisonQuotes, monitoQuotes, exiapQuotes,
-  remitroutesQuotes, gulfQuotes,
+  remitroutesQuotes, gulfQuotes, nalaRates,
 ] as unknown[][];
 const STALE_AFTER_MS = 72 * 3600_000;
 let freshestCollectedMs = 0;
@@ -433,6 +455,13 @@ addQuotes(exiapQuotes as unknown[], 4, "exiap");
 // first-party / Wise / Monito quote for a provider we already cover; it only
 // adds providers (mostly retail banks) on corridors we'd otherwise show thin.
 addQuotes(remitroutesQuotes as unknown[], 5, "remitroutes-bridge");
+
+// RATE-ONLY: NALA's public rate feed — NALA's own rates plus its readings of
+// competitors' sites — carries no fee (scripts/scrape-nala.ts). Every row is
+// feePublished:false, so addQuotes keeps it in unrankedByCorridor ("rate-only")
+// and it never enters a ranking; generateQuotes lists it only for a provider
+// with no priced quote on the route. The tier only orders it among unranked rows.
+addQuotes(nalaRates as unknown[], 6, "nala-api");
 
 // --- Deduplicate: for the same provider+corridor+amount, keep highest priority ---
 // A better tier wins UNLESS the other row is more than a day fresher. Tier order

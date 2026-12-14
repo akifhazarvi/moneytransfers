@@ -12,7 +12,7 @@ import TiedNote from "@/components/TiedNote";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
 import { trackProviderClicked } from "@/lib/analytics";
 import { providerLogo } from "@/lib/provider-logo";
-import { unrankedLabel } from "@/lib/unranked-quotes";
+import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 
 export default function HomeDynamicSection() {
   const { fromCurrency, toCurrency, amount } = useHomeSelection();
@@ -184,7 +184,7 @@ export default function HomeDynamicSection() {
                               {isBest && <span className="text-2xs text-white bg-[var(--color-success-fill)] px-1.5 py-0.5 rounded font-bold uppercase tracking-wide">Best</span>}
                             </p>
                             <p className="text-xs text-[var(--color-on-surface-variant)] mt-0.5">
-                              {q.fee === 0 ? <span className="text-[var(--color-success-dark)] font-medium">No transfer fee</span> : `${q.fee.toFixed(2)} ${fromCurrency} fee`}
+                              {q.feeUnknown ? FEE_NOT_PUBLISHED : q.fee === 0 ? <span className="text-[var(--color-success-dark)] font-medium">No transfer fee</span> : `${q.fee.toFixed(2)} ${fromCurrency} fee`}
                               {" · "}{q.transferSpeed}
                             </p>
                             {tiedAhead && <TiedNote rating={q.rating} />}
@@ -227,8 +227,8 @@ export default function HomeDynamicSection() {
                         <p className={`text-sm text-right tabular-nums ${q.isIndicative ? "text-[var(--color-on-surface-variant)]" : "text-[var(--color-on-surface)]"}`}>
                           {q.exchangeRate.toFixed(2)}{q.isIndicative && <span className="ml-0.5 text-2xs italic">{q.unranked ? unrankedLabel(q, "short").toLowerCase() : "est."}</span>}
                         </p>
-                        <p className={`text-sm text-right tabular-nums ${q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface)]"}`}>
-                          {q.fee.toFixed(2)}
+                        <p className={`text-sm text-right tabular-nums ${q.feeUnknown ? "text-[var(--color-on-surface-variant)]" : q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface)]"}`}>
+                          {q.feeUnknown ? "n/a" : q.fee.toFixed(2)}
                         </p>
                         <p className={`text-sm font-bold text-right tabular-nums ${isBest ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
                           {toSymbol}{q.receiveAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}

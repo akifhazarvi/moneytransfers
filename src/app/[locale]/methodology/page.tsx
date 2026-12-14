@@ -307,6 +307,16 @@ export default async function MethodologyPage({ params }: { params: Promise<{ lo
                   with current rates.
                 </p>
                 <p>
+                  <strong className="text-[var(--color-on-surface)]">A rate without a fee:</strong>{" "}
+                  Some sources publish an exchange rate but no transfer fee. NALA’s
+                  public rate feed is one: it lists NALA’s own rates and the rates
+                  NALA reads from other providers’ websites, and NALA shows its fee
+                  only in its app. A rate is not a price until the fee is known, so
+                  these rows are shown on the comparison with the fee marked as not
+                  published, the amount before any fee, and no rank. They appear only
+                  for a provider we hold no priced quote for on that route.
+                </p>
+                <p>
                   <strong className="text-[var(--color-on-surface)]">Promotional and first-transfer rates:</strong>{" "}
                   Some providers offer a significantly better rate for a new
                   customer&apos;s first transfer, or for a limited promotional

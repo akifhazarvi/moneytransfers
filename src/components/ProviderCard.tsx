@@ -13,7 +13,7 @@ import { providerLogo } from "@/lib/provider-logo";
 import { companyPageRenders } from "@/lib/company-route";
 import ProviderLink from "@/components/ProviderLink";
 import TiedNote from "@/components/TiedNote";
-import { unrankedLabel } from "@/lib/unranked-quotes";
+import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 
 interface Props {
   quote: TransferQuote;
@@ -47,7 +47,7 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
   const detailsId = useId();
   const provider = providers.find(p => p.slug === quote.providerSlug);
   const name = provider?.name || getProviderName(quote.providerSlug);
-  const fee = quote.fee === 0 ? "No transfer fee" : `${sendCurrencySymbol}${quote.fee.toFixed(2)}`;
+  const fee = quote.feeUnknown ? FEE_NOT_PUBLISHED : quote.fee === 0 ? "No transfer fee" : `${sendCurrencySymbol}${quote.fee.toFixed(2)}`;
   const href = getGoUrl(quote.providerSlug, {
     sourceCurrency: quote.sendCurrency, targetCurrency: quote.receiveCurrency,
     sourceAmount: quote.sendAmount, clickref: "results",

@@ -55,9 +55,13 @@ export async function GET(req: Request) {
       ? { [from]: rateFrom, [tos[0]]: rateTo }
       : undefined;
 
+  // rateOnly=1: also list rows with a rate but no published fee (NALA's feed),
+  // for the lists that print "Fee not published" (see generateQuotes).
+  const rateOnly = searchParams.get("rateOnly") === "1";
+
   // Single-corridor form: return a flat list (the common case).
   if (tos.length === 1) {
-    return NextResponse.json({ quotes: generateQuotes(amount, from, tos[0], liveRates) });
+    return NextResponse.json({ quotes: generateQuotes(amount, from, tos[0], liveRates, { rateOnly }) });
   }
 
   // Multi-corridor form: keyed by corridor so the client can match each one.

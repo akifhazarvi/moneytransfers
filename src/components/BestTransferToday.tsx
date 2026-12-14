@@ -3,7 +3,7 @@ import { getProviderName, providers } from "@/data/providers";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { getTranslations } from "next-intl/server";
 import { providerLogo } from "@/lib/provider-logo";
-import { unrankedLabel } from "@/lib/unranked-quotes";
+import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 
 interface BestTransferTodayProps {
   // Required so getTranslations reads the locale from params, not headers() —
@@ -121,8 +121,8 @@ export default async function BestTransferToday({
 
               {/* Fee — for account-managed FX brokers the fee is genuinely £0
                   (all cost is in the rate spread), so show "Free" honestly. */}
-              <p className={`text-2sm sm:text-sm text-right tabular-nums ${q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface)]"}`}>
-                {q.fee === 0 ? t("free") : `$${q.fee.toFixed(2)}`}
+              <p className={`text-2sm sm:text-sm text-right tabular-nums ${q.feeUnknown ? "text-[var(--color-on-surface-variant)]" : q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface)]"}`}>
+                {q.feeUnknown ? FEE_NOT_PUBLISHED : q.fee === 0 ? t("free") : `$${q.fee.toFixed(2)}`}
               </p>
 
               {/* Recipient gets */}

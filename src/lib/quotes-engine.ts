@@ -122,8 +122,17 @@ export function generateQuotes(
   amount: number,
   fromCurrency: string,
   toCurrency: string,
-  liveRates?: Record<string, number>
+  liveRates?: Record<string, number>,
+  /**
+   * rateOnly: also list rows that carry a rate but no fee (NALA's feed,
+   * `feeUnknown`), unranked and labelled. Opt-in, so only the comparison lists
+   * that print "Fee not published" for them (/send-money, the corridor page's
+   * main list, the converter) show them: every count, "deep enough" test,
+   * article, API and study keeps reading the same rows as before.
+   */
+  opts?: { rateOnly?: boolean },
 ): TransferQuote[] {
+  const rateOnly = opts?.rateOnly === true;
   const corridorKey = `${fromCurrency}_${toCurrency}`;
   const corridorQuotes = quotesByCorridor[corridorKey];
 
@@ -176,13 +185,13 @@ export function generateQuotes(
     // pinned at mid-market and would otherwise win on receiveAmount and
     // claim the "Best Deal" badge.
     const indicative = buildIndicativeQuotes(amount, fromCurrency, toCurrency, baseRate);
-    const unranked = unrankedQuotes(amount, fromCurrency, toCurrency, baseRate, new Set(providerQuoteMap.keys()));
+    const unranked = unrankedQuotes(amount, fromCurrency, toCurrency, baseRate, new Set(providerQuoteMap.keys()), rateOnly);
     return [...rankQuotes(listable(quotes)), ...listable(unranked), ...listable(indicative)];
   }
 
   // No scraped data for this corridor — still surface indicative-only quotes
   return listable([
-    ...unrankedQuotes(amount, fromCurrency, toCurrency, baseRate, new Set()),
+    ...unrankedQuotes(amount, fromCurrency, toCurrency, baseRate, new Set(), rateOnly),
     ...buildIndicativeQuotes(amount, fromCurrency, toCurrency, baseRate),
   ]);
 }
@@ -268,7 +277,9 @@ function indicativeMarkup(fromCurrency: string, toCurrency: string): number {
  * "best", leader, badge and savings surface — all of which skip indicative
  * rows — leaves them out, the same as the broker estimates.
  */
-const UNRANKED_CAUTION: UnrankedReason[] = ["implausible", "stale", "above-market"];
+// "rate-only" last: a provider shows its rate-only reading only when it has no
+// other unranked row on the route.
+const UNRANKED_CAUTION: UnrankedReason[] = ["implausible", "stale", "above-market", "rate-only"];
 
 function unrankedQuotes(
   amount: number,
@@ -276,8 +287,16 @@ function unrankedQuotes(
   toCurrency: string,
   baseRate: number,
   priced: Set<string>,
+  rateOnly = false,
 ): TransferQuote[] {
-  const rows = (unrankedByCorridor[`${fromCurrency}_${toCurrency}`] ?? []).filter((r) => !priced.has(r.providerSlug));
+  const all = (unrankedByCorridor[`${fromCurrency}_${toCurrency}`] ?? []).filter(
+    (r) => !priced.has(r.providerSlug) && (rateOnly || !r.feeUnknown),
+  );
+  // A rate with no fee (NALA's feed) fills a gap only: a provider that already
+  // has an unranked row with a known fee keeps exactly that row and curve, and
+  // the two kinds are never blended into one price curve.
+  const feeKnown = new Set(all.filter((r) => !r.feeUnknown).map((r) => r.providerSlug));
+  const rows = all.filter((r) => !r.feeUnknown || !feeKnown.has(r.providerSlug));
   if (rows.length === 0 || !baseRate || baseRate <= 0) return [];
   const out: TransferQuote[] = [];
   for (const [slug, points] of buildPricePoints(rows)) {
@@ -315,6 +334,7 @@ function unrankedQuotes(
       ...q,
       isIndicative: true,
       unranked,
+      ...(sq.feeUnknown ? { feeUnknown: true } : {}),
       ...(unranked === "above-market" ? { aboveMarket: true, aboveMarketPct } : {}),
       promoNote: unrankedLabel(labelled),
     });

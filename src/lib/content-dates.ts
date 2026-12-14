@@ -174,7 +174,7 @@ const PAGE_UPDATED = {
   "/remittance-cost-index": "2026-12-07",    // November edition of the monthly price report; 2026-11-15: monthly report section + CSV; 2026-10-29: journalists' summary, chart, CSV, method
   "/alternatives": "2026-09-20",             // published
   "/currency-converter": "2026-10-18",       // popular-pair rates shown instead of an sr-only block
-  "/methodology": "2026-10-29",              // related list links the head-to-head comparisons (/compare)
+  "/methodology": "2026-12-14",              // "a rate without a fee": rate-only rows (NALA feed) shown, unranked
   "/how-we-review": "2026-10-18",            // referral fees and sponsored placement; quotes shown but not ranked
   "/editorial-policy": "2026-10-29",         // quotes "collected", not "refreshed", every 6 hours
   "/privacy-policy": "2026-12-13",           // 2026-12-13: key counts apply a daily limit, a deleted key stops working; 2026-12-07: Data API keys: what is kept, usage counts (120 days), key email; 2026-11-15: waitlist section; 2026-10-20: consent where required, Clarity, browser extension

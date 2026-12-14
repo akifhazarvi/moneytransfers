@@ -9,6 +9,7 @@ import { trackConverterProviderClicked, trackConverterCTAClicked } from "@/lib/a
 import { currencies, sendCurrencies } from "@/data/transfer-currencies";
 import { providerLogo } from "@/lib/provider-logo";
 import { COVERAGE_TEXT as COVERAGE } from "@/lib/coverage";
+import { FEE_NOT_PUBLISHED } from "@/lib/unranked-quotes";
 
 function symbolFor(code: string): string {
   return (
@@ -32,7 +33,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
   useEffect(() => {
     const controller = new AbortController();
     setQuotes(null);
-    fetchQuotes(amount, from, to, controller.signal).then((q) => {
+    fetchQuotes(amount, from, to, controller.signal, undefined, { rateOnly: true }).then((q) => {
       if (!controller.signal.aborted) setQuotes(q.slice(0, 5));
     });
     return () => controller.abort();
@@ -48,8 +49,10 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
   const recvSymbol = symbolFor(to);
   const sendSymbol = symbolFor(from);
   const best = quotes[0];
-  const worst = quotes[quotes.length - 1];
-  const savings = best.receiveAmount - worst.receiveAmount;
+  // A rate-only row's amount is before any fee: never the yardstick for "save up to".
+  const priced = quotes.filter((q) => !q.feeUnknown);
+  const worst = priced[priced.length - 1] ?? best;
+  const savings = best.feeUnknown ? 0 : best.receiveAmount - worst.receiveAmount;
   const corridor = `${from}-${to}`;
   const seeAllHref = `/send-money#from=${from}&to=${to}&amount=${amount}`;
 
@@ -100,7 +103,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
             sourceAmount: q.sendAmount,
             clickref: "converter",
           });
-          const feeLabel = q.fee === 0 ? "No fee" : `${sendSymbol}${q.fee.toFixed(2)} fee`;
+          const feeLabel = q.feeUnknown ? FEE_NOT_PUBLISHED : q.fee === 0 ? "No fee" : `${sendSymbol}${q.fee.toFixed(2)} fee`;
 
           return (
             <div
@@ -139,7 +142,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
                   )}
                 </div>
                 <p className={`text-2xs mt-0.5 ${
-                  q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface-variant)]"
+                  q.fee === 0 && !q.feeUnknown ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface-variant)]"
                 }`}>
                   {feeLabel} · {q.transferSpeed}
                 </p>

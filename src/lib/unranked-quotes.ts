@@ -14,12 +14,18 @@
  *                 against a 0.00274 mid).
  *   stale         collected more than 72h before the freshest quote: the
  *                 scraper stopped (Ria, 2026-10-09 to -11).
+ *   rate-only     the source gives a rate but no fee (NALA's rate feed,
+ *                 2026-12-14): the amount shown is before any fee, so it is
+ *                 not a price and cannot be ranked against ones that are.
  */
+
+/** What a fee cell says for a row whose source publishes no fee (`feeUnknown`): never "Free". */
+export const FEE_NOT_PUBLISHED = "Fee not published";
 
 /** Beyond this many percent better than mid, an above-market row is labelled a likely data error. */
 export const FAR_ABOVE_MARKET_PCT = 2;
 
-type Labelled = { unranked?: "above-market" | "implausible" | "stale"; aboveMarketPct?: number; dateCollected?: string };
+type Labelled = { unranked?: "above-market" | "implausible" | "stale" | "rate-only"; aboveMarketPct?: number; dateCollected?: string };
 type Form = "note" | "short" | "token";
 
 function collectedOn(iso?: string): string {
@@ -45,6 +51,10 @@ export function unrankedLabel(q: Labelled, form: Form = "note"): string {
         ? "Far above the market rate, may be a data error · check with the provider"
         : "Above the market rate, likely a promo that may not last";
     }
+    case "rate-only":
+      if (form === "short") return "Rate only, fee not included";
+      if (form === "token") return " (exchange rate only; the amount is before any fee)";
+      return "Exchange rate only: the provider publishes no fee, so the amount shown is before any fee";
     default:
       return "";
   }

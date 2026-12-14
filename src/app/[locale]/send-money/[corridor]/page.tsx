@@ -1,6 +1,6 @@
 import { CORRIDOR_CONTENT_DATE } from "@/lib/content-dates";
 import Link from "@/components/EligibleLink";
-import { unrankedLabel } from "@/lib/unranked-quotes";
+import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 import { robotsFor, bingIndexable } from "@/lib/seo-indexing";
 import { corridorComparisonSummary } from "@/lib/corridor-comparison-summary";
 import { resolveProviderClaimInTitle } from "@/lib/corridor-title-claims";
@@ -1219,12 +1219,16 @@ export default async function CorridorPage({ params }: Props) {
 
   const { fromCurrency, toCurrency, sampleAmount, isCurrencyCorridor, isCountryPage } = corridor;
   const quotes = generateQuotes(sampleAmount, fromCurrency, toCurrency);
+  // The main list also shows rate-only rows (a rate with no published fee,
+  // NALA's feed), unranked, after every other row's kind. Only that list:
+  // counts, prose, structured data and the example tables read `quotes`.
+  const listQuotes = generateQuotes(sampleAmount, fromCurrency, toCurrency, undefined, { rateOnly: true });
   // Rows the 0.10% materiality band placed directly above a larger payout. The
   // order is measured and disclosed, but on large-denomination corridors the
   // two figures print side by side and it reads as a sort bug — so the row says
   // why. See tiedAboveLargerPayout.
   const tiedMarks = tiedAboveLargerPayout(quotes);
-  const collapsedRows = collapsedProviders(quotes.map((q) => q.providerSlug));
+  const collapsedRows = collapsedProviders(listQuotes.map((q) => q.providerSlug));
 
   // Soft-404 guard. A corridor with zero provider quotes has no comparison table
   // to show — editorial prose alone is exactly the thin shell Google flags as a
@@ -1673,7 +1677,7 @@ export default async function CorridorPage({ params }: Props) {
               </div>
 
               {/* Rows */}
-              {quotes.map((q, i) => {
+              {listQuotes.map((q, i) => {
                 const name = getProviderName(q.providerSlug);
                 const provider = providers.find((p) => p.slug === q.providerSlug);
                 const logo = providerLogo(q.providerSlug, provider?.logo);
@@ -1750,7 +1754,7 @@ export default async function CorridorPage({ params }: Props) {
                       <div className="flex items-center gap-3 mt-2 pl-[68px] text-2xs text-[var(--color-on-surface-variant)] tabular-nums">
                         <span>Rate <span className="text-[var(--color-on-surface)]">{q.exchangeRate.toFixed(4)}</span></span>
                         <span className="text-[var(--color-outline)]">·</span>
-                        <span>Fee <span className="text-[var(--color-on-surface)]">{q.fee === 0 ? "Free" : `${sendSymbol}${q.fee.toFixed(2)}`}</span></span>
+                        <span>Fee <span className="text-[var(--color-on-surface)]">{q.feeUnknown ? "not published" : q.fee === 0 ? "Free" : `${sendSymbol}${q.fee.toFixed(2)}`}</span></span>
                         {markup > 0 && markup < 10 && (
                           <>
                             <span className="text-[var(--color-outline)]">·</span>
@@ -1827,7 +1831,7 @@ export default async function CorridorPage({ params }: Props) {
                         )}
                       </div>
                       <p className="text-sm text-[var(--color-on-surface)] text-right tabular-nums">
-                        {q.fee === 0 ? "Free" : `${sendSymbol}${q.fee.toFixed(2)}`}
+                        {q.feeUnknown ? FEE_NOT_PUBLISHED : q.fee === 0 ? "Free" : `${sendSymbol}${q.fee.toFixed(2)}`}
                       </p>
                       <p className={`text-sm font-medium text-right tabular-nums ${isBest ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
                         {receiveSymbol}{q.receiveAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
@@ -2312,7 +2316,7 @@ export default async function CorridorPage({ params }: Props) {
                                     {q.isIndicative && <IndicativeRowNote quote={q} />}
                                     <span className="block sm:hidden text-2xs font-normal text-[var(--color-on-surface-variant)]">{q.exchangeRate.toFixed(2)} · {q.transferSpeed}</span>
                                   </th>
-                                  <td className="px-3 py-2.5 text-right tabular-nums whitespace-nowrap">{q.fee === 0 ? "Free" : `${sendSymbol}${q.fee.toFixed(2)}`}</td>
+                                  <td className="px-3 py-2.5 text-right tabular-nums whitespace-nowrap">{q.feeUnknown ? FEE_NOT_PUBLISHED : q.fee === 0 ? "Free" : `${sendSymbol}${q.fee.toFixed(2)}`}</td>
                                   <td className="hidden sm:table-cell px-3 py-2.5 text-right tabular-nums">{q.exchangeRate.toFixed(2)}</td>
                                   <td className={`px-4 py-2.5 text-right tabular-nums whitespace-nowrap font-medium ${i === 0 ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
                                     {receiveSymbol}{q.receiveAmount.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}
@@ -3315,7 +3319,8 @@ export default async function CorridorPage({ params }: Props) {
               name: `${fromCurrency} to ${toCurrency} Money Transfer`,
               description: comparison.answer,
               url: `https://sendmoneycompare.com/send-money/${slug}`,
-              offers: quotes.slice(0, 5).map((q) => ({
+              // A rate-only row has no price to publish (its fee is unknown).
+              offers: quotes.filter((q) => !q.feeUnknown).slice(0, 5).map((q) => ({
                 "@type": "Offer",
                 name: `${getProviderName(q.providerSlug)} — ${fromCurrency} to ${toCurrency}`,
                 offeredBy: {

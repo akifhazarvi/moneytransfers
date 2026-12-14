@@ -59,6 +59,7 @@ export const KNOWN_LOGOS: readonly string[] = [
   "moneygram.svg",
   "mukuru.png",
   "nab.png",
+  "nala.png",
   "national-australia-bank.png",
   "nationwide.png",
   "natwest.png",
