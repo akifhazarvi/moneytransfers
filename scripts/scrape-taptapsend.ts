@@ -289,6 +289,10 @@ async function main() {
     // same per-corridor fxRate and fee schedule; the public one lacks only
     // payoutMethods, which nothing reads. Rows say which endpoint they came
     // from (source), and the WARN line keeps the partner outage visible in CI.
+    // 2026-12-14: TapTap issued us a new partner key (Actions secret
+    // TAPTAP_PARTNER_API_KEY) and the partner endpoint answers again: 200 with
+    // 6,257 rows across 15 send currencies, 401 without a key. The fallback
+    // stays for the next outage; a run that needs it still says WARN.
     if (!apiConfig.isPartner) throw err;
     console.warn(
       `WARN partner endpoint failed (${err instanceof Error ? err.message : String(err)}); using the public endpoint for this run`
