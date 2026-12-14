@@ -12843,6 +12843,54 @@
         "fee": 0,
         "markup": 0.08,
         "receiveAmount": 2689.02
+      },
+      "moneygram": {
+        "rate": 26.8902,
+        "fee": 8,
+        "markup": -0.02,
+        "receiveAmount": 2473.9
+      },
+      "boss-money": {
+        "rate": 26.8902,
+        "fee": 2.99,
+        "markup": -0.02,
+        "receiveAmount": 2608.62
+      },
+      "western-union": {
+        "rate": 26.8902,
+        "fee": 2.99,
+        "markup": -0.02,
+        "receiveAmount": 2608.62
+      },
+      "xoom": {
+        "rate": 26.8902,
+        "fee": 4.29,
+        "markup": -0.02,
+        "receiveAmount": 2573.66
+      },
+      "xe": {
+        "rate": 26.8364,
+        "fee": 4,
+        "markup": 0.18,
+        "receiveAmount": 2576.29
+      },
+      "paysend": {
+        "rate": 26.8337,
+        "fee": 1.99,
+        "markup": 0.19,
+        "receiveAmount": 2629.97
+      },
+      "remitly": {
+        "rate": 26.89,
+        "fee": 5.34,
+        "markup": -0.02,
+        "receiveAmount": 2545.41
+      },
+      "wise": {
+        "rate": 26.947,
+        "fee": 16.49,
+        "markup": -0.23,
+        "receiveAmount": 2250.34
       }
     }
   }

@@ -13452,10 +13452,10 @@
     "date": "2026-12-14",
     "providers": {
       "moneygram": {
-        "rate": 48.5417,
+        "rate": 48.2003,
         "fee": 4.99,
-        "markup": 2.48,
-        "receiveAmount": 4611.95
+        "markup": 2.19,
+        "receiveAmount": 4579.51
       },
       "skrill": {
         "rate": 47.3775,
@@ -13464,28 +13464,28 @@
         "receiveAmount": 4737.75
       },
       "western-union": {
-        "rate": 48.9585,
+        "rate": 48.5395,
         "fee": 1.2,
-        "markup": 1.65,
-        "receiveAmount": 4837.1
+        "markup": 1.5,
+        "receiveAmount": 4795.71
       },
       "remitly": {
-        "rate": 49.06,
+        "rate": 48.67,
         "fee": 2.99,
-        "markup": 1.44,
-        "receiveAmount": 4759.31
+        "markup": 1.24,
+        "receiveAmount": 4721.48
       },
       "revolut": {
-        "rate": 49.4714,
-        "fee": 1.75,
-        "markup": 0.61,
-        "receiveAmount": 4860.56
+        "rate": 49.0506,
+        "fee": 0.75,
+        "markup": 0.46,
+        "receiveAmount": 4868.27
       },
       "ria": {
-        "rate": 49.3224,
+        "rate": 49.001,
         "fee": 1.99,
-        "markup": 0.26,
-        "receiveAmount": 4834.09
+        "markup": 0.91,
+        "receiveAmount": 4802.59
       },
       "paypal": {
         "rate": 47.337,
@@ -13522,6 +13522,12 @@
         "fee": 1.78,
         "markup": -0.03,
         "receiveAmount": 4858.09
+      },
+      "xe": {
+        "rate": 49.1493,
+        "fee": 1.99,
+        "markup": 0.26,
+        "receiveAmount": 4817.12
       }
     }
   }

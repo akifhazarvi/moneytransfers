@@ -16644,10 +16644,10 @@
     "date": "2026-12-14",
     "providers": {
       "ria": {
-        "rate": 34.1276,
+        "rate": 34.0565,
         "fee": 1.99,
-        "markup": 1,
-        "receiveAmount": 3344.85
+        "markup": 1.21,
+        "receiveAmount": 3337.88
       },
       "paypal": {
         "rate": 32.7878,
@@ -16684,6 +16684,36 @@
         "fee": 1.62,
         "markup": 0.01,
         "receiveAmount": 3391.32
+      },
+      "moneygram": {
+        "rate": 33.6481,
+        "fee": 4.99,
+        "markup": 1.88,
+        "receiveAmount": 3196.91
+      },
+      "western-union": {
+        "rate": 33.7841,
+        "fee": 2.19,
+        "markup": 1.48,
+        "receiveAmount": 3304.42
+      },
+      "xe": {
+        "rate": 34.2113,
+        "fee": 1.99,
+        "markup": 0.24,
+        "receiveAmount": 3353.05
+      },
+      "remitly": {
+        "rate": 33.91,
+        "fee": 1.99,
+        "markup": 1.11,
+        "receiveAmount": 3323.52
+      },
+      "revolut": {
+        "rate": 34.1479,
+        "fee": 0.75,
+        "markup": 0.42,
+        "receiveAmount": 3389.18
       }
     }
   }

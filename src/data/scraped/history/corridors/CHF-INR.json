@@ -12932,6 +12932,36 @@
         "fee": 1.65,
         "markup": -0.04,
         "receiveAmount": 10479.09
+      },
+      "moneygram": {
+        "rate": 104.5,
+        "fee": 1.99,
+        "markup": 1.71,
+        "receiveAmount": 10242.05
+      },
+      "currencyfair": {
+        "rate": 105.543,
+        "fee": 1.14,
+        "markup": 0.73,
+        "receiveAmount": 10433.93
+      },
+      "postfinance": {
+        "rate": 103.381,
+        "fee": 19.34,
+        "markup": 2.76,
+        "receiveAmount": 8338.67
+      },
+      "paysend": {
+        "rate": 105.222,
+        "fee": 2.9,
+        "markup": 1.03,
+        "receiveAmount": 10217.1
+      },
+      "revolut": {
+        "rate": 105.892,
+        "fee": 1.1,
+        "markup": 0.4,
+        "receiveAmount": 10472.73
       }
     }
   }

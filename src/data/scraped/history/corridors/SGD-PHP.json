@@ -17412,10 +17412,10 @@
     "date": "2026-12-14",
     "providers": {
       "moneygram": {
-        "rate": 48.9149,
+        "rate": 48.8287,
         "fee": 6,
-        "markup": 1.03,
-        "receiveAmount": 4598
+        "markup": 0.99,
+        "receiveAmount": 4589.9
       },
       "skrill": {
         "rate": 47.0799,
@@ -17430,22 +17430,22 @@
         "receiveAmount": 4776.61
       },
       "currencyfair": {
-        "rate": 49.02,
+        "rate": 48.97,
         "fee": 1.63,
-        "markup": 0.82,
-        "receiveAmount": 4822.1
+        "markup": 0.7,
+        "receiveAmount": 4817.18
       },
       "remitly": {
-        "rate": 48.23,
+        "rate": 48.2,
         "fee": 0.99,
-        "markup": 2.42,
-        "receiveAmount": 4775.25
+        "markup": 2.27,
+        "receiveAmount": 4772.28
       },
       "revolut": {
-        "rate": 49.4126,
-        "fee": 1.55,
-        "markup": 0.02,
-        "receiveAmount": 4864.67
+        "rate": 49.3235,
+        "fee": 0.55,
+        "markup": -0.01,
+        "receiveAmount": 4905.22
       },
       "wise": {
         "rate": 49.4493,
@@ -17454,10 +17454,10 @@
         "receiveAmount": 4893.01
       },
       "ria": {
-        "rate": 49.2353,
+        "rate": 49.3122,
         "fee": 0,
-        "markup": 0.43,
-        "receiveAmount": 4923.53
+        "markup": 0.27,
+        "receiveAmount": 4931.22
       },
       "ocbc": {
         "rate": 47.9838,

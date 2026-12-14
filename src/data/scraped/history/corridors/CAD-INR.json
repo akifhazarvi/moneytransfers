@@ -21330,16 +21330,16 @@
     "date": "2026-12-14",
     "providers": {
       "moneygram": {
-        "rate": 63.8842,
+        "rate": 63.519,
         "fee": 3.99,
-        "markup": 0.7,
-        "receiveAmount": 6133.52
+        "markup": 0.52,
+        "receiveAmount": 6098.46
       },
       "xe": {
-        "rate": 64.2511,
+        "rate": 63.7817,
         "fee": 1.99,
-        "markup": 0.13,
-        "receiveAmount": 6297.25
+        "markup": 0.1,
+        "receiveAmount": 6251.24
       },
       "western-union": {
         "rate": 64.112,
@@ -21348,16 +21348,16 @@
         "receiveAmount": 6283.61
       },
       "paysend": {
-        "rate": 63.9993,
+        "rate": 63.6327,
         "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 6399.93
+        "markup": 0.34,
+        "receiveAmount": 6363.27
       },
       "koho": {
-        "rate": 64.1922,
+        "rate": 63.8587,
         "fee": 1.24,
-        "markup": 0.22,
-        "receiveAmount": 6339.62
+        "markup": -0.02,
+        "receiveAmount": 6306.69
       },
       "remitly": {
         "rate": 63.63,
@@ -21366,10 +21366,10 @@
         "receiveAmount": 6236.38
       },
       "ria": {
-        "rate": 64.0256,
+        "rate": 63.5578,
         "fee": 1.9,
-        "markup": -0.07,
-        "receiveAmount": 6280.91
+        "markup": 0.67,
+        "receiveAmount": 6235.02
       },
       "taptap-send": {
         "rate": 64.09,
