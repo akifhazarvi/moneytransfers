@@ -22951,5 +22951,118 @@
         "receiveAmount": 607.96
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "providers": {
+      "lemfi": {
+        "rate": 6.21,
+        "fee": 0,
+        "markup": -0.13,
+        "receiveAmount": 621
+      },
+      "moneygram": {
+        "rate": 6.09822,
+        "fee": 1.99,
+        "markup": 1.68,
+        "receiveAmount": 597.69
+      },
+      "skrill": {
+        "rate": 5.99757,
+        "fee": 0,
+        "markup": 3.3,
+        "receiveAmount": 599.76
+      },
+      "western-union": {
+        "rate": 5.6566,
+        "fee": 0.99,
+        "markup": 8.8,
+        "receiveAmount": 560.06
+      },
+      "profee": {
+        "rate": 6.21945,
+        "fee": 1.3,
+        "markup": -0.36,
+        "receiveAmount": 613.86
+      },
+      "worldremit": {
+        "rate": 6.11313,
+        "fee": 1.99,
+        "markup": 1.35,
+        "receiveAmount": 599.15
+      },
+      "paysend": {
+        "rate": 6.1817,
+        "fee": 0,
+        "markup": 0.25,
+        "receiveAmount": 618.17
+      },
+      "sendwave": {
+        "rate": 6.14416,
+        "fee": 1.99,
+        "markup": 0.85,
+        "receiveAmount": 602.19
+      },
+      "remitly": {
+        "rate": 6.1767,
+        "fee": 1.99,
+        "markup": 0.41,
+        "receiveAmount": 605.38
+      },
+      "revolut": {
+        "rate": 6.11907,
+        "fee": 1.3,
+        "markup": 1.26,
+        "receiveAmount": 603.95
+      },
+      "ria": {
+        "rate": 6.16,
+        "fee": 0.9,
+        "markup": 0.68,
+        "receiveAmount": 610.46
+      },
+      "taptap-send": {
+        "rate": 6.2,
+        "fee": 0.99,
+        "markup": 0.04,
+        "receiveAmount": 613.86
+      },
+      "bnp": {
+        "rate": 5.95703,
+        "fee": 0,
+        "markup": 3.95,
+        "receiveAmount": 595.7
+      },
+      "paypal": {
+        "rate": 5.87947,
+        "fee": 3.99,
+        "markup": 5.2,
+        "receiveAmount": 564.49
+      },
+      "xoom": {
+        "rate": 6.01445,
+        "fee": 2.99,
+        "markup": 3.03,
+        "receiveAmount": 583.46
+      },
+      "la-banque-postale": {
+        "rate": 5.7771,
+        "fee": 37.9,
+        "markup": 6.85,
+        "receiveAmount": 358.76
+      },
+      "sparkasse": {
+        "rate": 5.94191,
+        "fee": 42.5,
+        "markup": 4.2,
+        "receiveAmount": 341.66
+      },
+      "wise": {
+        "rate": 6.1914,
+        "fee": 1.86,
+        "markup": 0.17,
+        "receiveAmount": 607.62
+      }
+    }
   }
 ]

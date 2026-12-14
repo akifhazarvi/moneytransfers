@@ -9134,5 +9134,46 @@
         "receiveAmount": 638.57
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "providers": {
+      "pandaremit": {
+        "rate": 6.6647,
+        "fee": 6.99,
+        "markup": 0.31,
+        "receiveAmount": 619.88
+      },
+      "ria": {
+        "rate": 6.559,
+        "fee": 4,
+        "markup": 1.89,
+        "receiveAmount": 629.66
+      },
+      "taptap-send": {
+        "rate": 6.51,
+        "fee": 0,
+        "markup": 2.63,
+        "receiveAmount": 651
+      },
+      "remitly": {
+        "rate": 6.61442,
+        "fee": 1.99,
+        "markup": 1.06,
+        "receiveAmount": 648.28
+      },
+      "western-union": {
+        "rate": 6.53425,
+        "fee": 1.99,
+        "markup": 2.26,
+        "receiveAmount": 640.42
+      },
+      "wise": {
+        "rate": 6.68605,
+        "fee": 4.43,
+        "markup": -0.01,
+        "receiveAmount": 638.99
+      }
+    }
   }
 ]

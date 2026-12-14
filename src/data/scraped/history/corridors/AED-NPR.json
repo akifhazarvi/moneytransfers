@@ -6605,5 +6605,52 @@
         "receiveAmount": 3834.41
       }
     }
+  },
+  {
+    "date": "2026-12-14",
+    "providers": {
+      "western-union": {
+        "rate": 40.1874,
+        "fee": 15,
+        "markup": -0.17,
+        "receiveAmount": 3415.93
+      },
+      "e-and-money": {
+        "rate": 40.1635,
+        "fee": 15.75,
+        "markup": -0.11,
+        "receiveAmount": 3383.77
+      },
+      "skrill": {
+        "rate": 38.3441,
+        "fee": 0,
+        "markup": 4.8,
+        "receiveAmount": 3834.41
+      },
+      "paysend": {
+        "rate": 39.5882,
+        "fee": 9,
+        "markup": 1.71,
+        "receiveAmount": 3602.53
+      },
+      "remitly": {
+        "rate": 39.91,
+        "fee": 0,
+        "markup": 0.52,
+        "receiveAmount": 3991
+      },
+      "wise": {
+        "rate": 40.2631,
+        "fee": 8.03,
+        "markup": 0.04,
+        "receiveAmount": 3703
+      },
+      "taptap-send": {
+        "rate": 40,
+        "fee": 0,
+        "markup": 0.3,
+        "receiveAmount": 4000
+      }
+    }
   }
 ]

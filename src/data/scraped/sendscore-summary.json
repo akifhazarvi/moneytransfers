@@ -1,18 +1,18 @@
 {
-  "dataAsOf": "2026-12-13",
-  "corridorsScored": 185,
+  "dataAsOf": "2026-12-14",
+  "corridorsScored": 193,
   "corridorsWithAnyScore": 1065,
-  "singleProviderReadings": 880,
+  "singleProviderReadings": 872,
   "bands": {
-    "exceptional": 20,
-    "great": 39,
-    "good": 41,
-    "typical": 22,
-    "poor": 63
+    "exceptional": 19,
+    "great": 43,
+    "good": 42,
+    "typical": 24,
+    "poor": 65
   },
   "goodOrBetterPct": 54,
   "confidence": {
-    "high": 185,
+    "high": 193,
     "medium": 0,
     "low": 0
   },
@@ -23,7 +23,7 @@
       "score": 38,
       "band": "poor",
       "headline": "Poor time to send",
-      "explanation": "Best rate -0.58% vs the 30-day average, near the 90-day low. Rates are falling — -0.21% week on week. Today's best beats the median provider by +2.08%.",
+      "explanation": "Best rate -0.52% vs the 30-day average, near the 90-day low. Rates are falling — -0.29% week on week. Today's best beats the median provider by +2.20%.",
       "components": [
         {
           "key": "range",
@@ -36,25 +36,25 @@
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 40.28871089154795,
-          "detail": "-0.58% vs the 30-day average"
+          "score": 41.336364889840375,
+          "detail": "-0.52% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
           "score": 100,
-          "detail": "today's best beats the median provider by +2.08%"
+          "detail": "today's best beats the median provider by +2.20%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 44.81537381185627,
-          "detail": "falling — -0.21% week on week"
+          "score": 42.736918581572,
+          "detail": "falling — -0.29% week on week"
         }
       ],
-      "daysObserved": 267,
+      "daysObserved": 268,
       "rangeWindowDays": 90,
       "confidence": "high"
     }
