@@ -2901,7 +2901,7 @@
       "lemfi": {
         "rate": 602,
         "fee": 0,
-        "markup": 1.1,
+        "markup": 1.41,
         "receiveAmount": 60200
       },
       "taptap-send": {
@@ -2911,10 +2911,10 @@
         "receiveAmount": 59500
       },
       "wise": {
-        "rate": 608.647,
+        "rate": 610.678,
         "fee": 2.8,
-        "markup": 0.01,
-        "receiveAmount": 59160.49
+        "markup": -0.32,
+        "receiveAmount": 59357.9
       }
     }
   }

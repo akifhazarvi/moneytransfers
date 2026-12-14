@@ -15366,7 +15366,7 @@
       "lemfi": {
         "rate": 167.5,
         "fee": 0,
-        "markup": 0.27,
+        "markup": -0.1,
         "receiveAmount": 16750
       },
       "ria": {
@@ -15382,52 +15382,52 @@
         "receiveAmount": 16800
       },
       "hsbc": {
-        "rate": 163.308,
+        "rate": 162.467,
         "fee": 0,
-        "markup": 2.76,
-        "receiveAmount": 16330.78
+        "markup": 3.27,
+        "receiveAmount": 16246.73
       },
       "rbs": {
-        "rate": 163.454,
+        "rate": 162.663,
         "fee": 10,
-        "markup": 2.68,
-        "receiveAmount": 14710.87
+        "markup": 3.15,
+        "receiveAmount": 14639.67
       },
       "remitly": {
-        "rate": 164.897,
+        "rate": 164.222,
         "fee": 0,
-        "markup": 1.82,
-        "receiveAmount": 16489.68
+        "markup": 2.22,
+        "receiveAmount": 16422.17
       },
       "skrill": {
-        "rate": 160.077,
+        "rate": 159.359,
         "fee": 0,
-        "markup": 4.69,
-        "receiveAmount": 16007.75
+        "markup": 5.12,
+        "receiveAmount": 15935.93
       },
       "natwest": {
-        "rate": 163.492,
+        "rate": 162.688,
         "fee": 10,
-        "markup": 2.66,
-        "receiveAmount": 14714.28
+        "markup": 3.13,
+        "receiveAmount": 14641.94
       },
       "barclays": {
-        "rate": 163.397,
+        "rate": 162.556,
         "fee": 0,
-        "markup": 2.71,
-        "receiveAmount": 16339.67
+        "markup": 3.21,
+        "receiveAmount": 16255.57
       },
       "western-union": {
-        "rate": 163.616,
+        "rate": 163.137,
         "fee": 1.99,
-        "markup": 2.58,
-        "receiveAmount": 16036.02
+        "markup": 2.87,
+        "receiveAmount": 15989.01
       },
       "xoom": {
-        "rate": 160.44,
+        "rate": 160.465,
         "fee": 2.99,
-        "markup": 4.47,
-        "receiveAmount": 15564.24
+        "markup": 4.46,
+        "receiveAmount": 15566.67
       }
     }
   }

@@ -1,29 +1,29 @@
 {
   "dataAsOf": "2026-12-14",
-  "corridorsScored": 193,
+  "corridorsScored": 203,
   "corridorsWithAnyScore": 1065,
-  "singleProviderReadings": 872,
+  "singleProviderReadings": 862,
   "bands": {
-    "exceptional": 19,
-    "great": 43,
-    "good": 42,
-    "typical": 24,
-    "poor": 65
+    "exceptional": 27,
+    "great": 38,
+    "good": 44,
+    "typical": 23,
+    "poor": 71
   },
   "goodOrBetterPct": 54,
   "confidence": {
-    "high": 193,
+    "high": 203,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 224,
+  "medianDaysObserved": 223,
   "example": {
     "pair": "USD-INR",
     "score": {
       "score": 38,
       "band": "poor",
       "headline": "Poor time to send",
-      "explanation": "Best rate -0.52% vs the 30-day average, near the 90-day low. Rates are falling — -0.29% week on week. Today's best beats the median provider by +2.20%.",
+      "explanation": "Best rate -0.52% vs the 30-day average, near the 90-day low. Rates are falling — -0.29% week on week. Today's best beats the median provider by +2.16%.",
       "components": [
         {
           "key": "range",
@@ -44,7 +44,7 @@
           "label": "Best provider versus the field",
           "weight": 20,
           "score": 100,
-          "detail": "today's best beats the median provider by +2.20%"
+          "detail": "today's best beats the median provider by +2.16%"
         },
         {
           "key": "trend",

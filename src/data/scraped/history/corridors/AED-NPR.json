@@ -6610,10 +6610,10 @@
     "date": "2026-12-14",
     "providers": {
       "western-union": {
-        "rate": 40.1874,
+        "rate": 40.1031,
         "fee": 15,
-        "markup": -0.17,
-        "receiveAmount": 3415.93
+        "markup": 0.04,
+        "receiveAmount": 3408.76
       },
       "e-and-money": {
         "rate": 40.1635,
@@ -6634,10 +6634,10 @@
         "receiveAmount": 3589.07
       },
       "remitly": {
-        "rate": 39.91,
+        "rate": 39.96,
         "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 3991
+        "markup": 0.39,
+        "receiveAmount": 3996
       },
       "wise": {
         "rate": 40.1545,
@@ -6646,10 +6646,16 @@
         "receiveAmount": 3691
       },
       "taptap-send": {
-        "rate": 40,
+        "rate": 39.85,
         "fee": 0,
-        "markup": 0.3,
-        "receiveAmount": 4000
+        "markup": 0.67,
+        "receiveAmount": 3985
+      },
+      "al-ansari-exchange": {
+        "rate": 39.995,
+        "fee": 18.57,
+        "markup": 0.31,
+        "receiveAmount": 3256.79
       }
     }
   }

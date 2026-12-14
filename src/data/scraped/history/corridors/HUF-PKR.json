@@ -1224,10 +1224,10 @@
     "date": "2026-12-14",
     "providers": {
       "taptap-send": {
-        "rate": 0.82,
+        "rate": 0.81,
         "fee": 0,
-        "markup": -1,
-        "receiveAmount": 82
+        "markup": 0.23,
+        "receiveAmount": 81
       }
     }
   }

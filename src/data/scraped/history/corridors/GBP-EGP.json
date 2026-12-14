@@ -2913,10 +2913,10 @@
     "date": "2026-12-14",
     "providers": {
       "lemfi": {
-        "rate": 71.1,
+        "rate": 69,
         "fee": 0,
-        "markup": -2,
-        "receiveAmount": 7110
+        "markup": 1.03,
+        "receiveAmount": 6900
       },
       "taptap-send": {
         "rate": 70,

@@ -9664,10 +9664,10 @@
     "date": "2026-12-14",
     "providers": {
       "lemfi": {
-        "rate": 4315.19,
+        "rate": 4302.18,
         "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 431519
+        "markup": 0.78,
+        "receiveAmount": 430218
       },
       "ria": {
         "rate": 4229.3,
@@ -9676,34 +9676,34 @@
         "receiveAmount": 419757.75
       },
       "taptap-send": {
-        "rate": 4305.02,
+        "rate": 4318.99,
         "fee": 0,
-        "markup": 0.5,
-        "receiveAmount": 430502
+        "markup": 0.17,
+        "receiveAmount": 431899
       },
       "remitly": {
-        "rate": 4221.02,
+        "rate": 4232.44,
         "fee": 2.99,
-        "markup": 2.44,
-        "receiveAmount": 409481.38
+        "markup": 2.17,
+        "receiveAmount": 410589
       },
       "western-union": {
-        "rate": 3694.98,
+        "rate": 3694.16,
         "fee": 7.99,
-        "markup": 14.6,
-        "receiveAmount": 339975.28
+        "markup": 14.62,
+        "receiveAmount": 339899.45
       },
       "xoom": {
-        "rate": 4133.25,
+        "rate": 4141.91,
         "fee": 3.99,
-        "markup": 4.47,
-        "receiveAmount": 396833.75
+        "markup": 4.27,
+        "receiveAmount": 397664.42
       },
       "wise": {
-        "rate": 4330.17,
+        "rate": 4325.23,
         "fee": 3.22,
-        "markup": -0.08,
-        "receiveAmount": 419073.85
+        "markup": 0.03,
+        "receiveAmount": 418595.76
       }
     }
   }

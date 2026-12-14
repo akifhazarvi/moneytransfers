@@ -9139,10 +9139,10 @@
     "date": "2026-12-14",
     "providers": {
       "pandaremit": {
-        "rate": 6.6647,
+        "rate": 6.6734,
         "fee": 6.99,
-        "markup": 0.31,
-        "receiveAmount": 619.88
+        "markup": 0.18,
+        "receiveAmount": 620.69
       },
       "ria": {
         "rate": 6.564,
@@ -9157,22 +9157,22 @@
         "receiveAmount": 651
       },
       "remitly": {
-        "rate": 6.61442,
+        "rate": 6.6247,
         "fee": 1.99,
-        "markup": 1.06,
-        "receiveAmount": 648.28
+        "markup": 0.91,
+        "receiveAmount": 649.29
       },
       "western-union": {
-        "rate": 6.53425,
+        "rate": 6.5319,
         "fee": 1.99,
-        "markup": 2.26,
-        "receiveAmount": 640.42
+        "markup": 2.3,
+        "receiveAmount": 640.19
       },
       "wise": {
-        "rate": 6.68605,
+        "rate": 6.6977,
         "fee": 4.43,
-        "markup": -0.01,
-        "receiveAmount": 638.99
+        "markup": -0.18,
+        "receiveAmount": 640.1
       }
     }
   }

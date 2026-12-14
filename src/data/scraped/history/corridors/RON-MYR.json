@@ -1774,10 +1774,10 @@
     "date": "2026-12-14",
     "providers": {
       "taptap-send": {
-        "rate": 0.84,
+        "rate": 0.836,
         "fee": 0,
-        "markup": 0,
-        "receiveAmount": 84
+        "markup": 0.48,
+        "receiveAmount": 83.6
       }
     }
   }

@@ -3067,16 +3067,16 @@
     "date": "2026-12-14",
     "providers": {
       "lemfi": {
-        "rate": 85.45,
-        "fee": 0,
-        "markup": 1.59,
-        "receiveAmount": 8545
-      },
-      "taptap-send": {
         "rate": 85.35,
         "fee": 0,
-        "markup": 1.71,
+        "markup": 1.33,
         "receiveAmount": 8535
+      },
+      "taptap-send": {
+        "rate": 85.25,
+        "fee": 0,
+        "markup": 1.82,
+        "receiveAmount": 8525
       }
     }
   }

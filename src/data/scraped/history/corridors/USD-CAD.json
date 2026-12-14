@@ -2466,10 +2466,16 @@
     "date": "2026-12-14",
     "providers": {
       "lemfi": {
-        "rate": 1.427,
+        "rate": 1.432,
         "fee": 0,
-        "markup": 0.8,
-        "receiveAmount": 142.7
+        "markup": 0.77,
+        "receiveAmount": 143.2
+      },
+      "taptap-send": {
+        "rate": 1.442,
+        "fee": 0,
+        "markup": -0.24,
+        "receiveAmount": 144.2
       }
     }
   }

@@ -15279,64 +15279,64 @@
     "date": "2026-12-14",
     "providers": {
       "taptap-send": {
-        "rate": 66.2,
+        "rate": 66,
         "fee": 0,
-        "markup": -0.15,
-        "receiveAmount": 6620
+        "markup": 0.16,
+        "receiveAmount": 6600
       },
       "hsbc": {
-        "rate": 65.0682,
+        "rate": 64.7876,
         "fee": 0,
-        "markup": 1.57,
-        "receiveAmount": 6506.82
+        "markup": 1.99,
+        "receiveAmount": 6478.76
       },
       "rbs": {
-        "rate": 64.5931,
+        "rate": 64.3512,
         "fee": 10,
-        "markup": 2.29,
-        "receiveAmount": 5813.38
+        "markup": 2.65,
+        "receiveAmount": 5791.61
       },
       "santander": {
-        "rate": 63.9583,
+        "rate": 63.6825,
         "fee": 25,
-        "markup": 3.25,
-        "receiveAmount": 4796.88
+        "markup": 3.66,
+        "receiveAmount": 4776.19
       },
       "remitly": {
-        "rate": 65.8347,
+        "rate": 65.5131,
         "fee": 1.99,
-        "markup": 0.41,
-        "receiveAmount": 6452.46
+        "markup": 0.89,
+        "receiveAmount": 6420.94
       },
       "natwest": {
-        "rate": 64.6087,
+        "rate": 64.3612,
         "fee": 10,
-        "markup": 2.26,
-        "receiveAmount": 5814.79
+        "markup": 2.64,
+        "receiveAmount": 5792.51
       },
       "barclays": {
-        "rate": 64.3438,
+        "rate": 64.0663,
         "fee": 0,
-        "markup": 2.66,
-        "receiveAmount": 6434.38
+        "markup": 3.08,
+        "receiveAmount": 6406.63
       },
       "lloyds": {
-        "rate": 63.7598,
+        "rate": 63.4848,
         "fee": 9.5,
-        "markup": 3.55,
-        "receiveAmount": 5770.26
+        "markup": 3.96,
+        "receiveAmount": 5745.38
       },
       "western-union": {
-        "rate": 64.5582,
+        "rate": 64.6464,
         "fee": 1.99,
-        "markup": 2.34,
-        "receiveAmount": 6327.35
+        "markup": 2.2,
+        "receiveAmount": 6335.99
       },
       "nationwide": {
-        "rate": 64.8409,
+        "rate": 64.1691,
         "fee": 15,
-        "markup": 1.91,
-        "receiveAmount": 5511.48
+        "markup": 2.93,
+        "receiveAmount": 5454.38
       }
     }
   }

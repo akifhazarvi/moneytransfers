@@ -10485,52 +10485,52 @@
     "date": "2026-12-14",
     "providers": {
       "westpac": {
-        "rate": 1.20625,
+        "rate": 1.2027,
         "fee": 0,
-        "markup": 0.43,
-        "receiveAmount": 120.62
+        "markup": 0.72,
+        "receiveAmount": 120.27
       },
       "nab": {
-        "rate": 1.1803,
+        "rate": 1.17683,
         "fee": 0,
-        "markup": 2.57,
-        "receiveAmount": 118.03
-      },
-      "hsbc": {
-        "rate": 1.18259,
-        "fee": 0,
-        "markup": 2.38,
-        "receiveAmount": 118.26
-      },
-      "xoom": {
-        "rate": 1.15967,
-        "fee": 0,
-        "markup": 4.27,
-        "receiveAmount": 115.97
-      },
-      "anz": {
-        "rate": 1.1768,
-        "fee": 0,
-        "markup": 2.86,
+        "markup": 2.85,
         "receiveAmount": 117.68
       },
-      "commonwealth-bank": {
-        "rate": 1.17178,
+      "hsbc": {
+        "rate": 1.17912,
         "fee": 0,
-        "markup": 3.27,
-        "receiveAmount": 117.18
+        "markup": 2.66,
+        "receiveAmount": 117.91
+      },
+      "xoom": {
+        "rate": 1.15632,
+        "fee": 0,
+        "markup": 4.55,
+        "receiveAmount": 115.63
+      },
+      "anz": {
+        "rate": 1.16983,
+        "fee": 0,
+        "markup": 3.43,
+        "receiveAmount": 116.98
+      },
+      "commonwealth-bank": {
+        "rate": 1.16829,
+        "fee": 0,
+        "markup": 3.56,
+        "receiveAmount": 116.83
       },
       "paypal": {
-        "rate": 1.16025,
+        "rate": 1.16096,
         "fee": 5,
-        "markup": 4.22,
-        "receiveAmount": 110.22
+        "markup": 4.16,
+        "receiveAmount": 110.29
       },
       "western-union": {
-        "rate": 1.19557,
+        "rate": 1.18992,
         "fee": 0.99,
-        "markup": 1.31,
-        "receiveAmount": 118.37
+        "markup": 1.77,
+        "receiveAmount": 117.81
       }
     }
   }

@@ -23425,16 +23425,16 @@
     "date": "2026-12-14",
     "providers": {
       "lemfi": {
-        "rate": 10.93,
+        "rate": 10.89,
         "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 1093
+        "markup": 1.19,
+        "receiveAmount": 1089
       },
       "moneygram": {
-        "rate": 10.9183,
+        "rate": 10.8827,
         "fee": 0,
-        "markup": 0.63,
-        "receiveAmount": 1091.83
+        "markup": 0.95,
+        "receiveAmount": 1088.27
       },
       "skrill": {
         "rate": 10.686,
@@ -23449,10 +23449,10 @@
         "receiveAmount": 1065.83
       },
       "western-union": {
-        "rate": 10.7132,
+        "rate": 10.7351,
         "fee": 0.99,
-        "markup": 2.5,
-        "receiveAmount": 1060.72
+        "markup": 2.3,
+        "receiveAmount": 1062.88
       },
       "worldremit": {
         "rate": 10.7111,
@@ -23473,10 +23473,10 @@
         "receiveAmount": 1069.96
       },
       "remitly": {
-        "rate": 10.72,
+        "rate": 10.76,
         "fee": 2.49,
-        "markup": 2.43,
-        "receiveAmount": 1045.31
+        "markup": 2.07,
+        "receiveAmount": 1049.21
       },
       "revolut": {
         "rate": 10.8554,
@@ -23485,10 +23485,10 @@
         "receiveAmount": 1055.68
       },
       "wise": {
-        "rate": 10.9914,
+        "rate": 11.013,
         "fee": 6,
-        "markup": -0.04,
-        "receiveAmount": 1033.19
+        "markup": -0.23,
+        "receiveAmount": 1035.22
       },
       "ria": {
         "rate": 10.8385,
@@ -23497,64 +23497,64 @@
         "receiveAmount": 1078.54
       },
       "taptap-send": {
-        "rate": 10.95,
+        "rate": 10.91,
         "fee": 0,
-        "markup": 0.34,
-        "receiveAmount": 1095
+        "markup": 0.71,
+        "receiveAmount": 1091
       },
       "deutsche-bank": {
-        "rate": 10.7508,
+        "rate": 10.7653,
         "fee": 36.55,
-        "markup": 2.15,
-        "receiveAmount": 682.14
+        "markup": 2.02,
+        "receiveAmount": 683.06
       },
       "commerzbank": {
-        "rate": 10.6521,
+        "rate": 10.6671,
         "fee": 12.5,
-        "markup": 3.05,
-        "receiveAmount": 932.06
+        "markup": 2.92,
+        "receiveAmount": 933.37
       },
       "la-banque-postale": {
-        "rate": 10.7143,
+        "rate": 10.743,
         "fee": 37.9,
-        "markup": 2.49,
-        "receiveAmount": 665.36
+        "markup": 2.22,
+        "receiveAmount": 667.14
       },
       "rabobank": {
-        "rate": 10.957,
+        "rate": 10.903,
         "fee": 16,
-        "markup": 0.28,
-        "receiveAmount": 920.39
+        "markup": 0.77,
+        "receiveAmount": 915.85
       },
       "abn-amro-bank": {
-        "rate": 10.8806,
+        "rate": 10.8906,
         "fee": 19,
-        "markup": 0.97,
-        "receiveAmount": 881.33
+        "markup": 0.88,
+        "receiveAmount": 882.14
       },
       "bnp": {
-        "rate": 10.8288,
+        "rate": 10.827,
         "fee": 0,
-        "markup": 1.44,
-        "receiveAmount": 1082.88
+        "markup": 1.46,
+        "receiveAmount": 1082.7
       },
       "sabadell": {
-        "rate": 10.668,
+        "rate": 10.6967,
         "fee": 22,
-        "markup": 2.91,
-        "receiveAmount": 832.11
+        "markup": 2.65,
+        "receiveAmount": 834.34
       },
       "xoom": {
-        "rate": 10.6549,
+        "rate": 10.6529,
         "fee": 1.49,
-        "markup": 3.03,
-        "receiveAmount": 1049.62
+        "markup": 3.04,
+        "receiveAmount": 1049.42
       },
       "lacaixa": {
-        "rate": 10.6905,
+        "rate": 10.7276,
         "fee": 42,
-        "markup": 2.7,
-        "receiveAmount": 620.05
+        "markup": 2.37,
+        "receiveAmount": 622.2
       }
     }
   }
