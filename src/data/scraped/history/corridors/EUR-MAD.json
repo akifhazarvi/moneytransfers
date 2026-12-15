@@ -23557,5 +23557,106 @@
         "receiveAmount": 622.2
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "providers": {
+      "lemfi": {
+        "rate": 10.94,
+        "fee": 0,
+        "markup": 0.75,
+        "receiveAmount": 1094
+      },
+      "remitly": {
+        "rate": 10.77,
+        "fee": 2.49,
+        "markup": 2.3,
+        "receiveAmount": 1050.18
+      },
+      "ria": {
+        "rate": 10.8385,
+        "fee": 0.49,
+        "markup": 1.68,
+        "receiveAmount": 1078.54
+      },
+      "taptap-send": {
+        "rate": 10.92,
+        "fee": 0,
+        "markup": 0.94,
+        "receiveAmount": 1092
+      },
+      "xoom": {
+        "rate": 10.675,
+        "fee": 1.49,
+        "markup": 3.16,
+        "receiveAmount": 1051.59
+      },
+      "abn-amro-bank": {
+        "rate": 10.8911,
+        "fee": 19,
+        "markup": 1.2,
+        "receiveAmount": 882.18
+      },
+      "commerzbank": {
+        "rate": 10.6676,
+        "fee": 12.5,
+        "markup": 3.23,
+        "receiveAmount": 933.41
+      },
+      "la-banque-postale": {
+        "rate": 10.7435,
+        "fee": 37.9,
+        "markup": 2.54,
+        "receiveAmount": 667.17
+      },
+      "western-union": {
+        "rate": 10.7102,
+        "fee": 0.99,
+        "markup": 2.84,
+        "receiveAmount": 1060.42
+      },
+      "rabobank": {
+        "rate": 10.8879,
+        "fee": 16,
+        "markup": 1.23,
+        "receiveAmount": 914.58
+      },
+      "bnp": {
+        "rate": 10.8312,
+        "fee": 0,
+        "markup": 1.74,
+        "receiveAmount": 1083.12
+      },
+      "deutsche-bank": {
+        "rate": 10.7693,
+        "fee": 36.55,
+        "markup": 2.3,
+        "receiveAmount": 683.31
+      },
+      "lacaixa": {
+        "rate": 10.7287,
+        "fee": 42,
+        "markup": 2.67,
+        "receiveAmount": 622.27
+      },
+      "moneygram": {
+        "rate": 10.8832,
+        "fee": 0,
+        "markup": 1.27,
+        "receiveAmount": 1088.32
+      },
+      "sabadell": {
+        "rate": 10.6972,
+        "fee": 22,
+        "markup": 2.96,
+        "receiveAmount": 834.38
+      },
+      "wise": {
+        "rate": 11.0262,
+        "fee": 6,
+        "markup": -0.03,
+        "receiveAmount": 1036.46
+      }
+    }
   }
 ]

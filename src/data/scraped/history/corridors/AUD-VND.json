@@ -7216,5 +7216,34 @@
         "receiveAmount": 1638433.17
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "providers": {
+      "taptap-send": {
+        "rate": 16750,
+        "fee": 0,
+        "markup": 0.09,
+        "receiveAmount": 1675000
+      },
+      "commonwealth-bank": {
+        "rate": 15831.8,
+        "fee": 0,
+        "markup": 5.57,
+        "receiveAmount": 1583183.7
+      },
+      "western-union": {
+        "rate": 16490.6,
+        "fee": 0.99,
+        "markup": 1.64,
+        "receiveAmount": 1632736.29
+      },
+      "remitly": {
+        "rate": 16704.7,
+        "fee": 1.99,
+        "markup": 0.36,
+        "receiveAmount": 1637224.02
+      }
+    }
   }
 ]

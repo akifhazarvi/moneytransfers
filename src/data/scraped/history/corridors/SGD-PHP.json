@@ -17478,5 +17478,70 @@
         "receiveAmount": 4864.41
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "providers": {
+      "moneygram": {
+        "rate": 48.8287,
+        "fee": 6,
+        "markup": 0.99,
+        "receiveAmount": 4589.9
+      },
+      "western-union": {
+        "rate": 49.1524,
+        "fee": 3,
+        "markup": 0.21,
+        "receiveAmount": 4767.78
+      },
+      "currencyfair": {
+        "rate": 48.97,
+        "fee": 1.63,
+        "markup": 0.7,
+        "receiveAmount": 4817.18
+      },
+      "remitly": {
+        "rate": 48.2,
+        "fee": 0.99,
+        "markup": 2.27,
+        "receiveAmount": 4772.28
+      },
+      "revolut": {
+        "rate": 49.3235,
+        "fee": 0.55,
+        "markup": -0.01,
+        "receiveAmount": 4905.22
+      },
+      "wise": {
+        "rate": 49.2691,
+        "fee": 1.05,
+        "markup": -0.03,
+        "receiveAmount": 4875.18
+      },
+      "ria": {
+        "rate": 49.3122,
+        "fee": 0,
+        "markup": -0.12,
+        "receiveAmount": 4931.22
+      },
+      "hsbc-sg": {
+        "rate": 48.5565,
+        "fee": 0,
+        "markup": 1.42,
+        "receiveAmount": 4855.65
+      },
+      "paypal": {
+        "rate": 47.0435,
+        "fee": 6.49,
+        "markup": 4.49,
+        "receiveAmount": 4399.04
+      },
+      "ocbc": {
+        "rate": 47.8066,
+        "fee": 0,
+        "markup": 2.94,
+        "receiveAmount": 4780.66
+      }
+    }
   }
 ]

@@ -2730,5 +2730,22 @@
         "receiveAmount": 74250
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "providers": {
+      "western-union": {
+        "rate": 732.828,
+        "fee": 1,
+        "markup": 0.41,
+        "receiveAmount": 72549.97
+      },
+      "taptap-send": {
+        "rate": 742.5,
+        "fee": 0,
+        "markup": -0.9,
+        "receiveAmount": 74250
+      }
+    }
   }
 ]

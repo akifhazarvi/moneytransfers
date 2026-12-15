@@ -24234,5 +24234,82 @@
         "receiveAmount": 29120.51
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "providers": {
+      "remitly": {
+        "rate": 295.21,
+        "fee": 1.99,
+        "markup": 0.66,
+        "receiveAmount": 28933.53
+      },
+      "ria": {
+        "rate": 299.587,
+        "fee": 0.9,
+        "markup": -0.82,
+        "receiveAmount": 29689.02
+      },
+      "taptap-send": {
+        "rate": 299.5,
+        "fee": 0.99,
+        "markup": -0.79,
+        "receiveAmount": 29653.5
+      },
+      "xoom": {
+        "rate": 290.136,
+        "fee": 0,
+        "markup": 2.37,
+        "receiveAmount": 29013.56
+      },
+      "abn-amro-bank": {
+        "rate": 292.571,
+        "fee": 10,
+        "markup": 1.55,
+        "receiveAmount": 26331.41
+      },
+      "western-union": {
+        "rate": 291.294,
+        "fee": 0.99,
+        "markup": 1.98,
+        "receiveAmount": 28841.01
+      },
+      "skrill": {
+        "rate": 282.5,
+        "fee": 0,
+        "markup": 4.93,
+        "receiveAmount": 28249.99
+      },
+      "bnp": {
+        "rate": 290.257,
+        "fee": 0,
+        "markup": 2.32,
+        "receiveAmount": 29025.69
+      },
+      "worldremit": {
+        "rate": 293.838,
+        "fee": 2.99,
+        "markup": 1.12,
+        "receiveAmount": 28505.24
+      },
+      "deutsche-bank": {
+        "rate": 293.05,
+        "fee": 36.55,
+        "markup": 1.38,
+        "receiveAmount": 18594.02
+      },
+      "moneygram": {
+        "rate": 296.68,
+        "fee": 0.99,
+        "markup": 0.16,
+        "receiveAmount": 29374.25
+      },
+      "wise": {
+        "rate": 296.894,
+        "fee": 1.93,
+        "markup": 0.09,
+        "receiveAmount": 29116.39
+      }
+    }
   }
 ]

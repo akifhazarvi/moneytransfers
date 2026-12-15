@@ -2875,5 +2875,22 @@
         "receiveAmount": 5810
       }
     }
+  },
+  {
+    "date": "2026-12-15",
+    "providers": {
+      "lemfi": {
+        "rate": 57.95,
+        "fee": 0,
+        "markup": 0.45,
+        "receiveAmount": 5795
+      },
+      "taptap-send": {
+        "rate": 58.25,
+        "fee": 0,
+        "markup": -0.07,
+        "receiveAmount": 5825
+      }
+    }
   }
 ]
