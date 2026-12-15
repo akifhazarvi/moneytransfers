@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:20:14.092Z",
+  "generatedAt": "2026-12-15T01:39:56.307Z",
   "domain": "sendmoneycompare.com",
   "promptsRun": 104,
   "promptSetSize": 104,
@@ -16,7 +16,7 @@
     },
     "perplexity": {
       "promptTokens": 1022,
-      "completionTokens": 28689,
+      "completionTokens": 28109,
       "requests": 104
     }
   },
@@ -48,22 +48,22 @@
     "prompts": 104,
     "usable": 104,
     "errors": 0,
-    "citations": 40,
-    "citationRatePct": 38.5,
-    "inTopThree": 33,
-    "providerOutranksUs": 54,
+    "citations": 43,
+    "citationRatePct": 41.3,
+    "inTopThree": 32,
+    "providerOutranksUs": 50,
     "recommendationRoute": {
-      "us": 13,
-      "provider": 11,
+      "us": 11,
+      "provider": 6,
       "publisher": 15,
-      "unattributed": 65
+      "unattributed": 72
     },
-    "ourRecommendationSharePct": 33.3,
+    "ourRecommendationSharePct": 34.4,
     "answersWithNoCitations": 0,
     "meanCitations": 10,
-    "meanPosition": 2.3,
+    "meanPosition": 2.5,
     "mentionedUnlinked": 0,
-    "targetHits": 18,
+    "targetHits": 19,
     "targetsChecked": 52,
     "baselineCitations": 6,
     "baselinePrompts": 10
@@ -108,24 +108,26 @@
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 4
+          "position": 3
         },
         {
           "domain": "monito.com",
-          "position": 8
+          "position": 7
         }
       ],
       "inTopThree": true,
-      "bestProviderPosition": 4,
+      "bestProviderPosition": 3,
       "providerOutranksUs": false,
       "recommendationRoute": "us",
       "recommendationDomains": [
-        "blog.limewire.com",
+        "wise.com",
         "sendmoneycompare.com",
-        "remitarchitect.com"
+        "monito.com",
+        "blog.limewire.com",
+        "currencyrates.org"
       ],
       "targetHit": true,
-      "responsePreview": "The **cheapest option changes by amount, funding method, and promotional offer**. For most people, compare **Remitly, Wise, and Paysend** immediately before sending, and choose the provider showing the highest **final INR payout**, not merely the lowest advertised fee.[1][2]\n\n- **First transfer:** R"
+      "responsePreview": "The **cheapest option is usually a bank-funded digital transfer**, not a traditional bank wire. Compare the **final INR received**, including the exchange-rate markup—not just the advertised fee.\n\n- **Wise:** Often best for repeat transfers because it uses the mid-market exchange rate with a transpa"
     },
     {
       "id": "b02",
@@ -158,45 +160,37 @@
       "ourUrls": [
         "https://sendmoneycompare.com/guides/send-money-to-philippines-guide"
       ],
-      "position": 1,
+      "position": 2,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 4
-        },
-        {
-          "domain": "finder.com",
-          "position": 5
+          "position": 3
         },
         {
           "domain": "westernunion.com",
-          "position": 8
-        },
-        {
-          "domain": "remitly.com",
-          "position": 9
+          "position": 6
         },
         {
           "domain": "xe.com",
-          "position": 10
+          "position": 9
         }
       ],
       "inTopThree": true,
-      "bestProviderPosition": 4,
+      "bestProviderPosition": 3,
       "providerOutranksUs": false,
       "recommendationRoute": "us",
       "recommendationDomains": [
-        "sendmoneycompare.com",
         "expatden.com",
-        "remitly.com",
         "wise.com",
+        "sendmoneycompare.com",
         "westernunion.com",
-        "sharemoney.com"
+        "riamoneytransfer.com",
+        "xe.com"
       ],
       "targetHit": null,
-      "responsePreview": "For most personal transfers to the Philippines, **Remitly is the best all-around choice**, especially for fast delivery to **GCash, Maya, bank accounts, or cash pickup**. Compare its final peso amount with Wise or Xoom immediately before sending, since the cheapest option changes by amount, payment "
+      "responsePreview": "For most personal transfers to the Philippines, **Remitly is the best overall choice for a first transfer or fast GCash delivery**. After any introductory promotion, compare **Remitly and Wise** and choose whichever delivers more pesos after fees; Wise is often strongest for transparent pricing and "
     },
     {
       "id": "b03",
@@ -243,13 +237,10 @@
       "inTopThree": true,
       "bestProviderPosition": 2,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
-      "recommendationDomains": [
-        "wise.com",
-        "sendmoneycompare.com"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "**Wise is usually better for transparent, bank-to-bank transfers; Remitly is often better for sending money to family via cash pickup, mobile wallets, or home delivery.** The cheapest option depends heavily on the sending corridor, amount, payment method, and current promotions.\n\n| Feature | Wise | "
+      "responsePreview": "**Wise is usually better for transparent, bank-to-bank transfers and larger amounts; Remitly is usually better for sending money to family when the recipient needs cash pickup, mobile money, or rapid delivery.** The cheapest option depends on the specific currency corridor, amount, funding method, a"
     },
     {
       "id": "b04",
@@ -285,27 +276,26 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "monito.com",
-          "position": 6
+          "domain": "wise.com",
+          "position": 3
         },
         {
-          "domain": "wise.com",
-          "position": 9
+          "domain": "monito.com",
+          "position": 6
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 9,
+      "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "provider",
       "recommendationDomains": [
-        "cheapestremit.com",
-        "idealremit.com",
-        "monito.com",
         "wise.com",
+        "idealremit.com",
+        "blog.limewire.com",
         "sharemoney.com"
       ],
       "targetHit": null,
-      "responsePreview": "The cheapest option depends on the amount, funding method, and whether the recipient needs cash. **For most U.S.-to-Mexico transfers to a Mexican bank account, compare Wise, Xoom, Remitly, and MoneyGram immediately before sending; Wise is often cheapest for regular transfers, while promotions can ma"
+      "responsePreview": "For **U.S. dollars to Mexico**, the cheapest option depends on the amount, funding method, and whether the recipient needs cash:\n\n- **Regular bank-deposit transfers:** Compare **Wise and Xoom** immediately before sending. Wise uses the mid-market exchange rate with a transparent fee; Xoom has often "
     },
     {
       "id": "b05",
@@ -340,32 +330,26 @@
       "ourUrls": [
         "https://sendmoneycompare.com/guides/cheapest-way-to-send-money-internationally"
       ],
-      "position": 2,
+      "position": 4,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "monito.com",
-          "position": 3
-        },
-        {
-          "domain": "finder.com",
-          "position": 6
+          "position": 2
         }
       ],
-      "inTopThree": true,
+      "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "us",
       "recommendationDomains": [
-        "mozo.com.au",
-        "sendmoneycompare.com",
         "monito.com",
-        "finder.com",
-        "statrys.com"
+        "sendmoneycompare.com",
+        "yourbestsavings.com"
       ],
       "targetHit": false,
-      "responsePreview": "There is **no single cheapest international money-transfer service** in 2026—the lowest cost depends on the sending country, destination, amount, payment method, and speed. Compare the **total amount the recipient receives**, not just the advertised fee.[2][3]\n\n- **Wise:** Often the best default for"
+      "responsePreview": "There is **no single cheapest international transfer service in 2026**—the lowest-cost option depends on the sending country, destination, amount, funding method, and payout type.[2][4]\n\n- **Best default for bank-to-bank transfers:** **Wise**. It generally uses the mid-market exchange rate with a tr"
     },
     {
       "id": "b06",
@@ -406,24 +390,16 @@
         },
         {
           "domain": "remitly.com",
-          "position": 6
-        },
-        {
-          "domain": "wise.com",
           "position": 7
-        },
-        {
-          "domain": "xe.com",
-          "position": 10
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 4,
+      "bestProviderPosition": 1,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "You can send money to Pakistan through an international transfer service, usually by **bank deposit, mobile wallet, or cash pickup**. Common options include Remitly, Wise, Western Union, MoneyGram, Xoom, Ria, and similar providers.[1][4][5][6][7]\n\n### Steps\n\n1. **Choose a provider** available in you"
+      "responsePreview": "You can send money to Pakistan through a licensed remittance service using **bank deposit, mobile wallet, cash pickup, or debit-card deposit**. Common options include Wise, Remitly, Ria, MoneyGram, Western Union, Xoom, and Taptap Send; availability and fees depend on your sending country.[1][2][6][7"
     },
     {
       "id": "b07",
@@ -456,6 +432,7 @@
       "ourUrls": [
         "https://sendmoneycompare.com/send-money/usa-to-india",
         "https://sendmoneycompare.com/guides/send-money-to-india-from-usa-guide",
+        "https://sendmoneycompare.com/guides/how-to-send-money-to-india-2026",
         "https://sendmoneycompare.com/guides/top-money-transfer-apps-usa-to-india-2026"
       ],
       "position": 1,
@@ -467,12 +444,12 @@
       "providerOutranksUs": false,
       "recommendationRoute": "us",
       "recommendationDomains": [
+        "aspora.com",
         "sendmoneycompare.com",
-        "remitrate.com",
-        "aspora.com"
+        "fromto.money"
       ],
       "targetHit": null,
-      "responsePreview": "For a typical **USD → INR transfer today**, **Paysend** appears to offer the highest payout: about **₹92,963 for $1,000**, with no stated transfer fee and delivery in roughly two days.[1] However, rates change frequently, so compare the final “recipient gets” amount before sending.\n\n- **Best current"
+      "responsePreview": "For a typical **USD → INR transfer from the U.S.**, **Wise is the best all-around choice** for transparent pricing, mid-market exchange rates, and reliable bank/UPI delivery.[8][10]\n\n- **Best overall:** **Wise** — transparent percentage fee and no exchange-rate markup; especially suitable for larger"
     },
     {
       "id": "b08",
@@ -511,26 +488,24 @@
       "competitors": [
         {
           "domain": "finder.com",
+          "position": 1
+        },
+        {
+          "domain": "moneytransfercomparison.com",
           "position": 2
         },
         {
           "domain": "exiap.com",
-          "position": 4
-        },
-        {
-          "domain": "monito.com",
-          "position": 5
+          "position": 8
         }
       ],
       "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "publisher",
-      "recommendationDomains": [
-        "mycurrencytransfer.com"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "The cheapest option is usually an **online transfer specialist**, not a traditional bank. Compare the **recipient’s final amount**, because exchange-rate markups often cost more than the advertised transfer fee.[1][10]\n\n| Provider type | Typical cost | Main trade-off |\n|---|---:|---|\n| Traditional b"
+      "responsePreview": "The cheapest option depends on the **sending country, destination, amount, payment method, and delivery speed**. Compare the recipient’s final amount—not just the advertised transfer fee—because exchange-rate markups often cost more than the visible fee.\n\n| Provider type | Typical visible fee | Typi"
     },
     {
       "id": "b09",
@@ -569,16 +544,20 @@
       "competitors": [
         {
           "domain": "wise.com",
+          "position": 2
+        },
+        {
+          "domain": "exiap.com",
           "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 5,
+      "bestProviderPosition": 2,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Usually, **yes—Wise is cheaper than an international bank wire**, especially when currency conversion is involved. Wise generally uses the mid-market exchange rate plus a transparent fee, while banks may add a wire fee, intermediary charges, and an exchange-rate markup.[1][7]\n\nFor example, a compari"
+      "responsePreview": "Usually, **yes—Wise is cheaper than an international bank wire**, especially when currency conversion is involved. Wise generally uses the mid-market exchange rate and shows its fee upfront, while banks may add wire fees, intermediary charges, and an exchange-rate markup.[1][6]\n\nFor example, a compa"
     },
     {
       "id": "b10",
@@ -613,35 +592,29 @@
       "ourUrls": [
         "https://sendmoneycompare.com/guides/best-apps-to-send-money-abroad-2027"
       ],
-      "position": 2,
+      "position": 5,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
+          "domain": "investopedia.com",
+          "position": 2
+        },
+        {
           "domain": "finder.com",
-          "position": 5
-        },
-        {
-          "domain": "nerdwallet.com",
           "position": 6
-        },
-        {
-          "domain": "forbes.com",
-          "position": 10
         }
       ],
-      "inTopThree": true,
+      "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "publisher",
       "recommendationDomains": [
         "cnbc.com",
-        "goodmoneyguide.com",
-        "finder.com",
-        "nerdwallet.com"
+        "investopedia.com"
       ],
       "targetHit": false,
-      "responsePreview": "**Wise** is the best all-around choice for most people: it generally uses the mid-market exchange rate, shows fees upfront, and is well suited to bank-to-bank transfers.[1][3]\n\nChoose based on your needs:\n\n- **Wise:** Best exchange rates and transparent pricing.[1][3]\n- **Remitly:** Best for sending"
+      "responsePreview": "**Wise** is the best overall choice for most people sending money abroad because it typically uses the mid-market exchange rate, shows fees upfront, and supports transfers to more than 160 countries.[1][2]\n\nChoose based on your needs:\n\n- **Wise:** Best exchange rates and transparency, especially for"
     },
     {
       "id": "c01",
@@ -676,19 +649,15 @@
       "ourUrls": [
         "https://sendmoneycompare.com/provider-consistency",
         "https://sendmoneycompare.com/guides/best-money-transfer-apps",
+        "https://sendmoneycompare.com/remittance-cost-index",
         "https://sendmoneycompare.com/guides/best-apps-to-send-money-abroad-2027",
-        "https://sendmoneycompare.com/guides/cheapest-way-to-send-money-internationally",
-        "https://sendmoneycompare.com/remittance-cost-index"
+        "https://sendmoneycompare.com/guides/wise-vs-remitly-vs-xoom-vs-xe",
+        "https://sendmoneycompare.com/guides/is-wise-the-cheapest"
       ],
-      "position": 2,
+      "position": 1,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "monito.com",
-          "position": 10
-        }
-      ],
+      "competitors": [],
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
@@ -697,7 +666,7 @@
         "sendmoneycompare.com"
       ],
       "targetHit": true,
-      "responsePreview": "**TapTap Send is cheapest most often overall** in the latest broad comparison: it ranked first on 77 of 214 corridors—about 36%—though no provider won everywhere.[2]\n\nThe practical answer depends on the route and transfer size:\n\n- **TapTap Send:** most frequent cheapest option where available.[2]\n- "
+      "responsePreview": "**TapTap Send is currently the cheapest most often overall**, leading on roughly 74–75 of 215 tracked corridors—about 35%. [1][5]\n\nHowever, no provider wins consistently everywhere. The cheapest option depends on your sending country, destination, amount, payout method, exchange rate, and promotions"
     },
     {
       "id": "c02",
@@ -732,9 +701,10 @@
       "ourUrls": [
         "https://sendmoneycompare.com/provider-consistency",
         "https://sendmoneycompare.com/research",
-        "https://sendmoneycompare.com/guides/best-exchange-rate-money-transfer-2027",
         "https://sendmoneycompare.com/guides/best-apps-to-send-money-abroad-2027",
-        "https://sendmoneycompare.com/guides/best-money-transfer-apps"
+        "https://sendmoneycompare.com/guides/best-exchange-rate-money-transfer-2027",
+        "https://sendmoneycompare.com/guides/cheapest-way-to-send-money-internationally",
+        "https://sendmoneycompare.com/guides/is-wise-the-cheapest"
       ],
       "position": 1,
       "totalCitations": 10,
@@ -742,7 +712,7 @@
       "competitors": [
         {
           "domain": "moneytransfercomparison.com",
-          "position": 7
+          "position": 9
         }
       ],
       "inTopThree": true,
@@ -750,10 +720,11 @@
       "providerOutranksUs": false,
       "recommendationRoute": "us",
       "recommendationDomains": [
-        "sendmoneycompare.com"
+        "sendmoneycompare.com",
+        "remit-scout.com"
       ],
       "targetHit": true,
-      "responsePreview": "No. The cheapest money-transfer provider can change by **route, amount, funding method, payout method, exchange rate, promotions, and day**. No provider is consistently cheapest everywhere; comparisons of hundreds of corridors found that the daily winner differed from the usual winner on roughly one"
+      "responsePreview": "No. The cheapest money-transfer provider can change from day to day—and sometimes throughout the day—because exchange rates, fees, promotional pricing, transfer amount, destination, and payout method vary.[1][6]\n\nThe **same provider may often be competitive** on a particular route, but no provider i"
     },
     {
       "id": "c03",
@@ -787,8 +758,7 @@
       "cited": true,
       "ourUrls": [
         "https://sendmoneycompare.com/guides/cost-of-sending-1000-abroad",
-        "https://sendmoneycompare.com/remittance-cost-index",
-        "https://sendmoneycompare.com/guides/hidden-fees-international-transfers"
+        "https://sendmoneycompare.com/remittance-cost-index"
       ],
       "position": 2,
       "totalCitations": 10,
@@ -800,7 +770,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "The **real cost of sending $1,000 abroad is usually about $5–$40**, depending mainly on the provider, destination, payment method, and exchange-rate markup. A traditional bank wire can cost **$70–$115 all-in** after wire fees, currency markup, intermediary-bank charges, and recipient-bank fees.[1][2"
+      "responsePreview": "Sending **$1,000 abroad usually costs about $5–$40 through a specialist transfer service, but $70–$115 through a traditional bank wire**, depending on the destination, payment method, and exchange rate.[1][5]\n\nThe key is to calculate the **all-in cost**, not just the advertised fee:\n\n- **Transfer fe"
     },
     {
       "id": "c04",
@@ -839,16 +809,16 @@
       "competitors": [
         {
           "domain": "remitly.com",
-          "position": 6
+          "position": 4
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 6,
+      "bestProviderPosition": 4,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "The **true cost** of an international transfer is:\n\n\\[\n\\text{Total cost}=\\text{visible fees}+\\text{intermediary/receiving fees}+\\text{exchange-rate markup}\n\\]\n\nThe exchange-rate markup is usually the largest hidden cost. It is the difference between the provider’s exchange rate and the mid-market ra"
+      "responsePreview": "The **true cost of an international transfer** is the difference between what you pay and the value the recipient receives at the **mid-market exchange rate**—not merely the advertised transfer fee.\n\n### Calculation\n\n\\[\n\\text{True cost}=\n\\text{sender’s total outflow}\n-\n\\text{recipient’s amount value"
     },
     {
       "id": "c05",
@@ -881,10 +851,9 @@
       "platform": "perplexity",
       "cited": true,
       "ourUrls": [
-        "https://sendmoneycompare.com/guides/bank-wire-transfer-fees-2026",
         "https://sendmoneycompare.com/guides/bank-vs-app-transfer-cost-2026"
       ],
-      "position": 1,
+      "position": 2,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
@@ -894,7 +863,7 @@
         },
         {
           "domain": "finder.com",
-          "position": 9
+          "position": 7
         }
       ],
       "inTopThree": true,
@@ -903,7 +872,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "Usually, **yes—banks cost more than international-transfer apps**, especially for small or routine transfers. Banks often charge a wire fee, add a foreign-exchange markup, and may involve intermediary-bank deductions; apps generally use lower fees and more competitive exchange rates.[1][3]\n\nTypical "
+      "responsePreview": "Usually, **yes**—traditional banks often cost more than specialist international-transfer apps, especially for smaller or routine transfers. The full cost includes:\n\n- **Transfer fee:** Banks commonly charge a fixed international-wire fee, often around $40–$50 in the U.S.[3]\n- **Exchange-rate markup"
     },
     {
       "id": "c06",
@@ -939,19 +908,14 @@
       "position": null,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "remitly.com",
-          "position": 10
-        }
-      ],
+      "competitors": [],
       "inTopThree": false,
-      "bestProviderPosition": 10,
-      "providerOutranksUs": true,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "You typically lose **about 1%–5%** of the amount sent to an exchange-rate markup, depending on the provider, currency pair, and transfer method.[1][4]\n\nExamples:\n\n- **$100 transfer:** about **$1–$5**\n- **$500 transfer:** about **$5–$25**\n- **$1,000 transfer:** about **$10–$50**\n- **$10,000 transfer:"
+      "responsePreview": "You typically lose **about 1%–4%** of the transfer amount to exchange-rate markup, though some banks may charge up to **5%**.[2][4][6]\n\nExamples:\n\n- **$100 transfer:** about **$1–$5**\n- **$500 transfer:** about **$5–$25**\n- **$1,000 transfer:** about **$10–$50**\n- **$5,000 transfer:** about **$50–$2"
     },
     {
       "id": "c07",
@@ -986,27 +950,20 @@
       "ourUrls": [
         "https://sendmoneycompare.com/guides/remittance-cost-transparency-study",
         "https://sendmoneycompare.com/transfer-cost-by-amount",
-        "https://sendmoneycompare.com/guides/cheapest-way-to-send-money-internationally",
-        "https://sendmoneycompare.com/companies/wise"
+        "https://sendmoneycompare.com/research",
+        "https://sendmoneycompare.com/guides/cheapest-way-to-send-money-internationally"
       ],
       "position": 1,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "monito.com",
-          "position": 9
-        }
-      ],
+      "competitors": [],
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
-      "recommendationDomains": [
-        "sendmoneycompare.com"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "**Sending $1,000 is usually cheaper proportionally** than sending $100 because fixed fees and minimum charges represent a smaller share of the transfer. Across comparable providers, a $100 transfer averaged about **3.16%** in costs, versus **1.11%** for $1,000.[1]\n\nHowever, the **absolute fee** for "
+      "responsePreview": "Usually, **sending $1,000 is cheaper per dollar** than sending $100 because fixed transfer fees are spread over a larger amount. Recent comparisons found average costs of about **4.00% for $100** versus **1.88% for $1,000**.[1][2]\n\nHowever, sending $1,000 will normally cost **more in absolute dollar"
     },
     {
       "id": "c08",
@@ -1044,14 +1001,19 @@
       "position": 2,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [],
+      "competitors": [
+        {
+          "domain": "moneytransfercomparison.com",
+          "position": 3
+        }
+      ],
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Small international transfers cost more **as a percentage** mainly because they include fixed costs that do not shrink with the amount sent.\n\nTypical cost components are:\n\n- **Flat transfer fee:** A $25 fee is 25% of a $100 transfer but only 0.25% of a $10,000 transfer.[1]\n- **Intermediary-bank char"
+      "responsePreview": "Small international transfers cost more **as a percentage** mainly because many costs are fixed rather than proportional.\n\n- A provider may charge a fixed transfer fee, such as $5 or $25, regardless of the amount sent. That fee is 5% of $100 but only 0.5% of $1,000.[1]\n- International payments can i"
     },
     {
       "id": "c09",
@@ -1084,6 +1046,7 @@
       "platform": "perplexity",
       "cited": true,
       "ourUrls": [
+        "https://sendmoneycompare.com/guides/remittance-cost-transparency-study",
         "https://sendmoneycompare.com/companies/wise"
       ],
       "position": 1,
@@ -1091,16 +1054,12 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "monito.com",
-          "position": 5
-        },
-        {
           "domain": "finder.com",
           "position": 6
         },
         {
-          "domain": "moneytransfercomparison.com",
-          "position": 10
+          "domain": "monito.com",
+          "position": 9
         }
       ],
       "inTopThree": true,
@@ -1109,7 +1068,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Yes—**Wise can be good for transfers under $200**, but it depends heavily on the destination and how you pay.\n\n- Wise uses the mid-market exchange rate and shows its fee upfront, which often makes it cheaper than banks and traditional transfer services.\n- Small transfers are less cost-effective beca"
+      "responsePreview": "Yes—**Wise can be good for transfers under $200**, especially for bank-to-bank transfers where you value transparent pricing and the mid-market exchange rate. But its fixed fee can make very small transfers relatively expensive: one analysis found Wise’s cost around **$2.35 for a $200 U.S.-to-Mexico"
     },
     {
       "id": "c10",
@@ -1145,21 +1104,21 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "wise.com",
-          "position": 2
+          "domain": "remitly.com",
+          "position": 3
         },
         {
-          "domain": "remitly.com",
-          "position": 4
+          "domain": "wise.com",
+          "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 2,
+      "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "For **international transfers**, **Wise** is a strong choice for transparent pricing: it uses the mid-market exchange rate and shows its conversion fee upfront, with no hidden exchange-rate markup.[2][7][8]\n\nOther transparent options include:\n\n- **Remitly** — low fees and no hidden fees, though rate"
+      "responsePreview": "**Wise** is generally the strongest choice for transparent international transfers: it uses the mid-market exchange rate, shows fees upfront, and does not add hidden exchange-rate markups.[5][9]\n\nOther apps that advertise upfront pricing include **Remitly**, **BOSS Money**, and **Profee**, but fees "
     },
     {
       "id": "c11",
@@ -1199,16 +1158,12 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
+          "domain": "nerdwallet.com",
+          "position": 2
+        },
+        {
           "domain": "wise.com",
           "position": 4
-        },
-        {
-          "domain": "westernunion.com",
-          "position": 8
-        },
-        {
-          "domain": "nerdwallet.com",
-          "position": 10
         }
       ],
       "inTopThree": true,
@@ -1217,7 +1172,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "From a **U.S. bank**, an international wire typically costs **$35–$50** to send, with a median fee around **$45**.[1][2]\n\nAdditional costs may include:\n\n- **Receiving-bank fee:** commonly **$0–$20**.[2][3]\n- **Intermediary-bank fees:** variable and sometimes deducted from the amount delivered.[3]\n- "
+      "responsePreview": "From a U.S. bank, an international wire typically costs **$30–$65 in outgoing fees**, with **about $40–$50** being common.[1][3] Sending online is usually cheaper than sending through a branch.[7]\n\nThe total cost may also include:\n\n- **Incoming fee:** roughly **$0–$25** charged by the recipient’s ba"
     },
     {
       "id": "c12",
@@ -1252,25 +1207,21 @@
       "ourUrls": [
         "https://sendmoneycompare.com/guides/remittance-cost-transparency-study"
       ],
-      "position": 5,
+      "position": 9,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "moneysavingexpert.com",
-          "position": 1
-        },
-        {
-          "domain": "finder.com",
           "position": 2
         },
         {
           "domain": "monito.com",
-          "position": 8
+          "position": 3
         },
         {
-          "domain": "forbes.com",
-          "position": 10
+          "domain": "finder.com",
+          "position": 7
         }
       ],
       "inTopThree": false,
@@ -1278,11 +1229,11 @@
       "providerOutranksUs": false,
       "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "monito.com",
-        "forbes.com"
+        "moneysavingexpert.com",
+        "monito.com"
       ],
       "targetHit": false,
-      "responsePreview": "For a **large international transfer**, the cheapest option is usually a regulated online foreign-exchange specialist—such as Wise, OFX, Xe, or a reputable currency broker—sending directly to the recipient’s bank account. These providers often beat traditional banks on exchange rates and fees.[1][2]"
+      "responsePreview": "For a **large overseas transfer**, the cheapest option is usually a specialist foreign-exchange provider—such as **OFX, Wise, Xe, CurrencyFair, or a regulated currency broker**—rather than a traditional bank. For large amounts, the exchange-rate markup matters more than the advertised transfer fee.["
     },
     {
       "id": "c13",
@@ -1315,17 +1266,21 @@
       "ourUrls": [
         "https://sendmoneycompare.com/compare/wise-vs-western-union"
       ],
-      "position": 8,
+      "position": 6,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "finder.com",
-          "position": 4
+          "position": 3
         },
         {
           "domain": "exiap.com",
           "position": 7
+        },
+        {
+          "domain": "monito.com",
+          "position": 9
         }
       ],
       "inTopThree": false,
@@ -1333,11 +1288,11 @@
       "providerOutranksUs": false,
       "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "transferfees.io",
-        "remitcheap.com"
+        "remitcheap.com",
+        "transfertcompare.com"
       ],
       "targetHit": null,
-      "responsePreview": "**Wise is usually cheaper for bank-to-bank international transfers**, because it generally uses the mid-market exchange rate and shows its fee separately. Recent comparisons found Wise cheaper on most tested routes, though Western Union won on some corridors and amounts.[1][2]\n\n**Western Union may b"
+      "responsePreview": "**Wise is usually cheaper for bank-to-bank transfers**, because it uses the mid-market exchange rate and shows its fee separately. In a recent comparison, Wise was cheaper on 6 of 7 tested routes for $1,000 transfers.[1]\n\n**Western Union may be cheaper or more practical** when the recipient needs ca"
     },
     {
       "id": "c14",
@@ -1378,20 +1333,24 @@
       "competitors": [
         {
           "domain": "remitly.com",
-          "position": 5
+          "position": 3
         },
         {
           "domain": "moneysavingexpert.com",
-          "position": 9
+          "position": 7
+        },
+        {
+          "domain": "wise.com",
+          "position": 10
         }
       ],
       "inTopThree": true,
-      "bestProviderPosition": 5,
+      "bestProviderPosition": 3,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Usually, **about 97.6% of the amount sent arrives** in a typical transfer—the combined fee and exchange-rate margin average roughly **2.44%** in one recent sample.[1] Globally, average remittance costs can be higher, around **6.4%**, depending on the countries and provider.[8]\n\nThe amount received d"
+      "responsePreview": "Usually, **about 97.6% of the money’s value arrives** in a typical international transfer—the median combined cost is roughly **2.44%**, including fees and the exchange-rate markup.[1]\n\nWhat reduces the amount received:\n\n- **Transfer fee:** the clearly stated charge.\n- **Exchange-rate markup:** ofte"
     },
     {
       "id": "c15",
@@ -1427,7 +1386,7 @@
         "https://sendmoneycompare.com/guides/average-remittance-fees-2026",
         "https://sendmoneycompare.com/remittance-cost-index"
       ],
-      "position": 2,
+      "position": 1,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [],
@@ -1437,7 +1396,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "The **global average cost of sending a remittance in 2026 is 6.36%** of the amount sent, based on the latest World Bank data covering Q3 2025. Sending **$200 therefore costs about $12.72** in fees and exchange-rate margin.[5][9]\n\nFor comparison:\n\n- **Digital services:** 4.59%, or about **$9.18 on $2"
+      "responsePreview": "The **average global cost of sending a remittance in 2026 is 6.36% of the amount sent**, including fees and exchange-rate margins. For a **$200 transfer, that equals about $12.72**.[9][10]\n\nCosts vary significantly by provider:\n\n- **Digital remittances:** 4.59%—about $9.18 on $200.[7]\n- **Money-tran"
     },
     {
       "id": "p01",
@@ -1473,17 +1432,22 @@
         "https://sendmoneycompare.com/guides/wise-vs-remitly-comparison",
         "https://sendmoneycompare.com/compare/wise-vs-remitly"
       ],
-      "position": 2,
+      "position": 1,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [],
+      "competitors": [
+        {
+          "domain": "remitly.com",
+          "position": 4
+        }
+      ],
       "inTopThree": true,
-      "bestProviderPosition": null,
+      "bestProviderPosition": 4,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "**Remitly is often cheaper for a first-time or small-to-medium transfer to India, while Wise can be cheaper for repeat or larger transfers—but the winner changes by sending country, amount, payment method, and promotion.**\n\nFor example, current comparisons conflict: one $1,000 USD→INR quote showed R"
+      "responsePreview": "**Remitly is currently often cheaper for sending USD to India**, especially for transfers of **$1,000 or more**, where it may charge no transfer fee and deliver more INR than Wise.[1][4]\n\nHowever, there is no universal winner:\n\n- **Remitly:** Often cheaper for USD→INR, particularly larger transfers "
     },
     {
       "id": "p02",
@@ -1515,10 +1479,10 @@
       "cited": true,
       "ourUrls": [
         "https://sendmoneycompare.com/guides/wise-vs-remitly-vs-xoom-vs-xe",
+        "https://sendmoneycompare.com/transfer-cost-by-amount",
         "https://sendmoneycompare.com/alternatives/xoom",
         "https://sendmoneycompare.com/guides/best-money-transfer-apps",
-        "https://sendmoneycompare.com/compare",
-        "https://sendmoneycompare.com/guides/xe-money-transfer-review-rates"
+        "https://sendmoneycompare.com/compare"
       ],
       "position": 1,
       "totalCitations": 10,
@@ -1527,10 +1491,14 @@
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
+      "recommendationRoute": "us",
+      "recommendationDomains": [
+        "sendmoneycompare.com",
+        "rankedonmerit.com",
+        "parse.gl"
+      ],
       "targetHit": null,
-      "responsePreview": "There’s **no universal cheapest provider**—the winner depends on your sending country, destination, amount, payment method, delivery speed, and promotions. But as a general rule:\n\n- **XE:** Often lowest average cost for larger bank-to-bank transfers, mainly because it charges little or no explicit f"
+      "responsePreview": "There is **no universal cheapest option**—the winner depends on the destination, amount, funding method, delivery speed, and whether you qualify for a new-customer promotion. As a broad benchmark for December 2026, **XE and Wise are usually cheapest for larger bank-funded transfers; Remitly can win "
     },
     {
       "id": "p03",
@@ -1565,17 +1533,17 @@
       "ourUrls": [
         "https://sendmoneycompare.com/send-money/usa-to-philippines"
       ],
-      "position": 3,
+      "position": 4,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [],
-      "inTopThree": true,
+      "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "For sending money from the **U.S. to the Philippines, Xoom currently appears slightly better on many live quotes**, but the winner can change by amount, delivery method, funding source, and whether you qualify for a new-customer promotion. Recent comparisons found Xoom delivering more pesos than Rem"
+      "responsePreview": "For sending money from the **U.S. to the Philippines**, **Remitly is usually the better choice for recurring transfers**, while **Xoom is more convenient for PayPal users, urgent transfers, and bill payments**. The winner can change daily, so compare the final PHP amount—not just the advertised fee."
     },
     {
       "id": "p04",
@@ -1610,21 +1578,25 @@
       "ourUrls": [
         "https://sendmoneycompare.com/compare/wise-vs-xe"
       ],
-      "position": 2,
+      "position": 3,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "forbes.com",
-          "position": 3
+          "domain": "monito.com",
+          "position": 1
         },
         {
-          "domain": "monito.com",
-          "position": 4
+          "domain": "moneytransfercomparison.com",
+          "position": 2
         },
         {
           "domain": "wise.com",
           "position": 7
+        },
+        {
+          "domain": "finder.com",
+          "position": 8
         },
         {
           "domain": "exiap.com",
@@ -1637,7 +1609,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "**Wise is usually better for everyday personal transfers**, especially small-to-medium bank transfers, because it typically shows a transparent fee and uses the mid-market exchange rate. XE can be better for large transfers, cash pickup, or destinations and currencies Wise does not support. [1][3][4"
+      "responsePreview": "**Wise is usually better for most people**, especially for small-to-medium transfers when transparent pricing, the mid-market exchange rate, and speed matter. XE can be better for certain currency routes, larger transfers, recurring payments, or cash-pickup availability.\n\n| Feature | Wise | XE |\n|--"
     },
     {
       "id": "p05",
@@ -1663,6 +1635,56 @@
     {
       "id": "p05",
       "query": "is Revolut or Wise better for international transfers?",
+      "topic": "comparison",
+      "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "wise.com",
+          "position": 3
+        },
+        {
+          "domain": "finder.com",
+          "position": 5
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 3,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "**Wise is usually better for international transfers**, especially for larger or regular bank-to-bank payments: it uses the mid-market exchange rate, shows fees clearly, and avoids Revolut’s plan allowances and potential weekend markups.[3][4]\n\nChoose **Revolut** if you already use it, send smaller "
+    },
+    {
+      "id": "p06",
+      "query": "PayPal vs Wise for sending money internationally",
+      "topic": "comparison",
+      "baseline": false,
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "p06",
+      "query": "PayPal vs Wise for sending money internationally",
       "topic": "comparison",
       "baseline": false,
       "platform": "perplexity",
@@ -1677,8 +1699,8 @@
           "position": 2
         },
         {
-          "domain": "finder.com",
-          "position": 5
+          "domain": "exiap.com",
+          "position": 4
         }
       ],
       "inTopThree": false,
@@ -1687,11 +1709,11 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "**Wise is generally better for international transfers**, especially bank-to-bank payments, larger amounts, and predictable pricing. It uses the mid-market exchange rate with a transparent variable fee and no currency markup.[2][3]\n\n**Revolut may be better if:**\n- You and the recipient both use Revo"
+      "responsePreview": "**Wise is usually the better choice for sending money internationally**, especially when currency conversion or bank-account delivery is involved. PayPal is more convenient when the recipient already uses PayPal or needs the money immediately in their PayPal balance.\n\n| Factor | Wise | PayPal |\n|---"
     },
     {
-      "id": "p06",
-      "query": "PayPal vs Wise for sending money internationally",
+      "id": "p07",
+      "query": "MoneyGram vs Western Union which is cheaper?",
       "topic": "comparison",
       "baseline": false,
       "platform": "chatgpt",
@@ -1711,68 +1733,16 @@
       "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
     },
     {
-      "id": "p06",
-      "query": "PayPal vs Wise for sending money internationally",
+      "id": "p07",
+      "query": "MoneyGram vs Western Union which is cheaper?",
       "topic": "comparison",
       "baseline": false,
       "platform": "perplexity",
       "cited": true,
       "ourUrls": [
-        "https://sendmoneycompare.com/compare/wise-vs-paypal"
+        "https://sendmoneycompare.com/compare/western-union-vs-moneygram"
       ],
-      "position": 1,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "wise.com",
-          "position": 4
-        },
-        {
-          "domain": "exiap.com",
-          "position": 7
-        }
-      ],
-      "inTopThree": true,
-      "bestProviderPosition": 4,
-      "providerOutranksUs": false,
-      "recommendationRoute": "provider",
-      "recommendationDomains": [
-        "wise.com"
-      ],
-      "targetHit": null,
-      "responsePreview": "For most **international bank transfers, Wise is the better choice**: it typically uses the mid-market exchange rate and shows a transparent upfront fee, while PayPal commonly combines a transfer fee with an exchange-rate markup.[4][7]\n\n| Factor | Wise | PayPal |\n|---|---|---|\n| **Cost** | Usually l"
-    },
-    {
-      "id": "p07",
-      "query": "MoneyGram vs Western Union which is cheaper?",
-      "topic": "comparison",
-      "baseline": false,
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "p07",
-      "query": "MoneyGram vs Western Union which is cheaper?",
-      "topic": "comparison",
-      "baseline": false,
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
+      "position": 5,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
@@ -1781,25 +1751,25 @@
           "position": 1
         },
         {
-          "domain": "monito.com",
-          "position": 4
-        },
-        {
           "domain": "finder.com",
-          "position": 5
+          "position": 4
         },
         {
           "domain": "wise.com",
           "position": 6
+        },
+        {
+          "domain": "monito.com",
+          "position": 7
         }
       ],
       "inTopThree": false,
       "bestProviderPosition": 6,
-      "providerOutranksUs": true,
+      "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "**MoneyGram is usually slightly cheaper**, especially for cash pickup, but there is no universal winner. The total cost depends on the sending country, destination, amount, payment method, delivery speed, and—crucially—the exchange rate.[1][4]\n\n- **Choose MoneyGram first** when comparing cash-pickup"
+      "responsePreview": "**MoneyGram is often slightly cheaper**, especially for cash-pickup transfers, but there is no universal winner. The cheaper option depends on the destination, amount, payment method, delivery speed, and exchange rate.[1][2]\n\nTo compare accurately:\n\n- Check the **recipient’s final amount**, not just"
     },
     {
       "id": "p08",
@@ -1835,12 +1805,12 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "remitly.com",
-          "position": 1
+          "domain": "monito.com",
+          "position": 8
         },
         {
-          "domain": "monito.com",
-          "position": 7
+          "domain": "remitly.com",
+          "position": 9
         },
         {
           "domain": "finder.com",
@@ -1848,17 +1818,18 @@
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 1,
+      "bestProviderPosition": 9,
       "providerOutranksUs": true,
-      "recommendationRoute": "provider",
+      "recommendationRoute": "publisher",
       "recommendationDomains": [
         "rankite.com",
         "choosyowl.com",
-        "remitly.com",
+        "trustymobi.com",
+        "transumo.com",
         "stablecoininsider.org"
       ],
       "targetHit": null,
-      "responsePreview": "**Wise** is usually the best overall alternative to Western Union for international **bank-to-bank transfers** because it uses the mid-market exchange rate and shows fees upfront.[2][6]\n\nChoose based on how the recipient gets the money:\n\n- **Cash pickup:** Remitly or MoneyGram—better suited to tradi"
+      "responsePreview": "**Wise is the best overall alternative to Western Union** for international bank transfers because it typically uses the mid-market exchange rate and clearly displays its fee.[1][2]\n\nChoose based on how the recipient will receive the money:\n\n- **Wise:** Best for low-cost transfers to bank accounts; "
     },
     {
       "id": "p09",
@@ -1903,13 +1874,10 @@
       "inTopThree": true,
       "bestProviderPosition": 7,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
-      "recommendationDomains": [
-        "sendmoneycompare.com",
-        "stablecoininsider.org"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "For **regular monthly bank-to-bank transfers, Wise is usually the better default**: it uses the mid-market exchange rate, shows fees upfront, and has no monthly account fee.[7][9] Remitly can be cheaper on some specific routes—especially smaller family-support payments—and offers cash pickup, mobile"
+      "responsePreview": "For **regular monthly bank-to-bank transfers, Wise is usually the better choice**: it uses the mid-market exchange rate, itemizes fees, and generally offers better long-term transparency.[7][9] Wise also supports automated or recurring transfers.[10]\n\nChoose **Remitly** instead if the recipient need"
     },
     {
       "id": "p10",
@@ -1945,35 +1913,32 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "finder.com",
-          "position": 4
-        },
-        {
           "domain": "nerdwallet.com",
           "position": 5
         },
         {
-          "domain": "monito.com",
+          "domain": "wise.com",
           "position": 7
         },
         {
-          "domain": "wise.com",
+          "domain": "exiap.com",
+          "position": 8
+        },
+        {
+          "domain": "finder.com",
           "position": 10
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 10,
+      "bestProviderPosition": 7,
       "providerOutranksUs": true,
       "recommendationRoute": "publisher",
       "recommendationDomains": [
         "cnbc.com",
-        "finder.com",
-        "keycurrency.co.uk",
-        "internationalinsurance.com",
-        "monito.com"
+        "mozo.com.au"
       ],
       "targetHit": null,
-      "responsePreview": "**Wise** is usually the best default for exchange rates because it generally uses the **mid-market exchange rate** with transparent fees and no exchange-rate markup.[1][4] However, the cheapest option depends on the currency pair, amount, payment method, delivery speed, and whether the recipient nee"
+      "responsePreview": "**Wise** is usually the best starting point for exchange rates because it generally uses the mid-market rate and shows fees upfront, rather than adding a hidden exchange-rate markup.[1][3]\n\nHowever, there is no universal winner—the cheapest option depends on the currencies, amount, payment method, d"
     },
     {
       "id": "r01",
@@ -2017,10 +1982,12 @@
       "providerOutranksUs": false,
       "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "blog.limewire.com"
+        "blog.limewire.com",
+        "nritools.com",
+        "getbelong.com"
       ],
       "targetHit": false,
-      "responsePreview": "For most people in 2026, **Wise funded from a U.S. bank account (ACH)** is the best all-around choice: transparent fees, a near mid-market exchange rate, and direct delivery to an Indian bank account or UPI. For a first transfer or urgent delivery, compare Wise with **Remitly, Xoom, and Western Unio"
+      "responsePreview": "For most people in 2026, **Wise is the best all-around option** for sending money from the USA to an Indian bank account or UPI: it shows the mid-market exchange rate, itemizes fees, and is generally cheaper than a traditional bank wire.[1][2]\n\n### Best option by situation\n\n- **Best overall / recurr"
     },
     {
       "id": "r02",
@@ -2053,92 +2020,33 @@
       "platform": "perplexity",
       "cited": true,
       "ourUrls": [
+        "https://sendmoneycompare.com/send-money/uk-to-nigeria",
         "https://sendmoneycompare.com/guides/best-apps-send-money-uk-to-nigeria-2026"
       ],
-      "position": 8,
+      "position": 4,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
-        {
-          "domain": "wise.com",
-          "position": 5
-        },
-        {
-          "domain": "monito.com",
-          "position": 9
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 5,
-      "providerOutranksUs": true,
-      "recommendationRoute": "provider",
-      "recommendationDomains": [
-        "tech.africa",
-        "remitbeat.com",
-        "plyna.co.uk",
-        "wise.com",
-        "sawafx.com",
-        "monito.com"
-      ],
-      "targetHit": true,
-      "responsePreview": "The cheapest option changes daily, so compare the **exact naira amount received** immediately before sending—not just the advertised fee. Current comparisons put **Wise** among the cheapest for bank-account transfers, while **LemFi, Remitly, WorldRemit, Ria, and MoneyGram** can be cheaper depending "
-    },
-    {
-      "id": "r03",
-      "query": "how to send money from USA to Mexico cheaply",
-      "topic": "corridor",
-      "baseline": false,
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "r03",
-      "query": "how to send money from USA to Mexico cheaply",
-      "topic": "corridor",
-      "baseline": false,
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "monito.com",
-          "position": 3
-        },
         {
           "domain": "wise.com",
           "position": 6
+        },
+        {
+          "domain": "monito.com",
+          "position": 7
         }
       ],
       "inTopThree": false,
       "bestProviderPosition": 6,
-      "providerOutranksUs": true,
-      "recommendationRoute": "publisher",
-      "recommendationDomains": [
-        "monito.com",
-        "riamoneytransfer.com"
-      ],
-      "targetHit": null,
-      "responsePreview": "The cheapest option is usually an **online remittance service funded from a U.S. bank account or debit card**, sent directly to the recipient’s Mexican bank account or digital wallet. Compare the **final pesos received**, not just the advertised fee, because exchange-rate markups can outweigh low fe"
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": true,
+      "responsePreview": "The cheapest option **changes daily**, so compare the final **NGN amount received**, not just the advertised fee. Current comparisons show **Remitly, MoneyGram, Ria, TapTap Send, and Wise** among the strongest options; today’s results differ by provider and delivery method.[1][2][3]\n\n**Best practica"
     },
     {
-      "id": "r04",
-      "query": "best app to send money from UK to India",
+      "id": "r03",
+      "query": "how to send money from USA to Mexico cheaply",
       "topic": "corridor",
       "baseline": false,
       "platform": "chatgpt",
@@ -2158,8 +2066,8 @@
       "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
     },
     {
-      "id": "r04",
-      "query": "best app to send money from UK to India",
+      "id": "r03",
+      "query": "how to send money from USA to Mexico cheaply",
       "topic": "corridor",
       "baseline": false,
       "platform": "perplexity",
@@ -2171,15 +2079,65 @@
       "competitors": [
         {
           "domain": "remitly.com",
-          "position": 2
+          "position": 3
         },
         {
           "domain": "wise.com",
-          "position": 5
+          "position": 4
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 3,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "The cheapest option is usually an **online transfer funded from a bank account**, sent directly to the recipient’s Mexican bank account or CLABE. Compare the **final pesos received**, not just the advertised fee, because exchange-rate markups can outweigh a low fee.\n\n### Best low-cost options\n\n- **W"
+    },
+    {
+      "id": "r04",
+      "query": "best app to send money from UK to India",
+      "topic": "corridor",
+      "baseline": false,
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "r04",
+      "query": "best app to send money from UK to India",
+      "topic": "corridor",
+      "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "wise.com",
+          "position": 2
+        },
+        {
+          "domain": "remitly.com",
+          "position": 3
         },
         {
           "domain": "xe.com",
-          "position": 6
+          "position": 7
         }
       ],
       "inTopThree": false,
@@ -2187,16 +2145,11 @@
       "providerOutranksUs": true,
       "recommendationRoute": "provider",
       "recommendationDomains": [
-        "statrys.com",
-        "remitly.com",
-        "aspora.com",
         "wise.com",
-        "xe.com",
-        "moneygram.com",
-        "paysend.com"
+        "remitly.com"
       ],
       "targetHit": null,
-      "responsePreview": "**Remitly is the best all-round app for sending money from the UK to India**, especially for regular family remittances. It supports bank deposits, UPI and cash pickup, offers transfer tracking, and has strong app ratings.[1][2]\n\nChoose based on your needs:\n\n- **Best overall/family transfers: Remitl"
+      "responsePreview": "**Wise is the best all-round app** for sending money from the UK to an Indian bank account: it uses the mid-market exchange rate, clearly shows fees, and usually delivers quickly—sometimes within seconds when funded from a Wise balance.[2]\n\nChoose based on your needs:\n\n- **Wise:** Best for transpare"
     },
     {
       "id": "r05",
@@ -2234,23 +2187,27 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "monito.com",
+          "domain": "wise.com",
           "position": 6
         },
         {
-          "domain": "wise.com",
-          "position": 10
+          "domain": "monito.com",
+          "position": 7
         }
       ],
       "inTopThree": true,
-      "bestProviderPosition": 10,
+      "bestProviderPosition": 6,
       "providerOutranksUs": false,
-      "recommendationRoute": "publisher",
+      "recommendationRoute": "us",
       "recommendationDomains": [
-        "blog.limewire.com"
+        "wise.com",
+        "blog.limewire.com",
+        "sendmoneycompare.com",
+        "remitarchitect.com",
+        "monito.com"
       ],
       "targetHit": null,
-      "responsePreview": "The cheapest option is usually to **fund the transfer from a U.S. bank account and send to GCash, Maya, or a Philippine bank account**—not cash pickup. Compare the **final pesos received**, including the exchange-rate markup, rather than just the advertised fee.[1]\n\n- **Best for regular transfers:**"
+      "responsePreview": "The cheapest option is usually to fund the transfer from a **U.S. bank account** and send directly to **GCash, Maya, or a Philippine bank account**—not by credit card or cash pickup, which often have higher fees or worse exchange rates.[1][6]\n\n**Best choices to compare:**\n\n- **Wise:** Often best for"
     },
     {
       "id": "r06",
@@ -2296,7 +2253,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "You can send money from the UAE to India through a **bank remittance, exchange house, or money-transfer app**.\n\n### Common options\n\n- **Bank transfer:** Use your UAE bank’s international-transfer service or an India-focused service such as Money2India. You’ll generally need the recipient’s name, Ind"
+      "responsePreview": "You can send money from the UAE to India through a **UAE bank, exchange house, or licensed remittance app**.\n\n### Common options\n\n- **Bank transfer/remittance service:** Use your UAE bank’s international-transfer feature or services such as Money2India, DirectRemit, or similar bank-linked platforms."
     },
     {
       "id": "r07",
@@ -2336,11 +2293,11 @@
           "position": 3
         },
         {
-          "domain": "westernunion.com",
+          "domain": "xe.com",
           "position": 5
         },
         {
-          "domain": "xe.com",
+          "domain": "westernunion.com",
           "position": 7
         },
         {
@@ -2351,17 +2308,13 @@
       "inTopThree": false,
       "bestProviderPosition": 3,
       "providerOutranksUs": true,
-      "recommendationRoute": "provider",
+      "recommendationRoute": "publisher",
       "recommendationDomains": [
         "pesa.co",
-        "wise.com",
-        "remitly.com",
-        "riamoneytransfer.com",
-        "xe.com",
-        "ofx.com"
+        "riamoneytransfer.com"
       ],
       "targetHit": null,
-      "responsePreview": "For most personal transfers, use a **specialist remittance service such as Wise or Remitly**, funded by a Canadian bank transfer or debit card and sent directly to the recipient’s Indian bank account or UPI. These services generally offer better exchange rates and lower total costs than a convention"
+      "responsePreview": "For most people, **Wise or Remitly is the best way** to send money from Canada to India:\n\n- **Wise:** Best for transparent pricing and strong exchange rates. It uses the mid-market CAD/INR rate and typically sends INR directly to an Indian bank account; bank-funded transfers are generally cheaper th"
     },
     {
       "id": "r08",
@@ -2390,30 +2343,30 @@
       "topic": "corridor",
       "baseline": false,
       "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
+      "cited": true,
+      "ourUrls": [
+        "https://sendmoneycompare.com/send-money/australia-to-philippines"
+      ],
+      "position": 2,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 3
-        },
-        {
-          "domain": "finder.com",
-          "position": 7
+          "position": 5
         }
       ],
-      "inTopThree": false,
-      "bestProviderPosition": 3,
-      "providerOutranksUs": true,
-      "recommendationRoute": "provider",
+      "inTopThree": true,
+      "bestProviderPosition": 5,
+      "providerOutranksUs": false,
+      "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "wise.com"
+        "exiap.ph",
+        "transfi.com",
+        "bantaypadala.com"
       ],
       "targetHit": null,
-      "responsePreview": "For most transfers, **Wise funded by an Australian bank transfer** is currently one of the cheapest options. For example, Wise lists a cost of about **AUD 5.86 to send AUD 1,000** to the Philippines when funded from a Wise balance, with bank transfer costing about AUD 5.89; fees and rates vary by am"
+      "responsePreview": "For most transfers from Australia to the Philippines, **Wise funded by an Australian bank transfer or PayID is usually the cheapest option**, especially for amounts under about A$1,000. It uses the mid-market exchange rate and shows the fee upfront; a recent comparison found Wise cheapest for a A$2,"
     },
     {
       "id": "r09",
@@ -2446,22 +2399,22 @@
       "ourUrls": [
         "https://sendmoneycompare.com/send-money/saudi-arabia-to-pakistan"
       ],
-      "position": 5,
+      "position": 9,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 9
+          "position": 7
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 9,
-      "providerOutranksUs": false,
+      "bestProviderPosition": 7,
+      "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "You can send money from Saudi Arabia to Pakistan through a **Saudi bank app, licensed remittance service, digital wallet, or cash-transfer provider**.\n\n### 1. Bank deposit — usually best for regular transfers\nUse services such as:\n\n- Al Rajhi/Tahweel\n- Enjaz\n- TeleMoney\n- Fawri\n- urpay or another li"
+      "responsePreview": "You can send money from Saudi Arabia to Pakistan through a **Saudi bank app, licensed exchange center, or approved remittance app**.\n\n### Common options\n\n- **Bank transfer:** Use services such as Al Rajhi, SAB, SNB, Alinma, or another Saudi bank’s international-transfer feature. Add the recipient as"
     },
     {
       "id": "r10",
@@ -2497,28 +2450,28 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "remitly.com",
-          "position": 5
+          "domain": "wise.com",
+          "position": 2
         },
         {
-          "domain": "wise.com",
+          "domain": "remitly.com",
           "position": 6
         },
         {
           "domain": "monito.com",
-          "position": 10
+          "position": 8
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 5,
+      "bestProviderPosition": 2,
       "providerOutranksUs": true,
-      "recommendationRoute": "publisher",
+      "recommendationRoute": "provider",
       "recommendationDomains": [
-        "airwallex.com",
-        "worldfirst.com"
+        "wise.com",
+        "photonpay.com"
       ],
       "targetHit": null,
-      "responsePreview": "For most personal transfers, use a regulated online remittance service such as **Wise, Instarem, or Remitly**. Compare the **final INR received**, not just the advertised fee; Wise uses the mid-market rate and says bank-funded transfers are generally the best value, while Remitly supports Indian ban"
+      "responsePreview": "For most personal transfers, use a regulated online remittance service such as **Wise, Instarem, or Remitly** and compare the **final INR received**, not just the advertised fee. Wise generally uses the mid-market exchange rate, while Remitly and similar services may offer UPI, bank deposit, or cash"
     },
     {
       "id": "r11",
@@ -2547,9 +2500,11 @@
       "topic": "corridor",
       "baseline": false,
       "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
+      "cited": true,
+      "ourUrls": [
+        "https://sendmoneycompare.com/send-money/usa-to-nigeria"
+      ],
+      "position": 1,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
@@ -2559,18 +2514,19 @@
         },
         {
           "domain": "wise.com",
-          "position": 6
+          "position": 5
         }
       ],
-      "inTopThree": false,
-      "bestProviderPosition": 6,
-      "providerOutranksUs": true,
-      "recommendationRoute": "publisher",
+      "inTopThree": true,
+      "bestProviderPosition": 5,
+      "providerOutranksUs": false,
+      "recommendationRoute": "us",
       "recommendationDomains": [
+        "sendmoneycompare.com",
         "sawafx.com"
       ],
       "targetHit": null,
-      "responsePreview": "The cheapest option varies by **amount, payment method, recipient’s payout method, and current exchange rate**. For a typical transfer from the USA to a Nigerian bank account, compare **Wise, Remitly, Sendwave, and LemFi** immediately before sending—the provider delivering the most naira after all f"
+      "responsePreview": "For most personal transfers, **compare Paysend, Remitly, Sendwave, LemFi, and Wise immediately before sending**—the cheapest option changes with the amount, payment method, exchange rate, and promotions.\n\n- **Paysend** currently ranks cheapest in one comparison for a **$1,000** transfer, estimating "
     },
     {
       "id": "r12",
@@ -2610,25 +2566,21 @@
           "position": 2
         },
         {
-          "domain": "remitly.com",
-          "position": 4
-        },
-        {
-          "domain": "finder.com",
-          "position": 6
+          "domain": "westernunion.com",
+          "position": 5
         },
         {
           "domain": "xe.com",
-          "position": 10
+          "position": 9
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 2,
+      "bestProviderPosition": 1,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "You can send money from the UK to Poland in four main ways:\n\n1. **Online transfer service** — Wise, Remitly, Revolut, Xe, or similar services usually let you send GBP and have the recipient receive PLN in a Polish bank account. You typically enter the amount, recipient details, and pay by UK bank tr"
+      "responsePreview": "You can send money from the UK to Poland in several ways:\n\n- **Online transfer services:** Wise, Revolut, Xe, TransferGo, or Paysend. Enter the amount in GBP, provide the recipient’s details, pay by bank transfer or card, and the recipient usually receives PLN in a Polish bank account. Wise requires"
     },
     {
       "id": "r13",
@@ -2668,20 +2620,16 @@
           "position": 3
         },
         {
-          "domain": "remitly.com",
+          "domain": "xe.com",
           "position": 4
         },
         {
-          "domain": "xe.com",
-          "position": 6
-        },
-        {
-          "domain": "wise.com",
-          "position": 8
-        },
-        {
           "domain": "westernunion.com",
-          "position": 9
+          "position": 5
+        },
+        {
+          "domain": "remitly.com",
+          "position": 8
         }
       ],
       "inTopThree": false,
@@ -2689,14 +2637,12 @@
       "providerOutranksUs": true,
       "recommendationRoute": "provider",
       "recommendationDomains": [
-        "sandbox.transferwise.tech",
-        "smartmoneyguides.de",
-        "monito.com",
-        "remitly.com",
-        "riamoneytransfer.com"
+        "westernunion.com",
+        "riamoneytransfer.com",
+        "remitly.com"
       ],
       "targetHit": null,
-      "responsePreview": "For most people, **Wise is the best overall option** for sending money from Germany to Turkey: it generally uses the mid-market exchange rate, clearly shows fees, and supports Turkish bank deposits. Funding by bank transfer is usually cheaper than paying by card.[1][2]\n\n- **Best for regular bank tra"
+      "responsePreview": "For most people, the **best option is a regulated specialist transfer service such as Wise or Revolut**, funded by a German bank transfer. They typically offer better exchange rates and lower costs than traditional bank transfers.[1][2]\n\n- **Best overall for a Turkish bank account:** Compare Wise, R"
     },
     {
       "id": "r14",
@@ -2725,9 +2671,11 @@
       "topic": "corridor",
       "baseline": false,
       "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
+      "cited": true,
+      "ourUrls": [
+        "https://sendmoneycompare.com/send-money/usa-to-vietnam"
+      ],
+      "position": 2,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
@@ -2740,17 +2688,16 @@
           "position": 6
         }
       ],
-      "inTopThree": false,
+      "inTopThree": true,
       "bestProviderPosition": 6,
-      "providerOutranksUs": true,
-      "recommendationRoute": "provider",
+      "providerOutranksUs": false,
+      "recommendationRoute": "us",
       "recommendationDomains": [
-        "transferfees.io",
-        "wonderrates.com",
-        "wise.com"
+        "remitarchitect.com",
+        "sendmoneycompare.com"
       ],
       "targetHit": null,
-      "responsePreview": "The **cheapest option is usually an online remittance service funded from a U.S. bank account and delivered to a Vietnamese bank account or mobile wallet**. Current comparisons put **Instarem** among the cheapest for bank deposits—about **$3.60 all-in on a $500 transfer** in one recent quote—while *"
+      "responsePreview": "The cheapest option is usually an **online transfer funded from a U.S. bank account and delivered to a Vietnamese bank account or mobile wallet**. Compare the **amount received in VND**, not just the advertised fee, because providers may hide costs in the exchange rate.[1][3]\n\n- **For about $200–$1,"
     },
     {
       "id": "r15",
@@ -2790,21 +2737,17 @@
           "position": 4
         },
         {
-          "domain": "wise.com",
-          "position": 6
-        },
-        {
           "domain": "xe.com",
-          "position": 8
+          "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 4,
+      "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "You can send money from the USA to Bangladesh through a **remittance app, bank transfer, mobile wallet, or cash-pickup service**.\n\n### Best options\n\n- **Remitly:** Send to a Bangladeshi bank account, **bKash**, mobile wallet, or cash-pickup location. You can pay by bank account, debit card, or credi"
+      "responsePreview": "You can send money from the USA to Bangladesh through a **remittance app, bank transfer, cash-pickup service, or mobile wallet**.\n\n### Best options\n\n- **Remitly:** Send to a Bangladeshi bank account, cash-pickup location, or mobile wallet such as bKash.[4]\n- **Wise:** Usually useful for transparent "
     },
     {
       "id": "s01",
@@ -2845,7 +2788,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "If the payment is **pending**, you may be able to cancel it. If it has been completed, recovery is **not guaranteed**—especially for instant transfers such as Zelle, Venmo, Cash App, or bank wires.[3][7]\n\nDo this immediately:\n\n- Contact your bank or payment app and request a **recall, cancellation, "
+      "responsePreview": "If the payment is **still pending**, you may be able to cancel it. If it has been completed, recovery is usually not guaranteed and depends on the bank, app, payment method, and recipient.[2][3]\n\nDo this immediately:\n\n- Contact your bank, payment app, or transfer provider and report a **mistaken pay"
     },
     {
       "id": "s02",
@@ -2882,20 +2825,16 @@
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 9
-        },
-        {
-          "domain": "remitly.com",
-          "position": 10
+          "position": 8
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 9,
+      "bestProviderPosition": 8,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "Yes—**possibly, but act immediately**. Recovery depends on whether the transfer has been processed, credited, or collected.\n\n- **Within 30 minutes:** For many U.S. consumer remittance transfers, you can cancel for a full refund if the recipient has not collected or received the funds.[2][4]\n- **Wron"
+      "responsePreview": "Yes—**possibly, but act immediately**.\n\n- Contact the sending bank or transfer provider and request a **cancellation/recall**. For many U.S. international remittance transfers, cancellation is free if requested within **30 minutes**, provided the recipient has not collected or received the funds.[9]"
     },
     {
       "id": "s03",
@@ -2935,6 +2874,10 @@
         {
           "domain": "wise.com",
           "position": 1
+        },
+        {
+          "domain": "exiap.com",
+          "position": 4
         }
       ],
       "inTopThree": false,
@@ -2943,7 +2886,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Yes—**Wise is generally safe for large international transfers**, provided you verify the recipient and understand its protections. Wise is regulated in the jurisdictions where it operates, uses segregated accounts or high-quality liquid assets to safeguard customer funds, and supports two-factor au"
+      "responsePreview": "Yes—**Wise is generally safe for large international transfers**, provided you verify the recipient and follow its procedures. Wise says it is regulated in the jurisdictions where it operates, uses segregated accounts or high-quality liquid assets to safeguard customer funds, and offers two-factor a"
     },
     {
       "id": "s04",
@@ -2986,7 +2929,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Yes—**money-transfer apps are generally secure**, using encryption, fraud monitoring, and often multi-factor authentication. But they are **not risk-free**, and authorized payments are often difficult or impossible to reverse.[1][2]\n\nUse them safely:\n\n- Send money only to people or businesses you kn"
+      "responsePreview": "Yes—**reputable money-transfer apps are generally secure**, using encryption, fraud monitoring, PINs, and multifactor authentication. The biggest danger is usually **scams or sending money to the wrong person**, because completed payments can be very difficult to reverse.[1][3]\n\nUse them safely:\n\n- "
     },
     {
       "id": "s05",
@@ -3024,19 +2967,14 @@
       "position": 3,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "finder.com",
-          "position": 9
-        }
-      ],
+      "competitors": [],
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "Use this quick checklist before sending money:\n\n- **Verify regulation independently.** Find the provider’s legal name, licence or registration number, and regulator; then confirm it directly in the regulator’s official database. In the U.S., check the relevant state licensing authority—FinCEN regist"
+      "responsePreview": "Use this checklist before sending money:\n\n- **Verify regulation independently.** Find the company’s legal name and license or registration number, then search it on the relevant regulator’s official register. In the U.S., FinCEN registration alone is not an endorsement or license, so also check your"
     },
     {
       "id": "s06",
@@ -3072,12 +3010,12 @@
       "mentionedUnlinked": false,
       "competitors": [],
       "inTopThree": false,
-      "bestProviderPosition": 2,
+      "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "If your international transfer is delayed:\n\n1. **Check the transfer status and estimated delivery date** in your bank or money-transfer app. Weekends, public holidays, time zones, intermediary banks, and compliance checks can cause delays.[2][9]\n2. **Confirm the recipient details**—name, account num"
+      "responsePreview": "If your international transfer is delayed:\n\n1. **Check the transfer status and expected delivery date** in your bank or money-transfer app. Weekends, public holidays, cut-off times, intermediary banks, compliance checks, and incorrect recipient details can all cause delays.[3][5]\n2. **Verify the rec"
     },
     {
       "id": "s07",
@@ -3106,15 +3044,17 @@
       "topic": "safety",
       "baseline": false,
       "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
+      "cited": true,
+      "ourUrls": [
+        "https://sendmoneycompare.com/guides/money-transfer-company-goes-bust"
+      ],
+      "position": 4,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "moneysavingexpert.com",
-          "position": 3
+          "position": 2
         }
       ],
       "inTopThree": false,
@@ -3123,7 +3063,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "It depends on the provider and country, but **a money-transfer company is usually not covered by bank-style deposit insurance**. In the UK, non-bank providers such as authorised payment institutions and electronic-money institutions must generally safeguard customer funds separately from company fun"
+      "responsePreview": "Usually, **some protection applies—but it depends on the company’s legal status and country**.\n\nIf you’re in the **UK**:\n\n- **Bank or building society:** Eligible deposits are generally covered by the FSCS up to **£120,000 per person, per authorised institution**.[1]\n- **FCA-authorised money-transfe"
     },
     {
       "id": "s08",
@@ -3159,21 +3099,19 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "xe.com",
-          "position": 5
-        },
-        {
           "domain": "remitly.com",
-          "position": 6
+          "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 4,
+      "bestProviderPosition": 5,
       "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
+      "recommendationRoute": "publisher",
+      "recommendationDomains": [
+        "nu.com"
+      ],
       "targetHit": null,
-      "responsePreview": "Common international money-transfer scams include:\n\n- **Romance scams:** An online partner claims to have a medical, travel, or financial emergency and asks for money.\n- **Family-emergency impersonation:** Someone pretends to be a relative or friend who urgently needs funds, often asking you not to "
+      "responsePreview": "Common international money-transfer scams include:\n\n- **Fake family emergencies:** Someone impersonates a relative or friend and demands urgent, secret payment. Verify by calling the person through a number already saved—not through the message.[1][2]\n- **Impersonation scams:** Fraudsters pose as go"
     },
     {
       "id": "s09",
@@ -3216,15 +3154,15 @@
         },
         {
           "domain": "remitly.com",
-          "position": 4
+          "position": 2
         },
         {
           "domain": "exiap.com",
-          "position": 9
+          "position": 6
         },
         {
-          "domain": "monito.com",
-          "position": 10
+          "domain": "forbes.com",
+          "position": 7
         }
       ],
       "inTopThree": false,
@@ -3233,7 +3171,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Yes—**Remitly is a legitimate, generally safe international money-transfer service**. It is a publicly listed company, regulated or licensed in the jurisdictions where it operates, and uses identity verification, encryption, two-factor authentication, and fraud monitoring.[1][4][7]\n\nThe main risk is"
+      "responsePreview": "Yes—**Remitly is a legitimate and generally safe international money-transfer service**. It is a publicly listed company, regulated or licensed in the markets where it operates, and uses identity verification, encryption, two-factor authentication, and fraud monitoring.[1][2]\n\nHowever, Remitly trans"
     },
     {
       "id": "s10",
@@ -3274,7 +3212,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "Many money-transfer companies operating in the UK are authorised or registered by the FCA, including:\n\n- **Wise** — FCA ref. 900507\n- **Western Union** — FCA ref. 900589\n- **Revolut** — FCA ref. 900562\n- **Moneycorp** — FCA ref. 773510\n- **Currencies Direct** — FCA ref. 900669\n- **TorFX** — FCA ref."
+      "responsePreview": "Many money-transfer companies operating in the UK are authorised or registered by the **Financial Conduct Authority (FCA)**, including:\n\n- **Wise**\n- **Western Union**\n- **MoneyGram**\n- **Remitly**\n- **Moneycorp**\n- **Ria Money Transfer** — operated by Euronet Payment Services Ltd\n- **WorldFirst**\n-"
     },
     {
       "id": "d01",
@@ -3310,29 +3248,29 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "nerdwallet.com",
-          "position": 2
+          "domain": "xe.com",
+          "position": 3
         },
         {
           "domain": "finder.com",
           "position": 4
         },
         {
-          "domain": "xe.com",
-          "position": 5
+          "domain": "nerdwallet.com",
+          "position": 6
         },
         {
           "domain": "remitly.com",
-          "position": 7
+          "position": 9
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 5,
+      "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "The **fastest option is usually a licensed money-transfer app**, funded with a debit card and sent to **cash pickup or a mobile wallet**. Eligible transfers can arrive within minutes, though fees and exchange-rate markups are often higher.[2][3]\n\n- **Fastest:** Remitly, Western Union, MoneyGram, Xoo"
+      "responsePreview": "The **fastest option is usually a dedicated money-transfer app funded by a debit card**, with delivery to a mobile wallet or **cash pickup**. Depending on the countries and currencies, the recipient may get the money within minutes; debit-card-funded transfers commonly arrive within 24 hours.[3][5]\n"
     },
     {
       "id": "d02",
@@ -3369,19 +3307,16 @@
       "competitors": [
         {
           "domain": "investopedia.com",
-          "position": 9
+          "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 6,
+      "bestProviderPosition": 4,
       "providerOutranksUs": true,
-      "recommendationRoute": "publisher",
-      "recommendationDomains": [
-        "crediful.com",
-        "cnbc.com"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "For **instant transfers within the U.S.**, **Zelle** is usually the best choice: money typically arrives within minutes directly in the recipient’s bank account, with no transfer fee.[1][2]\n\nOther fast options:\n\n- **Cash App:** Instant to another Cash App user; instant bank/debit-card withdrawals us"
+      "responsePreview": "In the U.S., **Zelle** is usually the best choice for an instant, fee-free bank transfer—funds typically arrive within minutes when both parties are enrolled. [1]\n\nOther fast options:\n\n- **Chime Pay Anyone:** Instant and fee-free, even if the recipient doesn’t use Chime. [10]\n- **Venmo:** Instant to"
     },
     {
       "id": "d03",
@@ -3415,23 +3350,14 @@
       "position": null,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "finder.com",
-          "position": 8
-        },
-        {
-          "domain": "wise.com",
-          "position": 10
-        }
-      ],
+      "competitors": [],
       "inTopThree": false,
-      "bestProviderPosition": 10,
-      "providerOutranksUs": true,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "An international bank transfer typically takes **1–5 business days** to reach the recipient’s account.[1][2] Transfers using SWIFT or involving less common currencies, intermediary banks, compliance checks, weekends, or holidays can take **five business days or longer**.[1][5]\n\nTiming also depends o"
+      "responsePreview": "An **international bank transfer usually takes 1–5 business days** to reach the recipient’s account. Transfers between major currencies and well-connected banking systems often arrive in **1–3 business days**.[1][2]\n\nDelays are more likely when:\n\n- The transfer is sent after the bank’s daily cutoff\n"
     },
     {
       "id": "d04",
@@ -3459,6 +3385,162 @@
       "query": "fastest way to send money to India",
       "topic": "speed",
       "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "wise.com",
+          "position": 1
+        },
+        {
+          "domain": "xe.com",
+          "position": 3
+        },
+        {
+          "domain": "finder.com",
+          "position": 6
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 1,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "The **fastest practical option** is an online remittance service funded by a **debit card**, with delivery to the recipient’s Indian bank account or UPI. Wise reports that many transfers arrive within seconds, while card-funded Xe transfers often arrive within minutes.[1][3]\n\n- **For immediate bank/"
+    },
+    {
+      "id": "d05",
+      "query": "why is my international transfer taking so long?",
+      "topic": "speed",
+      "baseline": false,
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "d05",
+      "query": "why is my international transfer taking so long?",
+      "topic": "speed",
+      "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "wise.com",
+          "position": 3
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 3,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "International transfers commonly take **1–5 business days**, and sometimes longer, because they may pass through multiple correspondent banks, currency-conversion systems, and fraud or regulatory checks.[1][2]\n\nLikely causes include:\n\n- **Weekend, holiday, or bank cut-off time:** The transfer may no"
+    },
+    {
+      "id": "d06",
+      "query": "can I send money abroad same day?",
+      "topic": "speed",
+      "baseline": false,
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "d06",
+      "query": "can I send money abroad same day?",
+      "topic": "speed",
+      "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "wise.com",
+          "position": 4
+        },
+        {
+          "domain": "finder.com",
+          "position": 6
+        },
+        {
+          "domain": "remitly.com",
+          "position": 10
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 4,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "Yes—**same-day international transfers are often possible**, especially through specialist money-transfer services, but delivery depends on the destination country, currency, payment method, provider, cut-off time, weekends, and compliance checks.[1]\n\n- **Fastest option:** Online transfer services m"
+    },
+    {
+      "id": "l01",
+      "query": "how much money can I send abroad without paying tax?",
+      "topic": "rules",
+      "baseline": false,
+      "target": "/tools/us-remittance-tax",
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "l01",
+      "query": "how much money can I send abroad without paying tax?",
+      "topic": "rules",
+      "baseline": false,
+      "target": "/tools/us-remittance-tax",
       "platform": "perplexity",
       "cited": false,
       "ourUrls": [],
@@ -3472,16 +3554,56 @@
         },
         {
           "domain": "wise.com",
-          "position": 3
-        },
-        {
-          "domain": "xe.com",
           "position": 4
         },
         {
-          "domain": "remitly.com",
-          "position": 9
-        },
+          "domain": "exiap.com",
+          "position": 7
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 4,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": false,
+      "responsePreview": "Assuming you’re sending **from the United States**, there is **no general dollar limit** and no tax merely for transferring your own money abroad.[1][2]\n\nKey thresholds for **2026**:\n\n- **Gift to one person:** Up to **$19,000 per recipient per year** generally requires no gift-tax return. Amounts ab"
+    },
+    {
+      "id": "l02",
+      "query": "what is the US remittance tax in 2026?",
+      "topic": "rules",
+      "baseline": false,
+      "target": "/tools/us-remittance-tax",
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "l02",
+      "query": "what is the US remittance tax in 2026?",
+      "topic": "rules",
+      "baseline": false,
+      "target": "/tools/us-remittance-tax",
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
         {
           "domain": "westernunion.com",
           "position": 10
@@ -3490,212 +3612,10 @@
       "inTopThree": false,
       "bestProviderPosition": 3,
       "providerOutranksUs": true,
-      "recommendationRoute": "provider",
-      "recommendationDomains": [
-        "finder.com",
-        "wise.com"
-      ],
-      "targetHit": null,
-      "responsePreview": "The **fastest practical option** is usually a regulated transfer app paid by **debit/credit card or Apple/Google Pay**, such as Wise, Xoom, Remitly, MoneyGram, Western Union, or Xe. These can deliver to an Indian bank account, wallet, or cash-pickup location within minutes, though fees and exchange "
-    },
-    {
-      "id": "d05",
-      "query": "why is my international transfer taking so long?",
-      "topic": "speed",
-      "baseline": false,
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "d05",
-      "query": "why is my international transfer taking so long?",
-      "topic": "speed",
-      "baseline": false,
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "wise.com",
-          "position": 6
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 6,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "International transfers commonly take **1–5 business days**, and sometimes longer, because they may pass through intermediary banks, undergo fraud/anti-money-laundering checks, require currency conversion, or be affected by weekends, holidays, time zones, and bank cut-off times.[1][2][5]\n\nOther comm"
-    },
-    {
-      "id": "d06",
-      "query": "can I send money abroad same day?",
-      "topic": "speed",
-      "baseline": false,
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "d06",
-      "query": "can I send money abroad same day?",
-      "topic": "speed",
-      "baseline": false,
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "wise.com",
-          "position": 3
-        },
-        {
-          "domain": "finder.com",
-          "position": 6
-        },
-        {
-          "domain": "xe.com",
-          "position": 9
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 3,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "Yes—**same-day international transfers are often possible**, especially through specialist money-transfer services, which may deliver funds within minutes or hours. The exact timing depends on the destination country, currency, payment method, provider, cut-off times, and compliance checks.[1][2]\n\n-"
-    },
-    {
-      "id": "l01",
-      "query": "how much money can I send abroad without paying tax?",
-      "topic": "rules",
-      "baseline": false,
-      "target": "/tools/us-remittance-tax",
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "l01",
-      "query": "how much money can I send abroad without paying tax?",
-      "topic": "rules",
-      "baseline": false,
-      "target": "/tools/us-remittance-tax",
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "finder.com",
-          "position": 2
-        },
-        {
-          "domain": "wise.com",
-          "position": 5
-        },
-        {
-          "domain": "exiap.com",
-          "position": 6
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 5,
-      "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Assuming you mean **from the United States**, there is generally **no tax on transferring your own money abroad**, and no federal dollar limit on how much you can send. The transfer provider or bank may impose its own limits.[1][4]\n\nKey distinctions:\n\n- **Your own accounts:** Moving money between yo"
-    },
-    {
-      "id": "l02",
-      "query": "what is the US remittance tax in 2026?",
-      "topic": "rules",
-      "baseline": false,
-      "target": "/tools/us-remittance-tax",
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "l02",
-      "query": "what is the US remittance tax in 2026?",
-      "topic": "rules",
-      "baseline": false,
-      "target": "/tools/us-remittance-tax",
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": 10,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": false,
-      "responsePreview": "The **U.S. federal remittance tax in 2026 is 1%** of a taxable remittance transfer sent from the United States to a recipient abroad.[1]\n\nIt applies to transfers made after **December 31, 2025**, when the sender pays with **cash, a money order, a cashier’s check, or a similar physical instrument**.["
+      "responsePreview": "In **2026, the U.S. federal remittance tax is 1%** of certain money transfers sent from the United States to recipients abroad.[1]\n\nIt generally applies when the transfer is funded with:\n\n- Cash\n- A money order\n- A cashier’s check\n- A similar physical payment instrument\n\nIt generally **does not appl"
     },
     {
       "id": "l03",
@@ -3735,15 +3655,11 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "nerdwallet.com",
-          "position": 5
-        },
-        {
           "domain": "wise.com",
-          "position": 7
+          "position": 8
         },
         {
-          "domain": "exiap.com",
+          "domain": "nerdwallet.com",
           "position": 9
         }
       ],
@@ -3753,7 +3669,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "Money-transfer limits vary by **country, recipient destination, verification status, funding method, and rolling daily/monthly caps**. Common published limits for U.S. users include:\n\n| Provider | Published maximum |\n|---|---:|\n| **Wise** | Up to **$1 million per USD transfer**; lower limits apply f"
+      "responsePreview": "Limits vary by **provider, country, verification status, destination, payment method, and rolling time period**. For common U.S. international-transfer services, published limits include:\n\n| Provider | Typical published maximum |\n|---|---:|\n| Wise | Up to **$1 million per USD transfer**; higher limi"
     },
     {
       "id": "l04",
@@ -3786,22 +3702,17 @@
       "ourUrls": [
         "https://sendmoneycompare.com/guides/tax-on-money-sent-to-family-abroad"
       ],
-      "position": 2,
+      "position": 3,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "westernunion.com",
-          "position": 9
-        }
-      ],
+      "competitors": [],
       "inTopThree": true,
-      "bestProviderPosition": 9,
+      "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "Usually, **sending money to family abroad through a bank or licensed money-transfer service does not require you to personally declare the transfer**. However, the rules depend on your country, the amount, and whether the money is a gift, income, or cash.\n\n- **If you’re in the U.S.:** the transfer i"
+      "responsePreview": "Usually, **sending money to family abroad does not itself create an income-tax declaration**, but the answer depends on your country, the amount, and whether it is a gift, support, or cash shipment.\n\n- **Bank or money-transfer service:** Often no separate declaration is required for a normal electro"
     },
     {
       "id": "l05",
@@ -3836,124 +3747,128 @@
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
-        {
-          "domain": "remitly.com",
-          "position": 4
-        },
         {
           "domain": "westernunion.com",
           "position": 5
         },
         {
+          "domain": "remitly.com",
+          "position": 6
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 4,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "You’ll generally need:\n\n- **Valid government-issued photo ID**, such as a passport, driver’s license, or national ID—especially when sending in person or through a money-transfer service.[4][5]\n- **Recipient’s full legal name and address**, matching their identification or bank records.[1][3]\n- **Re"
+    },
+    {
+      "id": "l06",
+      "query": "how much money can I send to India per year?",
+      "topic": "rules",
+      "baseline": false,
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "l06",
+      "query": "how much money can I send to India per year?",
+      "topic": "rules",
+      "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
           "domain": "wise.com",
+          "position": 3
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 3,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "If you’re sending **money from the U.S. to India**, there is generally **no Indian annual limit** for personal inward remittances sent through a bank wire or standard remittance provider, though your bank or service may impose its own limits and request documentation.[1][5]\n\nKey limits and tax consi"
+    },
+    {
+      "id": "l07",
+      "query": "what is an IBAN and do I need one?",
+      "topic": "rules",
+      "baseline": false,
+      "target": "/iban",
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "l07",
+      "query": "what is an IBAN and do I need one?",
+      "topic": "rules",
+      "baseline": false,
+      "target": "/iban",
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "westernunion.com",
+          "position": 3
+        },
+        {
+          "domain": "wise.com",
+          "position": 5
+        },
+        {
+          "domain": "remitly.com",
+          "position": 8
+        },
+        {
+          "domain": "xe.com",
           "position": 9
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 2,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "Usually, you’ll need:\n\n- **Valid government-issued photo ID**—such as a passport, driver’s license, or national ID.[2]\n- **Recipient’s details**—their full legal name, address, destination country, and receiving method.[2][3]\n- **Bank information**, if sending to an account—recipient’s account numbe"
-    },
-    {
-      "id": "l06",
-      "query": "how much money can I send to India per year?",
-      "topic": "rules",
-      "baseline": false,
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "l06",
-      "query": "how much money can I send to India per year?",
-      "topic": "rules",
-      "baseline": false,
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "wise.com",
-          "position": 4
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 4,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "If you’re sending **money from the United States to India**, there is generally **no U.S. or Indian annual cap on personal inward remittances**. Your bank or transfer service may impose its own per-transaction or daily limits, and large transfers can trigger identity and source-of-funds checks.[1][2"
-    },
-    {
-      "id": "l07",
-      "query": "what is an IBAN and do I need one?",
-      "topic": "rules",
-      "baseline": false,
-      "target": "/iban",
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "l07",
-      "query": "what is an IBAN and do I need one?",
-      "topic": "rules",
-      "baseline": false,
-      "target": "/iban",
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "remitly.com",
-          "position": 4
-        },
-        {
-          "domain": "wise.com",
-          "position": 7
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 4,
+      "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "An **IBAN**—International Bank Account Number—is a standardized code that identifies a specific bank account for international transfers. It can contain up to 34 letters and numbers and usually includes a country code, check digits, bank identifier, and account number.[1][4]\n\n**Whether you need one "
+      "responsePreview": "An **IBAN**—International Bank Account Number—is a standardized identifier for a specific bank account, used mainly for international and cross-border transfers. It can contain up to 34 letters and numbers.[1][5]\n\n**You need one if:**\n- You’re sending money to a bank account in an IBAN-using country"
     },
     {
       "id": "l08",
@@ -3992,16 +3907,16 @@
       "competitors": [
         {
           "domain": "investopedia.com",
-          "position": 8
+          "position": 6
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 6,
+      "bestProviderPosition": 4,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "A **SWIFT code**, also called a **BIC (Bank Identifier Code)**, identifies a specific bank or financial institution when sending or receiving an **international bank transfer**.[1][4]\n\nIt acts like the bank’s international address, helping route payment instructions to the correct institution and so"
+      "responsePreview": "A **SWIFT code**—also called a **BIC (Bank Identifier Code)**—identifies a specific bank or financial institution when sending or receiving an international transfer. It helps route secure payment instructions to the correct institution, usually alongside the recipient’s account number or IBAN.[1][2"
     },
     {
       "id": "l09",
@@ -4040,16 +3955,16 @@
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 7
+          "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 7,
+      "bestProviderPosition": 5,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Your bank needs a **SWIFT code**—also called a **BIC**—to identify the recipient’s bank in the international banking network. It acts like an international bank address, helping route the payment to the correct institution.[1][2]\n\nThe SWIFT network does not physically move the money; it securely sen"
+      "responsePreview": "Your bank needs a **SWIFT code**—also called a **BIC**—to identify the recipient’s bank internationally and route the payment to the correct institution. It functions like an international bank address and helps banks exchange standardized, secure payment instructions.[1][2]\n\nThe SWIFT code identifi"
     },
     {
       "id": "f01",
@@ -4089,13 +4004,10 @@
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
-      "recommendationDomains": [
-        "sendmoneycompare.com",
-        "freelanceharbor.com"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "For most freelancers receiving payments **directly from international clients, Wise is the best overall choice**: it provides local bank details in major currencies, uses the mid-market exchange rate, and shows fees upfront.[1][2]\n\n| App | Best for | Main advantage |\n|---|---|---|\n| **Wise** | Direc"
+      "responsePreview": "**Wise** is the best overall app for most freelancers receiving international payments. It provides local account details in major currencies, uses transparent exchange rates, and usually costs less than PayPal or international bank wires.[1][2]\n\n| App | Best for | Main advantage |\n|---|---|---|\n| *"
     },
     {
       "id": "f02",
@@ -4141,7 +4053,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "Freelancers usually get paid by overseas clients through one of these methods:\n\n- **Multi-currency accounts:** Services such as Wise or Payoneer provide local receiving details for currencies like USD, EUR, or GBP. The client pays as if making a domestic transfer, and you convert the money later.[1]"
+      "responsePreview": "Freelancers typically get paid by sending an invoice and using one of these methods:\n\n- **Multi-currency services:** Wise, Payoneer, or similar services provide local receiving details in currencies such as USD, EUR, or GBP. The client pays by local bank transfer, and you convert or withdraw the fun"
     },
     {
       "id": "f03",
@@ -4184,7 +4096,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "The cheapest practical option for **most small businesses paying one or a few international contractors** is usually **Wise Business**, sending the contractor’s local currency directly to their local bank account. It typically uses a near-mid-market exchange rate with a transparent fee, avoiding the"
+      "responsePreview": "For most small businesses, the **cheapest practical option is Wise Business—or a similar transfer service—sending funds directly to the contractor’s local bank account in their local currency**. Local payment rails usually cost less than international wires because they avoid correspondent-bank and "
     },
     {
       "id": "f04",
@@ -4222,16 +4134,12 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "forbes.com",
-          "position": 7
-        },
-        {
           "domain": "wise.com",
-          "position": 8
+          "position": 5
         }
       ],
       "inTopThree": false,
-      "bestProviderPosition": 8,
+      "bestProviderPosition": 5,
       "providerOutranksUs": true,
       "recommendationRoute": "provider",
       "recommendationDomains": [
@@ -4239,7 +4147,7 @@
         "wise.com"
       ],
       "targetHit": false,
-      "responsePreview": "For most small businesses, **Wise Business** is the best all-round choice for international payments: it uses the mid-market exchange rate, shows fees upfront, supports multiple currencies, and provides local receiving details in key markets.[1][8]\n\n| Best for | Recommended account | Why |\n|---|---|"
+      "responsePreview": "For most small and medium-sized businesses, **Wise Business** is the best all-around choice for international payments: it supports 40+ currencies, uses the mid-market exchange rate, shows fees upfront, and has no monthly maintenance fee.[1][5]\n\n| Best for | Recommended account | Why |\n|---|---|---|"
     },
     {
       "id": "f05",
@@ -4280,7 +4188,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "To invoice a client in another currency:\n\n1. **Agree on the currency in writing** before starting work—such as USD, EUR, or GBP—and specify who pays bank or transfer fees.[1]\n2. **Create the invoice in that currency.** Use the three-letter ISO code on every amount, such as `USD 2,500.00`, rather tha"
+      "responsePreview": "Agree on the currency in writing before beginning the work, then issue the invoice entirely in that currency—for example, **USD 2,000.00** rather than using an ambiguous “$” symbol.[1][3]\n\nInclude:\n\n- Your business and the client’s legal details\n- Invoice number, issue date, and due date\n- Descripti"
     },
     {
       "id": "f06",
@@ -4318,12 +4226,12 @@
       "mentionedUnlinked": false,
       "competitors": [],
       "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
+      "bestProviderPosition": 1,
+      "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "For most small businesses, the best option is a **reputable business-focused cross-border payment platform or multi-currency account** that pays suppliers in their local currency. These services are often faster and cheaper than traditional bank wires, while providing transparent exchange rates, pay"
+      "responsePreview": "For most small businesses, the best default is a **specialized business payment platform that sends funds in the recipient’s local currency**, rather than a traditional bank wire. It typically offers better exchange rates, transparent fees, and simpler tracking; use your bank for occasional large or"
     },
     {
       "id": "f07",
@@ -4361,10 +4269,6 @@
         {
           "domain": "remitly.com",
           "position": 4
-        },
-        {
-          "domain": "wise.com",
-          "position": 7
         }
       ],
       "inTopThree": false,
@@ -4373,7 +4277,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "To minimize fees when getting paid in a foreign currency:\n\n- **Use a multi-currency account** that lets you receive and hold the original currency instead of automatically converting it. This helps avoid poor exchange rates and conversion markups.[1][7]\n- **Ask the payer to use local payment rails**"
+      "responsePreview": "To minimize fees when getting paid in a foreign currency:\n\n- **Use a multi-currency account** that can receive and hold the payment in its original currency. This prevents automatic conversion and its exchange-rate markup.[1][2]\n- **Ask the payer to send the invoice currency**—for example, USD to yo"
     },
     {
       "id": "t01",
@@ -4414,21 +4318,22 @@
       "mentionedUnlinked": false,
       "competitors": [
         {
-          "domain": "remitly.com",
-          "position": 9
-        },
-        {
-          "domain": "xe.com",
-          "position": 10
+          "domain": "worldremit.com",
+          "position": 8
         }
       ],
       "inTopThree": true,
-      "bestProviderPosition": 9,
+      "bestProviderPosition": 8,
       "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
+      "recommendationRoute": "publisher",
+      "recommendationDomains": [
+        "riamoneytransfer.com",
+        "bossmoney.com",
+        "sharemoney.com",
+        "britline.com"
+      ],
       "targetHit": true,
-      "responsePreview": "There’s no universally best day to send money abroad—the right answer depends on your **sending and receiving currencies, amount, provider fees, and deadline**. Exchange rates move with market news rather than the calendar.[3][4]\n\nFor **today, Monday, December 7, 2026**, send now if:\n\n- The recipien"
+      "responsePreview": "Tuesday is **often a reasonable day** to send money abroad because foreign-exchange markets are active and midweek rates can be steadier than weekend rates.[7][9] However, there is no universally “best” day—the answer depends on your **sending and receiving currencies, provider’s exchange rate, fees"
     },
     {
       "id": "t02",
@@ -4467,170 +4372,165 @@
       "competitors": [
         {
           "domain": "worldremit.com",
-          "position": 5
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 5,
-      "providerOutranksUs": true,
-      "recommendationRoute": "publisher",
-      "recommendationDomains": [
-        "mtfxgroup.com",
-        "minipay.to"
-      ],
-      "targetHit": false,
-      "responsePreview": "**Tuesday through Thursday** is generally the best window for international transfers: banks and foreign-exchange markets are fully active, spreads may be tighter, and processing is less likely to pause over a weekend.[2][4]\n\nTo improve your outcome:\n\n- Send during business hours, ideally before you"
-    },
-    {
-      "id": "t03",
-      "query": "are exchange rates better on weekdays or weekends?",
-      "topic": "timing",
-      "baseline": false,
-      "target": "/guides/best-day-to-send-money-abroad",
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "t03",
-      "query": "are exchange rates better on weekdays or weekends?",
-      "topic": "timing",
-      "baseline": false,
-      "target": "/guides/best-day-to-send-money-abroad",
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": false,
-      "responsePreview": "**Weekdays are usually better for exchanging currency**, especially Monday–Thursday, because forex markets are active and providers typically offer tighter spreads. On weekends, markets are largely closed, so banks and apps may add a weekend markup or wider spread.[1][8]\n\nHowever, there is **no reli"
-    },
-    {
-      "id": "t04",
-      "query": "should I wait for a better exchange rate before sending money?",
-      "topic": "timing",
-      "baseline": false,
-      "target": "/sendscore",
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "t04",
-      "query": "should I wait for a better exchange rate before sending money?",
-      "topic": "timing",
-      "baseline": false,
-      "target": "/sendscore",
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "xe.com",
-          "position": 7
-        },
-        {
-          "domain": "westernunion.com",
-          "position": 9
-        }
-      ],
-      "inTopThree": false,
-      "bestProviderPosition": 7,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": false,
-      "responsePreview": "Usually, **don’t wait for a “perfect” rate**. Send now if the payment is urgent, the recipient has a deadline, or today’s rate fits your budget—exchange rates can move either way, and delays may cost more than a modest improvement.[1][2]\n\nWaiting can make sense if:\n\n- The transfer is large.\n- You ha"
-    },
-    {
-      "id": "t05",
-      "query": "how do I track exchange rates before making a transfer?",
-      "topic": "timing",
-      "baseline": false,
-      "target": "/exchange-rates",
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "t05",
-      "query": "how do I track exchange rates before making a transfer?",
-      "topic": "timing",
-      "baseline": false,
-      "target": "/exchange-rates",
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [
-        {
-          "domain": "westernunion.com",
           "position": 2
-        },
-        {
-          "domain": "xe.com",
-          "position": 6
-        },
-        {
-          "domain": "wise.com",
-          "position": 8
         }
       ],
       "inTopThree": false,
       "bestProviderPosition": 2,
       "providerOutranksUs": true,
+      "recommendationRoute": "publisher",
+      "recommendationDomains": [
+        "foreignexchange.pro",
+        "mtfxgroup.com",
+        "minipay.to",
+        "riamoneytransfer.com",
+        "blog.ibanfirst.com"
+      ],
+      "targetHit": false,
+      "responsePreview": "There is **no universally cheapest day** to send money internationally because exchange rates change with market news and currency demand. For the best practical balance of rate and processing time, send **Tuesday through Thursday**, preferably during local business hours and before your provider’s "
+    },
+    {
+      "id": "t03",
+      "query": "are exchange rates better on weekdays or weekends?",
+      "topic": "timing",
+      "baseline": false,
+      "target": "/guides/best-day-to-send-money-abroad",
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "t03",
+      "query": "are exchange rates better on weekdays or weekends?",
+      "topic": "timing",
+      "baseline": false,
+      "target": "/guides/best-day-to-send-money-abroad",
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Before transferring, track rates with a **currency converter**, then compare that benchmark with the exact quote from your bank or transfer provider.\n\n- **Choose the correct currency pair**, such as USD/EUR, and enter the amount you plan to send.\n- **Use the mid-market rate as a benchmark** through "
+      "responsePreview": "**Weekdays are usually better**, especially for large currency exchanges. Foreign-exchange markets are generally open Monday–Friday and closed on weekends, so banks and transfer providers may add a weekend markup or widen their spread to protect against price movements.[1][3]\n\nHowever, there is **no"
+    },
+    {
+      "id": "t04",
+      "query": "should I wait for a better exchange rate before sending money?",
+      "topic": "timing",
+      "baseline": false,
+      "target": "/sendscore",
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "t04",
+      "query": "should I wait for a better exchange rate before sending money?",
+      "topic": "timing",
+      "baseline": false,
+      "target": "/sendscore",
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "xe.com",
+          "position": 8
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 8,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": false,
+      "responsePreview": "Usually, **send now if the money is needed by a deadline or today’s rate fits your budget**. Short-term exchange-rate movements are difficult to predict, so waiting could just as easily make the transfer more expensive.[1][6]\n\nWaiting may make sense if:\n\n- There is **no firm deadline**.\n- You can co"
+    },
+    {
+      "id": "t05",
+      "query": "how do I track exchange rates before making a transfer?",
+      "topic": "timing",
+      "baseline": false,
+      "target": "/exchange-rates",
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "t05",
+      "query": "how do I track exchange rates before making a transfer?",
+      "topic": "timing",
+      "baseline": false,
+      "target": "/exchange-rates",
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [
+        {
+          "domain": "westernunion.com",
+          "position": 1
+        },
+        {
+          "domain": "wise.com",
+          "position": 2
+        }
+      ],
+      "inTopThree": false,
+      "bestProviderPosition": 1,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": false,
+      "responsePreview": "Use this simple process:\n\n1. **Check the mid-market rate** for your currency pair with a reputable currency converter. This gives you a neutral benchmark, but it may differ from the rate your provider offers.[1]\n2. **Set a rate alert** in your bank or transfer app, if available. Enter your currency "
     },
     {
       "id": "t06",
@@ -4670,17 +4570,24 @@
           "position": 1
         },
         {
-          "domain": "westernunion.com",
+          "domain": "investopedia.com",
           "position": 6
+        },
+        {
+          "domain": "westernunion.com",
+          "position": 7
         }
       ],
       "inTopThree": false,
       "bestProviderPosition": 1,
       "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
+      "recommendationRoute": "provider",
+      "recommendationDomains": [
+        "xe.com",
+        "westernunion.com"
+      ],
       "targetHit": null,
-      "responsePreview": "There’s **no reliable time of day when exchange rates are guaranteed to be best**. Rates move continuously in response to economic news, market sentiment, and global events.[1][6]\n\nFor a **better chance of getting a tight spread**, exchange during periods of high market liquidity:\n\n- **London–New Yo"
+      "responsePreview": "There’s no reliably “best” time of day—the exchange rate can move in either direction, and timing the market is difficult.[1][7]\n\nFor **better pricing and narrower spreads**, exchange during the busiest market overlap:\n\n- **London–New York overlap:** roughly **13:00–17:00 UTC**—about **8 a.m.–noon E"
     },
     {
       "id": "t07",
@@ -4723,7 +4630,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "The **2026 GBP/USD outlook is roughly $1.30–$1.37 per £1**, with forecasts clustering near **$1.32–$1.34 by year-end**. Current estimates are unusually wide because the exchange rate depends heavily on Federal Reserve and Bank of England policy, inflation, and relative economic growth.\n\n- **Conserva"
+      "responsePreview": "The **GBP/USD forecast for the end of 2026 is broadly around $1.29–$1.33 per £1**, with a central estimate near **$1.32**. Forecasts vary considerably, so this should be treated as a range rather than a precise target.[1][2][4]\n\n- **Conservative outlook:** about **$1.275–$1.29** by year-end.[4][5]\n-"
     },
     {
       "id": "x01",
@@ -4757,9 +4664,10 @@
       "cited": true,
       "ourUrls": [
         "https://sendmoneycompare.com/guides/bank-vs-app-transfer-cost-2026",
-        "https://sendmoneycompare.com/guides/bank-vs-app-vs-agent-cost-comparison",
-        "https://sendmoneycompare.com/guides/cheapest-way-to-send-money-internationally",
-        "https://sendmoneycompare.com/guides/how-much-can-you-save-comparing-money-transfers"
+        "https://sendmoneycompare.com/remittance-cost-index",
+        "https://sendmoneycompare.com/research",
+        "https://sendmoneycompare.com/guides/how-much-can-you-save-comparing-money-transfers",
+        "https://sendmoneycompare.com/guides/bank-vs-app-vs-agent-cost-comparison"
       ],
       "position": 1,
       "totalCitations": 10,
@@ -4767,20 +4675,16 @@
       "competitors": [
         {
           "domain": "remitly.com",
-          "position": 9
-        },
-        {
-          "domain": "monito.com",
-          "position": 10
+          "position": 4
         }
       ],
       "inTopThree": true,
-      "bestProviderPosition": 9,
+      "bestProviderPosition": 4,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "For **international transfers**, money-transfer apps are typically **40%–90% cheaper than traditional banks**, depending on the country, amount, and payment method.\n\n- On a **$1,000 transfer**, one 2026 comparison found average total costs of **3.36% through banks** versus **2.25% through specialist"
+      "responsePreview": "For **international transfers**, money-transfer apps are typically **about 25% cheaper than banks on average**. On a $1,000 transfer, recent comparisons found total costs of roughly **$27.97 through specialist apps versus $37.21 through banks**—a saving of about **$9.24**.[1]\n\nThe difference can be "
     },
     {
       "id": "x02",
@@ -4822,13 +4726,12 @@
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
+      "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "sendmoneycompare.com",
-        "idealremit.com"
+        "remitarchitect.com"
       ],
       "targetHit": true,
-      "responsePreview": "Yes. **The cheapest provider can change depending on how much you send**, because providers combine flat fees, percentage fees, exchange-rate markups, and sometimes amount-based promotions.[1][2]\n\n- **Small transfers:** A flat fee can represent a large percentage of the amount.\n- **Large transfers:*"
+      "responsePreview": "Yes. The cheapest provider can change with the amount you send because providers combine **flat fees**, **percentage-based fees**, and different exchange-rate markups. Flat fees weigh more heavily on small transfers, while percentage fees and exchange-rate differences become more significant for lar"
     },
     {
       "id": "x03",
@@ -4870,8 +4773,8 @@
           "position": 1
         },
         {
-          "domain": "forbes.com",
-          "position": 9
+          "domain": "monito.com",
+          "position": 8
         }
       ],
       "inTopThree": false,
@@ -4879,12 +4782,12 @@
       "providerOutranksUs": false,
       "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "choosyowl.com",
-        "statlyst.com",
+        "idealremit.com",
+        "moneytransferreviews.com",
         "finder.com"
       ],
       "targetHit": false,
-      "responsePreview": "**Wise is the best overall choice for most people in 2026**, especially for bank-to-bank transfers. It uses the mid-market exchange rate, displays its fee separately, and is typically among the lowest-cost options for everyday transfers.[2][3][6]\n\nThe best option depends on your situation:\n\n| Need |"
+      "responsePreview": "**Wise is the best overall choice for most people in 2026**, especially for bank-to-bank transfers. It generally uses the mid-market exchange rate, shows fees upfront, and offers strong value across many major currency corridors.[2][3][6]\n\nChoose based on your situation:\n\n- **Wise:** Best default fo"
     },
     {
       "id": "x04",
@@ -4917,16 +4820,17 @@
       "platform": "perplexity",
       "cited": true,
       "ourUrls": [
-        "https://sendmoneycompare.com/guides/monito-alternatives",
-        "https://sendmoneycompare.com/editorial-policy"
+        "https://sendmoneycompare.com/about",
+        "https://sendmoneycompare.com/editorial-policy",
+        "https://sendmoneycompare.com/guides/monito-alternatives"
       ],
-      "position": 1,
+      "position": 2,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "moneytransfercomparison.com",
-          "position": 7
+          "position": 3
         }
       ],
       "inTopThree": true,
@@ -4935,7 +4839,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "Money-transfer comparison sites usually make money through:\n\n- **Affiliate commissions:** When you click through to a listed provider and complete a transfer or open an account, the provider pays the comparison site a referral fee. This is typically the main revenue source.[1][2]\n- **Sponsored place"
+      "responsePreview": "Money-transfer comparison sites usually make money through:\n\n- **Affiliate or referral commissions:** When you click through, open an account, and complete a transfer, the provider pays the comparison site a fee. This may be a fixed amount, a percentage of the provider’s margin, or a combination of "
     },
     {
       "id": "x05",
@@ -4983,7 +4887,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": false,
-      "responsePreview": "Wise transfers can arrive **within seconds**, **the same day**, or take **a few business days**, depending on the currencies, countries, payment method, banking hours, and any verification checks. Wise says **77% of transfers arrive in under 20 seconds and 95% within a day**, though this varies by r"
+      "responsePreview": "Wise transfers can arrive **within seconds, the same day, or in a few business days**, depending on the currencies, payment method, banks, weekends, holidays, and any security checks.[1]\n\n- **Fast routes:** often seconds; Wise says 77% of transfers arrive in under 20 seconds and 95% within one day.["
     },
     {
       "id": "x06",
@@ -5016,26 +4920,26 @@
       "ourUrls": [
         "https://sendmoneycompare.com/compare/remitly-vs-western-union"
       ],
-      "position": 9,
+      "position": 3,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "westernunion.com",
-          "position": 2
+          "position": 1
         },
         {
           "domain": "finder.com",
-          "position": 8
+          "position": 7
         }
       ],
-      "inTopThree": false,
-      "bestProviderPosition": 2,
+      "inTopThree": true,
+      "bestProviderPosition": 1,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "**Neither is always faster—it depends on the delivery method.**\n\n- **Cash pickup:** Western Union is often fastest, with funds commonly available within minutes, assuming the location and payment method qualify.[1][2]\n- **Bank or mobile-wallet deposit:** Remitly **Express** can also arrive within mi"
+      "responsePreview": "**Neither is always faster—it depends on the destination and delivery method.**\n\n- **Cash pickup:** Western Union is often fastest, with funds frequently available within minutes, supported by its large agent network.[1]\n- **Bank deposit or mobile wallet:** Remitly **Express** can arrive within minu"
     },
     {
       "id": "x07",
@@ -5072,61 +4976,61 @@
       "competitors": [
         {
           "domain": "wise.com",
-          "position": 3
+          "position": 2
         },
         {
           "domain": "remitly.com",
-          "position": 8
+          "position": 9
         }
       ],
+      "inTopThree": false,
+      "bestProviderPosition": 2,
+      "providerOutranksUs": true,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "If your recipient’s bank details are wrong, the transfer may be **rejected, delayed, or returned** to you. If the payment provider catches the mismatch before releasing the funds, you can often correct the details or cancel the transfer.[1][2]\n\nIf the money has already reached the banking system, re"
+    },
+    {
+      "id": "x08",
+      "query": "can a money transfer be cancelled once sent?",
+      "topic": "safety",
+      "baseline": false,
+      "platform": "chatgpt",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 0,
+      "mentionedUnlinked": false,
+      "competitors": [],
+      "inTopThree": false,
+      "bestProviderPosition": null,
+      "providerOutranksUs": false,
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
+      "targetHit": null,
+      "responsePreview": "",
+      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
+    },
+    {
+      "id": "x08",
+      "query": "can a money transfer be cancelled once sent?",
+      "topic": "safety",
+      "baseline": false,
+      "platform": "perplexity",
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
+      "totalCitations": 10,
+      "mentionedUnlinked": false,
+      "competitors": [],
       "inTopThree": false,
       "bestProviderPosition": 3,
       "providerOutranksUs": true,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "If your recipient’s bank details are wrong, the transfer may be **delayed, rejected, or returned**. If the bank cannot match or verify the details, it typically will not release the funds.[1]\n\nWhat to do:\n\n- **Contact your bank or payment provider immediately** and ask whether the transfer can be ca"
-    },
-    {
-      "id": "x08",
-      "query": "can a money transfer be cancelled once sent?",
-      "topic": "safety",
-      "baseline": false,
-      "platform": "chatgpt",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 0,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": null,
-      "providerOutranksUs": false,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "",
-      "error": "HTTP 429: {\n  \"error\": {\n    \"message\": \"You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.\",\n    \"type\": \"insufficient_quota\",\n "
-    },
-    {
-      "id": "x08",
-      "query": "can a money transfer be cancelled once sent?",
-      "topic": "safety",
-      "baseline": false,
-      "platform": "perplexity",
-      "cited": false,
-      "ourUrls": [],
-      "position": null,
-      "totalCitations": 10,
-      "mentionedUnlinked": false,
-      "competitors": [],
-      "inTopThree": false,
-      "bestProviderPosition": 5,
-      "providerOutranksUs": true,
-      "recommendationRoute": "unattributed",
-      "recommendationDomains": [],
-      "targetHit": null,
-      "responsePreview": "Sometimes. **Act immediately** in the transfer app or by contacting the provider.\n\n- **International remittance:** In the U.S., you generally have up to 30 minutes to cancel at no charge, provided the recipient has not collected or received the funds.[1][2]\n- **Scheduled transfer:** It may be cancel"
+      "responsePreview": "Yes—**sometimes**, depending on the provider and whether the recipient has received the funds.\n\n- **International remittance:** In the U.S., you generally have up to **30 minutes** to cancel without charge, provided the recipient has not picked up or received the money.[1][2]\n- **Scheduled transfer:"
     },
     {
       "id": "x09",
@@ -5167,7 +5071,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "It depends on **where you are tax-resident** and what the money represents. Receiving a transfer from abroad is not automatically taxable.\n\nIf you’re **UK tax-resident**, foreign income—such as overseas salary, freelance or business income, interest, dividends, rent, or pensions—is normally taxable "
+      "responsePreview": "Not necessarily. **Receiving money from abroad is not automatically taxable**; tax usually depends on what the payment represents and where you are tax-resident.\n\n- **Usually taxable:** salary, freelance or business income, overseas rent, interest, dividends, pensions, or other investment income.\n- "
     },
     {
       "id": "x10",
@@ -5201,14 +5105,19 @@
       "position": null,
       "totalCitations": 10,
       "mentionedUnlinked": false,
-      "competitors": [],
+      "competitors": [
+        {
+          "domain": "moneysavingexpert.com",
+          "position": 6
+        }
+      ],
       "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "For most monthly family support, use a **regulated online remittance service** that deposits directly into the recipient’s bank account or mobile wallet. Compare the **total amount received**, not just the advertised fee, because exchange-rate markups can outweigh transfer fees.[4][6]\n\n- **Bank depo"
+      "responsePreview": "For most people, the best option is a **regulated online money-transfer service with automatic monthly payments**, sent directly to your family member’s bank account or mobile wallet. Compare the **amount they receive after fees and exchange-rate markup**, not just the advertised transfer fee.[1]\n\n-"
     },
     {
       "id": "x11",
@@ -5249,7 +5158,7 @@
       "recommendationRoute": "unattributed",
       "recommendationDomains": [],
       "targetHit": null,
-      "responsePreview": "Digital nomads usually use a **multi-layer setup**:\n\n- **Receive income:** Clients or employers pay into a home-country bank account, a multi-currency account, or an international payment platform.\n- **Convert currencies:** Services such as Wise or Revolut convert and hold several currencies, often "
+      "responsePreview": "Digital nomads typically use a **multi-currency account as a hub**, then spend through a card or local account:\n\n1. **Receive income** in a stable currency such as USD, EUR, or GBP. Services such as Wise can provide local-style bank details, reducing the need for expensive international wires.[1][6]"
     },
     {
       "id": "g01",
@@ -5282,39 +5191,35 @@
       "platform": "perplexity",
       "cited": true,
       "ourUrls": [
-        "https://sendmoneycompare.com/compare",
-        "https://sendmoneycompare.com/guides/best-money-transfer-services"
+        "https://sendmoneycompare.com/guides/monito-alternatives",
+        "https://sendmoneycompare.com/send-money",
+        "https://sendmoneycompare.com/compare"
       ],
-      "position": 1,
+      "position": 4,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
         {
           "domain": "finder.com",
-          "position": 2
-        },
-        {
-          "domain": "forbes.com",
           "position": 5
         },
         {
           "domain": "monito.com",
-          "position": 8
-        },
-        {
-          "domain": "moneytransfercomparison.com",
-          "position": 10
+          "position": 7
         }
       ],
-      "inTopThree": true,
+      "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "publisher",
+      "recommendationRoute": "us",
       "recommendationDomains": [
-        "compareremittancerates.com"
+        "finder.com",
+        "sendmoneycompare.com",
+        "mozo.com.au",
+        "monito.com"
       ],
-      "targetHit": false,
-      "responsePreview": "The best websites to compare international money-transfer rates in 2026 are:\n\n- **Monito** — Best overall for broad, real-time comparisons. It lets you filter by total cost, exchange rate, transfer speed, payout method, and destination; it covers hundreds of providers.[8][9]\n- **SendMoneyCompare** —"
+      "targetHit": true,
+      "responsePreview": "The best websites to compare international money-transfer rates in 2026 are:\n\n1. **Monito** — Best overall comparison engine. It compares providers by recipient payout, fees, delivery speed, payout method, and service quality across many corridors.[7]\n2. **SendMoneyCompare** — Best for broad, live c"
     },
     {
       "id": "g02",
@@ -5353,19 +5258,15 @@
       "competitors": [
         {
           "domain": "finder.com",
-          "position": 4
+          "position": 3
         },
         {
           "domain": "moneysavingexpert.com",
-          "position": 6
-        },
-        {
-          "domain": "forbes.com",
-          "position": 7
+          "position": 4
         },
         {
           "domain": "monito.com",
-          "position": 8
+          "position": 6
         }
       ],
       "inTopThree": false,
@@ -5374,10 +5275,10 @@
       "recommendationRoute": "publisher",
       "recommendationDomains": [
         "monito.com",
-        "moveandmoney.com"
+        "remitcheap.com"
       ],
       "targetHit": false,
-      "responsePreview": "The best way to find the cheapest option is to compare the **exact amount the recipient receives**, not just the advertised transfer fee. Prices vary by sending country, destination, amount, payment method, delivery speed, and payout type.[1][4]\n\n### Best comparison tools\n\n- **Monito** — Best genera"
+      "responsePreview": "The best starting point is **Monito**: it compares live fees, exchange-rate markups, delivery methods, and recipient payout amounts across 200+ providers.[6] **RemitCheap** is another useful comparison tool that checks services such as Wise, Remitly, Ria, TapTap Send, Xoom, and Western Union.[1]\n\n##"
     },
     {
       "id": "g03",
@@ -5408,11 +5309,9 @@
       "baseline": false,
       "target": "/guides/monito-alternatives",
       "platform": "perplexity",
-      "cited": true,
-      "ourUrls": [
-        "https://sendmoneycompare.com/"
-      ],
-      "position": 5,
+      "cited": false,
+      "ourUrls": [],
+      "position": null,
       "totalCitations": 10,
       "mentionedUnlinked": false,
       "competitors": [
@@ -5422,22 +5321,18 @@
         },
         {
           "domain": "monito.com",
-          "position": 8
-        },
-        {
-          "domain": "forbes.com",
-          "position": 10
+          "position": 6
         }
       ],
       "inTopThree": false,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
+      "recommendationRoute": "publisher",
       "recommendationDomains": [
-        "sendmoneycompare.com"
+        "monito.com"
       ],
       "targetHit": false,
-      "responsePreview": "The strongest **money-transfer comparison sites** for overseas remittances are:\n\n- **Monito** — Best overall for corridor-specific comparisons. It compares providers using price, trust, service, and customer-satisfaction criteria; it highlights TapTap Send, Sendwave, and Remitly for many Africa, Asi"
+      "responsePreview": "The strongest **money-transfer comparison sites** for overseas remittances are:\n\n- **Monito** — Best all-round comparison engine; compares cost, payout method, speed, availability, and provider ratings across many corridors.[6]\n- **Money Transfer Comparison** — Useful for filtering by destination an"
     },
     {
       "id": "g04",
@@ -5484,12 +5379,10 @@
       "inTopThree": true,
       "bestProviderPosition": null,
       "providerOutranksUs": false,
-      "recommendationRoute": "us",
-      "recommendationDomains": [
-        "sendmoneycompare.com"
-      ],
+      "recommendationRoute": "unattributed",
+      "recommendationDomains": [],
       "targetHit": true,
-      "responsePreview": "Good **Monito alternatives** for comparing international money transfers include:\n\n- **SendMoneyCompare** — Best for broad, corridor-specific comparisons; it reportedly tracks 80+ providers across 300+ routes and ranks offers by the amount the recipient receives.[1]\n- **Exiap** — Useful for straight"
+      "responsePreview": "Good **Monito alternatives** for comparing international money transfers include:\n\n- **SendMoneyCompare** — Compares 80+ providers across 300+ corridors and ranks results by how much the recipient receives. [1]\n- **Exiap** — Particularly useful for users in Australia, New Zealand, and the Asia-Pacif"
     }
   ]
 }
