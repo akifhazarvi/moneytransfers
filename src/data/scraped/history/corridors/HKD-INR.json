@@ -9099,10 +9099,10 @@
     "date": "2026-12-15",
     "providers": {
       "moneygram": {
-        "rate": 11.6454,
+        "rate": 11.6152,
         "fee": 8,
-        "markup": 1,
-        "receiveAmount": 1071.38
+        "markup": 1.11,
+        "receiveAmount": 1068.6
       },
       "skrill": {
         "rate": 11.2076,
@@ -9111,22 +9111,22 @@
         "receiveAmount": 1120.76
       },
       "xe": {
-        "rate": 11.596,
+        "rate": 11.5658,
         "fee": 30,
-        "markup": 1.42,
-        "receiveAmount": 811.72
+        "markup": 1.53,
+        "receiveAmount": 809.61
       },
       "western-union": {
-        "rate": 11.7174,
+        "rate": 11.7046,
         "fee": 5,
-        "markup": 0.39,
-        "receiveAmount": 1113.15
+        "markup": 0.35,
+        "receiveAmount": 1111.94
       },
       "currencyfair": {
-        "rate": 11.68,
-        "fee": 10.27,
-        "markup": 0.71,
-        "receiveAmount": 1048.05
+        "rate": 11.661,
+        "fee": 10.29,
+        "markup": 0.72,
+        "receiveAmount": 1046.11
       },
       "wise": {
         "rate": 11.7522,

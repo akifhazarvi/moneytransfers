@@ -21521,10 +21521,10 @@
         "receiveAmount": 27109.57
       },
       "xoom": {
-        "rate": 263.554,
+        "rate": 263.422,
         "fee": 0,
-        "markup": 4.75,
-        "receiveAmount": 26355.43
+        "markup": 4.79,
+        "receiveAmount": 26342.22
       },
       "western-union": {
         "rate": 276.414,
@@ -21549,6 +21549,36 @@
         "fee": 1.92,
         "markup": 0.09,
         "receiveAmount": 27111.76
+      },
+      "moneygram": {
+        "rate": 276.222,
+        "fee": 11,
+        "markup": 0.17,
+        "receiveAmount": 24583.77
+      },
+      "boss-money": {
+        "rate": 275.072,
+        "fee": 2.49,
+        "markup": 0.59,
+        "receiveAmount": 26822.3
+      },
+      "xe": {
+        "rate": 274.515,
+        "fee": 1.5,
+        "markup": 0.79,
+        "receiveAmount": 27039.75
+      },
+      "paysend": {
+        "rate": 275.908,
+        "fee": 1.99,
+        "markup": 0.29,
+        "receiveAmount": 27041.73
+      },
+      "sendwave": {
+        "rate": 277.553,
+        "fee": 1.99,
+        "markup": -0.31,
+        "receiveAmount": 27202.94
       }
     }
   }

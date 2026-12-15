@@ -37595,10 +37595,10 @@
         "receiveAmount": 8136
       },
       "ria": {
-        "rate": 82.502,
+        "rate": 82.2,
         "fee": 1.99,
-        "markup": -0.32,
-        "receiveAmount": 8086.02
+        "markup": 0.05,
+        "receiveAmount": 8056.42
       },
       "taptap-send": {
         "rate": 82.05,
@@ -37677,6 +37677,60 @@
         "fee": 1.06,
         "markup": -0.04,
         "receiveAmount": 8140.27
+      },
+      "ofx": {
+        "rate": 76.4198,
+        "fee": 0,
+        "markup": 6.93,
+        "receiveAmount": 7641.98
+      },
+      "currencyfair": {
+        "rate": 81.69,
+        "fee": 0.98,
+        "markup": 0.51,
+        "receiveAmount": 8088.94
+      },
+      "transfergo": {
+        "rate": 81.2405,
+        "fee": 0,
+        "markup": 1.06,
+        "receiveAmount": 8124.05
+      },
+      "pnb-europe": {
+        "rate": 66.85,
+        "fee": 11,
+        "markup": 18.59,
+        "receiveAmount": 5949.65
+      },
+      "xe": {
+        "rate": 81.668,
+        "fee": 1.99,
+        "markup": 0.54,
+        "receiveAmount": 8004.28
+      },
+      "mukuru": {
+        "rate": 79.684,
+        "fee": 2,
+        "markup": 2.96,
+        "receiveAmount": 7809.03
+      },
+      "paysend": {
+        "rate": 81.8764,
+        "fee": 1,
+        "markup": 0.29,
+        "receiveAmount": 8105.76
+      },
+      "sendwave": {
+        "rate": 81.8895,
+        "fee": 0.99,
+        "markup": 0.27,
+        "receiveAmount": 8107.88
+      },
+      "revolut": {
+        "rate": 81.5644,
+        "fee": 0.35,
+        "markup": 0.67,
+        "receiveAmount": 8127.89
       }
     }
   }

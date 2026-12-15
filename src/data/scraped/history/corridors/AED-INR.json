@@ -7898,16 +7898,16 @@
         "receiveAmount": 2027.13
       },
       "currencyfair": {
-        "rate": 24.9028,
+        "rate": 24.8716,
         "fee": 34.82,
-        "markup": 0.76,
-        "receiveAmount": 1623.16
+        "markup": 0.71,
+        "receiveAmount": 1621.13
       },
       "paysend": {
-        "rate": 24.5981,
+        "rate": 24.5504,
         "fee": 0,
-        "markup": 1.97,
-        "receiveAmount": 2459.81
+        "markup": 1.99,
+        "receiveAmount": 2455.04
       },
       "remitly": {
         "rate": 24.98,
@@ -7920,6 +7920,12 @@
         "fee": 5,
         "markup": 0.01,
         "receiveAmount": 2382.6
+      },
+      "skrill": {
+        "rate": 23.8578,
+        "fee": 0,
+        "markup": 4.76,
+        "receiveAmount": 2385.78
       }
     }
   }

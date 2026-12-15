@@ -21737,10 +21737,10 @@
         "receiveAmount": 550.36
       },
       "ria": {
-        "rate": 5.72238,
+        "rate": 5.73635,
         "fee": 3.99,
-        "markup": 0.77,
-        "receiveAmount": 549.41
+        "markup": 0.52,
+        "receiveAmount": 550.75
       },
       "taptap-send": {
         "rate": 5.77,
@@ -21755,10 +21755,10 @@
         "receiveAmount": 552.5
       },
       "xoom": {
-        "rate": 5.5631,
+        "rate": 5.5632,
         "fee": 4.99,
         "markup": 3.53,
-        "receiveAmount": 528.55
+        "receiveAmount": 528.56
       },
       "paypal": {
         "rate": 5.51281,
@@ -21771,6 +21771,42 @@
         "fee": 1.82,
         "markup": -0.01,
         "receiveAmount": 566.2
+      },
+      "moneygram": {
+        "rate": 5.7777,
+        "fee": 1.99,
+        "markup": 0.08,
+        "receiveAmount": 566.27
+      },
+      "boss-money": {
+        "rate": 5.7389,
+        "fee": 2.99,
+        "markup": 0.75,
+        "receiveAmount": 556.73
+      },
+      "worldremit": {
+        "rate": 5.64049,
+        "fee": 1.99,
+        "markup": 2.45,
+        "receiveAmount": 552.82
+      },
+      "paysend": {
+        "rate": 5.77615,
+        "fee": 1.99,
+        "markup": 0.1,
+        "receiveAmount": 566.12
+      },
+      "sendwave": {
+        "rate": 5.66823,
+        "fee": 0,
+        "markup": 1.97,
+        "receiveAmount": 566.82
+      },
+      "revolut": {
+        "rate": 5.73504,
+        "fee": 0.75,
+        "markup": 0.81,
+        "receiveAmount": 569.2
       }
     }
   }
