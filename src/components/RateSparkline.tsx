@@ -23,7 +23,10 @@ export default function RateSparkline({
   className,
 }: RateSparklineProps) {
   if (!points || points.length < 2) {
-    return <div style={{ width, height }} className={className} aria-hidden="true" />;
+    // A <span>, not a <div>: this renders inside the rate-row link, which is a
+    // <span> when its corridor is not Google-eligible, and a <span> permits
+    // only phrasing content. `className` carries the display (`sm:block`).
+    return <span style={{ width, height }} className={className} aria-hidden="true" />;
   }
 
   const rates = points.map((p) => p.rate);

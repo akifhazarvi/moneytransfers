@@ -213,26 +213,31 @@ export default async function HistoryHubPage({ params }: { params: Promise<{ loc
               // Link only to an indexable /send-money corridor; otherwise a
               // plain card (never to the noindex history/[pair] page).
               const cardClass = "flex items-center gap-3 p-4 rounded-xl bg-[var(--color-surface)] border border-[var(--color-outline)] transition-all";
+              // The wrapper is a <Link>, which EligibleLink renders as a <span>
+              // when the corridor is not Google-eligible. A <span> permits only
+              // phrasing content, so the blocks inside are flex/block <span>s,
+              // not <div>/<p> (strict parsers read those as a close-tag
+              // mismatch; same fix as the /exchange-rates popular-corridor cards).
               const inner = (
                 <>
-                  <div className="flex items-center gap-1 shrink-0">
+                  <span className="flex items-center gap-1 shrink-0">
                     <CircleFlag code={from} size={24} />
                     <span className="text-xs text-[var(--color-on-surface-muted)]">→</span>
                     <CircleFlag code={to} size={24} />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <p className="text-sm font-medium text-[var(--color-on-surface)] truncate">
+                  </span>
+                  <span className="block flex-1 min-w-0">
+                    <span className="block text-sm font-medium text-[var(--color-on-surface)] truncate">
                       {from} → {to}
-                    </p>
-                    <div className="flex items-center gap-2 mt-0.5">
+                    </span>
+                    <span className="flex items-center gap-2 mt-0.5">
                       <span className="text-2xs font-medium" style={{ color: lvl.color }}>
                         {lvl.icon} {lvl.label}
                       </span>
                       <span className="text-2xs text-[var(--color-on-surface-muted)]">
                         {insight.stats.avgRate.toFixed(2)} avg
                       </span>
-                    </div>
-                  </div>
+                    </span>
+                  </span>
                   {overallSparkline.length >= 2 && (
                     <Sparkline data={overallSparkline} width={64} height={24} />
                   )}
