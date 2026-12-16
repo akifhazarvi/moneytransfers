@@ -7933,16 +7933,16 @@
     "date": "2026-12-16",
     "providers": {
       "western-union": {
-        "rate": 25.0362,
+        "rate": 25.0488,
         "fee": 0,
-        "markup": -0.02,
-        "receiveAmount": 2503.62
+        "markup": -0.07,
+        "receiveAmount": 2504.88
       },
       "e-and-money": {
-        "rate": 25.0401,
+        "rate": 25.051,
         "fee": 15.75,
-        "markup": -0.03,
-        "receiveAmount": 2109.63
+        "markup": -0.08,
+        "receiveAmount": 2110.55
       },
       "al-ansari-exchange": {
         "rate": 24.9377,
@@ -7969,10 +7969,10 @@
         "receiveAmount": 2457.41
       },
       "remitly": {
-        "rate": 24.97,
+        "rate": 25.01,
         "fee": 0,
-        "markup": 0.25,
-        "receiveAmount": 2497
+        "markup": 0.09,
+        "receiveAmount": 2501
       },
       "taptap-send": {
         "rate": 25.08,

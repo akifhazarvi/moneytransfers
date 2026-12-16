@@ -8034,34 +8034,34 @@
     "date": "2026-12-16",
     "providers": {
       "westpac-nz": {
-        "rate": 0.816329,
+        "rate": 0.816164,
         "fee": 25,
-        "markup": 2.01,
-        "receiveAmount": 61.22
+        "markup": 2.03,
+        "receiveAmount": 61.21
       },
       "paypal": {
-        "rate": 0.793173,
+        "rate": 0.792728,
         "fee": 6.99,
-        "markup": 4.79,
-        "receiveAmount": 73.77
+        "markup": 4.84,
+        "receiveAmount": 73.73
       },
       "bank-of-new-zealand-nz": {
-        "rate": 0.81953,
+        "rate": 0.819998,
         "fee": 0,
-        "markup": 1.62,
-        "receiveAmount": 81.95
+        "markup": 1.57,
+        "receiveAmount": 82
       },
       "kiwibank": {
-        "rate": 0.817969,
+        "rate": 0.818516,
         "fee": 20,
-        "markup": 1.81,
-        "receiveAmount": 65.44
+        "markup": 1.74,
+        "receiveAmount": 65.48
       },
       "auckland-savings-bank-nz": {
-        "rate": 0.819766,
+        "rate": 0.820287,
         "fee": 5,
-        "markup": 1.59,
-        "receiveAmount": 77.88
+        "markup": 1.53,
+        "receiveAmount": 77.93
       }
     }
   }

@@ -2303,16 +2303,16 @@
     "date": "2026-12-16",
     "providers": {
       "remitly": {
-        "rate": 1172.15,
+        "rate": 1176.05,
         "fee": 8,
-        "markup": 0.59,
-        "receiveAmount": 107837.8
+        "markup": 0.26,
+        "receiveAmount": 108196.6
       },
       "taptap-send": {
-        "rate": 1165,
+        "rate": 1170,
         "fee": 0,
-        "markup": 1.2,
-        "receiveAmount": 116500
+        "markup": 0.77,
+        "receiveAmount": 117000
       }
     }
   }

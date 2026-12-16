@@ -2899,8 +2899,14 @@
       "lemfi": {
         "rate": 1731.97,
         "fee": 0,
-        "markup": 0.13,
+        "markup": 0.5,
         "receiveAmount": 173197
+      },
+      "taptap-send": {
+        "rate": 1742.55,
+        "fee": 0,
+        "markup": -0.48,
+        "receiveAmount": 174255
       }
     }
   }

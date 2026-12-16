@@ -3630,16 +3630,22 @@
     "date": "2026-12-16",
     "providers": {
       "lemfi": {
-        "rate": 178.89,
+        "rate": 177.78,
         "fee": 0,
-        "markup": -0.95,
-        "receiveAmount": 17889
+        "markup": -0.82,
+        "receiveAmount": 17778
       },
       "ria": {
         "rate": 178.933,
         "fee": 2.89,
         "markup": -0.97,
         "receiveAmount": 17376.16
+      },
+      "taptap-send": {
+        "rate": 178,
+        "fee": 3.99,
+        "markup": -0.45,
+        "receiveAmount": 17089.78
       }
     }
   }

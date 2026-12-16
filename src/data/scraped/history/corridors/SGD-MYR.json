@@ -6067,22 +6067,22 @@
     "date": "2026-12-16",
     "providers": {
       "paypal": {
-        "rate": 3.07724,
-        "fee": 6.49,
+        "rate": 3.07725,
+        "fee": 6.51,
         "markup": 4.18,
-        "receiveAmount": 287.75
+        "receiveAmount": 287.69
       },
       "uob": {
-        "rate": 3.16437,
+        "rate": 3.15896,
         "fee": 30,
-        "markup": 1.47,
-        "receiveAmount": 221.51
+        "markup": 1.63,
+        "receiveAmount": 221.13
       },
       "hsbc-sg": {
-        "rate": 3.20079,
+        "rate": 3.19441,
         "fee": 0,
-        "markup": 0.33,
-        "receiveAmount": 320.08
+        "markup": 0.53,
+        "receiveAmount": 319.44
       }
     }
   }

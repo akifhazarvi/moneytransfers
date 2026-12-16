@@ -21317,10 +21317,10 @@
     "date": "2026-12-16",
     "providers": {
       "lemfi": {
-        "rate": 133.84,
+        "rate": 133.59,
         "fee": 0,
-        "markup": 0.17,
-        "receiveAmount": 13384
+        "markup": -0.09,
+        "receiveAmount": 13359
       },
       "moneygram": {
         "rate": 132.965,
@@ -21329,10 +21329,10 @@
         "receiveAmount": 13031.91
       },
       "western-union": {
-        "rate": 128.78,
+        "rate": 128.402,
         "fee": 0.99,
-        "markup": 3.95,
-        "receiveAmount": 12750.47
+        "markup": 4.23,
+        "receiveAmount": 12713.05
       },
       "worldremit": {
         "rate": 133.049,
@@ -21353,10 +21353,10 @@
         "receiveAmount": 13162.6
       },
       "remitly": {
-        "rate": 133.29,
+        "rate": 132.51,
         "fee": 0.99,
-        "markup": 0.58,
-        "receiveAmount": 13197.04
+        "markup": 1.16,
+        "receiveAmount": 13119.82
       },
       "revolut": {
         "rate": 132.8,
@@ -21365,10 +21365,10 @@
         "receiveAmount": 12974.51
       },
       "wise": {
-        "rate": 134.277,
+        "rate": 133.452,
         "fee": 3.14,
-        "markup": -0.15,
-        "receiveAmount": 13006.07
+        "markup": 0.46,
+        "receiveAmount": 12926.16
       },
       "ria": {
         "rate": 133.24,
@@ -21383,22 +21383,22 @@
         "receiveAmount": 13365
       },
       "skrill": {
-        "rate": 127.673,
+        "rate": 126.97,
         "fee": 0,
-        "markup": 4.77,
-        "receiveAmount": 12767.26
+        "markup": 5.3,
+        "receiveAmount": 12697.05
       },
       "bnp": {
-        "rate": 130.571,
+        "rate": 129.657,
         "fee": 0,
-        "markup": 2.61,
-        "receiveAmount": 13057.12
+        "markup": 3.29,
+        "receiveAmount": 12965.65
       },
       "xoom": {
-        "rate": 131.408,
+        "rate": 130.619,
         "fee": 2.99,
-        "markup": 1.99,
-        "receiveAmount": 12747.93
+        "markup": 2.57,
+        "receiveAmount": 12671.33
       },
       "xe": {
         "rate": 133.171,

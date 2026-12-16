@@ -6716,10 +6716,10 @@
     "date": "2026-12-16",
     "providers": {
       "western-union": {
-        "rate": 40.0682,
+        "rate": 40.0486,
         "fee": 15,
-        "markup": 0,
-        "receiveAmount": 3405.8
+        "markup": 0.05,
+        "receiveAmount": 3404.13
       },
       "e-and-money": {
         "rate": 40.041,
@@ -6746,10 +6746,10 @@
         "receiveAmount": 3582.04
       },
       "remitly": {
-        "rate": 39.86,
+        "rate": 39.91,
         "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 3986
+        "markup": 0.4,
+        "receiveAmount": 3991
       },
       "wise": {
         "rate": 40.1198,

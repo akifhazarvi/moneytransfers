@@ -28660,10 +28660,10 @@
     "date": "2026-12-16",
     "providers": {
       "moneygram": {
-        "rate": 354.351,
+        "rate": 352.269,
         "fee": 0.99,
-        "markup": -0.15,
-        "receiveAmount": 35084.27
+        "markup": 0.44,
+        "receiveAmount": 34878.17
       },
       "hsbc": {
         "rate": 340.241,
@@ -28672,10 +28672,10 @@
         "receiveAmount": 26991.32
       },
       "western-union": {
-        "rate": 352.63,
+        "rate": 350.566,
         "fee": 1.99,
-        "markup": 0.34,
-        "receiveAmount": 34561.28
+        "markup": 0.92,
+        "receiveAmount": 34359.02
       },
       "ofx": {
         "rate": 322.364,
@@ -28690,10 +28690,10 @@
         "receiveAmount": 35273.99
       },
       "worldremit": {
-        "rate": 354.983,
+        "rate": 352.816,
         "fee": 0.99,
-        "markup": -0.33,
-        "receiveAmount": 35146.89
+        "markup": 0.29,
+        "receiveAmount": 34932.35
       },
       "xe": {
         "rate": 351.5,
@@ -28720,10 +28720,10 @@
         "receiveAmount": 34616.11
       },
       "remitly": {
-        "rate": 354.03,
+        "rate": 351.84,
         "fee": 2.99,
-        "markup": -0.06,
-        "receiveAmount": 34344.45
+        "markup": 0.56,
+        "receiveAmount": 34132
       },
       "revolut": {
         "rate": 350.607,
@@ -28732,34 +28732,40 @@
         "receiveAmount": 34885.4
       },
       "nationwide": {
-        "rate": 343.526,
+        "rate": 340.415,
         "fee": 15,
-        "markup": 2.91,
-        "receiveAmount": 29199.67
+        "markup": 3.79,
+        "receiveAmount": 28935.28
       },
       "skrill": {
-        "rate": 338.221,
+        "rate": 335.13,
         "fee": 0,
-        "markup": 4.41,
-        "receiveAmount": 33822.05
+        "markup": 5.29,
+        "receiveAmount": 33512.98
       },
       "xoom": {
-        "rate": 346.833,
+        "rate": 344.803,
         "fee": 0,
-        "markup": 1.98,
-        "receiveAmount": 34683.29
+        "markup": 2.55,
+        "receiveAmount": 34480.31
       },
       "wise": {
-        "rate": 354.225,
+        "rate": 352.221,
         "fee": 1.35,
-        "markup": -0.11,
-        "receiveAmount": 34944.3
+        "markup": 0.46,
+        "receiveAmount": 34746.6
       },
       "ria": {
         "rate": 357.11,
         "fee": 1.5,
         "markup": -0.93,
         "receiveAmount": 35175.34
+      },
+      "taptap-send": {
+        "rate": 356,
+        "fee": 0.99,
+        "markup": -0.61,
+        "receiveAmount": 35247.56
       }
     }
   }

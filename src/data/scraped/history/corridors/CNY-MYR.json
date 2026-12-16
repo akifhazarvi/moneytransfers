@@ -2944,16 +2944,16 @@
     "date": "2026-12-16",
     "providers": {
       "pandaremit": {
-        "rate": 0.618,
+        "rate": 0.6177,
         "fee": 80,
-        "markup": 0.77,
-        "receiveAmount": 12.36
+        "markup": 0.82,
+        "receiveAmount": 12.35
       },
       "wise": {
-        "rate": 0.622835,
+        "rate": 0.623084,
         "fee": 19.93,
-        "markup": 0,
-        "receiveAmount": 49.87
+        "markup": -0.04,
+        "receiveAmount": 49.89
       }
     }
   }
