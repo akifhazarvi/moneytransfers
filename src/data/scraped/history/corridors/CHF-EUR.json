@@ -8693,5 +8693,34 @@
         "receiveAmount": 105.79
       }
     }
+  },
+  {
+    "date": "2026-12-16",
+    "providers": {
+      "paypal": {
+        "rate": 1.02685,
+        "fee": 2.49,
+        "markup": 4.02,
+        "receiveAmount": 100.13
+      },
+      "migros": {
+        "rate": 1.05274,
+        "fee": 0.3,
+        "markup": 1.6,
+        "receiveAmount": 104.96
+      },
+      "western-union": {
+        "rate": 1.01021,
+        "fee": 2.99,
+        "markup": 5.57,
+        "receiveAmount": 98
+      },
+      "wise": {
+        "rate": 1.06998,
+        "fee": 1.44,
+        "markup": -0.01,
+        "receiveAmount": 105.46
+      }
+    }
   }
 ]

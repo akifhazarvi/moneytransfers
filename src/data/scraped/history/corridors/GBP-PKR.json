@@ -28655,5 +28655,106 @@
         "receiveAmount": 35273.84
       }
     }
+  },
+  {
+    "date": "2026-12-16",
+    "providers": {
+      "moneygram": {
+        "rate": 354.351,
+        "fee": 0.99,
+        "markup": -0.15,
+        "receiveAmount": 35084.27
+      },
+      "hsbc": {
+        "rate": 343.067,
+        "fee": 20.57,
+        "markup": 3.5,
+        "receiveAmount": 27249.8
+      },
+      "western-union": {
+        "rate": 352.63,
+        "fee": 1.99,
+        "markup": 0.34,
+        "receiveAmount": 34561.28
+      },
+      "ofx": {
+        "rate": 324.974,
+        "fee": 0,
+        "markup": 8.59,
+        "receiveAmount": 32497.45
+      },
+      "transfergo": {
+        "rate": 355.57,
+        "fee": 0,
+        "markup": -0.02,
+        "receiveAmount": 35557.03
+      },
+      "worldremit": {
+        "rate": 354.983,
+        "fee": 0.99,
+        "markup": -0.33,
+        "receiveAmount": 35146.89
+      },
+      "xe": {
+        "rate": 353.214,
+        "fee": 1.5,
+        "markup": 0.65,
+        "receiveAmount": 34791.53
+      },
+      "mukuru": {
+        "rate": 334.87,
+        "fee": 0,
+        "markup": 5.81,
+        "receiveAmount": 33487
+      },
+      "paysend": {
+        "rate": 352.006,
+        "fee": 1,
+        "markup": 0.99,
+        "receiveAmount": 34848.64
+      },
+      "sendwave": {
+        "rate": 355.8,
+        "fee": 1.99,
+        "markup": -0.08,
+        "receiveAmount": 34871.97
+      },
+      "remitly": {
+        "rate": 354.03,
+        "fee": 2.99,
+        "markup": -0.06,
+        "receiveAmount": 34344.45
+      },
+      "revolut": {
+        "rate": 352.979,
+        "fee": 0.5,
+        "markup": 0.71,
+        "receiveAmount": 35121.42
+      },
+      "nationwide": {
+        "rate": 343.526,
+        "fee": 15,
+        "markup": 2.91,
+        "receiveAmount": 29199.67
+      },
+      "skrill": {
+        "rate": 338.221,
+        "fee": 0,
+        "markup": 4.41,
+        "receiveAmount": 33822.05
+      },
+      "xoom": {
+        "rate": 346.833,
+        "fee": 0,
+        "markup": 1.98,
+        "receiveAmount": 34683.29
+      },
+      "wise": {
+        "rate": 354.225,
+        "fee": 1.35,
+        "markup": -0.11,
+        "receiveAmount": 34944.3
+      }
+    }
   }
 ]

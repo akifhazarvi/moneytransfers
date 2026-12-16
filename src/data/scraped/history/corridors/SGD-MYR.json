@@ -6062,5 +6062,28 @@
         "receiveAmount": 287.37
       }
     }
+  },
+  {
+    "date": "2026-12-16",
+    "providers": {
+      "paypal": {
+        "rate": 3.07724,
+        "fee": 6.49,
+        "markup": 4.18,
+        "receiveAmount": 287.75
+      },
+      "uob": {
+        "rate": 3.16437,
+        "fee": 30,
+        "markup": 1.47,
+        "receiveAmount": 221.51
+      },
+      "hsbc-sg": {
+        "rate": 3.20079,
+        "fee": 0,
+        "markup": 0.33,
+        "receiveAmount": 320.08
+      }
+    }
   }
 ]
