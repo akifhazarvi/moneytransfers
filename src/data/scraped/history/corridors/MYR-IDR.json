@@ -6456,22 +6456,22 @@
     "date": "2026-12-16",
     "providers": {
       "western-union": {
-        "rate": 4390.09,
+        "rate": 4380.12,
         "fee": 10,
-        "markup": 0.35,
-        "receiveAmount": 395108.51
+        "markup": 0.65,
+        "receiveAmount": 394210.5
       },
       "worldremit": {
-        "rate": 4340.14,
+        "rate": 4331.79,
         "fee": 7.5,
-        "markup": 1.48,
-        "receiveAmount": 401462.67
+        "markup": 1.74,
+        "receiveAmount": 400690.26
       },
       "wise": {
-        "rate": 4406.06,
+        "rate": 4405.88,
         "fee": 6.05,
-        "markup": -0.01,
-        "receiveAmount": 413949
+        "markup": 0.06,
+        "receiveAmount": 413932
       }
     }
   }

@@ -21496,10 +21496,10 @@
     "date": "2026-12-16",
     "providers": {
       "moneygram": {
-        "rate": 63.3773,
+        "rate": 63.2795,
         "fee": 3.99,
-        "markup": 0.65,
-        "receiveAmount": 6084.85
+        "markup": 0.78,
+        "receiveAmount": 6075.46
       },
       "western-union": {
         "rate": 63.504,
@@ -21508,10 +21508,10 @@
         "receiveAmount": 6224.03
       },
       "paysend": {
-        "rate": 63.5604,
+        "rate": 63.5178,
         "fee": 0,
-        "markup": 0.37,
-        "receiveAmount": 6356.04
+        "markup": 0.4,
+        "receiveAmount": 6351.78
       },
       "koho": {
         "rate": 63.7782,
@@ -21526,10 +21526,10 @@
         "receiveAmount": 6203.05
       },
       "ria": {
-        "rate": 63.4187,
+        "rate": 63.4049,
         "fee": 1.9,
-        "markup": 0.35,
-        "receiveAmount": 6221.37
+        "markup": 0.37,
+        "receiveAmount": 6220.02
       },
       "taptap-send": {
         "rate": 63.75,
@@ -21566,6 +21566,12 @@
         "fee": 2.6,
         "markup": -0.01,
         "receiveAmount": 6199.42
+      },
+      "xe": {
+        "rate": 63.6282,
+        "fee": 1.99,
+        "markup": 0.23,
+        "receiveAmount": 6236.2
       }
     }
   }

@@ -17548,10 +17548,10 @@
     "date": "2026-12-16",
     "providers": {
       "moneygram": {
-        "rate": 48.7269,
+        "rate": 48.5915,
         "fee": 6,
-        "markup": 0.89,
-        "receiveAmount": 4580.33
+        "markup": 1.15,
+        "receiveAmount": 4567.6
       },
       "western-union": {
         "rate": 49.0763,
@@ -17560,22 +17560,22 @@
         "receiveAmount": 4760.41
       },
       "currencyfair": {
-        "rate": 48.835,
+        "rate": 48.8,
         "fee": 1.64,
-        "markup": 0.67,
-        "receiveAmount": 4803.41
+        "markup": 0.72,
+        "receiveAmount": 4799.97
       },
       "remitly": {
-        "rate": 48,
+        "rate": 48.04,
         "fee": 0.99,
-        "markup": 2.37,
-        "receiveAmount": 4752.48
+        "markup": 2.27,
+        "receiveAmount": 4756.44
       },
       "revolut": {
-        "rate": 49.0819,
+        "rate": 49.1624,
         "fee": 0.55,
-        "markup": 0.17,
-        "receiveAmount": 4881.19
+        "markup": -0.02,
+        "receiveAmount": 4889.2
       },
       "wise": {
         "rate": 49.1908,
@@ -17584,10 +17584,10 @@
         "receiveAmount": 4867.43
       },
       "ria": {
-        "rate": 49.1407,
+        "rate": 49.0249,
         "fee": 0,
-        "markup": 0.14,
-        "receiveAmount": 4914.07
+        "markup": 0.37,
+        "receiveAmount": 4902.49
       },
       "paypal": {
         "rate": 47.0285,
