@@ -7681,16 +7681,16 @@
     "date": "2026-12-17",
     "providers": {
       "western-union": {
-        "rate": 17.4627,
+        "rate": 17.4716,
         "fee": 10,
-        "markup": 0.07,
-        "receiveAmount": 1571.64
+        "markup": 0.02,
+        "receiveAmount": 1572.45
       },
       "e-and-money": {
-        "rate": 17.4516,
+        "rate": 17.4487,
         "fee": 15.75,
-        "markup": 0.13,
-        "receiveAmount": 1470.3
+        "markup": 0.15,
+        "receiveAmount": 1470.05
       },
       "currencyfair": {
         "rate": 17.35,
@@ -7705,10 +7705,10 @@
         "receiveAmount": 1586.17
       },
       "remitly": {
-        "rate": 17.35,
+        "rate": 17.36,
         "fee": 5,
-        "markup": 0.72,
-        "receiveAmount": 1648.25
+        "markup": 0.66,
+        "receiveAmount": 1649.2
       },
       "wise": {
         "rate": 17.4759,
@@ -7717,10 +7717,10 @@
         "receiveAmount": 1674.72
       },
       "taptap-send": {
-        "rate": 17.25,
+        "rate": 17.3,
         "fee": 0,
-        "markup": 1.29,
-        "receiveAmount": 1725
+        "markup": 1,
+        "receiveAmount": 1730
       }
     }
   }

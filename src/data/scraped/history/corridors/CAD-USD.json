@@ -15426,10 +15426,10 @@
     "date": "2026-12-17",
     "providers": {
       "lemfi": {
-        "rate": 0.6861,
+        "rate": 0.6874,
         "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 68.61
+        "markup": 0.71,
+        "receiveAmount": 68.74
       },
       "taptap-send": {
         "rate": 0.68,
@@ -15438,10 +15438,10 @@
         "receiveAmount": 68
       },
       "western-union": {
-        "rate": 0.672121,
+        "rate": 0.673422,
         "fee": 2.99,
-        "markup": 2.67,
-        "receiveAmount": 65.2
+        "markup": 2.48,
+        "receiveAmount": 65.33
       },
       "paypal": {
         "rate": 0.662256,
@@ -15450,34 +15450,34 @@
         "receiveAmount": 64.25
       },
       "td-bank": {
-        "rate": 0.673443,
+        "rate": 0.674074,
         "fee": 0,
-        "markup": 2.48,
-        "receiveAmount": 67.34
+        "markup": 2.39,
+        "receiveAmount": 67.41
       },
       "rbc": {
-        "rate": 0.676669,
+        "rate": 0.6771,
         "fee": 0,
-        "markup": 2.01,
-        "receiveAmount": 67.67
+        "markup": 1.95,
+        "receiveAmount": 67.71
       },
       "remitly": {
-        "rate": 0.685352,
+        "rate": 0.685963,
         "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 68.54
+        "markup": 0.67,
+        "receiveAmount": 68.6
       },
       "xoom": {
-        "rate": 0.655909,
+        "rate": 0.656545,
         "fee": 2.99,
-        "markup": 5.02,
-        "receiveAmount": 63.63
+        "markup": 4.93,
+        "receiveAmount": 63.69
       },
       "worldremit": {
-        "rate": 0.6777,
+        "rate": 0.677019,
         "fee": 3.99,
-        "markup": 1.86,
-        "receiveAmount": 65.07
+        "markup": 1.96,
+        "receiveAmount": 65
       }
     }
   }

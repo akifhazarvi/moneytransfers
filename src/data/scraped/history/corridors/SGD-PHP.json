@@ -17619,10 +17619,10 @@
         "receiveAmount": 4567.69
       },
       "western-union": {
-        "rate": 49.0152,
+        "rate": 49.0881,
         "fee": 3,
-        "markup": 0.4,
-        "receiveAmount": 4754.48
+        "markup": 0.25,
+        "receiveAmount": 4761.55
       },
       "currencyfair": {
         "rate": 48.895,
@@ -17643,10 +17643,10 @@
         "receiveAmount": 4898.42
       },
       "wise": {
-        "rate": 49.1845,
+        "rate": 49.2643,
         "fee": 1.05,
-        "markup": 0.06,
-        "receiveAmount": 4866.81
+        "markup": -0.1,
+        "receiveAmount": 4874.7
       },
       "ria": {
         "rate": 49.0625,
@@ -17655,22 +17655,22 @@
         "receiveAmount": 4906.25
       },
       "paypal": {
-        "rate": 46.979,
-        "fee": 6.51,
-        "markup": 4.54,
-        "receiveAmount": 4392.07
+        "rate": 46.9717,
+        "fee": 6.5,
+        "markup": 4.55,
+        "receiveAmount": 4391.85
       },
       "hsbc-sg": {
-        "rate": 48.4644,
+        "rate": 48.5281,
         "fee": 0,
-        "markup": 1.52,
-        "receiveAmount": 4846.44
+        "markup": 1.39,
+        "receiveAmount": 4852.81
       },
       "ocbc": {
-        "rate": 47.702,
+        "rate": 47.8559,
         "fee": 0,
-        "markup": 3.07,
-        "receiveAmount": 4770.2
+        "markup": 2.76,
+        "receiveAmount": 4785.59
       }
     }
   }

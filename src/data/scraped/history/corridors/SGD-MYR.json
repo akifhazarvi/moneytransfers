@@ -6090,22 +6090,22 @@
     "date": "2026-12-17",
     "providers": {
       "paypal": {
-        "rate": 3.06043,
-        "fee": 6.51,
+        "rate": 3.0603,
+        "fee": 6.5,
         "markup": 4.55,
-        "receiveAmount": 286.12
+        "receiveAmount": 286.14
       },
       "hsbc-sg": {
-        "rate": 3.20124,
+        "rate": 3.20093,
         "fee": 0,
-        "markup": 0.15,
-        "receiveAmount": 320.12
+        "markup": 0.16,
+        "receiveAmount": 320.09
       },
       "uob": {
-        "rate": 3.16487,
+        "rate": 3.16493,
         "fee": 30,
         "markup": 1.29,
-        "receiveAmount": 221.54
+        "receiveAmount": 221.55
       }
     }
   }

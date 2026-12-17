@@ -2926,16 +2926,16 @@
     "date": "2026-12-17",
     "providers": {
       "pandaremit": {
-        "rate": 7.1496,
+        "rate": 7.1667,
         "fee": 5.99,
-        "markup": 0.17,
-        "receiveAmount": 672.13
+        "markup": -0.07,
+        "receiveAmount": 673.74
       },
       "taptap-send": {
-        "rate": 6.99,
+        "rate": 7,
         "fee": 0.99,
-        "markup": 2.4,
-        "receiveAmount": 692.08
+        "markup": 2.26,
+        "receiveAmount": 693.07
       }
     }
   }

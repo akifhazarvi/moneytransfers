@@ -1807,10 +1807,10 @@
     "date": "2026-12-17",
     "providers": {
       "taptap-send": {
-        "rate": 2.05,
+        "rate": 2.06,
         "fee": 0,
-        "markup": 0.19,
-        "receiveAmount": 205
+        "markup": -0.3,
+        "receiveAmount": 206
       }
     }
   }

@@ -8727,28 +8727,28 @@
     "date": "2026-12-17",
     "providers": {
       "paypal": {
-        "rate": 1.02576,
+        "rate": 1.0262,
         "fee": 2.49,
-        "markup": 4.47,
-        "receiveAmount": 100.02
+        "markup": 4.43,
+        "receiveAmount": 100.06
       },
       "migros": {
-        "rate": 1.0543,
+        "rate": 1.05776,
         "fee": 0.3,
-        "markup": 1.81,
-        "receiveAmount": 105.11
+        "markup": 1.49,
+        "receiveAmount": 105.46
       },
       "western-union": {
-        "rate": 1.00573,
+        "rate": 1.00898,
         "fee": 2.99,
-        "markup": 6.33,
-        "receiveAmount": 97.57
+        "markup": 6.03,
+        "receiveAmount": 97.88
       },
       "wise": {
-        "rate": 1.07308,
+        "rate": 1.07538,
         "fee": 1.44,
-        "markup": 0.06,
-        "receiveAmount": 105.76
+        "markup": -0.15,
+        "receiveAmount": 105.99
       }
     }
   }

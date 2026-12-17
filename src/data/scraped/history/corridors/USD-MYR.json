@@ -3496,16 +3496,16 @@
     "date": "2026-12-17",
     "providers": {
       "taptap-send": {
-        "rate": 4.18,
+        "rate": 4.17,
         "fee": 0,
-        "markup": 0.03,
-        "receiveAmount": 418
+        "markup": 0.27,
+        "receiveAmount": 417
       },
       "wise": {
-        "rate": 4.1895,
+        "rate": 4.1825,
         "fee": 1.39,
-        "markup": -0.2,
-        "receiveAmount": 413.13
+        "markup": -0.03,
+        "receiveAmount": 412.44
       }
     }
   }

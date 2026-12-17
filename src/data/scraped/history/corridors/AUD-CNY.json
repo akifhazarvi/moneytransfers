@@ -8269,10 +8269,10 @@
     "date": "2026-12-17",
     "providers": {
       "pandaremit": {
-        "rate": 4.2798,
+        "rate": 4.2929,
         "fee": 5.99,
-        "markup": 0.21,
-        "receiveAmount": 402.34
+        "markup": -0.1,
+        "receiveAmount": 403.58
       },
       "taptap-send": {
         "rate": 4.2,
@@ -8281,10 +8281,10 @@
         "receiveAmount": 420
       },
       "western-union": {
-        "rate": 4.21479,
+        "rate": 4.24465,
         "fee": 0.99,
-        "markup": 1.72,
-        "receiveAmount": 417.31
+        "markup": 1.03,
+        "receiveAmount": 420.26
       },
       "nab": {
         "rate": 4.17094,
@@ -8293,10 +8293,10 @@
         "receiveAmount": 417.09
       },
       "remitly": {
-        "rate": 4.27035,
+        "rate": 4.27623,
         "fee": 2.99,
-        "markup": 0.43,
-        "receiveAmount": 414.27
+        "markup": 0.29,
+        "receiveAmount": 414.84
       }
     }
   }
