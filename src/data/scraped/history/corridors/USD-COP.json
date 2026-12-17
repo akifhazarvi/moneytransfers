@@ -18075,10 +18075,10 @@
         "receiveAmount": 335698.85
       },
       "western-union": {
-        "rate": 3423.98,
+        "rate": 3399.36,
         "fee": 1.99,
-        "markup": 1,
-        "receiveAmount": 335584.67
+        "markup": 1.71,
+        "receiveAmount": 333171.5
       },
       "xoom": {
         "rate": 3196.14,
@@ -18111,16 +18111,16 @@
         "receiveAmount": 321392.51
       },
       "wise": {
-        "rate": 3466.97,
+        "rate": 3447.39,
         "fee": 3.29,
-        "markup": -0.24,
-        "receiveAmount": 335290.67
+        "markup": 0.32,
+        "receiveAmount": 333397.09
       },
       "taptap-send": {
-        "rate": 3460,
+        "rate": 3450,
         "fee": 0,
-        "markup": -0.04,
-        "receiveAmount": 346000
+        "markup": 0.25,
+        "receiveAmount": 345000
       }
     }
   }

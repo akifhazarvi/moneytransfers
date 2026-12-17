@@ -4,11 +4,11 @@
   "corridorsWithAnyScore": 1065,
   "singleProviderReadings": 858,
   "bands": {
-    "exceptional": 27,
-    "great": 42,
-    "good": 38,
-    "typical": 23,
-    "poor": 77
+    "exceptional": 26,
+    "great": 38,
+    "good": 44,
+    "typical": 21,
+    "poor": 78
   },
   "goodOrBetterPct": 52,
   "confidence": {
@@ -23,7 +23,7 @@
       "score": 38,
       "band": "poor",
       "headline": "Poor time to send",
-      "explanation": "Best rate -0.43% vs the 30-day average, near the 90-day low. Rates are falling — -0.50% week on week. Today's best beats the median provider by +1.94%.",
+      "explanation": "Best rate -0.43% vs the 30-day average, near the 90-day low. Rates are falling — -0.50% week on week. Today's best beats the median provider by +1.91%.",
       "components": [
         {
           "key": "range",
@@ -43,8 +43,8 @@
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 97.85643192072882,
-          "detail": "today's best beats the median provider by +1.94%"
+          "score": 96.99253365824173,
+          "detail": "today's best beats the median provider by +1.91%"
         },
         {
           "key": "trend",

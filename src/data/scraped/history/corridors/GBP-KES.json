@@ -15577,10 +15577,10 @@
     "date": "2026-12-17",
     "providers": {
       "lemfi": {
-        "rate": 166.6,
+        "rate": 164.75,
         "fee": 0,
-        "markup": -0.19,
-        "receiveAmount": 16660
+        "markup": 1.25,
+        "receiveAmount": 16475
       },
       "ria": {
         "rate": 163.632,
@@ -15589,58 +15589,58 @@
         "receiveAmount": 15626.84
       },
       "taptap-send": {
-        "rate": 166.5,
+        "rate": 166,
         "fee": 0,
-        "markup": -0.07,
-        "receiveAmount": 16650
+        "markup": 0.23,
+        "receiveAmount": 16600
       },
       "natwest": {
-        "rate": 161.718,
+        "rate": 162.17,
         "fee": 10,
-        "markup": 2.81,
-        "receiveAmount": 14554.6
+        "markup": 2.53,
+        "receiveAmount": 14595.29
       },
       "western-union": {
-        "rate": 161.477,
+        "rate": 161.928,
         "fee": 1.99,
-        "markup": 2.95,
-        "receiveAmount": 15826.32
+        "markup": 2.68,
+        "receiveAmount": 15870.57
       },
       "rbs": {
-        "rate": 161.718,
+        "rate": 162.17,
         "fee": 10,
-        "markup": 2.81,
-        "receiveAmount": 14554.6
+        "markup": 2.53,
+        "receiveAmount": 14595.29
       },
       "skrill": {
-        "rate": 158.442,
+        "rate": 158.894,
         "fee": 0,
-        "markup": 4.77,
-        "receiveAmount": 15844.24
+        "markup": 4.5,
+        "receiveAmount": 15889.39
       },
       "xoom": {
-        "rate": 158.516,
+        "rate": 158.96,
         "fee": 2.99,
-        "markup": 4.73,
-        "receiveAmount": 15377.67
+        "markup": 4.46,
+        "receiveAmount": 15420.66
       },
       "hsbc": {
-        "rate": 161.777,
+        "rate": 162.229,
         "fee": 0,
-        "markup": 2.77,
-        "receiveAmount": 16177.68
+        "markup": 2.5,
+        "receiveAmount": 16222.92
       },
       "remitly": {
-        "rate": 163.423,
+        "rate": 163.89,
         "fee": 0,
-        "markup": 1.78,
-        "receiveAmount": 16342.35
+        "markup": 1.5,
+        "receiveAmount": 16388.97
       },
       "barclays": {
-        "rate": 161.669,
+        "rate": 162.121,
         "fee": 0,
-        "markup": 2.83,
-        "receiveAmount": 16166.9
+        "markup": 2.56,
+        "receiveAmount": 16212.1
       }
     }
   }

@@ -7181,10 +7181,10 @@
     "date": "2026-12-17",
     "providers": {
       "lemfi": {
-        "rate": 1017,
+        "rate": 1020,
         "fee": 0,
-        "markup": -6.03,
-        "receiveAmount": 101700
+        "markup": -6.78,
+        "receiveAmount": 102000
       },
       "ria": {
         "rate": 1023.45,
@@ -7199,16 +7199,16 @@
         "receiveAmount": 102000
       },
       "western-union": {
-        "rate": 993.164,
+        "rate": 992.65,
         "fee": 1.99,
-        "markup": -4.52,
-        "receiveAmount": 97340.03
+        "markup": -4.46,
+        "receiveAmount": 97289.62
       },
       "xoom": {
-        "rate": 951.824,
+        "rate": 950.728,
         "fee": 0,
-        "markup": -0.17,
-        "receiveAmount": 95182.35
+        "markup": -0.05,
+        "receiveAmount": 95072.78
       }
     }
   }

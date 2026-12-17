@@ -245,10 +245,10 @@
     "date": "2026-12-17",
     "providers": {
       "taptap-send": {
-        "rate": 0.833,
+        "rate": 0.835,
         "fee": 0,
-        "markup": 0.05,
-        "receiveAmount": 83.3
+        "markup": -0.19,
+        "receiveAmount": 83.5
       }
     }
   }
