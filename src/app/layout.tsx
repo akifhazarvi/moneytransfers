@@ -90,9 +90,11 @@ export const metadata: Metadata = {
       "fo-verify": "77fb4b4b-5063-4b40-be91-b0a44a65eb39",
       // Impact — one tag per Impact account; an array renders one meta each.
       // da153f9e: Revolut, requested by Ahsun 2026-05-12. 2276c799: added 2026-10-03.
+      // f5ca17a6: Western Union's Impact program (Q1 2027 placement), 2026-12-17.
       "impact-site-verification": [
         "da153f9e-905b-492c-bbbf-d06ad999817e",
         "2276c799-86ca-46e3-b42c-95f3654f39c0",
+        "f5ca17a6-3419-4f25-86db-5a4622e872dc",
       ],
       // Keep site verification while ad tags are paused pending a separate CMP.
       "google-adsense-account": "ca-pub-4359442444470890",
