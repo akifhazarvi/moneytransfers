@@ -12543,5 +12543,52 @@
         "receiveAmount": 778.15
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "providers": {
+      "moneygram": {
+        "rate": 8.0818,
+        "fee": 8,
+        "markup": 1.15,
+        "receiveAmount": 743.53
+      },
+      "skrill": {
+        "rate": 7.7815,
+        "fee": 0,
+        "markup": 4.82,
+        "receiveAmount": 778.15
+      },
+      "western-union": {
+        "rate": 8.12152,
+        "fee": 5,
+        "markup": 0.66,
+        "receiveAmount": 771.54
+      },
+      "currencyfair": {
+        "rate": 8.127,
+        "fee": 9.84,
+        "markup": 0.6,
+        "receiveAmount": 732.73
+      },
+      "wise": {
+        "rate": 8.18924,
+        "fee": 7.86,
+        "markup": 0.03,
+        "receiveAmount": 754.56
+      },
+      "hsbc-hk": {
+        "rate": 8.03121,
+        "fee": 70,
+        "markup": 1.96,
+        "receiveAmount": 240.94
+      },
+      "paypal": {
+        "rate": 7.81507,
+        "fee": 38.99,
+        "markup": 4.6,
+        "receiveAmount": 476.8
+      }
+    }
   }
 ]

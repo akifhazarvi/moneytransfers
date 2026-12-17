@@ -10639,5 +10639,52 @@
         "receiveAmount": 5793.3
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "providers": {
+      "moneygram": {
+        "rate": 57.1195,
+        "fee": 0.99,
+        "markup": 1.32,
+        "receiveAmount": 5655.4
+      },
+      "western-union": {
+        "rate": 56.5145,
+        "fee": 0,
+        "markup": 2.36,
+        "receiveAmount": 5651.45
+      },
+      "transfergo": {
+        "rate": 56.6431,
+        "fee": 0,
+        "markup": 2.14,
+        "receiveAmount": 5664.31
+      },
+      "paysend": {
+        "rate": 57.5385,
+        "fee": 1,
+        "markup": 0.59,
+        "receiveAmount": 5696.31
+      },
+      "revolut": {
+        "rate": 57.1931,
+        "fee": 0,
+        "markup": 1.19,
+        "receiveAmount": 5719.31
+      },
+      "wise": {
+        "rate": 57.6182,
+        "fee": 1.45,
+        "markup": 0.45,
+        "receiveAmount": 5678.27
+      },
+      "taptap-send": {
+        "rate": 57.909,
+        "fee": 0,
+        "markup": -0.01,
+        "receiveAmount": 5790.9
+      }
+    }
   }
 ]

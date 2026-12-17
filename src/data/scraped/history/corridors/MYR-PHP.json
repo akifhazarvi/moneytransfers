@@ -6546,5 +6546,28 @@
         "receiveAmount": 1452.49
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "providers": {
+      "western-union": {
+        "rate": 15.2575,
+        "fee": 10,
+        "markup": 0.49,
+        "receiveAmount": 1373.17
+      },
+      "worldremit": {
+        "rate": 15.1305,
+        "fee": 5,
+        "markup": 1.32,
+        "receiveAmount": 1437.4
+      },
+      "wise": {
+        "rate": 15.32,
+        "fee": 5.19,
+        "markup": 0.09,
+        "receiveAmount": 1452.49
+      }
+    }
   }
 ]

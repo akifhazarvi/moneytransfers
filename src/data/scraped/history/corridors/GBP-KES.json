@@ -15572,5 +15572,76 @@
         "receiveAmount": 15369.17
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "providers": {
+      "lemfi": {
+        "rate": 166.6,
+        "fee": 0,
+        "markup": -0.13,
+        "receiveAmount": 16660
+      },
+      "ria": {
+        "rate": 163.837,
+        "fee": 4.5,
+        "markup": 1.53,
+        "receiveAmount": 15646.44
+      },
+      "taptap-send": {
+        "rate": 166.5,
+        "fee": 0,
+        "markup": -0.07,
+        "receiveAmount": 16650
+      },
+      "natwest": {
+        "rate": 161.525,
+        "fee": 10,
+        "markup": 2.92,
+        "receiveAmount": 14537.29
+      },
+      "western-union": {
+        "rate": 161.387,
+        "fee": 1.99,
+        "markup": 3,
+        "receiveAmount": 15817.57
+      },
+      "rbs": {
+        "rate": 161.525,
+        "fee": 10,
+        "markup": 2.92,
+        "receiveAmount": 14537.29
+      },
+      "skrill": {
+        "rate": 158.544,
+        "fee": 0,
+        "markup": 4.71,
+        "receiveAmount": 15854.45
+      },
+      "xoom": {
+        "rate": 158.665,
+        "fee": 2.99,
+        "markup": 4.64,
+        "receiveAmount": 15392.14
+      },
+      "hsbc": {
+        "rate": 161.687,
+        "fee": 0,
+        "markup": 2.82,
+        "receiveAmount": 16168.73
+      },
+      "remitly": {
+        "rate": 163.489,
+        "fee": 0,
+        "markup": 1.74,
+        "receiveAmount": 16348.93
+      },
+      "barclays": {
+        "rate": 161.58,
+        "fee": 0,
+        "markup": 2.89,
+        "receiveAmount": 16157.95
+      }
+    }
   }
 ]

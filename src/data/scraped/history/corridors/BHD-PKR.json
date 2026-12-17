@@ -2764,5 +2764,28 @@
         "receiveAmount": 69780.07
       }
     }
+  },
+  {
+    "date": "2026-12-17",
+    "providers": {
+      "western-union": {
+        "rate": 732.795,
+        "fee": 1,
+        "markup": 0.33,
+        "receiveAmount": 72546.68
+      },
+      "skrill": {
+        "rate": 697.801,
+        "fee": 0,
+        "markup": 5.01,
+        "receiveAmount": 69780.07
+      },
+      "taptap-send": {
+        "rate": 742.5,
+        "fee": 0,
+        "markup": -0.99,
+        "receiveAmount": 74250
+      }
+    }
   }
 ]
