@@ -23,6 +23,7 @@ import OfflineNotice from "@/components/pwa/OfflineNotice";
 import SiteProviderCrossSell from "@/components/SiteProviderCrossSell";
 import { COVERAGE } from "@/lib/site-stats";
 import { seoDescription } from "@/lib/seo-title";
+import { SOCIAL_PROFILE_URLS } from "@/lib/social-links";
 
 const SITE_URL = "https://sendmoneycompare.com";
 
@@ -174,10 +175,10 @@ const organizationSchema = {
     "https://www.wikidata.org/wiki/Q140310099",
     "https://www.trustpilot.com/review/sendmoneycompare.com",
     "https://www.crunchbase.com/organization/send-money-compare",
-    "https://www.linkedin.com/company/sendmoney-compare",
-    "https://x.com/money_send74620",
-    "https://www.facebook.com/profile.php?id=61591170073730",
-    "https://www.instagram.com/sendmoneycompare/",
+    // Facebook / X / LinkedIn / Instagram — single source of truth in
+    // src/lib/social-links.ts, shared with the footer's rel="me" links so the
+    // JSON-LD entity graph and the crawlable markup never drift.
+    ...SOCIAL_PROFILE_URLS,
     // Channel verified 2026-10-18 (200, og:title "SendMoneyCompare").
     "https://www.youtube.com/@SendMoneyCompare",
   ],
