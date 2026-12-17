@@ -5813,28 +5813,28 @@
     "date": "2026-12-17",
     "providers": {
       "paypal": {
-        "rate": 13653.5,
+        "rate": 13653.6,
         "fee": 6.51,
         "markup": 3.27,
-        "receiveAmount": 1276463.66
+        "receiveAmount": 1276472.54
       },
       "western-union": {
-        "rate": 14088.3,
+        "rate": 14107.5,
         "fee": 3,
-        "markup": 0.19,
-        "receiveAmount": 1366562.48
+        "markup": 0.06,
+        "receiveAmount": 1368427.21
       },
       "hsbc-sg": {
-        "rate": 14032.7,
+        "rate": 14061.5,
         "fee": 0,
-        "markup": 0.58,
-        "receiveAmount": 1403274.4
+        "markup": 0.38,
+        "receiveAmount": 1406147.8
       },
       "ocbc": {
-        "rate": 13651.7,
+        "rate": 13724,
         "fee": 0,
-        "markup": 3.28,
-        "receiveAmount": 1365171.8
+        "markup": 2.77,
+        "receiveAmount": 1372395.7
       }
     }
   }

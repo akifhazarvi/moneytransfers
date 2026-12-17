@@ -11954,10 +11954,10 @@
     "date": "2026-12-17",
     "providers": {
       "remitly": {
-        "rate": 18265.5,
+        "rate": 18325.1,
         "fee": 1.99,
-        "markup": 0.77,
-        "receiveAmount": 1790201.66
+        "markup": 0.45,
+        "receiveAmount": 1796044.03
       },
       "ria": {
         "rate": 18133.8,
@@ -11978,22 +11978,22 @@
         "receiveAmount": 1704217.91
       },
       "western-union": {
-        "rate": 18086.5,
+        "rate": 18113,
         "fee": 0.99,
-        "markup": 1.74,
-        "receiveAmount": 1790742.09
+        "markup": 1.6,
+        "receiveAmount": 1793367.14
       },
       "worldremit": {
-        "rate": 18092.6,
+        "rate": 18113.5,
         "fee": 1.99,
-        "markup": 1.71,
-        "receiveAmount": 1773252
+        "markup": 1.6,
+        "receiveAmount": 1775302.47
       },
       "wise": {
-        "rate": 18406,
+        "rate": 18445.5,
         "fee": 1.66,
-        "markup": 0.01,
-        "receiveAmount": 1810046.04
+        "markup": -0.21,
+        "receiveAmount": 1813930.47
       }
     }
   }

@@ -21323,7 +21323,7 @@
       "lemfi": {
         "rate": 11.97,
         "fee": 0,
-        "markup": -0.03,
+        "markup": 0.01,
         "receiveAmount": 1197
       },
       "moneygram": {
@@ -21345,10 +21345,10 @@
         "receiveAmount": 1200
       },
       "western-union": {
-        "rate": 10.765,
+        "rate": 10.7164,
         "fee": 0.99,
-        "markup": 10.04,
-        "receiveAmount": 1065.84
+        "markup": 10.44,
+        "receiveAmount": 1061.03
       },
       "worldremit": {
         "rate": 11.97,
@@ -21387,10 +21387,10 @@
         "receiveAmount": 1178.52
       },
       "wise": {
-        "rate": 11.964,
-        "fee": 3.79,
-        "markup": 0.02,
-        "receiveAmount": 1151.06
+        "rate": 11.9275,
+        "fee": 4.29,
+        "markup": 0.32,
+        "receiveAmount": 1141.58
       },
       "taptap-send": {
         "rate": 11.97,

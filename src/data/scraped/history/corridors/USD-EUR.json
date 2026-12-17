@@ -24803,7 +24803,7 @@
       "lemfi": {
         "rate": 0.9203,
         "fee": 0,
-        "markup": 1.79,
+        "markup": 1.73,
         "receiveAmount": 92.03
       },
       "moneygram": {
@@ -24825,10 +24825,10 @@
         "receiveAmount": 91.98
       },
       "western-union": {
-        "rate": 0.924496,
+        "rate": 0.924843,
         "fee": 0.99,
-        "markup": 1.34,
-        "receiveAmount": 91.53
+        "markup": 1.3,
+        "receiveAmount": 91.57
       },
       "xoom": {
         "rate": 0.8476,
@@ -24849,10 +24849,10 @@
         "receiveAmount": 91.43
       },
       "remitly": {
-        "rate": 0.9302,
+        "rate": 0.9298,
         "fee": 2.99,
-        "markup": 0.73,
-        "receiveAmount": 90.24
+        "markup": 0.77,
+        "receiveAmount": 90.2
       },
       "revolut": {
         "rate": 0.931501,
@@ -24861,10 +24861,10 @@
         "receiveAmount": 92.45
       },
       "wise": {
-        "rate": 0.937031,
+        "rate": 0.936505,
         "fee": 1.35,
-        "markup": 0,
-        "receiveAmount": 92.44
+        "markup": 0.06,
+        "receiveAmount": 92.39
       },
       "ria": {
         "rate": 0.91187,
@@ -24879,22 +24879,22 @@
         "receiveAmount": 92.4
       },
       "wells-fargo": {
-        "rate": 0.908145,
+        "rate": 0.907593,
         "fee": 0,
-        "markup": 3.08,
-        "receiveAmount": 90.81
+        "markup": 3.14,
+        "receiveAmount": 90.76
       },
       "paypal": {
-        "rate": 0.89096,
+        "rate": 0.890918,
         "fee": 4.99,
         "markup": 4.92,
         "receiveAmount": 84.65
       },
       "chase": {
-        "rate": 0.909945,
+        "rate": 0.909391,
         "fee": 5,
-        "markup": 2.89,
-        "receiveAmount": 86.44
+        "markup": 2.95,
+        "receiveAmount": 86.39
       }
     }
   }

@@ -16905,10 +16905,10 @@
         "receiveAmount": 3376.56
       },
       "wise": {
-        "rate": 34.0994,
+        "rate": 34.1169,
         "fee": 1.62,
-        "markup": 0.02,
-        "receiveAmount": 3354.7
+        "markup": -0.04,
+        "receiveAmount": 3356.42
       },
       "ria": {
         "rate": 33.9752,
@@ -16917,34 +16917,34 @@
         "receiveAmount": 3329.91
       },
       "westpac-nz": {
-        "rate": 33.2072,
+        "rate": 33.2584,
         "fee": 25,
-        "markup": 2.63,
-        "receiveAmount": 2490.54
+        "markup": 2.48,
+        "receiveAmount": 2494.38
       },
       "auckland-savings-bank-nz": {
-        "rate": 33.4177,
+        "rate": 33.4712,
         "fee": 5,
-        "markup": 2.01,
-        "receiveAmount": 3174.68
+        "markup": 1.86,
+        "receiveAmount": 3179.76
       },
       "bank-of-new-zealand-nz": {
-        "rate": 33.4615,
+        "rate": 33.5033,
         "fee": 0,
-        "markup": 1.89,
-        "receiveAmount": 3346.15
+        "markup": 1.76,
+        "receiveAmount": 3350.33
       },
       "kiwibank": {
-        "rate": 33.2103,
+        "rate": 33.3195,
         "fee": 20,
-        "markup": 2.62,
-        "receiveAmount": 2656.82
+        "markup": 2.3,
+        "receiveAmount": 2665.56
       },
       "paypal": {
-        "rate": 32.6251,
+        "rate": 32.5936,
         "fee": 6.99,
-        "markup": 4.34,
-        "receiveAmount": 3034.46
+        "markup": 4.43,
+        "receiveAmount": 3031.53
       }
     }
   }

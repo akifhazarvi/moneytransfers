@@ -1103,10 +1103,10 @@
     "date": "2026-12-17",
     "providers": {
       "taptap-send": {
-        "rate": 1020,
+        "rate": 1015,
         "fee": 1.99,
-        "markup": -0.45,
-        "receiveAmount": 99970.2
+        "markup": 0.05,
+        "receiveAmount": 99480.15
       }
     }
   }

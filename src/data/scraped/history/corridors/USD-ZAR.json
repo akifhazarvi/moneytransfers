@@ -8283,10 +8283,10 @@
     "date": "2026-12-17",
     "providers": {
       "remitly": {
-        "rate": 17.56,
+        "rate": 17.55,
         "fee": 1.49,
-        "markup": 0.87,
-        "receiveAmount": 1729.84
+        "markup": 0.93,
+        "receiveAmount": 1728.85
       },
       "ria": {
         "rate": 17.4027,
@@ -8301,10 +8301,10 @@
         "receiveAmount": 1782
       },
       "western-union": {
-        "rate": 17.4477,
+        "rate": 17.4268,
         "fee": 0.99,
-        "markup": 1.51,
-        "receiveAmount": 1727.5
+        "markup": 1.63,
+        "receiveAmount": 1725.42
       },
       "xoom": {
         "rate": 16.9841,
@@ -8313,10 +8313,10 @@
         "receiveAmount": 1613.66
       },
       "wise": {
-        "rate": 17.7151,
+        "rate": 17.7077,
         "fee": 3.81,
-        "markup": 0,
-        "receiveAmount": 1704.02
+        "markup": 0.04,
+        "receiveAmount": 1703.3
       }
     }
   }

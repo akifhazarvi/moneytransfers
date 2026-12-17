@@ -2925,16 +2925,16 @@
     "date": "2026-12-17",
     "providers": {
       "taptap-send": {
-        "rate": 2.27,
+        "rate": 2.28,
         "fee": 0,
-        "markup": 3.06,
-        "receiveAmount": 227
+        "markup": 2.63,
+        "receiveAmount": 228
       },
       "wise": {
-        "rate": 2.34137,
-        "fee": 10.85,
-        "markup": 0.01,
-        "receiveAmount": 208.73
+        "rate": 2.34302,
+        "fee": 10.3,
+        "markup": -0.06,
+        "receiveAmount": 210.17
       }
     }
   }

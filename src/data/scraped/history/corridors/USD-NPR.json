@@ -15902,10 +15902,10 @@
         "receiveAmount": 14433.43
       },
       "western-union": {
-        "rate": 146.001,
+        "rate": 145.941,
         "fee": 1.99,
-        "markup": 0.99,
-        "receiveAmount": 14309.53
+        "markup": 1.03,
+        "receiveAmount": 14303.71
       },
       "worldremit": {
         "rate": 145.334,
@@ -15926,16 +15926,16 @@
         "receiveAmount": 14371.14
       },
       "remitly": {
-        "rate": 146.16,
+        "rate": 146.506,
         "fee": 1.99,
-        "markup": 0.88,
-        "receiveAmount": 14325.14
+        "markup": 0.65,
+        "receiveAmount": 14359.03
       },
       "wise": {
-        "rate": 147.35,
+        "rate": 147.59,
         "fee": 2.97,
-        "markup": 0.07,
-        "receiveAmount": 14297.37
+        "markup": -0.09,
+        "receiveAmount": 14320.66
       },
       "taptap-send": {
         "rate": 145.35,
@@ -15944,10 +15944,10 @@
         "receiveAmount": 14245.75
       },
       "xoom": {
-        "rate": 143.508,
+        "rate": 143.732,
         "fee": 4.99,
-        "markup": 2.68,
-        "receiveAmount": 13634.65
+        "markup": 2.53,
+        "receiveAmount": 13655.93
       }
     }
   }
