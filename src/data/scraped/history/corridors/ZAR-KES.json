@@ -4035,16 +4035,22 @@
     "date": "2026-12-17",
     "providers": {
       "worldremit": {
-        "rate": 7.07746,
+        "rate": 7.07442,
         "fee": 0,
-        "markup": 3.94,
-        "receiveAmount": 707.75
+        "markup": 4.04,
+        "receiveAmount": 707.44
       },
       "mukuru": {
-        "rate": 7.23576,
+        "rate": 7.23777,
         "fee": 3,
-        "markup": 1.8,
-        "receiveAmount": 701.87
+        "markup": 1.83,
+        "receiveAmount": 702.06
+      },
+      "skrill": {
+        "rate": 7.0241,
+        "fee": 0,
+        "markup": 4.73,
+        "receiveAmount": 702.41
       }
     }
   }

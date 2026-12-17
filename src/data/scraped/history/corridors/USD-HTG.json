@@ -12198,10 +12198,10 @@
     "date": "2026-12-17",
     "providers": {
       "moneygram": {
-        "rate": 130.815,
+        "rate": 130.752,
         "fee": 8.49,
-        "markup": 0.24,
-        "receiveAmount": 11970.88
+        "markup": 0.44,
+        "receiveAmount": 11965.14
       },
       "ria": {
         "rate": 130.815,
@@ -12210,40 +12210,40 @@
         "receiveAmount": 12492.83
       },
       "boss-money": {
-        "rate": 130.815,
+        "rate": 130.752,
         "fee": 4.49,
-        "markup": 0.24,
-        "receiveAmount": 12494.14
+        "markup": 0.44,
+        "receiveAmount": 12488.15
       },
       "western-union": {
-        "rate": 130.815,
+        "rate": 130.752,
         "fee": 12.99,
-        "markup": 0.24,
-        "receiveAmount": 11382.21
+        "markup": 0.44,
+        "receiveAmount": 11376.76
       },
       "xe": {
-        "rate": 130.161,
+        "rate": 130.099,
         "fee": 4,
-        "markup": 0.74,
-        "receiveAmount": 12495.45
+        "markup": 0.94,
+        "receiveAmount": 12489.46
       },
       "sendwave": {
         "rate": 130.776,
         "fee": 2.49,
-        "markup": 0.27,
+        "markup": 0.42,
         "receiveAmount": 12751.96
       },
       "remitly": {
-        "rate": 130.82,
+        "rate": 130.75,
         "fee": 5.49,
-        "markup": 0.23,
-        "receiveAmount": 12363.8
+        "markup": 0.44,
+        "receiveAmount": 12357.18
       },
       "wise": {
-        "rate": 131.156,
-        "fee": 17.88,
-        "markup": -0.02,
-        "receiveAmount": 10770.53
+        "rate": 131.196,
+        "fee": 17.92,
+        "markup": 0.1,
+        "receiveAmount": 10768.57
       },
       "taptap-send": {
         "rate": 131,

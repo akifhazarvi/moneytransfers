@@ -6551,22 +6551,28 @@
     "date": "2026-12-17",
     "providers": {
       "western-union": {
-        "rate": 15.2575,
+        "rate": 15.2823,
         "fee": 10,
-        "markup": 0.49,
-        "receiveAmount": 1373.17
+        "markup": 0.41,
+        "receiveAmount": 1375.41
       },
       "worldremit": {
-        "rate": 15.1305,
+        "rate": 15.1404,
         "fee": 5,
-        "markup": 1.32,
-        "receiveAmount": 1437.4
+        "markup": 1.33,
+        "receiveAmount": 1438.34
       },
       "wise": {
-        "rate": 15.32,
+        "rate": 15.3461,
         "fee": 5.19,
-        "markup": 0.09,
-        "receiveAmount": 1452.49
+        "markup": -0.01,
+        "receiveAmount": 1454.96
+      },
+      "skrill": {
+        "rate": 14.6118,
+        "fee": 0,
+        "markup": 4.78,
+        "receiveAmount": 1461.18
       }
     }
   }

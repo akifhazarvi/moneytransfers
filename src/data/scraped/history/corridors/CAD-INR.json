@@ -21579,10 +21579,10 @@
     "date": "2026-12-17",
     "providers": {
       "moneygram": {
-        "rate": 63.2795,
+        "rate": 63.4326,
         "fee": 3.99,
-        "markup": 0.78,
-        "receiveAmount": 6075.46
+        "markup": 0.69,
+        "receiveAmount": 6090.16
       },
       "xe": {
         "rate": 63.6282,
@@ -21597,10 +21597,10 @@
         "receiveAmount": 6218.5
       },
       "paysend": {
-        "rate": 63.5178,
+        "rate": 63.6105,
         "fee": 0,
-        "markup": 0.4,
-        "receiveAmount": 6351.78
+        "markup": 0.42,
+        "receiveAmount": 6361.05
       },
       "remitly": {
         "rate": 63.4,
@@ -21609,10 +21609,10 @@
         "receiveAmount": 6213.83
       },
       "ria": {
-        "rate": 63.4049,
+        "rate": 63.4259,
         "fee": 1.9,
-        "markup": 0.33,
-        "receiveAmount": 6220.02
+        "markup": 0.29,
+        "receiveAmount": 6222.08
       },
       "taptap-send": {
         "rate": 63.65,
@@ -21649,6 +21649,12 @@
         "fee": 2.6,
         "markup": -0.24,
         "receiveAmount": 6210.76
+      },
+      "koho": {
+        "rate": 63.8439,
+        "fee": 1.24,
+        "markup": 0.05,
+        "receiveAmount": 6305.22
       }
     }
   }

@@ -24657,10 +24657,10 @@
         "receiveAmount": 4371
       },
       "moneygram": {
-        "rate": 43.8343,
+        "rate": 44.0506,
         "fee": 3.49,
-        "markup": 1.07,
-        "receiveAmount": 4230.45
+        "markup": 0.79,
+        "receiveAmount": 4251.32
       },
       "western-union": {
         "rate": 43.6668,
@@ -24675,22 +24675,22 @@
         "receiveAmount": 4386.29
       },
       "xe": {
-        "rate": 43.9619,
+        "rate": 44.0086,
         "fee": 5,
-        "markup": 0.79,
-        "receiveAmount": 4176.38
+        "markup": 0.88,
+        "receiveAmount": 4180.82
       },
       "paysend": {
-        "rate": 44.2253,
+        "rate": 44.2738,
         "fee": 3,
-        "markup": 0.19,
-        "receiveAmount": 4289.85
+        "markup": 0.28,
+        "receiveAmount": 4294.56
       },
       "sendwave": {
-        "rate": 43.9261,
+        "rate": 43.9327,
         "fee": 0.99,
-        "markup": 0.87,
-        "receiveAmount": 4349.12
+        "markup": 1.05,
+        "receiveAmount": 4349.78
       },
       "remitly": {
         "rate": 43.15,
@@ -24705,10 +24705,10 @@
         "receiveAmount": 4322.8
       },
       "ria": {
-        "rate": 43.6514,
+        "rate": 43.6978,
         "fee": 0.99,
-        "markup": 1.51,
-        "receiveAmount": 4321.93
+        "markup": 1.4,
+        "receiveAmount": 4326.52
       },
       "taptap-send": {
         "rate": 43.61,
@@ -24733,6 +24733,12 @@
         "fee": 0,
         "markup": 4.13,
         "receiveAmount": 4248.62
+      },
+      "koho": {
+        "rate": 44.34,
+        "fee": 1.64,
+        "markup": 0.14,
+        "receiveAmount": 4361.28
       }
     }
   }
