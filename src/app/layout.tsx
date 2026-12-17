@@ -91,7 +91,10 @@ export const metadata: Metadata = {
       // Impact — one tag per Impact account; an array renders one meta each.
       // da153f9e: Revolut, requested by Ahsun 2026-05-12. 2276c799: added 2026-10-03.
       // f5ca17a6: Western Union's Impact program (Q1 2027 placement), 2026-12-17.
+      // d41a5c36: the code Impact's "Add website" dialog asked for the same day,
+      // after f5ca17a6 failed; listed first in case the check reads one tag.
       "impact-site-verification": [
+        "d41a5c36-0ee1-424c-a12b-3b8655222480",
         "da153f9e-905b-492c-bbbf-d06ad999817e",
         "2276c799-86ca-46e3-b42c-95f3654f39c0",
         "f5ca17a6-3419-4f25-86db-5a4622e872dc",
@@ -143,6 +146,11 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${instrumentSerif.variable}`} suppressHydrationWarning>
       <head>
+        {/* Impact's verification snippet, verbatim: it writes value=, where the
+            Metadata API above writes content=. Added 2026-12-17 when Impact's
+            "Add website" check failed; the spread is because React's types
+            have no `value` on <meta>. */}
+        <meta name="impact-site-verification" {...{ value: "d41a5c36-0ee1-424c-a12b-3b8655222480" }} />
         {/* Only GTM is on the critical path (loads in the initial document).
             Trustpilot's widget and the er-api forex fetch both fire after
             hydration from useEffect, so preconnecting to them wastes a
