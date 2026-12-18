@@ -9,8 +9,9 @@ import ProviderLink from "@/components/ProviderLink";
 import ConversionImpression from "@/components/ConversionImpression";
 import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
+import { cookieCountry } from "@/lib/consent";
 import { providerLogo } from "@/lib/provider-logo";
-import { routeTier, type Sponsorship } from "@/data/sponsorships";
+import { routeTier, type Sponsorship, sponsorOffer } from "@/data/sponsorships";
 import appRatings from "@/data/scraped/app-store-ratings.json";
 import trustpilotRatings from "@/data/scraped/trustpilot-ratings.json";
 
@@ -86,7 +87,19 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
   const tier = route ? routeTier(sponsorship, route.from, route.to) : "own";
   const source = `sponsor_${provider}:${surface}:${tier}`;
   const corridor = route ? `${route.from}-${route.to}` : "";
-  const href = getGoUrl(provider, route ? { sourceCurrency: route.from, targetCurrency: route.to, sourceAmount: route.amount, clickref: source } : { clickref: source });
+  // The sponsor's own offer where it covers this transfer (sponsorships.ts
+  // `offer`): printed as its claim, with its conditions and terms, and the
+  // card is then counted under the offer's creative at the network.
+  const offer = sponsorOffer(sponsorship, route?.from, route ? null : cookieCountry(document.cookie), quote && !quote.feeUnknown ? quote.fee : undefined);
+  const ad = offer?.ad;
+  const href = getGoUrl(provider, route ? { sourceCurrency: route.from, targetCurrency: route.to, sourceAmount: route.amount, clickref: source, ad } : { clickref: source, ad });
+  const offerLine = offer && <p className="sponsor-offer"><strong>{`${offer.text}*`}</strong></p>;
+  const offerTerms = offer && (
+    <p className="sponsor-offer-terms">
+      {`*${offer.conditions}`}{" "}
+      <ProviderLink href={getGoUrl(provider, { clickref: `${source}:terms`, ad: offer.ad, page: offer.page })} provider={provider} source={`${source}:terms`} corridor={corridor} className="sponsor-offer-link">Offer terms</ProviderLink>
+    </p>
+  );
   const money = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
   const proof = ratingsLine(provider);
   const priced = quote && !quote.feeUnknown && quote.receiveAmount > 0;
@@ -102,7 +115,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
     return (
       <aside className="sponsor-strip sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
         <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
-        <SponsorImpression sponsorship={sponsorship} />
+        <SponsorImpression sponsorship={sponsorship} ad={ad} />
         <div className="sponsor-strip-head">
           {logo}
           <p className="sponsor-strip-name">{name}</p>
@@ -115,16 +128,18 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
             <small>{`for ${money(quote.sendAmount)} ${quote.fromCurrency} · ${feeText}`}</small>
           </div>
         ) : proof && <p className="sponsor-strip-meta">{proof}</p>}
+        {offerLine}
         <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button sponsor-button sponsor-strip-button">{`Send with ${name}`}</ProviderLink>
         <p className="sponsor-strip-note">{`Paid placement by ${name}. The ranking below stays ordered by what your recipient gets.`}</p>
+        {offerTerms}
       </aside>
     );
   }
 
   const card = (
-    <aside className="conversion-spotlight sponsor-card sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+    <aside className={offer ? "conversion-spotlight sponsor-card sponsor-branded has-offer" : "conversion-spotlight sponsor-card sponsor-branded"} style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
       <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
-        <SponsorImpression sponsorship={sponsorship} />
+        <SponsorImpression sponsorship={sponsorship} ad={ad} />
       <div className="conversion-spotlight-heading">
         {logo}
         <div>
@@ -142,11 +157,13 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
           <small>{terms}</small>
         </div>
       )}
+      {offerLine}
       <div className="conversion-spotlight-actions">
         <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button sponsor-button">{cta}</ProviderLink>
         {showReviewLink && <Link href={`/companies/${provider}`} unlinked="hide" className="conversion-text-link">{`Read our ${name} review`}</Link>}
       </div>
       <p className="conversion-disclosure">{`Paid placement: ${name} pays us to show this card. Check the final rate, fees and delivery time with ${name} before you send. Our comparison stays ordered by what your recipient gets, whoever pays us.`}</p>
+      {offerTerms}
     </aside>
   );
   return variant === "section" ? <section className="py-8"><Container>{card}</Container></section> : card;

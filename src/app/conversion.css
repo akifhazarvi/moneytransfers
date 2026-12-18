@@ -205,6 +205,24 @@
    Desktop CLS on US route pages: 0.20 without the slot, 0.002 with it (2026-12-18). */
 .sponsor-strip-slot { min-height: 278px; padding-top: 12px; min-width: 0; contain: inline-size; }
 .sponsor-strip-slot > .sponsor-strip { margin-top: 0; }
+/* With the sponsor's offer and its terms (sponsorships.ts `offer`), measured
+   2026-12-18: 357px from 1024px wide, 324-341px from 640px, 394px on a 390px
+   phone (taller below 390px, where the strip sits below the fold). */
+.sponsor-strip-slot.has-offer { min-height: 369px; }
+@media (max-width: 639px) { .sponsor-strip-slot.has-offer { min-height: 406px; } }
+/* The sponsor's own offer (sponsorships.ts `offer`), printed as its claim. */
+.sponsor-offer { margin: 0; font-size: 14px; line-height: 1.4; }
+.sponsor-offer strong { font-weight: 800; }
+.sponsor-offer-terms { margin: 0; font-size: 11px; line-height: 1.5; color: color-mix(in srgb, var(--sp-fg) 74%, transparent); }
+.sponsor-strip .sponsor-offer, .sponsor-strip .sponsor-offer-terms { text-align: center; }
+.sponsor-offer-link { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+/* The wide card is a grid of named areas (.conversion-spotlight): the offer
+   and its terms get areas of their own, or they fall into the implicit grid
+   and squeeze the heading into a one-word column. */
+.sponsor-card.has-offer { grid-template-areas: "head pay" "offer act" "note act" "terms terms"; }
+.sponsor-card.has-offer > .sponsor-offer { grid-area: offer; }
+.sponsor-card.has-offer > .sponsor-offer-terms { grid-area: terms; }
+@media (max-width: 600px) { .sponsor-card.has-offer { grid-template-areas: "head" "pay" "offer" "act" "note" "terms"; } }
 
 /* The sponsor's row in a comparison: same rank, marked and accented. */
 .conversion-sponsored--row { display: inline-block; margin-left: 6px; padding: 1px 7px; font-size: 10px; line-height: 1.5; font-weight: 700; vertical-align: middle; background: #FFDD00; color: #000; border-color: #000; }
@@ -221,6 +239,9 @@ html[data-geo="CA"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="CA"]
 .sponsor-bar-logo { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--sp-btn); flex-shrink: 0; }
 .sponsor-bar-name { margin: 0; font-size: 14px; font-weight: 700; white-space: nowrap; }
 .sponsor-bar-chip { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 30px; border: 1.5px solid currentColor; white-space: nowrap; }
+.sponsor-bar-id { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.sponsor-bar-offer-mobile { display: none; }
+.sponsor-bar-terms { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .sponsor-bar-text { margin: 0; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
 .sponsor-bar-button { margin-left: auto; display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
 .sponsor-bar-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; color: var(--sp-fg); flex-shrink: 0; }
@@ -237,7 +258,13 @@ html[data-geo="CA"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="CA"]
 .sponsor-video-close { position: absolute; top: 10px; right: 10px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; color: var(--sp-fg); }
 .sponsor-video-close:hover { background: rgba(0, 0, 0, .08); }
 @media (min-width: 640px) { .sponsor-video { grid-template-columns: 180px minmax(0, 1fr); gap: 22px; padding: 18px; } .sponsor-video-headline { font-size: 28px; } .sponsor-video .sponsor-strip-name { font-size: 18px; } }
-@media (max-width: 640px) { .sponsor-bar-text { display: none; } }
+@media (max-width: 640px) {
+  .sponsor-bar-text { display: none; }
+  .sponsor-bar-id.has-offer { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .sponsor-bar-id.has-offer .sponsor-bar-name { display: none; }
+  .sponsor-bar-id.has-offer .sponsor-bar-chip { font-size: 9px; padding: 0 6px; }
+  .sponsor-bar-offer-mobile { display: block; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; color: inherit; text-decoration: none; }
+}
 
 /* A route-less paid slot (SponsorGeoSwap): for the sponsor's countries TapTap's card is
    kept invisible from the first frame, holding its space, until the sponsor's card mounts. */

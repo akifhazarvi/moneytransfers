@@ -21,10 +21,12 @@ export interface AffiliateParams {
 // Creatives a network serves for one program: a click names its ad (/go?ad=)
 // so the network reports each creative apart. Western Union on Impact
 // (2026-12-18): 3869907 = the text link every card and the bar use,
-// 4095564 = its "Skip the extra steps" video (SponsorVideo). An id not listed
+// 4095564 = its "Skip the extra steps" video (SponsorVideo), 3957404 = its
+// "first transfer fee is on us" text link, for placements that print the
+// $0-fee offer (sponsorships.ts `offer`). An id not listed
 // keeps the default link.
 export const NETWORK_ADS: Record<string, { default: string; ads: ReadonlySet<string> }> = {
-  "western-union": { default: "3869907", ads: new Set(["3869907", "4095564"]) },
+  "western-union": { default: "3869907", ads: new Set(["3869907", "4095564", "3957404"]) },
 };
 
 function networkLink(providerSlug: string, base: string, ad?: string): string {
@@ -796,6 +798,7 @@ export function getGoUrl(providerSlug: string, params?: AffiliateParams): string
   if (params?.sourceAmount) searchParams.set("amount", String(params.sourceAmount));
   if (params?.clickref) searchParams.set("src", params.clickref);
   if (params?.ad) searchParams.set("ad", params.ad);
+  if (params?.page) searchParams.set("page", params.page);
   const qs = searchParams.toString();
   return qs ? `${base}?${qs}` : base;
 }

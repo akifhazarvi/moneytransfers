@@ -9,7 +9,7 @@ import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { cookieCountry } from "@/lib/consent";
-import { COUNTRY_SEND_CURRENCY, geoSponsorship } from "@/data/sponsorships";
+import { COUNTRY_SEND_CURRENCY, geoSponsorship, sponsorOffer } from "@/data/sponsorships";
 
 const subscribeNever = () => () => {};
 
@@ -41,7 +41,12 @@ export default function SponsorBar() {
   const { provider, name, brand } = sponsorship;
   const from = COUNTRY_SEND_CURRENCY[country];
   const source = `sponsor_${provider}:bar:${country.toLowerCase()}`;
-  const href = getGoUrl(provider, from ? { sourceCurrency: from, clickref: source } : { clickref: source });
+  // The sponsor's own offer where it covers this country (US: $0 fee on the
+  // first online transfer), printed as its claim with a link to its terms;
+  // the bar is then counted under the offer's creative at the network.
+  const offer = sponsorOffer(sponsorship, from);
+  const href = getGoUrl(provider, { ...(from ? { sourceCurrency: from } : {}), clickref: source, ...(offer ? { ad: offer.ad } : {}) });
+  const termsHref = offer ? getGoUrl(provider, { clickref: `${source}:terms`, ad: offer.ad, page: offer.page }) : "";
   const close = () => {
     try { sessionStorage.setItem("smc_sbar", "0"); } catch { /* private mode */ }
     root.setAttribute("data-sbar-off", "");
@@ -57,12 +62,22 @@ export default function SponsorBar() {
       style={{ ["--sp-bg" as string]: brand.bg, ["--sp-fg" as string]: brand.fg, ["--sp-btn" as string]: brand.button, ["--sp-btn-fg" as string]: brand.buttonText }}
     >
       <ConversionImpression source={source} corridor="" provider={provider} placement="sponsor" />
-      <SponsorImpression sponsorship={sponsorship} />
+      <SponsorImpression sponsorship={sponsorship} ad={offer?.ad} />
       <div className="sponsor-bar-inner">
         <span className="sponsor-bar-logo"><Image src={providerLogo(provider)} alt="" width={22} height={22} /></span>
-        <p className="sponsor-bar-name">{name}</p>
-        <span className="sponsor-bar-chip">Sponsored</span>
-        <p className="sponsor-bar-text">{`Send money from ${country === "CA" ? "Canada" : "the US"} with ${name}`}</p>
+        <div className={offer ? "sponsor-bar-id has-offer" : "sponsor-bar-id"}>
+          <p className="sponsor-bar-name">{name}</p>
+          <span className="sponsor-bar-chip">Sponsored</span>
+          {offer && <ProviderLink href={termsHref} provider={provider} source={`${source}:terms`} corridor="" className="sponsor-bar-offer-mobile" ariaLabel={`${name}: ${offer.short}. ${offer.conditions}`}>{`${offer.short}*`}</ProviderLink>}
+        </div>
+        {offer ? (
+          <p className="sponsor-bar-text" title={offer.conditions}>
+            {`${offer.text}*`}{" "}
+            <ProviderLink href={termsHref} provider={provider} source={`${source}:terms`} corridor="" className="sponsor-bar-terms">Offer terms</ProviderLink>
+          </p>
+        ) : (
+          <p className="sponsor-bar-text">{`Send money from ${country === "CA" ? "Canada" : "the US"} with ${name}`}</p>
+        )}
         <ProviderLink href={href} provider={provider} source={source} corridor="" className="sponsor-bar-button">Send money</ProviderLink>
         <button type="button" className="sponsor-bar-close" aria-label={`Hide the ${name} bar`} onClick={close}><X size={16} aria-hidden="true" /></button>
       </div>

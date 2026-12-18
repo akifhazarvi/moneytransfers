@@ -10,7 +10,7 @@ import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { cookieCountry } from "@/lib/consent";
-import { COUNTRY_SEND_CURRENCY, geoSponsorship, type Sponsorship } from "@/data/sponsorships";
+import { COUNTRY_SEND_CURRENCY, geoSponsorship, sponsorOffer, type Sponsorship } from "@/data/sponsorships";
 
 // Pages that already carry the sponsor's cards, money paths and legal pages.
 const EXCLUDED = /^(?:\/[a-z]{2})?(?:\/?$|\/(?:send-money|go|out|privacy|terms|cookies)(?:\/|$))/;
@@ -25,8 +25,9 @@ const OFF_KEY = "smc_svid";
  * × hides it for the visit.
  *
  * Never inserted while its place is on screen, so it cannot move what the
- * reader sees (CLS), and never beside another sponsor's card (one sponsor per
- * page). The poster and video are ours and the video loads only on play. A
+ * reader sees (CLS), and never on a page that already shows a sponsored card,
+ * the sponsor's or another's: the bar plus one card is the most a page
+ * carries. The poster and video are ours and the video loads only on play. A
  * click goes through /go with `ad=` set to the video's Impact creative, and
  * its view is counted for us (ConversionImpression) and for the sponsor
  * (SponsorImpression), each under that creative.
@@ -50,9 +51,12 @@ export default function SponsorVideo() {
       } catch { /* private mode: no rotation, no video */ }
       const top = anchor.current?.getBoundingClientRect().top ?? 0;
       const offscreen = top > window.innerHeight + 120;
-      const otherSponsor = [...document.querySelectorAll<HTMLElement>("aside[aria-label^='Sponsored: ']")]
-        .some((el) => el.getAttribute("data-sponsor") !== sponsorship.provider && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== "hidden");
-      setShown(due && offscreen && !otherSponsor ? { path: pathname, sponsorship, country } : null);
+      // A page already carrying a sponsored card (another sponsor's, or this
+      // sponsor's own card) gets no video: the bar plus one card is the most a
+      // page carries (owner 2026-12-18: "make sure we haven't overcrowded").
+      const cardShown = [...document.querySelectorAll<HTMLElement>("aside[aria-label^='Sponsored: ']:not(.sponsor-bar)")]
+        .some((el) => el.getClientRects().length > 0 && getComputedStyle(el).visibility !== "hidden");
+      setShown(due && offscreen && !cardShown ? { path: pathname, sponsorship, country } : null);
     });
     return () => cancelAnimationFrame(frame);
   }, [pathname]);
@@ -71,6 +75,7 @@ export default function SponsorVideo() {
         const from = COUNTRY_SEND_CURRENCY[live.country];
         const source = `sponsor_${provider}:video:${live.country.toLowerCase()}`;
         const href = getGoUrl(provider, { ...(from ? { sourceCurrency: from } : {}), clickref: source, ad: video.ad });
+        const offer = sponsorOffer(live.sponsorship, from);
         return (
           <aside
             className="sponsor-video sponsor-branded"
@@ -89,8 +94,15 @@ export default function SponsorVideo() {
                 <span className="sponsor-chip">Sponsored</span>
               </div>
               <p className="sponsor-video-headline">{video.headline}</p>
+              {offer && <p className="sponsor-offer"><strong>{`${offer.text}*`}</strong></p>}
               <ProviderLink href={href} provider={provider} source={source} corridor="" className="conversion-button sponsor-button sponsor-video-button">{`Send with ${name}`}</ProviderLink>
               <p className="sponsor-video-note">{`Paid placement by ${name}. Our comparisons stay ordered by what your recipient gets.`}</p>
+              {offer && (
+                <p className="sponsor-offer-terms">
+                  {`*${offer.conditions}`}{" "}
+                  <ProviderLink href={getGoUrl(provider, { clickref: `${source}:terms`, ad: video.ad, page: offer.page })} provider={provider} source={`${source}:terms`} corridor="" className="sponsor-offer-link">Offer terms</ProviderLink>
+                </p>
+              )}
               <button type="button" className="sponsor-video-close" aria-label={`Hide the ${name} video`} onClick={close}><X size={16} aria-hidden="true" /></button>
             </div>
           </aside>

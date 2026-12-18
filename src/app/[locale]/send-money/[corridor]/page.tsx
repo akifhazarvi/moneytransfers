@@ -66,7 +66,6 @@ import SendScoreCard, { SendScoreStrip } from "@/components/SendScoreCard";
 import StickyBestCTA from "@/components/StickyBestCTA";
 import RememberCorridor from "@/components/welcome-back/RememberCorridor";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
-import SponsorCard from "@/components/SponsorCard";
 import SponsoredTag from "@/components/SponsoredTag";
 import { qualifyingSponsorRow, routeSponsorship } from "@/data/sponsorships";
 import { providerLogo } from "@/lib/provider-logo";
@@ -1903,23 +1902,10 @@ export default async function CorridorPage({ params }: Props) {
             </div>
           )}
 
-          {/* A running sponsorship's card (src/data/sponsorships.ts), straight
-              after the ranked list it never joins. It quotes the sponsor's own
-              row from `quotes`, the array the list above renders, and is left
-              out where the sponsor already tops that list (a second copy of
-              the #1 row), on currency-twin hubs, and where we hold no quote. */}
-          {(() => {
-            const row = sponsorRow;
-            if (!sponsorShown || !pageSponsor || !row) return null;
-            return (
-              <SponsorCard
-                sponsorship={pageSponsor}
-                surface="corridor"
-                route={{ from: fromCurrency, to: toCurrency, amount: row.sendAmount }}
-                quote={{ fromCurrency, toCurrency, sendAmount: row.sendAmount, receiveAmount: row.receiveAmount, exchangeRate: row.exchangeRate, fee: row.fee, feeUnknown: row.feeUnknown }}
-              />
-            );
-          })()}
+          {/* No sponsor card after the ranked list (owner 2026-12-18: "make sure
+              we haven't overcrowded"): the sponsor's one card on a corridor page
+              is the hero's, under the top-ranked provider (CorridorHero), beside
+              the bar for visitors in its countries. */}
         </Container>
       </section>
       )}

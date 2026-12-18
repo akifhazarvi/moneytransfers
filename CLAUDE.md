@@ -663,12 +663,12 @@ times a day per provider.
 routes, visitors in the US and Canada, 2026-12-18 → 2027-03-31, owner
 2026-12-17/18): a paid term adds "Sponsored" placements in the sponsor's own
 colours (client-only `SponsorCard`: a card under the corridor hero's
-top-ranked card, a card beside each comparison, on home and in guides whose
-table prices a covered route, a `SponsoredTag` and accent on its own row, its
+top-ranked card (the corridor page's only one), a card beside each comparison
+on /send-money, home and in guides whose table prices a covered route, a `SponsoredTag` and accent on its own row, its
 own review, compare and /go review pages; for visitors in its `countries`, a
 `SponsorBar` under the header on every page and `SponsorGeoSwap` in route-less
 paid slots; `SponsorVideo`, its Impact video ad, at the end of every third
-content page for those visitors) and, with `direct`, every hit on its /go link
+content page for those visitors that carries no sponsored card) and, with `direct`, every hit on its /go link
 but a self-declared crawler, and every Continue, goes straight to its Impact
 link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
 redirect"; a tap faster than the click-token fetch, most phone taps, had
@@ -684,7 +684,16 @@ they press Proceed on the blocker's warning; never route around it. A card
 runs only where the sponsor pays within `MAX_SPONSOR_GAP_PCT` (5%) of the top
 payout. Above-the-fold placements hold their space in the server HTML
 (`.sponsor-strip-slot`; the bar via THEME_INLINE's `html[data-geo]`), so
-nothing shifts: the first hero strip without it measured desktop CLS 0.20. **One sponsor per
+nothing shifts: the first hero strip without it measured desktop CLS 0.20
+(`.has-offer` holds the taller strip). **At most the bar plus one card a page**
+(owner 2026-12-18: "make sure we haven't overcrowded"): the corridor page lost
+its second card after the list, and the video yields to any card. **An
+`offer`** (WU: "$0 transfer fee on your first online transfer", US senders,
+from westernunion.com 2026-12-18) prints in the sponsor's words with its
+conditions and an "Offer terms" link (`/go?page=`), counted under its own
+creative (3957404), and never beside a quote that already shows no fee
+(`sponsorOffer()`; WU charges $0 on USD→INR). Recheck it on the sponsor's site
+before the term's end; quotes keep the standard fee. **One sponsor per
 page** (owner: "weird how do 2 sponsors same time"): where the sponsor's card
 runs, TapTap's Sponsored card does not (`routeSponsorPlacement()` in
 `src/lib/sponsor-placement.ts`). TapTap keeps what it earns there (row, rank,

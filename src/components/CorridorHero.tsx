@@ -10,7 +10,7 @@ import { getProviderName, providers, type TransferQuote } from "@/data/providers
 import { trackProviderClicked } from "@/lib/analytics";
 import { providerLogo } from "@/lib/provider-logo";
 import SponsorCard from "@/components/SponsorCard";
-import type { Sponsorship } from "@/data/sponsorships";
+import { sponsorOffer, type Sponsorship } from "@/data/sponsorships";
 
 interface Props {
   headingFrom: string;
@@ -265,7 +265,7 @@ export default function CorridorHero({
               {/* Its space is held in the server HTML (.sponsor-strip-slot), so the
                   strip mounting after hydration does not push the page down. */}
               {sponsor && sponsorRow && (
-                <div className="sponsor-strip-slot">
+                <div className={sponsorOffer(sponsor, fromCurrency, null, sponsorRow.feeUnknown ? undefined : sponsorRow.fee) ? "sponsor-strip-slot has-offer" : "sponsor-strip-slot"}>
                 <SponsorCard
                   sponsorship={sponsor}
                   surface="corridor-hero"

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { getGoUrl, getAffiliateUrl, trackedProviderHref, untrackedProviderUrl } from "../src/lib/affiliate";
 import { decideRedirect, reviewPath } from "../src/lib/redirect-decision";
-import { activeSponsorship, routeSponsorship, routeTier } from "../src/data/sponsorships";
+import { activeSponsorship, routeSponsorship, routeTier, sponsorOffer } from "../src/data/sponsorships";
 
 // Run: npx tsx --test scripts/sponsorship.test.ts
 
@@ -137,4 +137,24 @@ test("a click names its Impact creative: the video counts under 4095564, everyth
   const wu = activeSponsorship("western-union", IN_TERM)!;
   assert.equal(wu.impressionPixel?.replace("{ad}", wu.linkAd!), "https://westernunionfinancial.sjv.io/i/8475418/3869907/51756");
   assert.ok(wu.video?.src.startsWith("/sponsors/"), "the video is served from our own domain");
+});
+
+test("Western Union's $0 first-transfer offer prints only for US senders, counted under its own creative", () => {
+  const wu = activeSponsorship("western-union", IN_TERM)!;
+  assert.equal(sponsorOffer(wu, "USD")?.ad, "3957404");
+  assert.equal(sponsorOffer(wu, "usd")?.ad, "3957404");
+  // Its Canadian pages showed no such offer on 2026-12-18.
+  assert.equal(sponsorOffer(wu, "CAD"), undefined);
+  assert.equal(sponsorOffer(wu, null, "US")?.ad, "3957404");
+  assert.equal(sponsorOffer(wu, null, "CA"), undefined);
+  assert.equal(sponsorOffer(wu, null, null), undefined);
+  // A quote that already shows no fee (USD→INR) gets no fee offer; a fee, or an unknown one, does.
+  assert.equal(sponsorOffer(wu, "USD", null, 0), undefined);
+  assert.equal(sponsorOffer(wu, "USD", null, 1.99)?.ad, "3957404");
+  assert.equal(sponsorOffer(wu, "USD", null, undefined)?.ad, "3957404");
+  assert.match(wu.offer!.conditions, /Quick Collect/);
+  assert.ok(getAffiliateUrl("western-union", { sourceCurrency: "USD", ad: "3957404" }).startsWith("https://westernunionfinancial.sjv.io/c/8475418/3957404/51756?"));
+  // The terms link lands on the page that states the offer.
+  assert.equal(getGoUrl("western-union", { clickref: "sponsor_western-union:bar:us:terms", ad: "3957404", page: "/us/en/home.html" }), "/go/western-union?src=sponsor_western-union%3Abar%3Aus%3Aterms&ad=3957404&page=%2Fus%2Fen%2Fhome.html");
+  assert.equal(new URL(getAffiliateUrl("western-union", { page: "/us/en/home.html", ad: "3957404" })).searchParams.get("u"), "https://www.westernunion.com/us/en/home.html");
 });

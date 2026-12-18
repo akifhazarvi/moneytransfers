@@ -87,7 +87,8 @@ export const promos: PromoInfo[] = [
   {
     providerSlug: "western-union",
     // westernunion.com/us/en/promotions, /refer-a-friend, /rewards/home, checked
-    // 2026-10-18. Other countries run their own versions, not checked.
+    // 2026-10-18; the first-transfer offer rechecked on /us/en/home.html 2026-12-18.
+    // Other countries run their own versions, not checked.
     signUpOffer: "0 USD transfer fee on your first online transfer from the US. Not for Quick Collect, transfers within the US, credit cards or Google Play",
     offerSendCurrencies: ["USD"],
     signUpBadge: "Free first transfer",

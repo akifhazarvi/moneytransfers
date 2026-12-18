@@ -80,6 +80,23 @@ export interface Sponsorship {
    * own domain, resized (15 KB, 0.96 MB); the video loads only on play.
    */
   video?: { ad: string; src: string; poster: string; alt: string; headline: string };
+  /**
+   * The sponsor's own offer, printed as its claim (rule 5) with its conditions
+   * and a link to the page that states them, only for transfers from
+   * `senders` (route placements) or visitors in `countries` (route-less ones).
+   * A placement that prints it is counted under `ad` at the network. Check the
+   * page again before the date in `verified` is a month old.
+   */
+  offer?: {
+    senders: readonly string[];
+    countries: readonly string[];
+    text: string;
+    short: string;
+    conditions: string;
+    page: string;
+    ad: string;
+    verified: string;
+  };
   /** While active, the sponsor's own review/compare/alternatives pages carry its card, in place of TapTap's. */
   ownPages: boolean;
 }
@@ -115,6 +132,22 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
       poster: "/sponsors/western-union-skip-the-extra-steps.webp",
       alt: "Western Union video: Skip the extra steps.",
       headline: "Skip the extra steps.",
+    },
+    // Owner 2026-12-18: "add the $0 transfer fee offer". westernunion.com/us/en/home.html
+    // that day: "Get a 0 USD transfer fee* on your first online transfer!", footnote
+    // "Offer not available for Quick Collect, transfers within the United States,
+    // credit cards and Google Play". Its Canadian pages showed no such offer
+    // (ca/en/promotions.html 404s), so it runs for US senders only, as in promos.ts.
+    // Impact text link 3957404: "Your first transfer fee* is on us".
+    offer: {
+      senders: ["USD"],
+      countries: ["US"],
+      text: "$0 transfer fee on your first online transfer",
+      short: "$0 fee on your first transfer",
+      conditions: "Western Union's offer, for online transfers from the US only. Not for Quick Collect, transfers within the US, credit cards or Google Play. Exchange rate margins still apply.",
+      page: "/us/en/home.html",
+      ad: "3957404",
+      verified: "2026-12-18",
     },
   },
 ];
@@ -198,4 +231,19 @@ export const COUNTRY_SEND_CURRENCY: Readonly<Record<string, string>> = { US: "US
 /** "priority" for a route the sponsor named, else "other": the card's placement label in analytics. */
 export function routeTier(s: Sponsorship, from: string, to: string): "priority" | "other" {
   return s.priorityRoutes.includes(`${from}-${to}`.toUpperCase()) ? "priority" : "other";
+}
+
+/**
+ * The sponsor's offer where it applies: for a priced route, when the route's
+ * sending currency is one the offer covers; on a route-less placement, when
+ * the visitor's country is. A placement whose quote already shows no fee
+ * (`quotedFee` 0: Western Union USD→INR) leaves a fee offer out, since it
+ * would add nothing the quote does not say.
+ */
+export function sponsorOffer(s: Sponsorship, from?: string | null, country?: string | null, quotedFee?: number | null): Sponsorship["offer"] {
+  const o = s.offer;
+  if (!o) return undefined;
+  if (quotedFee != null && quotedFee <= 0) return undefined;
+  if (from) return o.senders.includes(from.toUpperCase()) ? o : undefined;
+  return country && o.countries.includes(country.toUpperCase()) ? o : undefined;
 }
