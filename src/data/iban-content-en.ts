@@ -208,8 +208,8 @@ export const ibanContentEn: IbanContent = {
     intro:
       "Pakistan adopted the IBAN system in December 2012, when the State Bank of Pakistan (SBP) mandated that all banks migrate from legacy account numbers to the 24-character IBAN format. The transition was completed by July 2013, and today every PKR bank account in Pakistan has a corresponding IBAN. Pakistan is not part of SEPA, so all international transfers to Pakistan are routed through the SWIFT network rather than the SEPA payment system used in Europe.",
     bullets: [
-      "A Pakistani IBAN is exactly 24 characters: the country code PK, two check digits, a 4-character alphanumeric bank code, and a 16-digit account number. For example, in PK36SCBL0000001123456702, SCBL is the bank code for Standard Chartered Bank Pakistan. The 4-character bank code is assigned by SBP and uniquely identifies each bank — MUCB for MCB Bank, HABB for Bank Al Habib, UNIL for United Bank Limited (UBL), and ALFH for Allied Bank (ABL).",
-      "Pakistan has over 30 commercial banks and 5 specialised banks connected to the IBAN system, including Islamic banks like Meezan Bank (MEZU) and BankIslami (BKIP). Microfinance banks such as JazzCash (Mobilink Microfinance Bank) and Easypaisa (Telenor Microfinance Bank) also issue IBANs, which means mobile wallet accounts can receive international wire transfers if the sender has the correct IBAN.",
+      "A Pakistani IBAN is exactly 24 characters: the country code PK, two check digits, a 4-character alphanumeric bank code, and a 16-digit account number. For example, in PK36SCBL0000001123456702, SCBL is the bank code for Standard Chartered Bank Pakistan. The 4-character bank code is assigned by SBP and uniquely identifies each bank — MUCB for MCB Bank, HABB for Habib Bank Limited (HBL), BAHL for Bank Al Habib, UNIL for United Bank Limited (UBL), ABPA for Allied Bank (ABL), and ALFH for Bank Alfalah.",
+      "Pakistan has over 30 commercial banks and 5 specialised banks connected to the IBAN system, including Islamic banks like Meezan Bank (MEZN) and BankIslami (BKIP). Microfinance banks such as JazzCash (Mobilink Microfinance Bank) and Easypaisa (Telenor Microfinance Bank) also issue IBANs, which means mobile wallet accounts can receive international wire transfers if the sender has the correct IBAN.",
       "When sending money to Pakistan, the recipient must provide their full 24-character IBAN along with the bank's SWIFT/BIC code. SBP regulations require that all inbound foreign currency remittances are converted to PKR at the bank's prevailing rate on the day of credit. Home remittances to Pakistan are exempt from withholding tax and income tax under SBP incentive schemes, making IBAN-based bank transfers a tax-efficient way to receive money from abroad.",
     ],
   },
@@ -990,7 +990,7 @@ export const ibanContentEn: IbanContent = {
     },
     {
       q: "What are the bank codes for major Pakistani banks?",
-      a: "Each Pakistani bank has a unique 4-character code assigned by SBP: SCBL (Standard Chartered), MUCB (MCB Bank), HABB (Bank Al Habib), UNIL (United Bank Limited), ALFH (Allied Bank), FAYS (Faysal Bank), MEZU (Meezan Bank), BKIP (BankIslami), HMBK (Habib Metropolitan Bank), and JSBL (JS Bank).",
+      a: "Each Pakistani bank has a unique 4-character code assigned by SBP: SCBL (Standard Chartered), MUCB (MCB Bank), HABB (Habib Bank Limited), BAHL (Bank Al Habib), UNIL (United Bank Limited), ABPA (Allied Bank), ALFH (Bank Alfalah), FAYS (Faysal Bank), MEZN (Meezan Bank), BKIP (BankIslami), MPBL (Habib Metropolitan Bank), and JSBL (JS Bank).",
     },
     {
       q: "Are home remittances to Pakistan taxed?",

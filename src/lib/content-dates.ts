@@ -54,6 +54,7 @@ const FAMILY_PAGE_UPDATED: Record<string, string> = {
   "/iban/denmark": "2026-10-29",            // round-4 §1.4: reg.nr., ERM II peg, NemKonto, FO/GL IBANs, sources
   "/iban/finland": "2026-10-29",            // round-4 §1.4: bank identifiers (the FI12/FI50/FI34 claim was wrong), RF reference, sources
   "/iban/spain": "2026-10-29",              // round-4 §1.4: CCC control digits, Bizum, sources
+  "/iban/pakistan": "2026-12-18",           // SEO audit: four bank codes corrected from swift-codes.json (HABB is HBL; Bank Al Habib BAHL, Allied ABPA, Meezan MEZN, Habib Metropolitan MPBL)
   "/swift-codes/united-states": "2026-10-29", // round-4 §1.4: routing vs SWIFT, credit-union correspondents, Fedwire/CHIPS/FedNow
   "/swift-codes/india": "2026-10-29",       // round-4 §1.4: IFSC structure, NRE/NRO, purpose reporting, sources
   "/iban/uk": "2026-10-18",                 // UK in SEPA after Brexit, sources, four FAQs
