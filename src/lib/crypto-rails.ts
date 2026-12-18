@@ -17,6 +17,7 @@
  * This is a bridge until we run our own CCXT off-ramp feed.
  */
 import cryptoData from "@/data/scraped/remitroutes-crypto.json";
+import { PARALLEL_RATE_CURRENCIES } from "@/lib/quote-integrity";
 
 export interface CryptoRailChain {
   name: string;
@@ -167,19 +168,24 @@ export function getBeatsMidMarket(
 }
 
 /**
- * Global "recipient earns a premium" league table across ALL countries —
- * the single cheapest crypto rail per corridor where cost is negative,
+ * Global "recipient earns a premium" league table: the single cheapest crypto
+ * rail per corridor that pays more than the official mid-market rate,
  * best-first. Powers the cost-index crypto section. One row per corridor.
+ *
+ * Only parallel-market currencies qualify (PARALLEL_RATE_CURRENCIES, the list
+ * quote-integrity.ts exempts from its beats-interbank quarantine): there the
+ * official mid is not the rate people trade at, so a crypto route can pay
+ * more. Anywhere else a rate above mid is not a standing rate we can confirm.
+ * Until 2026-12-18 the table was led by OKX P2P selling USDC for zloty at 9%
+ * above mid-market (USD/PLN 4.53 against a 4.14 mid that XE and the feed
+ * agreed on), and India's Bitcoin premium, taxed on sale, filled most of the
+ * rest; UAH, KES, VND, CLP, KRW, ZAR, PKR, MXN and MAD rows went with them.
  */
-export function getGlobalBeatsMidMarket(
-  amount = 1000,
-  limit = 15,
-  /** Receive currencies whose above-mid price is a taxed local premium, not a gain (India). */
-  excludeReceive: ReadonlySet<string> = new Set(),
-): CryptoRail[] {
+export function getGlobalBeatsMidMarket(amount = 1000, limit = 15): CryptoRail[] {
   const byCorridor = new Map<string, CryptoRail>();
   for (const r of rails) {
-    if (r.feePercent >= 0 || excludeReceive.has(r.receiveCurrency)) continue;
+    if (r.feePercent >= 0) continue;
+    if (!PARALLEL_RATE_CURRENCIES.has(r.receiveCurrency) && !PARALLEL_RATE_CURRENCIES.has(r.sendCurrency)) continue;
     const corridor = `${r.sendCurrency}_${r.receiveCurrency}`;
     if (r.sendAmount !== nearestAmount(corridor, amount)) continue;
     const existing = byCorridor.get(corridor);

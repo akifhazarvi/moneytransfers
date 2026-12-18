@@ -176,7 +176,7 @@ const PAGE_UPDATED = {
   "/news": "2026-10-29",                     // round-4: section policy; only items open to Google listed
   "/compare": "2026-10-29",                  // round-4 §0.3: measured head-to-head table; sponsored block below content
   "/travel": "2026-09-26",                   // destination summaries no longer repeated
-  "/remittance-cost-index": "2026-12-07",    // November edition of the monthly price report; 2026-11-15: monthly report section + CSV; 2026-10-29: journalists' summary, chart, CSV, method
+  "/remittance-cost-index": "2026-12-18",    // crypto "recipient gains" table: parallel-market currencies only (PLN at 9% above mid led it); 2026-12-07: November edition of the monthly price report; 2026-11-15: monthly report section + CSV; 2026-10-29: journalists' summary, chart, CSV, method
   "/alternatives": "2026-09-20",             // published
   "/currency-converter": "2026-10-18",       // popular-pair rates shown instead of an sr-only block
   "/methodology": "2026-12-14",              // "a rate without a fee": rate-only rows (NALA feed) shown, unranked
