@@ -58,6 +58,8 @@ export async function serverTrack(
   clientId?: string,
   geo?: GeoHints,
   request?: Request,
+  /** The browser's GA4 session (`sid`), so the event keeps its visit's source. */
+  session?: { id: string; engagementMs: number },
 ): Promise<void> {
   const unforwardedCrawler = params.is_bot === true && params.outcome !== "redirect";
   // Only the redirect routes send `outcome`; the review page's own beacons
@@ -77,7 +79,7 @@ export async function serverTrack(
   if (!requestAnalyticsAllowed(request)) return;
 
   // GA4 (Measurement Protocol) — already handles its own try/catch + env guard.
-  void gaServerEvent(eventName, params, clientId, geo, request);
+  void gaServerEvent(eventName, params, clientId, geo, request, session);
 
   if (VERCEL_GA4_ONLY.has(eventName) || !request) return;
   // Vercel Analytics (server). Its server track accepts only string/number/

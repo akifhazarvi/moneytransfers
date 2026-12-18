@@ -115,7 +115,7 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
   const corridor = route ? `${route.from}-${route.to}` : "";
   const origin = one("click_id") ? "on_site" : "external";
   const beacon = new URLSearchParams({ provider });
-  for (const key of ["from", "to", "src", "ai_src", "cid"]) {
+  for (const key of ["from", "to", "src", "ai_src", "cid", "sid"]) {
     const value = one(key);
     if (value) beacon.set(key, value);
   }

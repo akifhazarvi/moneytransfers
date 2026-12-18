@@ -18,7 +18,7 @@ globalThis.fetch = (async (_url: string, init: { body: string }) => {
 }) as typeof fetch;
 
 
-const base = { provider: "wise", country: "us", person: "p1", isBot: false, onSiteClick: false, continued: false, pressed: false, externalReview: false, forwarded: false, untracked: false };
+const base: Parameters<typeof ledgerRedirect>[0] = { provider: "wise", country: "us", person: "p1", isBot: false, onSiteClick: false, continued: false, pressed: false, externalReview: false, forwarded: false, untracked: false };
 const fields = () => sent.flat().filter((c) => c[0] === "HINCRBY").map((c) => c[2]);
 const steps = () => sent.flat().filter((c) => c[0] === "PFADD").map((c) => String(c[1]).split(":").pop());
 const run = async (over: Partial<typeof base>) => {
@@ -44,11 +44,11 @@ test("a pressed Continue on a review page reached from elsewhere is counted apar
 });
 
 test("a /go link opened outside our pages and forwarded at once: a person from outside who reached the provider", async () => {
-  assert.deepEqual(await run({ provider: "taptap-send", forwarded: true }), { fields: ["US:fwd:direct:taptap-send"], steps: ["outside", "reached"] });
+  assert.deepEqual(await run({ provider: "taptap-send", forwarded: true, origin: "chatgpt.com" }), { fields: ["US:fwd:direct:taptap-send:chatgpt.com"], steps: ["outside", "reached"] });
 });
 
 test("a /go link opened outside our pages that goes to the review page first is held, and still a person", async () => {
-  assert.deepEqual(await run({}), { fields: ["US:held:wise"], steps: ["outside"] });
+  assert.deepEqual(await run({}), { fields: ["US:held:wise:none"], steps: ["outside"] });
 });
 
 test("a Continue without the pressed mark goes to the plain site", async () => {
@@ -67,10 +67,17 @@ test("an unknown slug or country is bucketed, never stored raw", async () => {
 
 test("page views and comparisons count the person for the day", async () => {
   sent = [];
+  await ledgerPageView("GB", true, "p2", "www.Bing.com");
   await ledgerPageView("GB", true, "p2");
+  await ledgerPageView("GB", false, "p2");
   await ledgerCompared("GB", "p2");
-  assert.deepEqual(fields(), ["GB:land", "GB:compared"]);
-  assert.deepEqual(steps(), ["visit", "compared"]);
+  assert.deepEqual(fields(), ["GB:land", "GB:src:bing.com", "GB:land", "GB:src:direct", "GB:view", "GB:compared"]);
+  assert.deepEqual(steps(), ["visit", "visit", "visit", "compared"]);
+});
+
+test("a source label never carries a colon or runs long", async () => {
+  assert.deepEqual((await run({ origin: "sponsor_western-union:bar:us" })).fields, ["US:held:wise:sponsor_western-union_bar_us"]);
+  assert.equal(String((await run({ origin: "x".repeat(200) })).fields[0]).length, "US:held:wise:".length + 60);
 });
 
 test("a review page engaged by someone from elsewhere", async () => {

@@ -790,6 +790,16 @@ visitors who allow analytics (see *Consent*).
   ledger: in the 28 days to 2026-12-17 the banner was shown 845 times for 40
   Allows, and each /go hit from outside appeared in GA4 as a separate one-hit
   user with no session (~60K), so GA4 users cannot be read as people.
+- **Every visit and click keeps its source.** Ledger landings are counted by
+  origin (`src:<utm_x | referring host | direct>`), and /go links from
+  outside by origin (`held`/`fwd:direct` … `:<src tag | utm_x | referring host
+  | none>`); `report:people` prints both tables. Server click events carry the
+  browser's GA4 `session_id` (`sid`, beside `cid`, from AiSourceInjector), so
+  GA4 attaches them to the visit and its channel: without it every server
+  click event from 2026-12-12 to 12-17 was "Unassigned" (23 of 23). "Direct"
+  (82% of GA4 sessions, Nov 20–Dec 17) means no referrer was sent — apps, AI
+  chat apps, bookmarks, typed links — so links we publish always carry `src`
+  (llms, ai_api, extension …).
 - **`genuine_click` is the click token; `onsite_click` is the click.** The
   token is fetched on pointerdown and misses most phone taps; `onsite_click`
   (click_id present, not a Continue) does not. Read on-site clicks from

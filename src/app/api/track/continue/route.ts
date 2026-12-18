@@ -1,5 +1,5 @@
 import { after, NextResponse } from "next/server";
-import { clientIdFromCookie } from "@/lib/ga4-server";
+import { clientIdFromCookie, sessionFromParam } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
 import { isValidProviderSlug } from "@/lib/affiliate";
 import { ledgerReviewEngaged } from "@/lib/people-ledger";
@@ -87,6 +87,7 @@ export async function POST(request: Request) {
     clientId,
     geo,
     request,
+    sessionFromParam(searchParams.get("sid")),
   );
 
   // 204 — beacon needs no body; keep the response tiny and uncacheable.

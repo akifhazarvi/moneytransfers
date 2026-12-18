@@ -2,7 +2,7 @@ import { requestAnalyticsAllowed } from "@/lib/consent";
 import { after, NextResponse } from "next/server";
 import { getAffiliateUrl, isValidProviderSlug, untrackedProviderUrl } from "@/lib/affiliate";
 import { checkRateLimit } from "@/lib/rate-limit";
-import { clientIdFromCookie } from "@/lib/ga4-server";
+import { clientIdFromCookie, sessionFromParam } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
 import { ledgerRedirect, personFrom } from "@/lib/people-ledger";
 import { classifyTrafficSource } from "@/lib/traffic-source";
@@ -49,6 +49,8 @@ export async function GET(
   const cookieHeader = request.headers.get("cookie") || "";
   const existingVid = canTrack ? cookieHeader.match(/(?:^|;\s*)smc_vid=([^;]+)/)?.[1] : undefined;
   const cidParam = canTrack ? searchParams.get("cid") : null;
+  // The visit's GA4 session, so the server events keep its source (ga4-server.ts).
+  const gaSession = canTrack ? sessionFromParam(searchParams.get("sid")) : undefined;
   const vid = canTrack ? existingVid || crypto.randomUUID() : "";
   const mintedVid = canTrack && !existingVid;
   const clientId =
@@ -103,6 +105,10 @@ export async function GET(
     externalReview: continued && searchParams.get("o") === "x",
     forwarded: outcome === "redirect",
     untracked: decision.untracked,
+    // Where a /go link from outside came from: our own src tag (llms, ai_api,
+    // extension), else the utm_source an assistant appended (ChatGPT adds
+    // utm_source=chatgpt.com), else the referring site.
+    origin: src || (searchParams.get("utm_source") ? `utm_${searchParams.get("utm_source")}` : "") || trafficSource.refererHost.replace(/:\d+$/, ""),
   }));
 
   // Server-side counterpart to the client `provider_clicked` event — see /go/
@@ -113,6 +119,7 @@ export async function GET(
     clientId,
     geo,
     request,
+    gaSession,
   );
   void serverTrack(
     "affiliate_redirect",
@@ -139,6 +146,7 @@ export async function GET(
     clientId,
     geo,
     request,
+    gaSession,
   );
 
   // Route by outcome — see /go route. Review-bound hits go to the same page as

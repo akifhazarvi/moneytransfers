@@ -22,10 +22,10 @@ export async function POST(request: Request) {
   // IP only used for a short-lived, in-memory abuse limit; never sent to the store.
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
   if (ip && !checkRateLimit(`tally:${ip}`).allowed) return done();
-  let body: { landing?: unknown; ext?: unknown; p?: unknown; step?: unknown };
+  let body: { landing?: unknown; ext?: unknown; p?: unknown; step?: unknown; ref?: unknown };
   try {
     const text = await request.text();
-    if (text.length > 96) return done();
+    if (text.length > 160) return done();
     body = JSON.parse(text);
   } catch { return done(); }
   // The browser extension's funnel (src/lib/browser-extension.ts): no id; the country only marks CN/SG/HK.
@@ -41,7 +41,7 @@ export async function POST(request: Request) {
   }
   await Promise.all([
     tallyPageView(country, body.landing === true),
-    ledgerPageView(country, body.landing === true, personFrom(request)),
+    ledgerPageView(country, body.landing === true, personFrom(request), typeof body.ref === "string" ? body.ref : undefined),
   ]);
   return done();
 }

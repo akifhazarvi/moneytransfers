@@ -18,6 +18,10 @@ import { visitorId } from "@/lib/activity-store";
  *                             step: visit | compared | clicked | reached | outside
  *   fun:v1:<day>              one hash, "<CC>:<field>" → count:
  *     view, land              engaged page views (non-landing / landing)
+ *     src:<origin>            landings by where the visit came from: utm_<utm_source>
+ *                             when the link carried one, else the referring site's
+ *                             hostname, else "direct" (no referrer: apps, AI chat
+ *                             apps, bookmarks, typed). Hostname only, never a path.
  *     compared                comparisons run (any comparison form)
  *     click:<p>               Send clicks on our pages: the /go hit carries the
  *                             click_id AiSourceInjector stamps on every on-site
@@ -27,11 +31,13 @@ import { visitorId } from "@/lib/activity-store";
  *     fwd:site:<p>            forwarded to the provider; the click began on our pages
  *     fwd:pressed:<p>         forwarded after a person pressed Continue on a
  *                             review page reached from elsewhere (AI answer, shared link)
- *     fwd:direct:<p>          forwarded straight from a /go link opened outside our
- *                             pages (TapTap, a direct sponsor): AI answers, apps,
- *                             shared links — how each visitor got the link is not known
- *     held:<p>                a /go link opened outside our pages that went to the
+ *     fwd:direct:<p>:<origin> forwarded straight from a /go link opened outside our
+ *                             pages (TapTap, a direct sponsor)
+ *     held:<p>:<origin>       a /go link opened outside our pages that went to the
  *                             review page first (every other provider)
+ *                             <origin>: the link's own src tag when it carries one
+ *                             (llms, ai_api, extension …), else the referring site's
+ *                             hostname, else "none" (the browser or app sent no referrer)
  *     fwd:plain:<p>           a Continue without the pressed mark, sent to the plain site (not a partner click)
  *
  * Partners count fwd:site + fwd:pressed + fwd:direct. People are visit →
@@ -59,6 +65,11 @@ export type PersonStep = "visit" | "compared" | "clicked" | "reached" | "outside
 const day = () => new Date().toISOString().slice(0, 10);
 const cc = (country: string | null | undefined) => (country && /^[A-Z]{2}$/i.test(country) ? country.toUpperCase() : "XX");
 const slug = (provider: string) => (/^[a-z0-9-]{1,40}$/.test(provider) ? provider : "other");
+/** A source label safe inside a "<CC>:<field>" key: no colon, bounded. */
+export const sourceLabel = (value: string | null | undefined, fallback: string) => {
+  const clean = (value || "").toLowerCase().replace(/^www\./, "").replace(/[^a-z0-9._-]/g, "_").slice(0, 60);
+  return clean || fallback;
+};
 
 async function pipeline(commands: (string | number)[][]): Promise<unknown[]> {
   const url = URL_();
@@ -110,9 +121,9 @@ export function personFrom(request: Request): string | undefined {
   return ip ? visitorId(ip, ua) : undefined;
 }
 
-/** An engaged page view (TrafficTally's beacon). */
-export function ledgerPageView(country: string | null, landing: boolean, person?: string): Promise<void> {
-  return record(country, [landing ? "land" : "view"], ["visit"], person);
+/** An engaged page view (TrafficTally's beacon); a landing carries where it came from. */
+export function ledgerPageView(country: string | null, landing: boolean, person?: string, origin?: string): Promise<void> {
+  return record(country, landing ? ["land", `src:${sourceLabel(origin, "direct")}`] : ["view"], ["visit"], person);
 }
 
 /** A comparison run from any comparison form. */
@@ -145,6 +156,8 @@ export function ledgerRedirect(input: {
   externalReview: boolean;
   forwarded: boolean;
   untracked: boolean;
+  /** For a hit from outside our pages: its src tag, else the referring host. */
+  origin?: string;
 }): Promise<void> {
   if (input.isBot) return Promise.resolve();
   const p = slug(input.provider);
@@ -155,13 +168,13 @@ export function ledgerRedirect(input: {
     steps.push("clicked");
   } else if (!input.continued) {
     steps.push("outside");
-    if (!input.forwarded) fields.push(`held:${p}`);
+    if (!input.forwarded) fields.push(`held:${p}:${sourceLabel(input.origin, "none")}`);
   }
   if (input.forwarded) {
     if (input.untracked) fields.push(`fwd:plain:${p}`);
     else if (input.continued ? !input.externalReview : input.onSiteClick) fields.push(`fwd:site:${p}`);
     else if (input.continued && input.pressed) fields.push(`fwd:pressed:${p}`);
-    else fields.push(`fwd:direct:${p}`);
+    else fields.push(`fwd:direct:${p}:${sourceLabel(input.origin, "none")}`);
     if (!input.untracked) steps.push("reached");
   }
   return record(input.country, fields, steps, input.person);

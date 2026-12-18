@@ -23,14 +23,28 @@ export default function AiSourceInjector() {
     // Resolve the GA4 client_id once on mount and cache it. gtag('get') is
     // async (callback-based); we kick it off early so it's ready by click time.
     let clientId: string | null = null;
+    // The GA4 session id too: with only the client id, GA4 attaches the
+    // server's click events to no session and reports their source as
+    // "Unassigned" (ga4-server.ts, sessionFromParam). Read again at click time,
+    // because a session started after mount (30 minutes idle) has a new id.
+    let sessionId: string | null = null;
     function resolveClientId() {
     clientId = null;
+    sessionId = null;
+    refreshIds();
+    }
+    // Overwrites only when gtag answers, so a tap faster than the callback
+    // still carries the ids read at mount.
+    function refreshIds() {
     if (!analyticsAllowed()) return;
     try {
       const g = (window as unknown as { gtag?: (...args: unknown[]) => void }).gtag;
       if (typeof g === "function") {
         g("get", "G-HJH07QEJ30", "client_id", (id: string) => {
           if (id && analyticsAllowed()) clientId = id;
+        });
+        g("get", "G-HJH07QEJ30", "session_id", (id: string | number) => {
+          if (id && analyticsAllowed()) sessionId = String(id);
         });
       }
     } catch { /* gtag unavailable */ }
@@ -85,6 +99,7 @@ export default function AiSourceInjector() {
       if (!target) return;
       const href = target.getAttribute("href");
       if (!href || (!href.includes("/go/") && !href.includes("/out/"))) return;
+      if (e.type === "pointerdown") refreshIds();
       const provider = providerFromHref(href);
       if (provider) prefetchToken(provider);
     }
@@ -103,6 +118,7 @@ export default function AiSourceInjector() {
       if (url.searchParams.get("continue") === "1" && url.searchParams.has("click_id")) {
         if (!analyticsAllowed()) {
           url.searchParams.delete("cid");
+          url.searchParams.delete("sid");
           url.searchParams.delete("ai_src");
           target.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
         }
@@ -121,6 +137,7 @@ export default function AiSourceInjector() {
       extra.set("click_id", clickId);
       if (aiSrc) extra.set("ai_src", aiSrc);
       if (clientId && analyticsAllowed()) extra.set("cid", clientId);
+      if (sessionId && analyticsAllowed()) extra.set("sid", sessionId);
 
       // Signed click-token proving this is a genuine on-site click. Pre-fetched
       // on pointerdown; if it didn't arrive in time we stamp nothing and the
@@ -134,7 +151,7 @@ export default function AiSourceInjector() {
       // preserves the anchor's native behavior (target="_blank", modifier-key
       // open-in-new-tab, middle-click) instead of hijacking every navigation.
       // Refresh per activation, including removal after consent withdrawal.
-      for (const key of ["click_id", "cid", "ai_src", "t"]) url.searchParams.delete(key);
+      for (const key of ["click_id", "cid", "sid", "ai_src", "t"]) url.searchParams.delete(key);
       extra.forEach((value, key) => url.searchParams.set(key, value));
       target.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
     }

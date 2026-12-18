@@ -24,9 +24,22 @@ export async function gaServerEvent(
   clientId?: string,
   geo?: GeoHints,
   request?: Request,
+  session?: { id: string; engagementMs: number },
 ): Promise<void> {
   if (!requestAnalyticsAllowed(request)) return;
-  return postGa4Event(eventName, params, clientId, geo);
+  return postGa4Event(eventName, params, clientId, geo, session);
+}
+
+/**
+ * The browser's GA4 session, forwarded by AiSourceInjector as `sid` beside
+ * `cid`. A Measurement Protocol event with only a client_id is attached to no
+ * session, so GA4 reports its source as "Unassigned": every server click
+ * event (provider_clicked_server, genuine) from 2026-12-12 to 12-17 was,
+ * 23 of 23, though most came from Bing, ChatGPT or Google visits. With the
+ * session_id the click carries its visit's source and channel.
+ */
+export function sessionFromParam(sid: string | null | undefined): { id: string; engagementMs: number } | undefined {
+  return sid && /^\d{6,20}$/.test(sid) ? { id: sid, engagementMs: 100 } : undefined;
 }
 
 /**

@@ -60,11 +60,19 @@ const add = (row, field, n) => {
 const daily = [];
 const country = {};
 const provider = {};
+const landingFrom = {}; // where visits began: utm_<source>, a referring site, or direct
+const goFrom = {}; // where /go links opened outside our pages came from
 for (const [i, { date, fields }] of byDay.entries()) {
   const day = { date, ...blank() };
   for (const [key, n] of Object.entries(fields)) {
     const [cc, ...rest] = key.split(":");
     if (only && cc !== only) continue;
+    if (rest[0] === "src") landingFrom[rest[1]] = (landingFrom[rest[1]] || 0) + n;
+    const outsideFrom = rest[0] === "held" ? rest[2] : rest[0] === "fwd" && rest[1] === "direct" ? rest[3] : null;
+    if (outsideFrom) {
+      goFrom[outsideFrom] ??= { from: outsideFrom, forwarded: 0, held_on_review: 0 };
+      goFrom[outsideFrom][rest[0] === "held" ? "held_on_review" : "forwarded"] += n;
+    }
     country[cc] ??= { country: cc, ...blank() };
     add(day, rest, n);
     add(country[cc], rest, n);
@@ -107,5 +115,9 @@ console.log(`\nBY COUNTRY, last ${days} days (people = person-days)`);
 console.table(Object.values(country).sort((a, b) => b.people + b.outside - (a.people + a.outside)).map((r) => ({ country: r.country, ...funnelCols(r), our_clicks: r.clicks, partner_sees: r.fwd_site + r.fwd_pressed + r.fwd_direct })));
 console.log(`\nBY PROVIDER, last ${days} days`);
 console.table(Object.values(provider).sort((a, b) => b.clicks + b.fwd_direct - (a.clicks + a.fwd_direct)).map((r) => ({ provider: r.provider, review_engaged_on_site: r.review_on, review_engaged_elsewhere: r.review_ext, ...partnerCols(r) })));
+console.log(`\nWHERE VISITS BEGAN, last ${days} days (landings; utm_ = the link's utm_source; direct = no referrer: apps, AI chat apps, bookmarks, typed)`);
+console.table(Object.entries(landingFrom).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([from, landings]) => ({ from, landings })));
+console.log(`\nWHERE /go LINKS FROM OUTSIDE CAME FROM, last ${days} days (our src tag, else the link's utm_source, else the referring site; none = no referrer sent)`);
+console.table(Object.values(goFrom).sort((a, b) => b.forwarded + b.held_on_review - (a.forwarded + a.held_on_review)).slice(0, 30));
 console.log("\nTOTAL", { ...funnelCols(sum), ...partnerCols(sum) });
 console.log("\nour_clicks: Send clicks on our pages (any device; not the click token). go_links_from_outside: /go links opened outside our pages (AI answers, apps, shared links; how each visitor got the link is not known) — forwarded at once for TapTap and a direct sponsor, held on the review page for the rest. plain_site_not_counted: a Continue without the pressed mark, sent to the provider's plain site, never to a partner link. Only self-identifying crawler user agents are left out.");
