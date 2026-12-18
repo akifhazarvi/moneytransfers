@@ -49,22 +49,15 @@
  * token only told a fast tap from a crawler, and a tap faster than the token
  * fetch, most taps on a phone, used to land on the review page instead.
  *
- * Except a click the sponsor can never pay for (2026-12-18, day-1 readout):
- * Western Union pays per new customer in the US and Canada, and after its
- * first hours most of its Impact clicks were bare /go hits from Venezuela,
- * Uzbekistan, Pakistan and the like, some in same-second pairs with one UA,
- * while real US and Canadian clicks were near zero. A tokenless hit that
- * came neither from one of our pages (same-site Referer) nor from the
- * sponsor's `countries` gets the review page first, whose Continue still
- * goes through the sponsor's link. A visitor in its countries, an on-site
- * click, and a hit with no country header (local, or a header Vercel did not
- * set) forward as before. TapTap is untouched: it pays in far more countries.
- *
- * "On-site" is the click stamp (`click_id`, AiSourceInjector), not only a
- * same-site Referer: every Send button is rel="noreferrer", so its click sends
- * no Referer at all, and until 2026-12-18 a tap on a Western Union button by a
- * reader in the UK or Pakistan whose click token had not arrived (most phone
- * taps) was held on the review page like a bare hit from outside.
+ * No one is held, wherever they are or wherever the link was opened (owner,
+ * 2026-12-18 evening: "No one should be held just … show WU and take them via
+ * link tracking no stopping"). From that morning's readout until then, a
+ * tokenless hit that came neither from one of our pages nor from the
+ * sponsor's `countries` (most of day 1's bare /go hits at Impact were from
+ * Venezuela, Uzbekistan, Pakistan and the like, where Western Union pays for
+ * no new customer) got the review page first; that hold is gone. Where a click
+ * began is still recorded (`onSiteClick`, `sameSite`, the people ledger), so
+ * reports can tell our pages from /go links opened elsewhere.
  */
 import type { TokenStatus } from "@/lib/click-token";
 import { activeSponsorship } from "@/data/sponsorships";
@@ -129,10 +122,6 @@ export function decideRedirect(input: {
   // two populations apart in reporting.
   if (genuineClick) return { outcome: "redirect", genuineClick: true, gated: false, untracked: false };
   if (input.isBot) return { outcome: "not_forwarded", genuineClick: false, gated: true, untracked: false };
-  if (directSponsor && !DIRECT_PROVIDERS.has(input.provider) && !input.sameSite && !input.onSiteClick && input.country) {
-    const inMarket = sponsorship!.countries.includes(input.country.toUpperCase());
-    if (!inMarket) return { outcome: "interstitial", genuineClick: false, gated: true, untracked: false };
-  }
   return { outcome: "redirect", genuineClick: false, gated: false, untracked: false };
 }
 

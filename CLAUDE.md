@@ -687,13 +687,13 @@ route-less paid slots and the US offer) and, with `direct`, every hit on its /go
 but a self-declared crawler, and every Continue, goes straight to its Impact
 link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
 redirect"; a tap faster than the click-token fetch, most phone taps, had
-stopped on this review page: 14 of 24 WU hits in the first 3 hours), except
-a tokenless hit that came neither from one of our pages (its click stamp
-`click_id`, or `isOwnReferer`: Send buttons are `noreferrer`, so until the
-evening of 2026-12-18 a UK or Pakistani reader's tap on a WU button was held
-here) nor from the sponsor's `countries`: it sees the review page first, whose Continue
-still goes through Impact (day 1: most WU clicks at Impact were bare hits from
-VE, UZ, PK, JO… some in same-second pairs, which WU can never pay for). Each
+stopped on this review page: 14 of 24 WU hits in the first 3 hours). **No
+one is held** (owner, 2026-12-18 evening: "No one should be held just … show
+WU and take them via link tracking no stopping"): a bare /go hit from
+outside the sponsor's `countries`, opened outside our pages, forwards too;
+the out-of-market hold that sent those to this review page that day (most
+day-1 WU clicks at Impact came from VE, UZ, PK, JO…) is gone, and the ledger
+still records where each began (`fwd:direct:<origin>`). Each
 click names its Impact creative (`/go?ad=`, `NETWORK_ADS` in affiliate.ts);
 each placement fires Impact's view pixel once on screen (`SponsorImpression`),
 from westernunionfinancial.sjv.io, not imp.pxf.io (EasyPrivacy blocks

@@ -160,13 +160,14 @@ test("Western Union's $0 first-transfer offer prints only for US senders, counte
   assert.equal(new URL(getAffiliateUrl("western-union", { page: "/us/en/home.html", ad: "3957404" })).searchParams.get("u"), "https://www.westernunion.com/us/en/home.html");
 });
 
-test("a bare hit from outside the sponsor's countries sees the review page first; its Continue still goes through the network", () => {
+test("no one is held: every Western Union hit, from any country and any link, goes straight through the network", () => {
   const hit = (country: string | undefined, extra: Partial<Parameters<typeof decideRedirect>[0]> = {}) =>
     decideRedirect({ provider: "western-union", tokenStatus: "absent", isBot: false, day: IN_TERM, country, ...extra });
-  // Day 1: Impact's clicks were mostly bare hits from VE, UZ, PK, JO... that WU can never pay for.
-  assert.deepEqual(hit("VE"), { outcome: "interstitial", genuineClick: false, gated: true, untracked: false });
-  assert.equal(hit("PK").outcome, "interstitial");
-  // Readers in its countries, on-site clicks, and hits with no country header forward as before.
+  // Owner, 2026-12-18 evening: "No one should be held". A bare /go hit from
+  // outside the US and Canada, opened outside our pages, forwards too.
+  assert.deepEqual(hit("VE"), { outcome: "redirect", genuineClick: false, gated: false, untracked: false });
+  assert.equal(hit("PK").outcome, "redirect");
+  assert.equal(hit("GB").outcome, "redirect");
   assert.equal(hit("US").outcome, "redirect");
   assert.equal(hit("ca").outcome, "redirect");
   assert.equal(hit(undefined).outcome, "redirect");
@@ -176,7 +177,7 @@ test("a bare hit from outside the sponsor's countries sees the review page first
   assert.equal(hit("VE", { tokenStatus: "valid" }).outcome, "redirect");
   // Continue from the review page is a person's second click: through Impact, never the plain site.
   assert.deepEqual(hit("VE", { continued: true }), { outcome: "redirect", genuineClick: false, gated: false, untracked: false });
-  // A declared crawler is still held, wherever it is.
+  // A self-declared crawler (its user agent says bot/crawler) is not a person and is not forwarded.
   assert.equal(hit("US", { isBot: true }).outcome, "not_forwarded");
   // TapTap pays far beyond the US and Canada: untouched.
   assert.equal(decideRedirect({ provider: "taptap-send", tokenStatus: "absent", isBot: false, day: IN_TERM, country: "VE" }).outcome, "redirect");
