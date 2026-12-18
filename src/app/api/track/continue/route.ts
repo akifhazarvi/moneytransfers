@@ -1,7 +1,8 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { clientIdFromCookie } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
 import { isValidProviderSlug } from "@/lib/affiliate";
+import { ledgerReviewEngaged } from "@/lib/people-ledger";
 
 /**
  * Beacon target for the review page (/go/<provider>/review, which since
@@ -66,6 +67,12 @@ export async function POST(request: Request) {
     region: request.headers.get("x-vercel-ip-country-region") || undefined,
     city: decodeURIComponent(request.headers.get("x-vercel-ip-city") || "") || undefined,
   };
+
+  // The people ledger counts every engaged review page by country, consent or
+  // not (src/lib/people-ledger.ts); the Continue itself is counted by the route.
+  if (eventName === "interstitial_impression") {
+    after(() => ledgerReviewEngaged(geo.country ?? null, provider, origin === "on_site" ? "on" : "ext"));
+  }
 
   void serverTrack(
     eventName,

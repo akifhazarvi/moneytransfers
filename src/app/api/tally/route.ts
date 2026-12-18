@@ -2,12 +2,15 @@ import { NextResponse } from "next/server";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { EXTENSION_TALLIES, tallyExtension, tallyPageView } from "@/lib/traffic-tally";
 import { classifyTrafficSource } from "@/lib/traffic-source";
+import { ledgerCompared, ledgerPageView, personFrom } from "@/lib/people-ledger";
 
 /**
  * TrafficTally's beacon: one engaged page view, kept only as a daily total per
- * country (src/lib/traffic-tally.ts). Same-origin only, crawlers dropped, the
- * country is Vercel's (never the client's), 20 per IP a minute. Also the
- * browser extension's offer funnel ({ ext, p }), a daily total per surface.
+ * country (src/lib/traffic-tally.ts), and the same view in the people ledger
+ * (src/lib/people-ledger.ts), which also takes { step: "compared" } from every
+ * comparison form. Same-origin only, crawlers dropped, the country is Vercel's
+ * (never the client's), 20 per IP a minute. Also the browser extension's offer
+ * funnel ({ ext, p }), a daily total per surface.
  */
 export const dynamic = "force-dynamic";
 
@@ -19,7 +22,7 @@ export async function POST(request: Request) {
   // IP only used for a short-lived, in-memory abuse limit; never sent to the store.
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
   if (ip && !checkRateLimit(`tally:${ip}`).allowed) return done();
-  let body: { landing?: unknown; ext?: unknown; p?: unknown };
+  let body: { landing?: unknown; ext?: unknown; p?: unknown; step?: unknown };
   try {
     const text = await request.text();
     if (text.length > 96) return done();
@@ -31,6 +34,14 @@ export async function POST(request: Request) {
     if (kind && typeof body.p === "string") await tallyExtension(kind, body.p, request.headers.get("x-vercel-ip-country"));
     return done();
   }
-  await tallyPageView(request.headers.get("x-vercel-ip-country"), body.landing === true);
+  const country = request.headers.get("x-vercel-ip-country");
+  if (body.step === "compared") {
+    await ledgerCompared(country, personFrom(request));
+    return done();
+  }
+  await Promise.all([
+    tallyPageView(country, body.landing === true),
+    ledgerPageView(country, body.landing === true, personFrom(request)),
+  ]);
   return done();
 }

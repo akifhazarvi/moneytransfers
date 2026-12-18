@@ -67,6 +67,12 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
     if (value && key !== "via" && key !== "continue" && key !== "h") forward.set(key, value);
   }
   forward.set("continue", "1");
+  // `o=x`: this review page was reached from elsewhere (no on-site click_id),
+  // so the people ledger counts its Continue apart from on-site clicks
+  // (src/lib/people-ledger.ts). AiSourceInjector stamps a click_id on the
+  // Continue itself, so the route cannot tell from click_id alone.
+  forward.delete("o");
+  if (!one("click_id")) forward.set("o", "x");
   const continueHref = `/${via}/${provider}?${forward}`;
 
   const name = providerDisplayName(provider);

@@ -82,10 +82,42 @@ const corridor = (from: string, to: string) => `${from}-${to}`.toUpperCase();
 // STEP 1 — Comparison funnel (acquisition → intent → affiliate click)
 // ═════════════════════════════════════════════════════════════════
 
+/**
+ * The people ledger's comparison count (src/lib/people-ledger.ts, via
+ * /api/tally): no id, no cookie, so it needs no consent and counts every
+ * person, as TrafficTally does for page views. One count per distinct
+ * pair + amount in a row, so a submit after an edit is not counted twice.
+ */
+let lastLedgerCompare = "";
+function ledgerCompared(from: string, to: string, amount: number) {
+  if (typeof window === "undefined" || navigator.webdriver) return;
+  const key = `${from}-${to}-${amount}`;
+  if (key === lastLedgerCompare) return;
+  lastLedgerCompare = key;
+  void fetch("/api/tally", {
+    method: "POST", credentials: "omit", referrerPolicy: "no-referrer", keepalive: true,
+    headers: { "Content-Type": "application/json" }, body: JSON.stringify({ step: "compared" }),
+  }).catch(() => {});
+}
+
 /** User submits the comparison widget */
 export function trackCompareSearch(from: string, to: string, amount: number) {
+  ledgerCompared(from, to, amount);
   dual("compare_search", { from, to, amount, corridor: corridor(from, to), display_mode: displayMode() });
   sendActivity({ t: "compared", from, to, amount });
+}
+
+/**
+ * The reader changed the pair or amount on /send-money and got new prices
+ * without pressing Compare: the page re-prices as they edit, so most never
+ * press it, and compare_search alone missed them (71 people pressed Compare in
+ * the 28 days to 2026-12-17, 193 were shown quotes). Its own event, so the
+ * compare_search key-event series stays comparable; the people ledger counts
+ * both as "compared".
+ */
+export function trackCompareEdited(from: string, to: string, amount: number) {
+  ledgerCompared(from, to, amount);
+  dual("compare_edited", { from, to, amount, corridor: corridor(from, to), display_mode: displayMode() });
 }
 
 /** Quote results rendered with N providers */

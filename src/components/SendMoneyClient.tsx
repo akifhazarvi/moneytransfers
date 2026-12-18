@@ -6,7 +6,7 @@ import { createPortal } from "react-dom";
 import Link from "@/components/EligibleLink";
 import { Fragment } from "react";
 import { useTranslations } from "next-intl";
-import { trackCompareSearch, trackQuotesViewed, trackFilterApplied, trackSortChanged, trackCompareSelected, trackCurrencySwapped, trackProviderClicked } from "@/lib/analytics";
+import { trackCompareSearch, trackCompareEdited, trackQuotesViewed, trackFilterApplied, trackSortChanged, trackCompareSelected, trackCurrencySwapped, trackProviderClicked } from "@/lib/analytics";
 import Container from "@/components/Container";
 import ProviderCard from "@/components/ProviderCard";
 import ProviderListCollapse from "@/components/ProviderListCollapse";
@@ -367,6 +367,25 @@ function SendMoneyContent() {
       });
     return () => { cancelled = true; };
   }, [fromCurrency, toCurrency, routeReady]);
+
+  // A comparison changed on this page: the pair or amount moved after the
+  // first prices showed (the form, a swap, the welcome-back offer, a new hash).
+  // Debounced, so typing "1500" is one comparison, not four.
+  const shownComparison = useRef("");
+  useEffect(() => {
+    if (!routeReady || quotesLoading || !quotes.length) return;
+    const shown = `${fromCurrency}-${toCurrency}-${amount}`;
+    if (!shownComparison.current) {
+      shownComparison.current = shown;
+      return;
+    }
+    if (shown === shownComparison.current) return;
+    const timer = setTimeout(() => {
+      shownComparison.current = shown;
+      trackCompareEdited(fromCurrency, toCurrency, amount);
+    }, 1500);
+    return () => clearTimeout(timer);
+  }, [routeReady, quotesLoading, quotes, fromCurrency, toCurrency, amount]);
 
   // Track corridor selection & quotes viewed
   const prevCorridor = useRef("");

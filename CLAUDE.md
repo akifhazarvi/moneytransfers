@@ -63,6 +63,7 @@ npm run check:weight     # heaviest prerendered pages; fails above 2 MB
 npm run check:bundle     # heaviest CLIENT JS per page; catches a dataset bundled into a client chunk
 npm run build:llms       # regenerate llms.txt + llms-full.txt (also runs in prebuild)
 npm run report:sponsors  # Western Union at Impact: counted clicks by day/ad/country, our click ids (IMPACT_* in .env.local)
+npm run report:people    # every person by country and day: visit → compared → clicked → reached provider, and what /go forwarded (people ledger, no consent needed)
 ```
 
 ## Strict rules — these apply to every page, and most fail the build
@@ -767,6 +768,35 @@ Audit 2026-10-11 (property 284608262; Composio's GA4 token is read-only, so
 Admin changes are made in the GA4 UI). In the EU/EEA/UK/CH GA4 sees only
 visitors who allow analytics (see *Consent*).
 
+- **People are counted in the people ledger, not GA4** (owner 2026-12-18:
+  "track every single person … each country"). `src/lib/people-ledger.ts`
+  counts, per country and UTC day, distinct people (HyperLogLog of the live
+  activity store's daily IP+UA HMAC: no id kept, no cookie, nothing followed
+  across days, so no consent needed) at each step — visit (engaged page),
+  compared (`compare_search` + `compare_edited`), clicked (an on-site Send
+  click: the /go hit carries AiSourceInjector's `click_id`), outside (came to a
+  /go link opened outside our pages), reached (forwarded to a provider) — and
+  what /go did: `fwd:site`, `fwd:pressed`, `fwd:direct` (a /go link from
+  outside, forwarded at once: TapTap, a direct sponsor), `held` (one from
+  outside sent to the review page first), `fwd:plain`. `npm run report:people`.
+  **Never call a click or a visitor fake or a bot** (owner, 2026-12-18: "no
+  clicks are fake … you don't know how those users are coming"): describe them
+  by where the click began — our pages, or a /go link from outside. Why the
+  ledger: in the 28 days to 2026-12-17 the banner was shown 845 times for 40
+  Allows, and each /go hit from outside appeared in GA4 as a separate one-hit
+  user with no session (~60K), so GA4 users cannot be read as people.
+- **`genuine_click` is the click token; `onsite_click` is the click.** The
+  token is fetched on pointerdown and misses most phone taps; `onsite_click`
+  (click_id present, not a Continue) does not. Read on-site clicks from
+  `onsite_click` (needs registering as a custom dimension) or the ledger.
+- **GA4 Admin state, 2026-12-18** (read via Composio, which cannot write):
+  "Page changes based on browser history events" is ON — a live check counted
+  two page_views per soft navigation — and must be turned OFF; event retention
+  is 2 months; key events are purchase, provider_clicked, compare_search,
+  quotes_viewed (not the set below); `outcome` reports from 2026-12-12 only.
+  Registered dimensions: provider, traffic_source, corridor, is_bot, click_id,
+  id_source, cta_source, genuine_click, placement, platform, ext_browser,
+  ext_version, outcome, metric_rating, metric_name.
 - **Soft-navigation page views come only from `GA4PageviewTracker`**, keyed on
   the pathname (a query-only change is a page rewriting its own URL, e.g.
   /compare). Enhanced measurement "Page changes based on browser history

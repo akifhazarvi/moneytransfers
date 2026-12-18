@@ -1,9 +1,10 @@
 import { requestAnalyticsAllowed } from "@/lib/consent";
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import { getAffiliateUrl, isValidProviderSlug, untrackedProviderUrl } from "@/lib/affiliate";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { clientIdFromCookie } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
+import { ledgerRedirect, personFrom } from "@/lib/people-ledger";
 import { classifyTrafficSource } from "@/lib/traffic-source";
 import { verifyClickToken } from "@/lib/click-token";
 import { decideRedirect, isOwnReferer, reviewPath } from "@/lib/redirect-decision";
@@ -109,6 +110,26 @@ export async function GET(
   const reportedOutcome = decision.untracked ? "redirect_untracked" : outcome;
   const genuineClick = decision.genuineClick;
   const gated = decision.gated;
+  // An on-site Send click: AiSourceInjector stamps click_id on every click on
+  // our pages, synchronously, while the click token (genuine_click) is fetched
+  // on pointerdown and misses most phone taps. A Continue is excluded: the
+  // injector stamps one on review pages reached from elsewhere too.
+  const onSiteClick = !continued && !!searchParams.get("click_id");
+
+  // The people ledger (src/lib/people-ledger.ts): every hit by country, no
+  // consent needed, counted after the response so the redirect never waits.
+  after(() => ledgerRedirect({
+    provider,
+    country: geo.country,
+    person: personFrom(request),
+    isBot: trafficSource.isBot,
+    onSiteClick,
+    continued,
+    pressed: continued && (searchParams.get("h") === "1" || genuineClick),
+    externalReview: continued && searchParams.get("o") === "x",
+    forwarded: outcome === "redirect",
+    untracked: decision.untracked,
+  }));
 
   // Server-side counterpart to the client `provider_clicked` event. Distinct
   // event name so the two sinks measure clean, separate things:
@@ -117,7 +138,7 @@ export async function GET(
   // The gap between the two = adblock + JS-failure rate.
   void serverTrack(
     "provider_clicked_server",
-    { provider, corridor, amount: amount ?? 0, source, traffic_source: trafficSource.source, is_bot: trafficSource.isBot, id_source: idSource, click_id: clickId, genuine_click: genuineClick, gated, token_status: tokenStatus, outcome: reportedOutcome },
+    { provider, corridor, amount: amount ?? 0, source, traffic_source: trafficSource.source, is_bot: trafficSource.isBot, id_source: idSource, click_id: clickId, genuine_click: genuineClick, gated, token_status: tokenStatus, outcome: reportedOutcome, onsite_click: onSiteClick, continued },
     clientId,
     geo,
     request,
@@ -139,6 +160,8 @@ export async function GET(
       gated,
       token_status: tokenStatus,
       outcome: reportedOutcome,
+      onsite_click: onSiteClick,
+      continued,
     },
     clientId,
     geo,

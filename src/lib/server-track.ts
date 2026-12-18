@@ -62,7 +62,12 @@ export async function serverTrack(
   const unforwardedCrawler = params.is_bot === true && params.outcome !== "redirect";
   // Only the redirect routes send `outcome`; the review page's own beacons
   // (interstitial_impression / _continue) carry none and are never dropped here.
-  const unforwardedTokenless = params.outcome !== undefined && params.outcome !== "redirect" && params.genuine_click !== true;
+  // An on-site click (`onsite_click`: AiSourceInjector's click_id) is kept even
+  // without a token: the token misses most phone taps, and until 2026-12-18
+  // those taps on any provider but TapTap reached GA4 only if the reader also
+  // engaged the review page.
+  const onSite = params.onsite_click === true || params.genuine_click === true;
+  const unforwardedTokenless = params.outcome !== undefined && params.outcome !== "redirect" && !onSite;
   if (unforwardedCrawler || unforwardedTokenless) return;
   // Preserve an aggregate operational total without creating a visitor profile.
   if (eventName === "affiliate_redirect" && params.outcome === "redirect" && params.genuine_click === true && params.is_bot !== true) {
