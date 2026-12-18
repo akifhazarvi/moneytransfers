@@ -10,6 +10,15 @@
 // (our_clicks), or a /go link opened outside our pages — an AI answer, an app,
 // a shared link; how each visitor got the link is not known. What partners
 // see = fwd site + pressed + direct.
+//
+// An outside hit's origin is the link's src tag, else its utm_source, else the
+// referring site. A src tag we print on our own pages (partner_page-end:…,
+// best_apps_guide …) on a hit with no click stamp means the link address was
+// taken from our page and requested without our page's click handler: opened
+// directly, or tapped before the page's script ran. Our links send no referrer,
+// so the hit alone cannot say which; Vercel's request logs can (2026-12-18:
+// nine /go/wise hits tagged swift-codes/hong-kong came from China in twelve
+// seconds while nobody in China had loaded that page).
 const url = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
 const token = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
 if (!url || !token) throw new Error("Configure the Upstash/KV REST env (KV_REST_API_URL, KV_REST_API_TOKEN) in .env.local.");
@@ -62,6 +71,16 @@ const country = {};
 const provider = {};
 const landingFrom = {}; // where visits began: utm_<source>, a referring site, or direct
 const goFrom = {}; // where /go links opened outside our pages came from
+// src tags on links we publish outside our pages: llms.txt (build-llms-txt.ts),
+// the AI quotes API (api/ai), the browser extension. Every other src tag is
+// printed on one of our pages.
+const PUBLISHED_SRC = new Set(["llms", "ai_api", "extension"]);
+const originKind = (from) =>
+  from === "none" ? "no referrer"
+    : from.startsWith("utm_") ? "link's utm_source"
+    : PUBLISHED_SRC.has(from) ? "link we publish"
+    : /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(from) ? "referring site"
+    : "our page's link address, no click stamp";
 for (const [i, { date, fields }] of byDay.entries()) {
   const day = { date, ...blank() };
   for (const [key, n] of Object.entries(fields)) {
@@ -70,7 +89,7 @@ for (const [i, { date, fields }] of byDay.entries()) {
     if (rest[0] === "src") landingFrom[rest[1]] = (landingFrom[rest[1]] || 0) + n;
     const outsideFrom = rest[0] === "held" ? rest[2] : rest[0] === "fwd" && rest[1] === "direct" ? rest[3] : null;
     if (outsideFrom) {
-      goFrom[outsideFrom] ??= { from: outsideFrom, forwarded: 0, held_on_review: 0 };
+      goFrom[outsideFrom] ??= { from: outsideFrom, kind: originKind(outsideFrom), forwarded: 0, held_on_review: 0 };
       goFrom[outsideFrom][rest[0] === "held" ? "held_on_review" : "forwarded"] += n;
     }
     country[cc] ??= { country: cc, ...blank() };
@@ -117,7 +136,8 @@ console.log(`\nBY PROVIDER, last ${days} days`);
 console.table(Object.values(provider).sort((a, b) => b.clicks + b.fwd_direct - (a.clicks + a.fwd_direct)).map((r) => ({ provider: r.provider, review_engaged_on_site: r.review_on, review_engaged_elsewhere: r.review_ext, ...partnerCols(r) })));
 console.log(`\nWHERE VISITS BEGAN, last ${days} days (landings; utm_ = the link's utm_source; direct = no referrer: apps, AI chat apps, bookmarks, typed)`);
 console.table(Object.entries(landingFrom).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([from, landings]) => ({ from, landings })));
-console.log(`\nWHERE /go LINKS FROM OUTSIDE CAME FROM, last ${days} days (our src tag, else the link's utm_source, else the referring site; none = no referrer sent)`);
+console.log(`\nWHERE /go LINKS FROM OUTSIDE CAME FROM, last ${days} days (the link's src tag, else its utm_source, else the referring site; none = no referrer sent)`);
 console.table(Object.values(goFrom).sort((a, b) => b.forwarded + b.held_on_review - (a.forwarded + a.held_on_review)).slice(0, 30));
 console.log("\nTOTAL", { ...funnelCols(sum), ...partnerCols(sum) });
 console.log("\nour_clicks: Send clicks on our pages (any device; not the click token). go_links_from_outside: /go links opened outside our pages (AI answers, apps, shared links; how each visitor got the link is not known) — forwarded at once for TapTap and a direct sponsor, held on the review page for the rest. plain_site_not_counted: a Continue without the pressed mark, sent to the provider's plain site, never to a partner link. Only self-identifying crawler user agents are left out.");
+console.log("\nkind \"our page's link address, no click stamp\": the link carries a src tag we print on one of our pages, but the hit had no click stamp — the address was opened directly, or tapped before the page's script ran. Our links send no referrer, so only Vercel's request logs (country, browser, time; one day kept) can tell which.");

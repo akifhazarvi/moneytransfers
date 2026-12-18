@@ -799,19 +799,27 @@ visitors who allow analytics (see *Consent*).
   click event from 2026-12-12 to 12-17 was "Unassigned" (23 of 23). "Direct"
   (82% of GA4 sessions, Nov 20–Dec 17) means no referrer was sent — apps, AI
   chat apps, bookmarks, typed links — so links we publish always carry `src`
-  (llms, ai_api, extension …).
+  (llms, ai_api, extension …). An outside hit whose origin is a src tag we
+  print on our own pages (`partner_page-end:swift-codes/hong-kong`) is our
+  link's address requested without a click stamp: opened directly, or tapped
+  before the page's script ran. Our links send no referrer, so only Vercel's
+  request logs (`vercel logs requests`, one day kept) tell which; 2026-12-18:
+  nine such /go/wise hits came from China in 12 seconds while nobody in China
+  had loaded that page. The report's `kind` column names these.
 - **`genuine_click` is the click token; `onsite_click` is the click.** The
   token is fetched on pointerdown and misses most phone taps; `onsite_click`
   (click_id present, not a Continue) does not. Read on-site clicks from
-  `onsite_click` (needs registering as a custom dimension) or the ledger.
-- **GA4 Admin state, 2026-12-18** (read via Composio, which cannot write):
-  "Page changes based on browser history events" is ON — a live check counted
-  two page_views per soft navigation — and must be turned OFF; event retention
-  is 2 months; key events are purchase, provider_clicked, compare_search,
-  quotes_viewed (not the set below); `outcome` reports from 2026-12-12 only.
+  `onsite_click` (a custom dimension since 2026-12-18) or the ledger.
+- **GA4 Admin state, 2026-12-18** (read via Composio, which cannot write;
+  the owner changed it in the GA4 UI the same day): "Page changes based on
+  browser history events" OFF (it was ON, and a live check counted two
+  page_views per soft navigation); event retention 14 months (it was 2, so
+  older data kept disappearing); key events are purchase, provider_clicked,
+  compare_search, quotes_viewed (not the set below); `outcome` reports from
+  2026-12-12 only, `onsite_click` and `referer_host` from 2026-12-18.
   Registered dimensions: provider, traffic_source, corridor, is_bot, click_id,
   id_source, cta_source, genuine_click, placement, platform, ext_browser,
-  ext_version, outcome, metric_rating, metric_name.
+  ext_version, outcome, metric_rating, metric_name, onsite_click, referer_host.
 - **Soft-navigation page views come only from `GA4PageviewTracker`**, keyed on
   the pathname (a query-only change is a page rewriting its own URL, e.g.
   /compare). Enhanced measurement "Page changes based on browser history
