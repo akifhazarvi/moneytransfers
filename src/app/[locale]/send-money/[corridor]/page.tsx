@@ -44,6 +44,7 @@ import CircleFlag from "@/components/CircleFlag";
 import {
   providers,
   getProviderName,
+  HIDDEN_PROVIDER_SLUGS,
   getExchangeRate,
   currencies,
   popularCorridors,
@@ -1380,9 +1381,15 @@ export default async function CorridorPage({ params }: Props) {
   // "Who is usually cheapest here" takes "today" from this page's ranking, not
   // from the history's last day: the stored sentence named LemFi as today's
   // best on /send-money/canada-to-nigeria while the list ranked Remitly first
-  // (2026-12-18).
+  // (2026-12-18). It names only providers this page lists: suspended InstaReM
+  // opened it on 26 corridors (withTodayTop).
   const consistency = rateInsight?.providerConsistency
-    ? withTodayTop(rateInsight.providerConsistency, best?.providerSlug ?? null, getProviderName)
+    ? withTodayTop(
+        rateInsight.providerConsistency,
+        best?.providerSlug ?? null,
+        getProviderName,
+        (s) => !HIDDEN_PROVIDER_SLUGS.has(s),
+      )
     : null;
 
   // Build a badge lookup for quick access per provider in the quote table

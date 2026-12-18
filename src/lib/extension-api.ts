@@ -10,7 +10,7 @@ import { unrankedLabel } from "@/lib/unranked-quotes";
 import { MIN_PROVIDERS_FOR_SUPERLATIVE_TITLE } from "@/lib/corridor-title-claims";
 import { getMidMarketDay, getMidMarketHistory, getRateInsight } from "@/lib/rate-history";
 import { getLiveActivity, type LiveActivity } from "@/lib/live-activity";
-import { getProviderName, providers } from "@/data/providers";
+import { getProviderName, providers, HIDDEN_PROVIDER_SLUGS } from "@/data/providers";
 import { getPromo } from "@/data/promos";
 import xeRatesData from "@/data/scraped/xe-midmarket-rates.json";
 
@@ -321,7 +321,10 @@ export function buildExtensionHistory(from: string, to: string): ExtHistory {
   const insight = getRateInsight(from, to);
   const score = insight?.sendScore ?? null;
   const consistency = insight?.providerConsistency ?? null;
-  const leader = consistency?.leaders[0];
+  // Never a provider the site no longer lists (suspended InstaReM topped 42
+  // routes' records); the next one's count is still a true record. Same rule
+  // as {{CORRIDOR_LEADER}} (build-corridor-leaders.ts) and the corridor page.
+  const leader = consistency?.leaders.find((l) => !HIDDEN_PROVIDER_SLUGS.has(l.providerSlug) && l.wins > 0);
   return {
     from,
     to,
