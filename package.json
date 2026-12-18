@@ -67,6 +67,7 @@
     "build:llms": "npx tsx scripts/build-llms-txt.ts",
     "waitlist:export": "node --env-file=.env.local scripts/export-waitlist.mjs",
     "api:usage": "node --env-file=.env.local scripts/report-api-usage.mjs",
+    "report:sponsors": "node --env-file=.env.local scripts/report-sponsors.mjs",
     "api:limit": "node --env-file=.env.local scripts/api-key-limit.mjs",
     "test:api": "npx tsx --test scripts/public-api.test.ts",
     "check:sources": "npx tsx scripts/check-sources.ts",

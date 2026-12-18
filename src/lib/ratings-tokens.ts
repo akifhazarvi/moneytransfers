@@ -35,6 +35,7 @@ import { getRateInsight } from "@/lib/rate-history";
 import { getBankAggregateStats, getBankCorridorQuotes } from "@/lib/bank-comparisons";
 import { renderSpeedTokens } from "@/lib/delivery-speed";
 import { unrankedLabel } from "@/lib/unranked-quotes";
+import { activeSponsorship } from "@/data/sponsorships";
 
 export interface StoreRating {
   score: number | null;
@@ -928,6 +929,29 @@ function linkifyTableProviders(html: string): string {
   });
 }
 
+/**
+ * NOTE: the disclosure an editorial section about a paying sponsor carries
+ * (the FTC asks for it beside the claim, not only in a footer). OFFER: the
+ * sponsor's own offer in its words, with its conditions and a link to its
+ * terms through /go (counted under the offer's creative). The offer is never
+ * our price: comparisons keep the standard fee, and the copy says so.
+ */
+export function renderSponsorToken(kind: "OFFER" | "NOTE", slug: string): string {
+  const sp = activeSponsorship(slug);
+  if (!sp) return "";
+  if (kind === "NOTE") {
+    // Short on purpose: it repeats on every page that writes about the sponsor (rule 3).
+    return `<p class="blog-footnote"><strong>Disclosure:</strong> ${sp.name} pays us for \u201cSponsored\u201d placements until ${longDate(sp.end)}. It has no say in this section or in the order of any comparison (<a href="/how-we-review">how we review</a>).</p>`;
+  }
+  const o = sp.offer;
+  if (!o) return "";
+  const href = getGoUrl(slug, { clickref: "guide_offer", ad: o.ad, page: o.page });
+  // conditions open with "<Name>'s offer, for …", which the lead already says.
+  const terms = o.conditions.replace(`${sp.name}'s offer, for`, "For");
+  const where = o.countries.map((c) => ({ US: "the US", CA: "Canada" } as Record<string, string>)[c] ?? c).join(" or ");
+  return `<p><strong>First transfer from ${where}:</strong> ${sp.name}'s offer is a ${o.text}. ${terms} <a href="${href}" target="_blank" rel="nofollow sponsored noopener">Offer terms</a> (checked ${longDate(o.verified)}). Our comparisons price its standard fee.</p>`;
+}
+
 export function renderDataTokens(html: string): string {
   let out = html;
 
@@ -1424,6 +1448,14 @@ export function renderDataTokens(html: string): string {
 
   // Delivery speed: archived promises and our timed test transfers (delivery-speed.ts).
   out = renderSpeedTokens(out);
+
+  // {{SPONSOR_OFFER:western-union}}, {{SPONSOR_NOTE:western-union}}: a paying
+  // sponsor's own offer and our disclosure, read from sponsorships.ts, so a
+  // guide never prints an offer past its term or a disclosure for a sponsor
+  // that has stopped paying. Both render nothing outside the term.
+  out = out.replace(/\{\{SPONSOR_(OFFER|NOTE):([a-z0-9-]+)\}\}/g, (_m, kind: string, slug: string) =>
+    renderSponsorToken(kind as "OFFER" | "NOTE", slug),
+  );
 
   if (out.includes("{{")) out = renderQuoteTokens(out);
   if (out.includes(UNPRICED)) out = dropUnpricedClaims(out);

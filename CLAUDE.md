@@ -62,6 +62,7 @@ npm run check:rankings   # ranked providers exist in our data; no uncomputed "N/
 npm run check:weight     # heaviest prerendered pages; fails above 2 MB
 npm run check:bundle     # heaviest CLIENT JS per page; catches a dataset bundled into a client chunk
 npm run build:llms       # regenerate llms.txt + llms-full.txt (also runs in prebuild)
+npm run report:sponsors  # Western Union at Impact: counted clicks by day/ad/country, our click ids (IMPACT_* in .env.local)
 ```
 
 ## Strict rules — these apply to every page, and most fail the build
@@ -672,7 +673,11 @@ content page for those visitors that carries no sponsored card) and, with `direc
 but a self-declared crawler, and every Continue, goes straight to its Impact
 link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
 redirect"; a tap faster than the click-token fetch, most phone taps, had
-stopped on this review page: 14 of 24 WU hits in the first 3 hours). Each
+stopped on this review page: 14 of 24 WU hits in the first 3 hours), except
+a tokenless hit that came neither from one of our pages (`isOwnReferer`) nor
+from the sponsor's `countries`: it sees the review page first, whose Continue
+still goes through Impact (day 1: most WU clicks at Impact were bare hits from
+VE, UZ, PK, JO… some in same-second pairs, which WU can never pay for). Each
 click names its Impact creative (`/go?ad=`, `NETWORK_ADS` in affiliate.ts);
 each placement fires Impact's view pixel once on screen (`SponsorImpression`),
 from westernunionfinancial.sjv.io, not imp.pxf.io (EasyPrivacy blocks
@@ -1028,7 +1033,14 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   one-line "suspended its service" note on every guide that still names it), and
   decide whether it returns to /guides/best-apps-to-send-money-abroad-2027,
   /guides/how-to-choose-the-right-money-transfer-app (taken out 2026-12-13) and
-  the five headings retitled "Suspended in December 2026" the same day.
+  the six guide slots that said "Suspended in December 2026". Owner, 2026-12-18:
+  those slots went to Western Union (best-money-transfer-apps, wire-transfer-guide,
+  the USA→India and expat app lists, both India guides; InstaPoints left the
+  promo guide). The sections use data tokens, cite WU's own site for its reach,
+  and carry `{{SPONSOR_NOTE:western-union}}` (the disclosure; empty once the
+  term ends). `{{SPONSOR_OFFER:…}}` prints the offer, never on a route where WU's
+  quoted fee is already $0. Instarem returning does not undo them: weigh it as a
+  new entry.
 - **Playwright** (`scrape-browsers.yml`, daily): `scrape-monito` (4 shards),
   `scrape-xoom`, `scrape-ria` (browser auth, then API); `scrape-reviews` +
   `scrape-app-ratings` in `scrape-reviews.yml`

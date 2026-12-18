@@ -11,6 +11,7 @@ import { MEASURED_MARKUPS, REMITTANCE_INDEX } from "@/lib/remittance-cost-index"
 import { THIRD_PARTY_FACTS } from "@/data/cited-facts";
 import { clientIp, createRateLimiter } from "@/lib/rate-limit";
 import { authorize } from "@/lib/public-api";
+import { offerFor } from "@/lib/extension-api";
 
 const SITE = "https://sendmoneycompare.com";
 
@@ -165,6 +166,11 @@ export async function GET(request: Request) {
         ranked: !q.isIndicative,
         reviewUrl: reviewUrl(q.providerSlug),
         sendUrl: `${SITE}/go/${q.providerSlug}?from=${from}&to=${to}&amount=${amount}&src=ai_api`,
+        // Added 2026-12-18. The provider's own new-customer offer for this
+        // sending currency, in its words, with the day we last checked it on
+        // its site; null when it has none we have checked. Never in the
+        // price: fee, rate and receiveAmount are the standard quote.
+        offer: offerFor(q.providerSlug, from),
       })),
       // A comparison that renders for any pair; a /send-money/<a>-to-<b> slug may not exist.
       compareUrl: SITE + compareHashHref(from, to, amount),

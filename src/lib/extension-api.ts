@@ -236,7 +236,8 @@ const VALID_UNTIL = /(?:valid )?until ([A-Z][a-z]+ \d{1,2}, \d{4})/i;
  */
 const OFFER_MAX_AGE_DAYS = 183;
 
-function offerFor(slug: string, from: string): ExtOffer | null {
+/** Also read by /api/ai, so an assistant sees the offer the extension shows. */
+export function offerFor(slug: string, from: string): ExtOffer | null {
   const promo = getPromo(slug);
   if (!promo?.signUpOffer || !promo.signUpBadge) return null;
   if (promo.offerSendCurrencies && !promo.offerSendCurrencies.includes(from)) return null;

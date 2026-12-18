@@ -48,6 +48,17 @@
  * sponsor is counted in its network (Impact for Western Union). The click
  * token only told a fast tap from a crawler, and a tap faster than the token
  * fetch, most taps on a phone, used to land on the review page instead.
+ *
+ * Except a click the sponsor can never pay for (2026-12-18, day-1 readout):
+ * Western Union pays per new customer in the US and Canada, and after its
+ * first hours most of its Impact clicks were bare /go hits from Venezuela,
+ * Uzbekistan, Pakistan and the like, some in same-second pairs with one UA,
+ * while real US and Canadian clicks were near zero. A tokenless hit that
+ * came neither from one of our pages (same-site Referer) nor from the
+ * sponsor's `countries` gets the review page first, whose Continue still
+ * goes through the sponsor's link. A visitor in its countries, an on-site
+ * click, and a hit with no country header (local, or a header Vercel did not
+ * set) forward as before. TapTap is untouched: it pays in far more countries.
  */
 import type { TokenStatus } from "@/lib/click-token";
 import { activeSponsorship } from "@/data/sponsorships";
@@ -84,9 +95,14 @@ export function decideRedirect(input: {
   confirmed?: boolean;
   /** UTC day for sponsorship windows (YYYY-MM-DD); defaults to today. */
   day?: string;
+  /** Visitor country (ISO 3166-1 alpha-2, Vercel's x-vercel-ip-country). */
+  country?: string | null;
+  /** The Referer is one of our own pages (`isOwnReferer`). */
+  sameSite?: boolean;
 }): { outcome: RedirectOutcome; genuineClick: boolean; gated: boolean; untracked: boolean } {
   const genuineClick = input.tokenStatus === "valid";
-  const directSponsor = !!activeSponsorship(input.provider, input.day)?.direct;
+  const sponsorship = activeSponsorship(input.provider, input.day);
+  const directSponsor = !!sponsorship?.direct;
 
   if (input.continued) {
     // A running direct sponsor's Continue always goes through its network
@@ -105,7 +121,22 @@ export function decideRedirect(input: {
   // two populations apart in reporting.
   if (genuineClick) return { outcome: "redirect", genuineClick: true, gated: false, untracked: false };
   if (input.isBot) return { outcome: "not_forwarded", genuineClick: false, gated: true, untracked: false };
+  if (directSponsor && !DIRECT_PROVIDERS.has(input.provider) && !input.sameSite && input.country) {
+    const inMarket = sponsorship!.countries.includes(input.country.toUpperCase());
+    if (!inMarket) return { outcome: "interstitial", genuineClick: false, gated: true, untracked: false };
+  }
   return { outcome: "redirect", genuineClick: false, gated: false, untracked: false };
+}
+
+/** A Referer from one of our own pages (www or apex). Anything unparseable is not. */
+export function isOwnReferer(referer: string | null | undefined): boolean {
+  if (!referer) return false;
+  try {
+    const host = new URL(referer).hostname.toLowerCase();
+    return host === "sendmoneycompare.com" || host.endsWith(".sendmoneycompare.com");
+  } catch {
+    return false;
+  }
 }
 
 /**

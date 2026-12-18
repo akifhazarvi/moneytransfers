@@ -6,7 +6,7 @@ import { clientIdFromCookie } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
 import { classifyTrafficSource } from "@/lib/traffic-source";
 import { verifyClickToken } from "@/lib/click-token";
-import { decideRedirect, reviewPath } from "@/lib/redirect-decision";
+import { decideRedirect, isOwnReferer, reviewPath } from "@/lib/redirect-decision";
 
 export async function GET(
   request: Request,
@@ -77,7 +77,7 @@ export async function GET(
   const continued = searchParams.get("continue") === "1";
   // `h=1` is ReviewContinue's mark that a person pressed Continue; without it
   // or a valid token, a continue forwards to the plain site (redirect-decision.ts).
-  const decision = decideRedirect({ provider, tokenStatus, isBot: trafficSource.isBot, continued, confirmed: searchParams.get("h") === "1" });
+  const decision = decideRedirect({ provider, tokenStatus, isBot: trafficSource.isBot, continued, confirmed: searchParams.get("h") === "1", country: geo.country, sameSite: isOwnReferer(referer) });
   const outcome = decision.outcome;
   // Reported apart from "redirect", so unconfirmed continues never read as clicks.
   const reportedOutcome = decision.untracked ? "redirect_untracked" : outcome;

@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { getGoUrl, getAffiliateUrl, trackedProviderHref, untrackedProviderUrl } from "../src/lib/affiliate";
-import { decideRedirect, reviewPath } from "../src/lib/redirect-decision";
-import { activeSponsorship, routeSponsorship, routeTier, sponsorOffer } from "../src/data/sponsorships";
+import { decideRedirect, isOwnReferer, reviewPath } from "../src/lib/redirect-decision";
+import { activeSponsorship, geoSponsorship, qualifyingSponsorRow, routeSponsorship, routeTier, sponsorOffer } from "../src/data/sponsorships";
 
 // Run: npx tsx --test scripts/sponsorship.test.ts
 
@@ -157,4 +157,57 @@ test("Western Union's $0 first-transfer offer prints only for US senders, counte
   // The terms link lands on the page that states the offer.
   assert.equal(getGoUrl("western-union", { clickref: "sponsor_western-union:bar:us:terms", ad: "3957404", page: "/us/en/home.html" }), "/go/western-union?src=sponsor_western-union%3Abar%3Aus%3Aterms&ad=3957404&page=%2Fus%2Fen%2Fhome.html");
   assert.equal(new URL(getAffiliateUrl("western-union", { page: "/us/en/home.html", ad: "3957404" })).searchParams.get("u"), "https://www.westernunion.com/us/en/home.html");
+});
+
+test("a bare hit from outside the sponsor's countries sees the review page first; its Continue still goes through the network", () => {
+  const hit = (country: string | undefined, extra: Partial<Parameters<typeof decideRedirect>[0]> = {}) =>
+    decideRedirect({ provider: "western-union", tokenStatus: "absent", isBot: false, day: IN_TERM, country, ...extra });
+  // Day 1: Impact's clicks were mostly bare hits from VE, UZ, PK, JO... that WU can never pay for.
+  assert.deepEqual(hit("VE"), { outcome: "interstitial", genuineClick: false, gated: true, untracked: false });
+  assert.equal(hit("PK").outcome, "interstitial");
+  // Readers in its countries, on-site clicks, and hits with no country header forward as before.
+  assert.equal(hit("US").outcome, "redirect");
+  assert.equal(hit("ca").outcome, "redirect");
+  assert.equal(hit(undefined).outcome, "redirect");
+  assert.equal(hit("VE", { sameSite: true }).outcome, "redirect");
+  assert.equal(hit("VE", { tokenStatus: "valid" }).outcome, "redirect");
+  // Continue from the review page is a person's second click: through Impact, never the plain site.
+  assert.deepEqual(hit("VE", { continued: true }), { outcome: "redirect", genuineClick: false, gated: false, untracked: false });
+  // A declared crawler is still held, wherever it is.
+  assert.equal(hit("US", { isBot: true }).outcome, "not_forwarded");
+  // TapTap pays far beyond the US and Canada: untouched.
+  assert.equal(decideRedirect({ provider: "taptap-send", tokenStatus: "absent", isBot: false, day: IN_TERM, country: "VE" }).outcome, "redirect");
+  // Outside the term Western Union is an ordinary provider again.
+  assert.equal(hit("US", { day: AFTER }).outcome, "interstitial");
+
+  assert.equal(isOwnReferer("https://sendmoneycompare.com/send-money/usa-to-india"), true);
+  assert.equal(isOwnReferer("https://www.sendmoneycompare.com/"), true);
+  assert.equal(isOwnReferer("https://sendmoneycompare.com.evil.example/"), false);
+  assert.equal(isOwnReferer("https://chatgpt.com/"), false);
+  assert.equal(isOwnReferer(""), false);
+  assert.equal(isOwnReferer("not a url"), false);
+});
+
+test("TapTap keeps what it earns: the sponsor only takes paid slots on its own routes and countries", () => {
+  // Off the sponsor's currencies and countries, TapTap's paid card and bar stay.
+  assert.equal(routeSponsorship("GBP", "INR", IN_TERM), undefined);
+  assert.equal(routeSponsorship("EUR", "NGN", IN_TERM), undefined);
+  assert.equal(geoSponsorship("GB", IN_TERM), undefined);
+  assert.equal(geoSponsorship("PK", IN_TERM), undefined);
+  assert.equal(routeSponsorship("USD", "INR", IN_TERM)?.provider, "western-union");
+  assert.equal(geoSponsorship("US", IN_TERM)?.provider, "western-union");
+  // When TapTap tops the list, it keeps row 1; WU's card sits beside it and reorders nothing.
+  const rows = [
+    { providerSlug: "taptap-send", receiveAmount: 92128 },
+    { providerSlug: "paysend", receiveAmount: 92050 },
+    { providerSlug: "western-union", receiveAmount: 91823 },
+  ];
+  const before = JSON.stringify(rows);
+  assert.equal(qualifyingSponsorRow(rows, "western-union")?.providerSlug, "western-union");
+  assert.equal(JSON.stringify(rows), before);
+  // The sponsor at the top gets no card (it would repeat row 1); far below the top, none either.
+  assert.equal(qualifyingSponsorRow([{ providerSlug: "western-union", receiveAmount: 100 }, { providerSlug: "taptap-send", receiveAmount: 99 }], "western-union"), undefined);
+  assert.equal(qualifyingSponsorRow([{ providerSlug: "taptap-send", receiveAmount: 100 }, { providerSlug: "western-union", receiveAmount: 94 }], "western-union"), undefined);
+  // An unranked or fee-unknown sponsor row never qualifies.
+  assert.equal(qualifyingSponsorRow([{ providerSlug: "taptap-send", receiveAmount: 100 }, { providerSlug: "western-union", receiveAmount: 99, feeUnknown: true }], "western-union"), undefined);
 });
