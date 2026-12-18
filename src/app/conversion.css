@@ -237,6 +237,7 @@
 .sponsor-bar-slot { height: 0; overflow: hidden; }
 html[data-geo="US"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="US"],
 html[data-geo="CA"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="CA"] { height: 48px; }
+html:not([data-sbar-off]) .sponsor-bar-slot[data-everywhere] { height: 48px; }
 .sponsor-bar { height: 48px; background: var(--sp-bg); color: var(--sp-fg); border-bottom: 1px solid rgba(0, 0, 0, .12); }
 .sponsor-bar-inner { max-width: 1200px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 10px; min-width: 0; }
 .sponsor-bar-logo { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--sp-btn); flex-shrink: 0; }

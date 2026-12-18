@@ -107,6 +107,13 @@ export interface Sponsorship {
    * those pages then carry no other sponsor card, TapTap's included.
    */
   featured?: { amount: number };
+  /**
+   * Placements shown to every visitor in every country, not only to those in
+   * `countries`: the bar under the header, the video. The route-less card that
+   * replaces TapTap's on hubs (SponsorGeoSwap) still follows `countries`, and
+   * the offer still follows its own `offer.countries`.
+   */
+  everywhere?: readonly ("bar" | "video")[];
 }
 
 export const SPONSORSHIPS: readonly Sponsorship[] = [
@@ -129,6 +136,10 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
     // profile in our company reviews, and exposure on its priority routes;
     // "all of these need to be global visible for all regions and countries".
     featured: { amount: 1000 },
+    // Owner 2026-12-18, the evening it launched: "make the bar and video
+    // global too". Its Impact program still pays only on new customers in the
+    // US and Canada; elsewhere these placements are exposure, not commission.
+    everywhere: ["bar", "video"],
     // Impact's snippet calls imp.pxf.io, which only redirects here, and
     // EasyPrivacy blocks pxf.io images (uBlock's default lists): the program's
     // own domain is not blocked. Its browser-sync hop (ojrq.net) is in
@@ -239,7 +250,24 @@ export function sponsorRowWithinGap<T extends RankedRow>(rows: readonly T[], pro
   return (1 - row.receiveAmount / top) * 100 <= MAX_SPONSOR_GAP_PCT ? row : undefined;
 }
 
-/** The sponsorship shown to a visitor from `country` on pages that price no route, and in the bar. */
+/** The sponsorship whose bar runs for a visitor from `country` (any country, with `everywhere` "bar"). */
+export function barSponsorship(country: string | null | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
+  const c = country?.toUpperCase();
+  return SPONSORSHIPS.find((s) => isActive(s, day) && s.bar && (s.everywhere?.includes("bar") || (!!c && s.countries.includes(c))));
+}
+
+/** The sponsorship whose video runs for a visitor from `country` (any country, with `everywhere` "video"). */
+export function videoSponsorship(country: string | null | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
+  const c = country?.toUpperCase();
+  return SPONSORSHIPS.find((s) => isActive(s, day) && !!s.video && (s.everywhere?.includes("video") || (!!c && s.countries.includes(c))));
+}
+
+/** True while a running sponsorship shows `placement` to every visitor: the layout holds the bar's space for everyone. */
+export function runsEverywhere(placement: "bar" | "video", day: string = sponsorshipDay()): boolean {
+  return SPONSORSHIPS.some((s) => isActive(s, day) && !!s.everywhere?.includes(placement) && (placement === "bar" ? s.bar : !!s.video));
+}
+
+/** The sponsorship shown to a visitor from `country` on pages that price no route. The bar: barSponsorship(). */
 export function geoSponsorship(country: string | null | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
   if (!country) return undefined;
   const c = country.toUpperCase();

@@ -672,10 +672,14 @@ routes, visitors in the US and Canada, 2026-12-18 → 2027-03-31, owner
 colours (client-only `SponsorCard`: a card under the corridor hero's
 top-ranked card (the corridor page's only one), a card beside each comparison
 on /send-money, home and in guides whose table prices a covered route, a `SponsoredTag` and accent on its own row, its
-own review, compare and /go review pages; for visitors in its `countries`, a
-`SponsorBar` under the header on every page and `SponsorGeoSwap` in route-less
-paid slots; `SponsorVideo`, its Impact video ad, at the end of every third
-content page for those visitors that carries no sponsored card) and, with `direct`, every hit on its /go link
+own review, compare and /go review pages; `SponsorFeature` (`featured`, owner
+2026-12-18: WU's three deliverables) with its quotes on its priority routes in
+the home hero, atop /companies and on its own review, for every visitor; for
+every visitor too (`everywhere`, same evening: "make the bar and video global
+too") a `SponsorBar` under the header on every page and `SponsorVideo`, its
+Impact video ad, at the end of every third content page that carries no
+sponsored card; for visitors in its `countries` only, `SponsorGeoSwap` in
+route-less paid slots and the US offer) and, with `direct`, every hit on its /go link
 but a self-declared crawler, and every Continue, goes straight to its Impact
 link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
 redirect"; a tap faster than the click-token fetch, most phone taps, had

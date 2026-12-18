@@ -23,8 +23,9 @@ test("Western Union goes through its Impact link and lands on the sender's own c
     ["GBP", "INR", "https://www.westernunion.com/gb/en/home.html"],
     // A sender without a verified Western Union site: the geo-redirecting root.
     ["EUR", "INR", "https://www.westernunion.com/"],
-    // No route at all: Impact's own landing.
-    [undefined, undefined, null],
+    // No route at all (the bar and video for a reader whose country has no
+    // mapped currency, the featured unit's main button): the root too.
+    [undefined, undefined, "https://www.westernunion.com/"],
   ];
   for (const [from, to, landing] of cases) {
     const url = new URL(getAffiliateUrl("western-union", {
@@ -228,4 +229,24 @@ test("the featured unit runs for every visitor during the term, on Western Union
   assert.equal(sponsorRowWithinGap([{ providerSlug: wu, receiveAmount: 100, isIndicative: true }, { providerSlug: "xe", receiveAmount: 90 }], wu), undefined);
   const { priorityRoutesText } = await import("../src/lib/sponsor-feature");
   assert.equal(priorityRoutesText(featuredSponsorship(IN_TERM)!), "from the US to India, Mexico, Guatemala and the Philippines");
+});
+
+test("the bar and the video run for every visitor; the route-less card swap and the offer keep their countries", async () => {
+  const { barSponsorship, videoSponsorship, runsEverywhere } = await import("../src/data/sponsorships");
+  for (const country of ["US", "CA", "GB", "PK", "IN", "DE", null]) {
+    assert.equal(barSponsorship(country, IN_TERM)?.provider, "western-union", `bar for ${country}`);
+    assert.equal(videoSponsorship(country, IN_TERM)?.provider, "western-union", `video for ${country}`);
+  }
+  assert.equal(barSponsorship("GB", AFTER), undefined);
+  assert.equal(videoSponsorship("GB", BEFORE), undefined);
+  assert.equal(runsEverywhere("bar", IN_TERM), true);
+  assert.equal(runsEverywhere("video", AFTER), false);
+  // SponsorGeoSwap (TapTap's route-less card replaced) stays with the sponsor's countries.
+  assert.equal(geoSponsorship("GB", IN_TERM), undefined);
+  assert.equal(geoSponsorship("US", IN_TERM)?.provider, "western-union");
+  // The US offer stays with US visitors, whoever else sees the bar.
+  const wu = barSponsorship("GB", IN_TERM)!;
+  assert.equal(sponsorOffer(wu, null, "GB"), undefined);
+  assert.equal(sponsorOffer(wu, null, "PK"), undefined);
+  assert.ok(sponsorOffer(wu, null, "US"));
 });

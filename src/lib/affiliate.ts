@@ -660,7 +660,9 @@ function buildWesternUnionDeepLink(params: AffiliateParams): string {
   if (!market) {
     // No sender currency, or one without a Western Union site we verified:
     // the root, which Western Union sends on to the reader's own country.
-    if (from) u.searchParams.set("u", "https://www.westernunion.com/");
+    // Without `u` Impact lands on the US home page, which is wrong for the
+    // readers outside the US who see the bar and video since 2026-12-18.
+    u.searchParams.set("u", "https://www.westernunion.com/");
     return u.toString();
   }
   const dest = to ? WU_DESTINATIONS[to] : undefined;

@@ -10,7 +10,8 @@ import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { cookieCountry } from "@/lib/consent";
-import { COUNTRY_SEND_CURRENCY, geoSponsorship, sponsorOffer, type Sponsorship } from "@/data/sponsorships";
+import { COUNTRY_SEND_CURRENCY, sponsorOffer, videoSponsorship, type Sponsorship } from "@/data/sponsorships";
+import { COUNTRY_TO_CURRENCY } from "@/data/geo-corridors";
 import { useFeeFreeOnPage } from "@/components/useFeeFreeOnPage";
 
 // Pages that already carry the sponsor's cards, money paths and legal pages.
@@ -22,7 +23,9 @@ const OFF_KEY = "smc_svid";
 /**
  * The sponsor's video creative (owner, 2026-12-18: "run this sometimes on
  * different pages as a Western Union ad"): at the end of a content page, for
- * visitors in the sponsor's countries, on every third eligible page they view.
+ * visitors in the sponsor's countries, or every visitor in every country when
+ * the sponsorship lists "video" in `everywhere` (owner, the same evening: "make
+ * the bar and video global too"), on every third eligible page they view.
  * × hides it for the visit.
  *
  * Never inserted while its place is on screen, so it cannot move what the
@@ -36,13 +39,13 @@ const OFF_KEY = "smc_svid";
 export default function SponsorVideo() {
   const pathname = usePathname();
   const anchor = useRef<HTMLDivElement>(null);
-  const [shown, setShown] = useState<{ path: string; sponsorship: Sponsorship; country: string } | null>(null);
+  const [shown, setShown] = useState<{ path: string; sponsorship: Sponsorship; country: string | null } | null>(null);
 
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       const country = cookieCountry(document.cookie);
-      const sponsorship = geoSponsorship(country);
-      if (!country || !sponsorship?.video || EXCLUDED.test(pathname)) return setShown(null);
+      const sponsorship = videoSponsorship(country);
+      if (!sponsorship?.video || EXCLUDED.test(pathname)) return setShown(null);
       let due = false;
       try {
         if (sessionStorage.getItem(OFF_KEY) === "0") return setShown(null);
@@ -76,10 +79,12 @@ export default function SponsorVideo() {
     <div ref={anchor} className="max-w-[1200px] mx-auto px-4 sm:px-6">
       {live && video && (() => {
         const { provider, name, brand } = live.sponsorship;
-        const from = COUNTRY_SEND_CURRENCY[live.country];
-        const source = `sponsor_${provider}:video:${live.country.toLowerCase()}`;
+        // The visitor's own sending currency picks the sponsor's site for their
+        // country, as in SponsorBar; the offer follows the visitor's country.
+        const from = live.country ? COUNTRY_SEND_CURRENCY[live.country] ?? COUNTRY_TO_CURRENCY[live.country] : undefined;
+        const source = `sponsor_${provider}:video:${(live.country ?? "xx").toLowerCase()}`;
         const href = getGoUrl(provider, { ...(from ? { sourceCurrency: from } : {}), clickref: source, ad: video.ad });
-        const offer = sponsorOffer(live.sponsorship, from, null, feeFreeHere ? 0 : undefined);
+        const offer = sponsorOffer(live.sponsorship, null, live.country, feeFreeHere ? 0 : undefined);
         return (
           <aside
             className="sponsor-video sponsor-branded"

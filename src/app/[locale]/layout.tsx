@@ -22,7 +22,7 @@ import LiveActivity from "@/components/live-activity/LiveActivity";
 import OfflineNotice from "@/components/pwa/OfflineNotice";
 import SponsorBar from "@/components/SponsorBar";
 import SponsorVideo from "@/components/SponsorVideo";
-import { sponsoredCountries } from "@/data/sponsorships";
+import { runsEverywhere, sponsoredCountries } from "@/data/sponsorships";
 import SiteProviderCrossSell from "@/components/SiteProviderCrossSell";
 import { COVERAGE } from "@/lib/site-stats";
 import { seoDescription } from "@/lib/seo-title";
@@ -342,10 +342,11 @@ export default async function LocaleLayout({ children, params }: Props) {
           </a>
           <Header />
           {/* A running sponsorship's bar (src/components/SponsorBar.tsx): the slot
-              exists only during a term, and CSS gives it height only for the
-              sponsor's countries, from the first frame. */}
-          {sponsoredCountries(undefined, true) && (
-            <div className="sponsor-bar-slot" data-countries={sponsoredCountries(undefined, true)}>
+              exists only during a term, and CSS gives it height from the first
+              frame, for the sponsor's countries or, with data-everywhere, for
+              every visitor. */}
+          {(sponsoredCountries(undefined, true) || runsEverywhere("bar")) && (
+            <div className="sponsor-bar-slot" data-countries={sponsoredCountries(undefined, true) || undefined} data-everywhere={runsEverywhere("bar") ? "" : undefined}>
               <SponsorBar />
             </div>
           )}
@@ -353,7 +354,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <main id="main-content" className="min-h-screen pb-10">
             <ErrorBoundary>{children}</ErrorBoundary>
             <SiteProviderCrossSell />
-            {sponsoredCountries() && <SponsorVideo />}
+            {(sponsoredCountries() || runsEverywhere("video")) && <SponsorVideo />}
           </main>
           <div data-pwa-install-slot="article-end" className="min-h-px max-w-[1200px] mx-auto px-4 sm:px-6" />
           <Footer />
