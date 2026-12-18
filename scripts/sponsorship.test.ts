@@ -170,6 +170,8 @@ test("a bare hit from outside the sponsor's countries sees the review page first
   assert.equal(hit("ca").outcome, "redirect");
   assert.equal(hit(undefined).outcome, "redirect");
   assert.equal(hit("VE", { sameSite: true }).outcome, "redirect");
+  // Our Send buttons are rel="noreferrer": an on-site click is known by its click stamp, not a Referer.
+  assert.equal(hit("VE", { onSiteClick: true }).outcome, "redirect");
   assert.equal(hit("VE", { tokenStatus: "valid" }).outcome, "redirect");
   // Continue from the review page is a person's second click: through Impact, never the plain site.
   assert.deepEqual(hit("VE", { continued: true }), { outcome: "redirect", genuineClick: false, gated: false, untracked: false });

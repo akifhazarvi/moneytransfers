@@ -680,8 +680,10 @@ but a self-declared crawler, and every Continue, goes straight to its Impact
 link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
 redirect"; a tap faster than the click-token fetch, most phone taps, had
 stopped on this review page: 14 of 24 WU hits in the first 3 hours), except
-a tokenless hit that came neither from one of our pages (`isOwnReferer`) nor
-from the sponsor's `countries`: it sees the review page first, whose Continue
+a tokenless hit that came neither from one of our pages (its click stamp
+`click_id`, or `isOwnReferer`: Send buttons are `noreferrer`, so until the
+evening of 2026-12-18 a UK or Pakistani reader's tap on a WU button was held
+here) nor from the sponsor's `countries`: it sees the review page first, whose Continue
 still goes through Impact (day 1: most WU clicks at Impact were bare hits from
 VE, UZ, PK, JO… some in same-second pairs, which WU can never pay for). Each
 click names its Impact creative (`/go?ad=`, `NETWORK_ADS` in affiliate.ts);
@@ -809,7 +811,11 @@ visitors who allow analytics (see *Consent*).
 - **`genuine_click` is the click token; `onsite_click` is the click.** The
   token is fetched on pointerdown and misses most phone taps; `onsite_click`
   (click_id present, not a Continue) does not. Read on-site clicks from
-  `onsite_click` (a custom dimension since 2026-12-18) or the ledger.
+  `onsite_click` (a custom dimension since 2026-12-18) or the ledger. The
+  stamp is written on pointerdown and on the link's menu too, so "Open in new
+  tab", "Copy link" and a long press carry it (a menu fires no click).
+  A /go hit whose `src` is one of our page tags but has no stamp is that
+  link's address requested on its own (see `report:people`'s `kind`).
 - **GA4 Admin state, 2026-12-18** (read via Composio, which cannot write;
   the owner changed it in the GA4 UI the same day): "Page changes based on
   browser history events" OFF (it was ON, and a live check counted two

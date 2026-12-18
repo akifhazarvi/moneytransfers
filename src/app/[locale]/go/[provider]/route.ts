@@ -104,7 +104,12 @@ export async function GET(
   const continued = searchParams.get("continue") === "1";
   // `h=1` is ReviewContinue's mark that a person pressed Continue; without it
   // or a valid token, a continue forwards to the plain site (redirect-decision.ts).
-  const decision = decideRedirect({ provider, tokenStatus, isBot: trafficSource.isBot, continued, confirmed: searchParams.get("h") === "1", country: geo.country, sameSite: isOwnReferer(referer) });
+  // An on-site Send click: AiSourceInjector stamps click_id on every click on
+  // our pages, synchronously, while the click token (genuine_click) is fetched
+  // on pointerdown and misses most phone taps. A Continue is excluded: the
+  // injector stamps one on review pages reached from elsewhere too.
+  const onSiteClick = !continued && !!searchParams.get("click_id");
+  const decision = decideRedirect({ provider, tokenStatus, isBot: trafficSource.isBot, continued, confirmed: searchParams.get("h") === "1", country: geo.country, sameSite: isOwnReferer(referer), onSiteClick });
   // A continued review becomes a real, forwarded redirect. Everything else
   // follows the decision.
   const outcome = decision.outcome;
@@ -112,11 +117,6 @@ export async function GET(
   const reportedOutcome = decision.untracked ? "redirect_untracked" : outcome;
   const genuineClick = decision.genuineClick;
   const gated = decision.gated;
-  // An on-site Send click: AiSourceInjector stamps click_id on every click on
-  // our pages, synchronously, while the click token (genuine_click) is fetched
-  // on pointerdown and misses most phone taps. A Continue is excluded: the
-  // injector stamps one on review pages reached from elsewhere too.
-  const onSiteClick = !continued && !!searchParams.get("click_id");
 
   // The people ledger (src/lib/people-ledger.ts): every hit by country, no
   // consent needed, counted after the response so the redirect never waits.

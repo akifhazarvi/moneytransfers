@@ -58,6 +58,9 @@ export default function AiSourceInjector() {
     // without breaking the anchor's native open-in-new-tab / middle-click.
     const tokenCache = new Map<string, string>();
     const tokenInFlight = new Set<string>();
+    // The last link stamped before any click (pointerdown, or its menu): a
+    // menu's "Open in new tab" comes seconds later, after the token arrives.
+    let stampedEarly: { provider: string; anchor: HTMLAnchorElement } | null = null;
 
     // e.target is not always an Element. `pointerenter` is dispatched to every
     // node in the ancestor chain, document included, so the capture-phase
@@ -88,31 +91,71 @@ export default function AiSourceInjector() {
       })
         .then((r) => (r.ok ? r.json() : { token: "" }))
         .then((d: { token?: string }) => {
-          if (d.token) tokenCache.set(provider, d.token);
+          if (!d.token) return;
+          tokenCache.set(provider, d.token);
+          // Hand it to a link stamped before the token existed.
+          if (stampedEarly?.provider === provider) {
+            const { anchor } = stampedEarly;
+            const href = anchor.getAttribute("href");
+            if (href) {
+              const u = new URL(href, window.location.origin);
+              if (u.searchParams.has("click_id") && !u.searchParams.has("t")) {
+                u.searchParams.set("t", d.token);
+                anchor.setAttribute("href", `${u.pathname}${u.search}${u.hash}`);
+              }
+            }
+          }
         })
         .catch(() => { /* fail-open: click proceeds untokenized */ })
         .finally(() => tokenInFlight.delete(provider));
     }
 
+    // A link's menu ("Open in new tab", "Copy link": a right-click, a long
+    // press, the keyboard's menu key) fires no click, so a person who opened a
+    // Send button that way reached /go with no click stamp and was counted as
+    // a link from outside (2026-12-18). The stamp is written on pointerdown,
+    // which comes before every menu on every device (iOS fires no contextmenu
+    // on a long press; Google's results rewrite their links on mousedown for
+    // the same reason), and again on contextmenu for the menu key. The click
+    // that usually follows stamps once more, with a fresh click_id. A link
+    // copied this way and opened later still carries the stamp: it counts as a
+    // click from our pages, which is where it began.
     function handlePointerDown(e: Event) {
       const target = closestAnchor(e);
       if (!target) return;
       const href = target.getAttribute("href");
       if (!href || (!href.includes("/go/") && !href.includes("/out/"))) return;
-      if (e.type === "pointerdown") refreshIds();
       const provider = providerFromHref(href);
+      if (e.type === "pointerdown") {
+        refreshIds();
+        if (stamp(target) && provider) stampedEarly = { provider, anchor: target };
+      }
       if (provider) prefetchToken(provider);
+    }
+
+    function handleMenu(e: MouseEvent) {
+      const target = closestAnchor(e);
+      if (!target) return;
+      const href = target.getAttribute("href");
+      const provider = href ? providerFromHref(href) : null;
+      if (stamp(target) && provider) {
+        stampedEarly = { provider, anchor: target };
+        prefetchToken(provider);
+      }
     }
 
     function handleClick(e: MouseEvent) {
       if (e.type === "auxclick" && e.button !== 1) return;
       const target = closestAnchor(e);
-      if (!target) return;
+      if (target) stamp(target);
+    }
 
+    /** Stamp a /go or /out link; true when it got a fresh click_id. */
+    function stamp(target: HTMLAnchorElement): boolean {
       const href = target.getAttribute("href");
-      if (!href || !href.includes("/go/") && !href.includes("/out/")) return;
+      if (!href || !href.includes("/go/") && !href.includes("/out/")) return false;
       const url = new URL(href, window.location.origin);
-      if (url.origin !== window.location.origin) return;
+      if (url.origin !== window.location.origin) return false;
       // A review-page confirmation completes the original provider choice.
       // Keep its signed token and click ID so the redirect and beacon reconcile.
       if (url.searchParams.get("continue") === "1" && url.searchParams.has("click_id")) {
@@ -122,7 +165,7 @@ export default function AiSourceInjector() {
           url.searchParams.delete("ai_src");
           target.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
         }
-        return;
+        return false;
       }
 
       let aiSrc: string | null = null;
@@ -154,6 +197,7 @@ export default function AiSourceInjector() {
       for (const key of ["click_id", "cid", "sid", "ai_src", "t"]) url.searchParams.delete(key);
       extra.forEach((value, key) => url.searchParams.set(key, value));
       target.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
+      return true;
     }
 
     // pointerdown fires before click on every device (mouse, touch, pen), giving
@@ -162,12 +206,14 @@ export default function AiSourceInjector() {
     document.addEventListener("pointerenter", handlePointerDown, true);
     document.addEventListener("click", handleClick);
     document.addEventListener("auxclick", handleClick);
+    document.addEventListener("contextmenu", handleMenu, true);
     return () => {
       window.removeEventListener(CONSENT_EVENT, resolveClientId);
       document.removeEventListener("pointerdown", handlePointerDown, true);
       document.removeEventListener("pointerenter", handlePointerDown, true);
       document.removeEventListener("click", handleClick);
       document.removeEventListener("auxclick", handleClick);
+      document.removeEventListener("contextmenu", handleMenu, true);
     };
   }, []);
 

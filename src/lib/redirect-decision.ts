@@ -59,6 +59,12 @@
  * goes through the sponsor's link. A visitor in its countries, an on-site
  * click, and a hit with no country header (local, or a header Vercel did not
  * set) forward as before. TapTap is untouched: it pays in far more countries.
+ *
+ * "On-site" is the click stamp (`click_id`, AiSourceInjector), not only a
+ * same-site Referer: every Send button is rel="noreferrer", so its click sends
+ * no Referer at all, and until 2026-12-18 a tap on a Western Union button by a
+ * reader in the UK or Pakistan whose click token had not arrived (most phone
+ * taps) was held on the review page like a bare hit from outside.
  */
 import type { TokenStatus } from "@/lib/click-token";
 import { activeSponsorship } from "@/data/sponsorships";
@@ -99,6 +105,8 @@ export function decideRedirect(input: {
   country?: string | null;
   /** The Referer is one of our own pages (`isOwnReferer`). */
   sameSite?: boolean;
+  /** A first hit carrying our click stamp (`click_id`): a Send click on one of our pages. */
+  onSiteClick?: boolean;
 }): { outcome: RedirectOutcome; genuineClick: boolean; gated: boolean; untracked: boolean } {
   const genuineClick = input.tokenStatus === "valid";
   const sponsorship = activeSponsorship(input.provider, input.day);
@@ -121,7 +129,7 @@ export function decideRedirect(input: {
   // two populations apart in reporting.
   if (genuineClick) return { outcome: "redirect", genuineClick: true, gated: false, untracked: false };
   if (input.isBot) return { outcome: "not_forwarded", genuineClick: false, gated: true, untracked: false };
-  if (directSponsor && !DIRECT_PROVIDERS.has(input.provider) && !input.sameSite && input.country) {
+  if (directSponsor && !DIRECT_PROVIDERS.has(input.provider) && !input.sameSite && !input.onSiteClick && input.country) {
     const inMarket = sponsorship!.countries.includes(input.country.toUpperCase());
     if (!inMarket) return { outcome: "interstitial", genuineClick: false, gated: true, untracked: false };
   }
