@@ -23368,12 +23368,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 0.918018,
-        "fee": 0,
-        "markup": 0.37,
-        "receiveAmount": 91.8
-      },
       "lemfi": {
         "rate": 0.9095,
         "fee": 0,
@@ -23558,12 +23552,6 @@
         "fee": 5,
         "markup": 2.96,
         "receiveAmount": 85.16
-      },
-      "instarem": {
-        "rate": 0.916874,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 91.69
       }
     }
   },
@@ -23641,12 +23629,6 @@
         "fee": 1.35,
         "markup": 0,
         "receiveAmount": 91.11
-      },
-      "instarem": {
-        "rate": 0.917213,
-        "fee": 0,
-        "markup": 0.69,
-        "receiveAmount": 91.72
       },
       "wells-fargo": {
         "rate": 0.895268,
@@ -23755,12 +23737,6 @@
         "markup": 4.3,
         "receiveAmount": 83.96
       },
-      "instarem": {
-        "rate": 0.917467,
-        "fee": 0,
-        "markup": 0.64,
-        "receiveAmount": 91.75
-      },
       "wells-fargo": {
         "rate": 0.895516,
         "fee": 0,
@@ -23843,12 +23819,6 @@
         "fee": 1.35,
         "markup": 0.24,
         "receiveAmount": 90.86
-      },
-      "instarem": {
-        "rate": 0.914721,
-        "fee": 0,
-        "markup": 0.93,
-        "receiveAmount": 91.47
       },
       "chase": {
         "rate": 0.894065,
@@ -23969,12 +23939,6 @@
         "markup": 4.05,
         "receiveAmount": 83.84
       },
-      "instarem": {
-        "rate": 0.913669,
-        "fee": 0,
-        "markup": 0.65,
-        "receiveAmount": 91.37
-      },
       "chase": {
         "rate": 0.893037,
         "fee": 5,
@@ -24075,12 +24039,6 @@
         "fee": 4.99,
         "markup": 4.48,
         "receiveAmount": 83.53
-      },
-      "instarem": {
-        "rate": 0.913249,
-        "fee": 0,
-        "markup": 0.78,
-        "receiveAmount": 91.32
       },
       "chase": {
         "rate": 0.892815,
@@ -24904,7 +24862,7 @@
       "lemfi": {
         "rate": 0.9222,
         "fee": 0,
-        "markup": 1.22,
+        "markup": 1.65,
         "receiveAmount": 92.22
       },
       "boss-money": {
@@ -24932,10 +24890,10 @@
         "receiveAmount": 91.31
       },
       "remitly": {
-        "rate": 0.927,
+        "rate": 0.9308,
         "fee": 2.99,
-        "markup": 0.54,
-        "receiveAmount": 89.93
+        "markup": 0.13,
+        "receiveAmount": 90.3
       },
       "revolut": {
         "rate": 0.930345,
@@ -24950,16 +24908,16 @@
         "receiveAmount": 92.5
       },
       "western-union": {
-        "rate": 0.924447,
+        "rate": 0.924547,
         "fee": 0.99,
-        "markup": 0.82,
-        "receiveAmount": 91.53
+        "markup": 0.8,
+        "receiveAmount": 91.54
       },
       "wise": {
-        "rate": 0.933576,
+        "rate": 0.937603,
         "fee": 1.35,
-        "markup": -0.16,
-        "receiveAmount": 92.1
+        "markup": -0.6,
+        "receiveAmount": 92.49
       },
       "xe": {
         "rate": 0.9187,
@@ -24980,22 +24938,22 @@
         "receiveAmount": 86.79
       },
       "chase": {
-        "rate": 0.906438,
+        "rate": 0.910263,
         "fee": 5,
-        "markup": 2.75,
-        "receiveAmount": 86.11
+        "markup": 2.34,
+        "receiveAmount": 86.47
       },
       "wells-fargo": {
-        "rate": 0.904881,
+        "rate": 0.908601,
         "fee": 0,
-        "markup": 2.91,
-        "receiveAmount": 90.49
+        "markup": 2.52,
+        "receiveAmount": 90.86
       },
       "paypal": {
-        "rate": 0.894823,
+        "rate": 0.894531,
         "fee": 4.99,
-        "markup": 3.99,
-        "receiveAmount": 85.02
+        "markup": 4.03,
+        "receiveAmount": 84.99
       }
     }
   }

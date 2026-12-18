@@ -20189,12 +20189,6 @@
         "markup": 0.31,
         "receiveAmount": 13589
       },
-      "instarem": {
-        "rate": 134.84,
-        "fee": 0,
-        "markup": 1.08,
-        "receiveAmount": 13484.01
-      },
       "bnp": {
         "rate": 132.517,
         "fee": 0,
@@ -20277,12 +20271,6 @@
         "fee": 0,
         "markup": -0.12,
         "receiveAmount": 13564
-      },
-      "instarem": {
-        "rate": 134.037,
-        "fee": 0,
-        "markup": 1.07,
-        "receiveAmount": 13403.72
       },
       "xoom": {
         "rate": 131.982,
@@ -20367,12 +20355,6 @@
         "markup": -0.45,
         "receiveAmount": 13529
       },
-      "instarem": {
-        "rate": 134.006,
-        "fee": 0,
-        "markup": 0.5,
-        "receiveAmount": 13400.64
-      },
       "xoom": {
         "rate": 132.219,
         "fee": 2.99,
@@ -20407,12 +20389,6 @@
         "fee": 0,
         "markup": 0.07,
         "receiveAmount": 13529
-      },
-      "instarem": {
-        "rate": 133.964,
-        "fee": 0,
-        "markup": 1.05,
-        "receiveAmount": 13396.36
       },
       "skrill": {
         "rate": 128.661,
@@ -20484,12 +20460,6 @@
         "fee": 0.99,
         "markup": 3.93,
         "receiveAmount": 12828.45
-      },
-      "instarem": {
-        "rate": 134.927,
-        "fee": 0,
-        "markup": -0.04,
-        "receiveAmount": 13492.66
       },
       "skrill": {
         "rate": 129.208,
@@ -20628,12 +20598,6 @@
         "markup": 5.08,
         "receiveAmount": 12889.79
       },
-      "instarem": {
-        "rate": 134.628,
-        "fee": 0,
-        "markup": 0.86,
-        "receiveAmount": 13462.85
-      },
       "xoom": {
         "rate": 132.316,
         "fee": 2.99,
@@ -20734,12 +20698,6 @@
         "fee": 0,
         "markup": 4.61,
         "receiveAmount": 12902.84
-      },
-      "instarem": {
-        "rate": 134.632,
-        "fee": 0,
-        "markup": 0.47,
-        "receiveAmount": 13463.24
       },
       "xoom": {
         "rate": 132.475,
@@ -21509,7 +21467,7 @@
       "lemfi": {
         "rate": 133,
         "fee": 0,
-        "markup": 0.24,
+        "markup": -0.18,
         "receiveAmount": 13300
       },
       "moneygram": {
@@ -21525,10 +21483,10 @@
         "receiveAmount": 13300
       },
       "western-union": {
-        "rate": 128.8,
+        "rate": 128.661,
         "fee": 0.99,
-        "markup": 3.41,
-        "receiveAmount": 12752.5
+        "markup": 3.52,
+        "receiveAmount": 12738.76
       },
       "worldremit": {
         "rate": 133.22,
@@ -21555,10 +21513,10 @@
         "receiveAmount": 13179.54
       },
       "remitly": {
-        "rate": 133.11,
+        "rate": 132.57,
         "fee": 0.99,
-        "markup": 0.18,
-        "receiveAmount": 13179.22
+        "markup": 0.59,
+        "receiveAmount": 13125.76
       },
       "revolut": {
         "rate": 132.742,
@@ -21567,10 +21525,10 @@
         "receiveAmount": 12968.9
       },
       "wise": {
-        "rate": 133.321,
+        "rate": 132.785,
         "fee": 3.14,
-        "markup": 0.02,
-        "receiveAmount": 12913.47
+        "markup": 0.42,
+        "receiveAmount": 12861.56
       },
       "ria": {
         "rate": 133.19,
@@ -21579,22 +21537,22 @@
         "receiveAmount": 13319
       },
       "skrill": {
-        "rate": 127.221,
+        "rate": 126.751,
         "fee": 0,
-        "markup": 4.6,
-        "receiveAmount": 12722.08
+        "markup": 4.95,
+        "receiveAmount": 12675.15
       },
       "bnp": {
-        "rate": 130.327,
+        "rate": 129.695,
         "fee": 0,
-        "markup": 2.27,
-        "receiveAmount": 13032.67
+        "markup": 2.74,
+        "receiveAmount": 12969.46
       },
       "xoom": {
-        "rate": 130.687,
+        "rate": 130.425,
         "fee": 2.99,
-        "markup": 2,
-        "receiveAmount": 12677.95
+        "markup": 2.19,
+        "receiveAmount": 12652.51
       }
     }
   }

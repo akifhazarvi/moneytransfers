@@ -7475,40 +7475,40 @@
         "receiveAmount": 402.05
       },
       "taptap-send": {
-        "rate": 4.146,
+        "rate": 4.144,
         "fee": 0,
-        "markup": -0.04,
-        "receiveAmount": 414.6
+        "markup": 0.01,
+        "receiveAmount": 414.4
       },
       "paypal": {
-        "rate": 3.98842,
+        "rate": 3.98597,
         "fee": 4.99,
-        "markup": 3.77,
-        "receiveAmount": 378.94
+        "markup": 3.82,
+        "receiveAmount": 378.71
       },
       "xoom": {
-        "rate": 3.97858,
+        "rate": 3.98526,
         "fee": 4.99,
-        "markup": 4,
-        "receiveAmount": 378
+        "markup": 3.84,
+        "receiveAmount": 378.64
       },
       "western-union": {
-        "rate": 4.07524,
+        "rate": 4.075,
         "fee": 0.99,
-        "markup": 1.67,
-        "receiveAmount": 403.49
+        "markup": 1.68,
+        "receiveAmount": 403.47
       },
       "remitly": {
-        "rate": 4.0718,
+        "rate": 4.08145,
         "fee": 0.99,
-        "markup": 1.75,
-        "receiveAmount": 403.15
+        "markup": 1.52,
+        "receiveAmount": 404.1
       },
       "wise": {
-        "rate": 4.14345,
+        "rate": 4.15415,
         "fee": 1.71,
-        "markup": 0.02,
-        "receiveAmount": 407.26
+        "markup": -0.23,
+        "receiveAmount": 408.31
       }
     }
   }

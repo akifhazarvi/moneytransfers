@@ -14069,12 +14069,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 71.8159,
-        "fee": 0.55,
-        "markup": -0.38,
-        "receiveAmount": 7142.09
-      },
       "moneygram": {
         "rate": 71.4786,
         "fee": 6,
@@ -14182,12 +14176,6 @@
         "markup": 0.84,
         "receiveAmount": 7117.97
       },
-      "instarem": {
-        "rate": 71.8245,
-        "fee": 0.55,
-        "markup": -0.06,
-        "receiveAmount": 7142.95
-      },
       "ocbc": {
         "rate": 69.5132,
         "fee": 0,
@@ -14253,12 +14241,6 @@
         "markup": 3.25,
         "receiveAmount": 6949.49
       },
-      "instarem": {
-        "rate": 71.8055,
-        "fee": 0.55,
-        "markup": 0.03,
-        "receiveAmount": 7141.06
-      },
       "wise": {
         "rate": 71.7806,
         "fee": 1.07,
@@ -14275,12 +14257,6 @@
         "fee": 0,
         "markup": 0.32,
         "receiveAmount": 7168
-      },
-      "instarem": {
-        "rate": 71.8199,
-        "fee": 0.55,
-        "markup": 0.13,
-        "receiveAmount": 7142.49
       },
       "ocbc": {
         "rate": 69.5088,
@@ -14323,12 +14299,6 @@
         "markup": 3.2,
         "receiveAmount": 6942.78
       },
-      "instarem": {
-        "rate": 71.7591,
-        "fee": 0.55,
-        "markup": -0.05,
-        "receiveAmount": 7136.44
-      },
       "wise": {
         "rate": 71.7369,
         "fee": 1.07,
@@ -14345,12 +14315,6 @@
         "fee": 0,
         "markup": 0.31,
         "receiveAmount": 7149
-      },
-      "instarem": {
-        "rate": 71.6473,
-        "fee": 0.55,
-        "markup": 0.09,
-        "receiveAmount": 7125.33
       },
       "ocbc": {
         "rate": 69.4188,
@@ -14452,12 +14416,6 @@
         "fee": 0,
         "markup": 0.9,
         "receiveAmount": 7101.93
-      },
-      "instarem": {
-        "rate": 71.6493,
-        "fee": 0.55,
-        "markup": 0.02,
-        "receiveAmount": 7125.53
       },
       "wise": {
         "rate": 71.5806,
@@ -14931,28 +14889,28 @@
         "receiveAmount": 7086
       },
       "paypal": {
-        "rate": 67.6477,
+        "rate": 67.6671,
         "fee": 6.5,
-        "markup": 4.59,
-        "receiveAmount": 6325.06
+        "markup": 4.56,
+        "receiveAmount": 6326.88
       },
       "hsbc-sg": {
-        "rate": 70.2855,
+        "rate": 70.3163,
         "fee": 0,
-        "markup": 0.87,
-        "receiveAmount": 7028.55
+        "markup": 0.83,
+        "receiveAmount": 7031.63
       },
       "ocbc": {
-        "rate": 68.7379,
+        "rate": 68.7681,
         "fee": 0,
-        "markup": 3.05,
-        "receiveAmount": 6873.79
+        "markup": 3.01,
+        "receiveAmount": 6876.81
       },
       "wise": {
-        "rate": 70.9069,
+        "rate": 70.9321,
         "fee": 1.07,
-        "markup": 0,
-        "receiveAmount": 7014.82
+        "markup": -0.04,
+        "receiveAmount": 7017.31
       }
     }
   }

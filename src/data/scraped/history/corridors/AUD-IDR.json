@@ -9830,12 +9830,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 12220.6,
-        "fee": 0.7,
-        "markup": -0.53,
-        "receiveAmount": 1213510.05
-      },
       "commonwealth-bank": {
         "rate": 11528.7,
         "fee": 0,
@@ -9883,12 +9877,6 @@
   {
     "date": "2026-12-04",
     "providers": {
-      "instarem": {
-        "rate": 12101.4,
-        "fee": 0.7,
-        "markup": 0.99,
-        "receiveAmount": 1201670.21
-      },
       "remitly": {
         "rate": 12048.8,
         "fee": 0.99,
@@ -9954,12 +9942,6 @@
         "markup": 3.45,
         "receiveAmount": 1169390
       },
-      "instarem": {
-        "rate": 12110.2,
-        "fee": 0.7,
-        "markup": 0.01,
-        "receiveAmount": 1202544.35
-      },
       "remitly": {
         "rate": 12064.3,
         "fee": 0.99,
@@ -10007,12 +9989,6 @@
         "markup": 2.92,
         "receiveAmount": 1177448.5
       },
-      "instarem": {
-        "rate": 12107.6,
-        "fee": 0.7,
-        "markup": 0.17,
-        "receiveAmount": 1202286.07
-      },
       "remitly": {
         "rate": 12045.9,
         "fee": 0.99,
@@ -10047,12 +10023,6 @@
         "fee": 0,
         "markup": 2.59,
         "receiveAmount": 1181736
-      },
-      "instarem": {
-        "rate": 12145.9,
-        "fee": 0.7,
-        "markup": -0.12,
-        "receiveAmount": 1206090.25
       },
       "paypal": {
         "rate": 11690.7,
@@ -10131,12 +10101,6 @@
         "markup": 0.96,
         "receiveAmount": 1183647.82
       },
-      "instarem": {
-        "rate": 12093.2,
-        "fee": 0.7,
-        "markup": -0.19,
-        "receiveAmount": 1200855.75
-      },
       "remitly": {
         "rate": 12029.1,
         "fee": 0.99,
@@ -10189,12 +10153,6 @@
         "fee": 0,
         "markup": 2.36,
         "receiveAmount": 1184258.9
-      },
-      "instarem": {
-        "rate": 12125.2,
-        "fee": 0.7,
-        "markup": 0.03,
-        "receiveAmount": 1204034.25
       },
       "remitly": {
         "rate": 12026.2,
@@ -10650,46 +10608,46 @@
         "receiveAmount": 1185000
       },
       "paypal": {
-        "rate": 11364.8,
+        "rate": 11363,
         "fee": 5,
-        "markup": 4.57,
-        "receiveAmount": 1079657.81
+        "markup": 4.58,
+        "receiveAmount": 1079485.47
       },
       "worldremit": {
-        "rate": 11772.1,
+        "rate": 11791,
         "fee": 0.99,
-        "markup": 1.15,
-        "receiveAmount": 1165557.21
+        "markup": 0.99,
+        "receiveAmount": 1167425.72
       },
       "xoom": {
-        "rate": 11645.5,
+        "rate": 11626.8,
         "fee": 0,
-        "markup": 2.21,
-        "receiveAmount": 1164545.5
+        "markup": 2.37,
+        "receiveAmount": 1162678.6
       },
       "remitly": {
-        "rate": 11847.9,
+        "rate": 11835.2,
         "fee": 0.99,
-        "markup": 0.51,
-        "receiveAmount": 1173057.91
+        "markup": 0.62,
+        "receiveAmount": 1171801.47
       },
       "nab": {
-        "rate": 11583.7,
+        "rate": 11569.5,
         "fee": 0,
-        "markup": 2.73,
-        "receiveAmount": 1158365.2
+        "markup": 2.85,
+        "receiveAmount": 1156945.7
       },
       "western-union": {
-        "rate": 11792.9,
+        "rate": 11794.4,
         "fee": 0.99,
-        "markup": 0.97,
-        "receiveAmount": 1167610.18
+        "markup": 0.96,
+        "receiveAmount": 1167765.62
       },
       "commonwealth-bank": {
-        "rate": 11296.6,
+        "rate": 11292.3,
         "fee": 0,
-        "markup": 5.14,
-        "receiveAmount": 1129659.7
+        "markup": 5.18,
+        "receiveAmount": 1129229.7
       }
     }
   }

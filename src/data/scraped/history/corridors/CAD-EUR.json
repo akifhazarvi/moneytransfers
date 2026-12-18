@@ -13321,12 +13321,6 @@
         "markup": 3.58,
         "receiveAmount": 62.25
       },
-      "instarem": {
-        "rate": 0.64465,
-        "fee": 0,
-        "markup": 0.15,
-        "receiveAmount": 64.46
-      },
       "td-bank": {
         "rate": 0.628496,
         "fee": 0,
@@ -13385,12 +13379,6 @@
         "fee": 1.99,
         "markup": 1.78,
         "receiveAmount": 62.35
-      },
-      "instarem": {
-        "rate": 0.646242,
-        "fee": 0,
-        "markup": 0.22,
-        "receiveAmount": 64.62
       },
       "td-bank": {
         "rate": 0.630009,
@@ -13457,12 +13445,6 @@
         "markup": 2.99,
         "receiveAmount": 62.95
       },
-      "instarem": {
-        "rate": 0.645815,
-        "fee": 0,
-        "markup": 0.48,
-        "receiveAmount": 64.58
-      },
       "remitly": {
         "rate": 0.6442,
         "fee": 0,
@@ -13497,12 +13479,6 @@
         "fee": 0,
         "markup": 0.63,
         "receiveAmount": 64.45
-      },
-      "instarem": {
-        "rate": 0.646682,
-        "fee": 0,
-        "markup": 0.3,
-        "receiveAmount": 64.67
       },
       "rbc": {
         "rate": 0.629528,
@@ -13556,12 +13532,6 @@
         "fee": 0,
         "markup": 0.81,
         "receiveAmount": 64.38
-      },
-      "instarem": {
-        "rate": 0.64557,
-        "fee": 0,
-        "markup": 0.55,
-        "receiveAmount": 64.56
       },
       "rbc": {
         "rate": 0.629088,
@@ -13634,12 +13604,6 @@
         "markup": 2.91,
         "receiveAmount": 62.65
       },
-      "instarem": {
-        "rate": 0.642507,
-        "fee": 0,
-        "markup": 0.43,
-        "receiveAmount": 64.25
-      },
       "rbc": {
         "rate": 0.626198,
         "fee": 0,
@@ -13710,12 +13674,6 @@
         "fee": 0,
         "markup": 1.62,
         "receiveAmount": 63.59
-      },
-      "instarem": {
-        "rate": 0.639229,
-        "fee": 0,
-        "markup": 1.11,
-        "receiveAmount": 63.92
       },
       "xoom": {
         "rate": 0.606568,
@@ -14173,50 +14131,50 @@
       "lemfi": {
         "rate": 0.6381,
         "fee": 0,
-        "markup": 1.29,
+        "markup": 1.88,
         "receiveAmount": 63.81
       },
       "taptap-send": {
-        "rate": 0.643,
+        "rate": 0.646,
         "fee": 0,
-        "markup": 0.5,
-        "receiveAmount": 64.3
+        "markup": 0.04,
+        "receiveAmount": 64.6
       },
       "paypal": {
-        "rate": 0.619774,
+        "rate": 0.619443,
         "fee": 2.99,
-        "markup": 4.1,
-        "receiveAmount": 60.12
+        "markup": 4.15,
+        "receiveAmount": 60.09
       },
       "td-bank": {
-        "rate": 0.627359,
+        "rate": 0.63094,
         "fee": 0,
-        "markup": 2.92,
-        "receiveAmount": 62.74
+        "markup": 2.37,
+        "receiveAmount": 63.09
       },
       "remitly": {
-        "rate": 0.642807,
+        "rate": 0.646547,
         "fee": 0,
-        "markup": 0.53,
-        "receiveAmount": 64.28
+        "markup": -0.05,
+        "receiveAmount": 64.65
       },
       "xoom": {
-        "rate": 0.610477,
+        "rate": 0.611723,
         "fee": 2.99,
-        "markup": 5.53,
-        "receiveAmount": 59.22
+        "markup": 5.34,
+        "receiveAmount": 59.34
       },
       "rbc": {
-        "rate": 0.626735,
+        "rate": 0.629942,
         "fee": 0,
-        "markup": 3.02,
-        "receiveAmount": 62.67
+        "markup": 2.52,
+        "receiveAmount": 62.99
       },
       "western-union": {
-        "rate": 0.630512,
+        "rate": 0.63268,
         "fee": 1.99,
-        "markup": 2.43,
-        "receiveAmount": 61.8
+        "markup": 2.1,
+        "receiveAmount": 62.01
       }
     }
   }

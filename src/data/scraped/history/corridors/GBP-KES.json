@@ -14594,12 +14594,6 @@
         "markup": 2.74,
         "receiveAmount": 16143.47
       },
-      "instarem": {
-        "rate": 167.676,
-        "fee": 0,
-        "markup": 0.99,
-        "receiveAmount": 16767.62
-      },
       "natwest": {
         "rate": 164.201,
         "fee": 10,
@@ -14689,12 +14683,6 @@
         "markup": 4.61,
         "receiveAmount": 16103.43
       },
-      "instarem": {
-        "rate": 168.051,
-        "fee": 0,
-        "markup": 0.45,
-        "receiveAmount": 16805.09
-      },
       "natwest": {
         "rate": 164.48,
         "fee": 10,
@@ -14748,12 +14736,6 @@
         "markup": 4.59,
         "receiveAmount": 15648.45
       },
-      "instarem": {
-        "rate": 167.999,
-        "fee": 0,
-        "markup": 0.63,
-        "receiveAmount": 16799.92
-      },
       "remitly": {
         "rate": 165.95,
         "fee": 0,
@@ -14788,12 +14770,6 @@
         "fee": 4.5,
         "markup": 2.17,
         "receiveAmount": 15802.02
-      },
-      "instarem": {
-        "rate": 167.911,
-        "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 16791.07
       },
       "remitly": {
         "rate": 166.047,
@@ -14859,12 +14835,6 @@
         "fee": 4.5,
         "markup": 1.6,
         "receiveAmount": 15887.63
-      },
-      "instarem": {
-        "rate": 168.388,
-        "fee": 0,
-        "markup": 0.4,
-        "receiveAmount": 16838.78
       },
       "rbs": {
         "rate": 164.81,
@@ -14942,12 +14912,6 @@
         "fee": 0,
         "markup": 0.54,
         "receiveAmount": 16820
-      },
-      "instarem": {
-        "rate": 168.22,
-        "fee": 0,
-        "markup": 0.53,
-        "receiveAmount": 16821.98
       },
       "barclays": {
         "rate": 164.541,
@@ -15037,12 +15001,6 @@
         "fee": 0,
         "markup": 4.67,
         "receiveAmount": 16146.76
-      },
-      "instarem": {
-        "rate": 168.543,
-        "fee": 0,
-        "markup": 0.5,
-        "receiveAmount": 16854.28
       },
       "rbs": {
         "rate": 164.998,
@@ -15650,7 +15608,7 @@
       "lemfi": {
         "rate": 164.75,
         "fee": 0,
-        "markup": 1.24,
+        "markup": 1.05,
         "receiveAmount": 16475
       },
       "ria": {
@@ -15666,52 +15624,52 @@
         "receiveAmount": 16600
       },
       "rbs": {
-        "rate": 162.282,
+        "rate": 161.952,
         "fee": 10,
-        "markup": 2.73,
-        "receiveAmount": 14605.39
+        "markup": 2.93,
+        "receiveAmount": 14575.71
       },
       "xoom": {
-        "rate": 159.154,
+        "rate": 159.339,
         "fee": 2.99,
-        "markup": 4.61,
-        "receiveAmount": 15439.56
+        "markup": 4.5,
+        "receiveAmount": 15457.48
       },
       "barclays": {
-        "rate": 162.185,
+        "rate": 161.855,
         "fee": 0,
-        "markup": 2.79,
-        "receiveAmount": 16218.49
+        "markup": 2.99,
+        "receiveAmount": 16185.53
       },
       "hsbc": {
-        "rate": 162.291,
+        "rate": 161.962,
         "fee": 0,
-        "markup": 2.73,
-        "receiveAmount": 16229.14
+        "markup": 2.93,
+        "receiveAmount": 16196.17
       },
       "skrill": {
-        "rate": 158.926,
+        "rate": 158.591,
         "fee": 0,
-        "markup": 4.75,
-        "receiveAmount": 15892.56
+        "markup": 4.95,
+        "receiveAmount": 15859.1
       },
       "western-union": {
-        "rate": 161.99,
+        "rate": 161.661,
         "fee": 1.99,
-        "markup": 2.91,
-        "receiveAmount": 15876.66
+        "markup": 3.11,
+        "receiveAmount": 15844.41
       },
       "remitly": {
-        "rate": 163.917,
+        "rate": 163.577,
         "fee": 0,
-        "markup": 1.75,
-        "receiveAmount": 16391.72
+        "markup": 1.96,
+        "receiveAmount": 16357.72
       },
       "natwest": {
-        "rate": 162.282,
+        "rate": 161.952,
         "fee": 10,
-        "markup": 2.73,
-        "receiveAmount": 14605.39
+        "markup": 2.93,
+        "receiveAmount": 14575.71
       }
     }
   }

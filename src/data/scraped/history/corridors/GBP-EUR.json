@@ -39016,12 +39016,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 1.19136,
-        "fee": 0,
-        "markup": 0.63,
-        "receiveAmount": 119.14
-      },
       "lemfi": {
         "rate": 1.2,
         "fee": 0,
@@ -39309,12 +39303,6 @@
         "markup": 2.99,
         "receiveAmount": 116.24
       },
-      "instarem": {
-        "rate": 1.19314,
-        "fee": 0,
-        "markup": 0.42,
-        "receiveAmount": 119.31
-      },
       "monese": {
         "rate": 1.19952,
         "fee": 4,
@@ -39457,12 +39445,6 @@
         "fee": 0,
         "markup": 3.14,
         "receiveAmount": 116.19
-      },
-      "instarem": {
-        "rate": 1.19271,
-        "fee": 0,
-        "markup": 0.58,
-        "receiveAmount": 119.27
       },
       "barclays": {
         "rate": 1.16636,
@@ -39637,12 +39619,6 @@
         "markup": 2.17,
         "receiveAmount": 117.38
       },
-      "instarem": {
-        "rate": 1.19309,
-        "fee": 0,
-        "markup": 0.56,
-        "receiveAmount": 119.31
-      },
       "natwest": {
         "rate": 1.17212,
         "fee": 0,
@@ -39701,12 +39677,6 @@
         "fee": 0,
         "markup": 2.46,
         "receiveAmount": 117.03
-      },
-      "instarem": {
-        "rate": 1.19143,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 119.14
       },
       "monese": {
         "rate": 1.19811,
@@ -39935,12 +39905,6 @@
         "markup": 5.99,
         "receiveAmount": 111.24
       },
-      "instarem": {
-        "rate": 1.19029,
-        "fee": 0,
-        "markup": 0.4,
-        "receiveAmount": 119.03
-      },
       "skrill": {
         "rate": 1.1735,
         "fee": 0,
@@ -40101,12 +40065,6 @@
         "fee": 3,
         "markup": 0,
         "receiveAmount": 116.24
-      },
-      "instarem": {
-        "rate": 1.19208,
-        "fee": 0,
-        "markup": 0.52,
-        "receiveAmount": 119.21
       },
       "skrill": {
         "rate": 1.17547,
@@ -41452,26 +41410,26 @@
       "lemfi": {
         "rate": 1.177,
         "fee": 0,
-        "markup": 1.46,
+        "markup": 1.7,
         "receiveAmount": 117.7
       },
       "moneygram": {
-        "rate": 1.18494,
+        "rate": 1.17862,
         "fee": 0,
-        "markup": 0.61,
-        "receiveAmount": 118.49
+        "markup": 1.14,
+        "receiveAmount": 117.86
       },
       "hsbc": {
-        "rate": 1.14903,
+        "rate": 1.1522,
         "fee": 0,
-        "markup": 3.62,
-        "receiveAmount": 114.9
+        "markup": 3.35,
+        "receiveAmount": 115.22
       },
       "taptap-send": {
-        "rate": 1.192,
+        "rate": 1.196,
         "fee": 0,
-        "markup": 0.01,
-        "receiveAmount": 119.2
+        "markup": -0.32,
+        "receiveAmount": 119.6
       },
       "xe": {
         "rate": 1.192,
@@ -41480,10 +41438,10 @@
         "receiveAmount": 119.2
       },
       "western-union": {
-        "rate": 1.17428,
+        "rate": 1.17751,
         "fee": 2.99,
-        "markup": 1.5,
-        "receiveAmount": 113.92
+        "markup": 1.23,
+        "receiveAmount": 114.23
       },
       "currencies-direct": {
         "rate": 1.17571,
@@ -41492,10 +41450,10 @@
         "receiveAmount": 117.57
       },
       "rbs": {
-        "rate": 1.16659,
+        "rate": 1.1698,
         "fee": 0,
-        "markup": 2.15,
-        "receiveAmount": 116.66
+        "markup": 1.88,
+        "receiveAmount": 116.98
       },
       "currencyfair": {
         "rate": 1.1857,
@@ -41522,10 +41480,10 @@
         "receiveAmount": 116.96
       },
       "remitly": {
-        "rate": 1.1829,
+        "rate": 1.185,
         "fee": 1.99,
-        "markup": 0.78,
-        "receiveAmount": 115.94
+        "markup": 0.6,
+        "receiveAmount": 116.14
       },
       "revolut": {
         "rate": 1.1897,
@@ -41534,10 +41492,10 @@
         "receiveAmount": 95.02
       },
       "wise": {
-        "rate": 1.1946,
+        "rate": 1.19725,
         "fee": 0.85,
-        "markup": -0.2,
-        "receiveAmount": 118.44
+        "markup": -0.43,
+        "receiveAmount": 118.71
       },
       "ria": {
         "rate": 1.1705,
@@ -41546,58 +41504,58 @@
         "receiveAmount": 111.78
       },
       "nationwide": {
-        "rate": 1.16971,
+        "rate": 1.17494,
         "fee": 0,
-        "markup": 1.88,
-        "receiveAmount": 116.97
+        "markup": 1.45,
+        "receiveAmount": 117.49
       },
       "santander": {
-        "rate": 1.1598,
+        "rate": 1.16313,
         "fee": 0,
-        "markup": 2.72,
-        "receiveAmount": 115.98
+        "markup": 2.44,
+        "receiveAmount": 116.31
       },
       "xoom": {
-        "rate": 1.12071,
+        "rate": 1.1202,
         "fee": 0.99,
-        "markup": 5.99,
-        "receiveAmount": 110.96
+        "markup": 6.04,
+        "receiveAmount": 110.91
       },
       "skrill": {
-        "rate": 1.17057,
+        "rate": 1.1737,
         "fee": 0,
-        "markup": 1.81,
-        "receiveAmount": 117.06
+        "markup": 1.55,
+        "receiveAmount": 117.37
       },
       "lloyds": {
-        "rate": 1.15,
+        "rate": 1.15269,
         "fee": 0,
-        "markup": 3.54,
-        "receiveAmount": 115
+        "markup": 3.31,
+        "receiveAmount": 115.27
       },
       "monese": {
-        "rate": 1.19344,
-        "fee": 3,
-        "markup": -0.11,
-        "receiveAmount": 115.76
+        "rate": 1.19693,
+        "fee": 4,
+        "markup": -0.4,
+        "receiveAmount": 114.91
       },
       "paypal": {
-        "rate": 1.14016,
+        "rate": 1.14022,
         "fee": 2.99,
         "markup": 4.36,
         "receiveAmount": 110.61
       },
       "barclays": {
-        "rate": 1.16108,
+        "rate": 1.16428,
         "fee": 0,
-        "markup": 2.61,
-        "receiveAmount": 116.11
+        "markup": 2.34,
+        "receiveAmount": 116.43
       },
       "natwest": {
-        "rate": 1.16659,
+        "rate": 1.1698,
         "fee": 0,
-        "markup": 2.15,
-        "receiveAmount": 116.66
+        "markup": 1.88,
+        "receiveAmount": 116.98
       }
     }
   }

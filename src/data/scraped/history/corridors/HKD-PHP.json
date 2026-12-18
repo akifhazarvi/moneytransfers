@@ -12009,12 +12009,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 8.18378,
-        "fee": 0.59,
-        "markup": -0.28,
-        "receiveAmount": 813.55
-      },
       "moneygram": {
         "rate": 8.0592,
         "fee": 8,
@@ -12109,12 +12103,6 @@
         "fee": 70,
         "markup": 1.85,
         "receiveAmount": 241.13
-      },
-      "instarem": {
-        "rate": 8.16395,
-        "fee": 0.59,
-        "markup": 0.31,
-        "receiveAmount": 811.58
       }
     }
   },
@@ -12151,12 +12139,6 @@
         "markup": 0.05,
         "receiveAmount": 753.13
       },
-      "instarem": {
-        "rate": 8.1663,
-        "fee": 0.59,
-        "markup": 0.14,
-        "receiveAmount": 811.81
-      },
       "paypal": {
         "rate": 7.81525,
         "fee": 38.99,
@@ -12174,12 +12156,6 @@
   {
     "date": "2026-12-06",
     "providers": {
-      "instarem": {
-        "rate": 8.16467,
-        "fee": 0.59,
-        "markup": 0.15,
-        "receiveAmount": 811.65
-      },
       "paypal": {
         "rate": 7.81342,
         "fee": 38.99,
@@ -12203,12 +12179,6 @@
   {
     "date": "2026-12-07",
     "providers": {
-      "instarem": {
-        "rate": 8.19189,
-        "fee": 0.59,
-        "markup": 0.02,
-        "receiveAmount": 814.36
-      },
       "hsbc-hk": {
         "rate": 8.06973,
         "fee": 70,
@@ -12243,12 +12213,6 @@
         "fee": 70,
         "markup": 1.44,
         "receiveAmount": 241.94
-      },
-      "instarem": {
-        "rate": 8.18558,
-        "fee": 0.59,
-        "markup": -0.03,
-        "receiveAmount": 813.73
       },
       "wise": {
         "rate": 8.19276,
@@ -12302,12 +12266,6 @@
         "fee": 7.86,
         "markup": 0.03,
         "receiveAmount": 755.17
-      },
-      "instarem": {
-        "rate": 8.18843,
-        "fee": 0.59,
-        "markup": 0.12,
-        "receiveAmount": 814.01
       },
       "paypal": {
         "rate": 7.8444,
@@ -12619,22 +12577,22 @@
         "receiveAmount": 734.43
       },
       "wise": {
-        "rate": 8.18876,
+        "rate": 8.18629,
         "fee": 7.86,
-        "markup": -0.04,
-        "receiveAmount": 754.51
+        "markup": -0.01,
+        "receiveAmount": 754.28
       },
       "hsbc-hk": {
-        "rate": 8.05576,
+        "rate": 8.065,
         "fee": 70,
-        "markup": 1.58,
-        "receiveAmount": 241.67
+        "markup": 1.47,
+        "receiveAmount": 241.95
       },
       "paypal": {
-        "rate": 7.83597,
+        "rate": 7.84007,
         "fee": 38.99,
-        "markup": 4.27,
-        "receiveAmount": 478.07
+        "markup": 4.22,
+        "receiveAmount": 478.32
       }
     }
   }

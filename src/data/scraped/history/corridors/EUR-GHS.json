@@ -19426,12 +19426,6 @@
         "markup": 0.73,
         "receiveAmount": 1273.46
       },
-      "instarem": {
-        "rate": 12.4242,
-        "fee": 0,
-        "markup": 4.02,
-        "receiveAmount": 1242.42
-      },
       "bnp": {
         "rate": 12.6056,
         "fee": 0,
@@ -19514,12 +19508,6 @@
         "fee": 0.9,
         "markup": 0.08,
         "receiveAmount": 1270.07
-      },
-      "instarem": {
-        "rate": 12.4491,
-        "fee": 0,
-        "markup": 2.94,
-        "receiveAmount": 1244.91
       },
       "bnp": {
         "rate": 12.6294,
@@ -19609,12 +19597,6 @@
         "fee": 0,
         "markup": 1.27,
         "receiveAmount": 1262.29
-      },
-      "instarem": {
-        "rate": 12.4445,
-        "fee": 0,
-        "markup": 2.67,
-        "receiveAmount": 1244.45
       }
     }
   },
@@ -19638,12 +19620,6 @@
         "fee": 0.9,
         "markup": -0.19,
         "receiveAmount": 1269.12
-      },
-      "instarem": {
-        "rate": 12.3879,
-        "fee": 0,
-        "markup": 3.09,
-        "receiveAmount": 1238.79
       },
       "bnp": {
         "rate": 12.5655,
@@ -19685,12 +19661,6 @@
         "fee": 0.9,
         "markup": -0.09,
         "receiveAmount": 1271.01
-      },
-      "instarem": {
-        "rate": 12.5115,
-        "fee": 0,
-        "markup": 2.36,
-        "receiveAmount": 1251.15
       },
       "western-union": {
         "rate": 12.8653,
@@ -19853,12 +19823,6 @@
         "markup": -0.32,
         "receiveAmount": 1299
       },
-      "instarem": {
-        "rate": 12.5559,
-        "fee": 0,
-        "markup": 3.03,
-        "receiveAmount": 1255.59
-      },
       "bnp": {
         "rate": 12.6988,
         "fee": 0,
@@ -19953,12 +19917,6 @@
         "fee": 0,
         "markup": 1.81,
         "receiveAmount": 1270.36
-      },
-      "instarem": {
-        "rate": 12.5399,
-        "fee": 0,
-        "markup": 3.07,
-        "receiveAmount": 1253.99
       }
     }
   },
@@ -20704,26 +20662,26 @@
       "lemfi": {
         "rate": 12.79,
         "fee": 0,
-        "markup": 0.29,
+        "markup": -0.5,
         "receiveAmount": 1279
       },
       "moneygram": {
-        "rate": 12.8271,
+        "rate": 12.7703,
         "fee": 0,
-        "markup": 0.06,
-        "receiveAmount": 1282.71
+        "markup": 0.5,
+        "receiveAmount": 1277.03
       },
       "taptap-send": {
-        "rate": 12.79,
+        "rate": 12.83,
         "fee": 0,
-        "markup": 0.35,
-        "receiveAmount": 1279
+        "markup": 0.04,
+        "receiveAmount": 1283
       },
       "western-union": {
-        "rate": 12.7891,
+        "rate": 12.7325,
         "fee": 0.99,
-        "markup": 0.36,
-        "receiveAmount": 1266.25
+        "markup": 0.8,
+        "receiveAmount": 1260.64
       },
       "profee": {
         "rate": 13.1124,
@@ -20756,10 +20714,10 @@
         "receiveAmount": 1282.93
       },
       "remitly": {
-        "rate": 12.6991,
+        "rate": 12.65,
         "fee": 1.99,
-        "markup": 1.06,
-        "receiveAmount": 1244.64
+        "markup": 1.44,
+        "receiveAmount": 1239.83
       },
       "revolut": {
         "rate": 12.6758,
@@ -20768,10 +20726,10 @@
         "receiveAmount": 1248.56
       },
       "wise": {
-        "rate": 12.8127,
+        "rate": 12.7613,
         "fee": 3.02,
-        "markup": 0.17,
-        "receiveAmount": 1242.58
+        "markup": 0.57,
+        "receiveAmount": 1237.59
       },
       "ria": {
         "rate": 12.6904,
@@ -20780,10 +20738,10 @@
         "receiveAmount": 1257.62
       },
       "bnp": {
-        "rate": 12.5788,
+        "rate": 12.5241,
         "fee": 0,
-        "markup": 1.99,
-        "receiveAmount": 1257.88
+        "markup": 2.42,
+        "receiveAmount": 1252.41
       },
       "skrill": {
         "rate": 12.2186,

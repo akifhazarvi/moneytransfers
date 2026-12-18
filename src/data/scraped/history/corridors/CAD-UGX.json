@@ -2904,7 +2904,7 @@
       "lemfi": {
         "rate": 2961.08,
         "fee": 0,
-        "markup": 1.18,
+        "markup": 1.31,
         "receiveAmount": 296108
       },
       "taptap-send": {
@@ -2912,6 +2912,12 @@
         "fee": 0,
         "markup": 0.28,
         "receiveAmount": 299000
+      },
+      "western-union": {
+        "rate": 2940.64,
+        "fee": 0.99,
+        "markup": 1.92,
+        "receiveAmount": 291152.52
       }
     }
   }

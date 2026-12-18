@@ -7772,12 +7772,6 @@
         "markup": 0.68,
         "receiveAmount": 425.08
       },
-      "instarem": {
-        "rate": 4.41763,
-        "fee": 0.37,
-        "markup": -0.13,
-        "receiveAmount": 440.13
-      },
       "nab": {
         "rate": 4.286,
         "fee": 0,
@@ -7813,12 +7807,6 @@
         "markup": 3.55,
         "receiveAmount": 425.9
       },
-      "instarem": {
-        "rate": 4.38812,
-        "fee": 0.37,
-        "markup": 0.62,
-        "receiveAmount": 437.19
-      },
       "remitly": {
         "rate": 4.35787,
         "fee": 2.99,
@@ -7841,12 +7829,6 @@
         "fee": 0.99,
         "markup": 1.77,
         "receiveAmount": 426.75
-      },
-      "instarem": {
-        "rate": 4.39012,
-        "fee": 0.37,
-        "markup": -0.05,
-        "receiveAmount": 437.39
       },
       "remitly": {
         "rate": 4.3602,
@@ -7877,12 +7859,6 @@
         "markup": 3.11,
         "receiveAmount": 425.42
       },
-      "instarem": {
-        "rate": 4.3874,
-        "fee": 0.37,
-        "markup": 0.08,
-        "receiveAmount": 437.12
-      },
       "western-union": {
         "rate": 4.30748,
         "fee": 0.99,
@@ -7911,12 +7887,6 @@
         "fee": 2.99,
         "markup": 0.47,
         "receiveAmount": 424.09
-      },
-      "instarem": {
-        "rate": 4.40325,
-        "fee": 0.37,
-        "markup": -0.25,
-        "receiveAmount": 438.7
       },
       "western-union": {
         "rate": 4.32472,
@@ -7958,12 +7928,6 @@
         "fee": 2.99,
         "markup": 0.58,
         "receiveAmount": 422.71
-      },
-      "instarem": {
-        "rate": 4.38883,
-        "fee": 0.37,
-        "markup": -0.14,
-        "receiveAmount": 437.26
       },
       "western-union": {
         "rate": 4.31943,
@@ -8011,12 +7975,6 @@
         "fee": 0,
         "markup": 3.03,
         "receiveAmount": 426.91
-      },
-      "instarem": {
-        "rate": 4.40247,
-        "fee": 0.37,
-        "markup": 0,
-        "receiveAmount": 438.62
       }
     }
   },
@@ -8304,10 +8262,10 @@
     "date": "2026-12-18",
     "providers": {
       "pandaremit": {
-        "rate": 4.3127,
+        "rate": 4.299,
         "fee": 5.99,
-        "markup": 0.53,
-        "receiveAmount": 405.44
+        "markup": 0.84,
+        "receiveAmount": 404.15
       },
       "taptap-send": {
         "rate": 4.22,
@@ -8316,22 +8274,22 @@
         "receiveAmount": 422
       },
       "nab": {
-        "rate": 4.20717,
+        "rate": 4.2019,
         "fee": 0,
-        "markup": 2.96,
-        "receiveAmount": 420.72
+        "markup": 3.08,
+        "receiveAmount": 420.19
       },
       "remitly": {
-        "rate": 4.30494,
+        "rate": 4.30083,
         "fee": 2.99,
-        "markup": 0.7,
-        "receiveAmount": 417.62
+        "markup": 0.8,
+        "receiveAmount": 417.22
       },
       "western-union": {
-        "rate": 4.26795,
+        "rate": 4.26527,
         "fee": 0.99,
-        "markup": 1.56,
-        "receiveAmount": 422.57
+        "markup": 1.62,
+        "receiveAmount": 422.3
       }
     }
   }

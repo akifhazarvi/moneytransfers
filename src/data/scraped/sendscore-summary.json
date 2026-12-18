@@ -1,29 +1,29 @@
 {
   "dataAsOf": "2026-12-18",
-  "corridorsScored": 208,
+  "corridorsScored": 230,
   "corridorsWithAnyScore": 1068,
-  "singleProviderReadings": 860,
+  "singleProviderReadings": 838,
   "bands": {
-    "exceptional": 22,
-    "great": 43,
-    "good": 42,
+    "exceptional": 23,
+    "great": 50,
+    "good": 44,
     "typical": 26,
-    "poor": 75
+    "poor": 87
   },
   "goodOrBetterPct": 51,
   "confidence": {
-    "high": 208,
-    "medium": 0,
-    "low": 0
+    "high": 227,
+    "medium": 1,
+    "low": 2
   },
-  "medianDaysObserved": 226,
+  "medianDaysObserved": 212,
   "example": {
     "pair": "USD-INR",
     "score": {
       "score": 40,
       "band": "typical",
       "headline": "Typical time to send",
-      "explanation": "Best rate -0.24% vs the 30-day average, near the 90-day low. Rates are falling — -0.50% week on week. Today's best beats the median provider by +1.93%.",
+      "explanation": "Best rate -0.24% vs the 30-day average, near the 90-day low. Rates are falling — -0.50% week on week. Today's best beats the median provider by +1.96%.",
       "components": [
         {
           "key": "range",
@@ -43,8 +43,8 @@
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 97.66128230890688,
-          "detail": "today's best beats the median provider by +1.93%"
+          "score": 98.43350848247557,
+          "detail": "today's best beats the median provider by +1.96%"
         },
         {
           "key": "trend",

@@ -10412,12 +10412,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 4.73636,
-        "fee": 0,
-        "markup": 0.88,
-        "receiveAmount": 473.64
-      },
       "remitly": {
         "rate": 4.74307,
         "fee": 1.99,
@@ -10471,12 +10465,6 @@
   {
     "date": "2026-12-04",
     "providers": {
-      "instarem": {
-        "rate": 4.74519,
-        "fee": 0,
-        "markup": 0.38,
-        "receiveAmount": 474.52
-      },
       "remitly": {
         "rate": 4.75169,
         "fee": 1.99,
@@ -10548,12 +10536,6 @@
         "markup": 2.31,
         "receiveAmount": 419.4
       },
-      "instarem": {
-        "rate": 4.74228,
-        "fee": 0,
-        "markup": 0.59,
-        "receiveAmount": 474.23
-      },
       "remitly": {
         "rate": 4.7491,
         "fee": 1.99,
@@ -10601,12 +10583,6 @@
         "markup": 2.35,
         "receiveAmount": 419.4
       },
-      "instarem": {
-        "rate": 4.74226,
-        "fee": 0,
-        "markup": 0.63,
-        "receiveAmount": 474.23
-      },
       "nationwide": {
         "rate": 4.67536,
         "fee": 15,
@@ -10648,12 +10624,6 @@
   {
     "date": "2026-12-07",
     "providers": {
-      "instarem": {
-        "rate": 4.75194,
-        "fee": 0,
-        "markup": 0.43,
-        "receiveAmount": 475.19
-      },
       "barclays": {
         "rate": 4.64845,
         "fee": 0,
@@ -10718,12 +10688,6 @@
         "fee": 15,
         "markup": 2.12,
         "receiveAmount": 397.07
-      },
-      "instarem": {
-        "rate": 4.7506,
-        "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 475.06
       },
       "natwest": {
         "rate": 4.66819,
@@ -10795,12 +10759,6 @@
         "fee": 2.99,
         "markup": 4.27,
         "receiveAmount": 444.05
-      },
-      "instarem": {
-        "rate": 4.76149,
-        "fee": 0,
-        "markup": 0.42,
-        "receiveAmount": 476.15
       },
       "rbs": {
         "rate": 4.67763,
@@ -11250,52 +11208,52 @@
     "date": "2026-12-18",
     "providers": {
       "remitly": {
-        "rate": 4.6783,
+        "rate": 4.66944,
         "fee": 1.99,
-        "markup": 0.41,
-        "receiveAmount": 458.52
+        "markup": 0.6,
+        "receiveAmount": 457.65
       },
       "nationwide": {
-        "rate": 4.596,
+        "rate": 4.58007,
         "fee": 15,
-        "markup": 2.16,
-        "receiveAmount": 390.66
+        "markup": 2.5,
+        "receiveAmount": 389.31
       },
       "rbs": {
-        "rate": 4.5906,
+        "rate": 4.58227,
         "fee": 10,
-        "markup": 2.27,
-        "receiveAmount": 413.15
+        "markup": 2.45,
+        "receiveAmount": 412.4
       },
       "santander": {
-        "rate": 4.58021,
+        "rate": 4.5389,
         "fee": 25,
-        "markup": 2.5,
-        "receiveAmount": 343.52
+        "markup": 3.38,
+        "receiveAmount": 340.42
       },
       "western-union": {
-        "rate": 4.53453,
+        "rate": 4.5263,
         "fee": 2.99,
-        "markup": 3.47,
-        "receiveAmount": 439.89
+        "markup": 3.64,
+        "receiveAmount": 439.1
       },
       "paypal": {
-        "rate": 4.4792,
+        "rate": 4.48083,
         "fee": 2.99,
-        "markup": 4.65,
-        "receiveAmount": 434.53
+        "markup": 4.61,
+        "receiveAmount": 434.69
       },
       "natwest": {
-        "rate": 4.5906,
+        "rate": 4.58227,
         "fee": 10,
-        "markup": 2.27,
-        "receiveAmount": 413.15
+        "markup": 2.45,
+        "receiveAmount": 412.4
       },
       "barclays": {
-        "rate": 4.5687,
+        "rate": 4.5604,
         "fee": 0,
-        "markup": 2.74,
-        "receiveAmount": 456.87
+        "markup": 2.92,
+        "receiveAmount": 456.04
       }
     }
   }

@@ -17422,12 +17422,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 1345.52,
-        "fee": 0,
-        "markup": 0.83,
-        "receiveAmount": 134552.32
-      },
       "lemfi": {
         "rate": 1421,
         "fee": 0,
@@ -17553,12 +17547,6 @@
         "markup": -4.77,
         "receiveAmount": 142039
       },
-      "instarem": {
-        "rate": 1352.19,
-        "fee": 0,
-        "markup": 0.26,
-        "receiveAmount": 135218.72
-      },
       "xoom": {
         "rate": 1368.19,
         "fee": 0,
@@ -17629,12 +17617,6 @@
         "fee": 0,
         "markup": -4.67,
         "receiveAmount": 142060
-      },
-      "instarem": {
-        "rate": 1353.93,
-        "fee": 0,
-        "markup": 0.25,
-        "receiveAmount": 135392.81
       },
       "xoom": {
         "rate": 1372.68,
@@ -17707,12 +17689,6 @@
         "markup": -4.64,
         "receiveAmount": 142020
       },
-      "instarem": {
-        "rate": 1363.57,
-        "fee": 0,
-        "markup": -0.47,
-        "receiveAmount": 136356.85
-      },
       "xoom": {
         "rate": 1372.68,
         "fee": 0,
@@ -17783,12 +17759,6 @@
         "fee": 0,
         "markup": -4.76,
         "receiveAmount": 142022
-      },
-      "instarem": {
-        "rate": 1368.51,
-        "fee": 0,
-        "markup": -0.94,
-        "receiveAmount": 136851.04
       },
       "xoom": {
         "rate": 1372.68,
@@ -17873,12 +17843,6 @@
         "markup": -6.7,
         "receiveAmount": 144600
       },
-      "instarem": {
-        "rate": 1375.4,
-        "fee": 0,
-        "markup": -1.49,
-        "receiveAmount": 137539.91
-      },
       "xoom": {
         "rate": 1371.4,
         "fee": 0,
@@ -17955,12 +17919,6 @@
         "fee": 0,
         "markup": -6.81,
         "receiveAmount": 145600
-      },
-      "instarem": {
-        "rate": 1389.94,
-        "fee": 0,
-        "markup": -1.96,
-        "receiveAmount": 138994.4
       },
       "xoom": {
         "rate": 1372.04,
@@ -18596,10 +18554,10 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 1478,
+        "rate": 1475,
         "fee": 0,
-        "markup": -7.08,
-        "receiveAmount": 147800
+        "markup": -6.79,
+        "receiveAmount": 147500
       },
       "moneygram": {
         "rate": 1491.51,
@@ -18626,10 +18584,10 @@
         "receiveAmount": 147730
       },
       "western-union": {
-        "rate": 1483.26,
+        "rate": 1483.87,
         "fee": 0.99,
-        "markup": -7.26,
-        "receiveAmount": 146857.44
+        "markup": -7.3,
+        "receiveAmount": 146918.17
       },
       "worldremit": {
         "rate": 1478,
@@ -18650,10 +18608,10 @@
         "receiveAmount": 147800.35
       },
       "remitly": {
-        "rate": 1478.85,
+        "rate": 1478.02,
         "fee": 0,
-        "markup": -6.94,
-        "receiveAmount": 147885
+        "markup": -6.88,
+        "receiveAmount": 147802
       },
       "xoom": {
         "rate": 1400.71,
@@ -18662,10 +18620,10 @@
         "receiveAmount": 140070.54
       },
       "wise": {
-        "rate": 1499.91,
+        "rate": 1502.14,
         "fee": 1.71,
-        "markup": -8.46,
-        "receiveAmount": 147426.15
+        "markup": -8.62,
+        "receiveAmount": 147645.34
       }
     }
   }

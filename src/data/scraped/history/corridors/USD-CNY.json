@@ -8681,12 +8681,6 @@
         "markup": 1.82,
         "receiveAmount": 628.26
       },
-      "instarem": {
-        "rate": 6.61509,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 661.51
-      },
       "western-union": {
         "rate": 6.50925,
         "fee": 1.99,
@@ -8728,12 +8722,6 @@
         "markup": 2.27,
         "receiveAmount": 638.07
       },
-      "instarem": {
-        "rate": 6.61807,
-        "fee": 0,
-        "markup": 0.66,
-        "receiveAmount": 661.81
-      },
       "remitly": {
         "rate": 6.6067,
         "fee": 1.99,
@@ -8768,12 +8756,6 @@
         "fee": 1.99,
         "markup": 2.32,
         "receiveAmount": 638.07
-      },
-      "instarem": {
-        "rate": 6.61807,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 661.81
       },
       "remitly": {
         "rate": 6.6067,
@@ -8810,12 +8792,6 @@
         "markup": 0.93,
         "receiveAmount": 647.63
       },
-      "instarem": {
-        "rate": 6.61849,
-        "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 661.85
-      },
       "western-union": {
         "rate": 6.51071,
         "fee": 1.99,
@@ -8850,12 +8826,6 @@
         "fee": 1.99,
         "markup": 2.26,
         "receiveAmount": 638.64
-      },
-      "instarem": {
-        "rate": 6.61901,
-        "fee": 0,
-        "markup": 0.71,
-        "receiveAmount": 661.9
       },
       "remitly": {
         "rate": 6.60259,
@@ -8897,12 +8867,6 @@
         "fee": 0,
         "markup": 2.56,
         "receiveAmount": 650
-      },
-      "instarem": {
-        "rate": 6.62606,
-        "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 662.61
       },
       "western-union": {
         "rate": 6.52002,
@@ -8956,12 +8920,6 @@
         "fee": 1.99,
         "markup": 0.96,
         "receiveAmount": 647.9
-      },
-      "instarem": {
-        "rate": 6.62611,
-        "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 662.61
       },
       "wise": {
         "rate": 6.67355,
@@ -9303,10 +9261,10 @@
     "date": "2026-12-18",
     "providers": {
       "pandaremit": {
-        "rate": 6.684,
+        "rate": 6.668,
         "fee": 6.99,
-        "markup": 0.33,
-        "receiveAmount": 621.68
+        "markup": 0.57,
+        "receiveAmount": 620.19
       },
       "ria": {
         "rate": 6.5865,
@@ -9321,22 +9279,22 @@
         "receiveAmount": 645.89
       },
       "western-union": {
-        "rate": 6.55671,
+        "rate": 6.5572,
         "fee": 1.99,
-        "markup": 2.23,
-        "receiveAmount": 642.62
+        "markup": 2.22,
+        "receiveAmount": 642.67
       },
       "remitly": {
-        "rate": 6.63265,
+        "rate": 6.6326,
         "fee": 1.99,
         "markup": 1.09,
-        "receiveAmount": 650.07
+        "receiveAmount": 650.06
       },
       "wise": {
-        "rate": 6.70435,
+        "rate": 6.70465,
         "fee": 4.43,
         "markup": 0.02,
-        "receiveAmount": 640.73
+        "receiveAmount": 640.76
       }
     }
   }

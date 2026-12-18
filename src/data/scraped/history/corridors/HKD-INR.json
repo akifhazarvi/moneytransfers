@@ -8738,12 +8738,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 11.8673,
-        "fee": 0.59,
-        "markup": -0.51,
-        "receiveAmount": 1179.73
-      },
       "moneygram": {
         "rate": 11.7363,
         "fee": 8,
@@ -8815,12 +8809,6 @@
         "markup": 0.74,
         "receiveAmount": 1057.15
       },
-      "instarem": {
-        "rate": 11.8676,
-        "fee": 0.59,
-        "markup": -0.01,
-        "receiveAmount": 1179.76
-      },
       "wise": {
         "rate": 11.87,
         "fee": 8.44,
@@ -8862,12 +8850,6 @@
         "markup": 0.74,
         "receiveAmount": 1057.15
       },
-      "instarem": {
-        "rate": 11.8693,
-        "fee": 0.59,
-        "markup": 0.08,
-        "receiveAmount": 1179.93
-      },
       "wise": {
         "rate": 11.8688,
         "fee": 8.44,
@@ -8879,12 +8861,6 @@
   {
     "date": "2026-12-06",
     "providers": {
-      "instarem": {
-        "rate": 11.8697,
-        "fee": 0.59,
-        "markup": 0.17,
-        "receiveAmount": 1179.97
-      },
       "wise": {
         "rate": 11.8716,
         "fee": 8.44,
@@ -8896,12 +8872,6 @@
   {
     "date": "2026-12-07",
     "providers": {
-      "instarem": {
-        "rate": 11.8413,
-        "fee": 0.59,
-        "markup": 0.11,
-        "receiveAmount": 1177.14
-      },
       "wise": {
         "rate": 11.8434,
         "fee": 8.45,
@@ -8913,12 +8883,6 @@
   {
     "date": "2026-12-08",
     "providers": {
-      "instarem": {
-        "rate": 11.8265,
-        "fee": 0.59,
-        "markup": 0.08,
-        "receiveAmount": 1175.67
-      },
       "wise": {
         "rate": 11.8259,
         "fee": 8.45,
@@ -8977,12 +8941,6 @@
         "fee": 10.22,
         "markup": 0.71,
         "receiveAmount": 1054.29
-      },
-      "instarem": {
-        "rate": 11.8248,
-        "fee": 0.59,
-        "markup": 0.09,
-        "receiveAmount": 1175.5
       },
       "wise": {
         "rate": 11.8243,
@@ -9222,10 +9180,10 @@
         "receiveAmount": 1051.63
       },
       "wise": {
-        "rate": 11.78,
+        "rate": 11.7955,
         "fee": 8.46,
-        "markup": -0.04,
-        "receiveAmount": 1078.34
+        "markup": -0.18,
+        "receiveAmount": 1079.76
       }
     }
   }

@@ -5885,12 +5885,6 @@
         "markup": 2.81,
         "receiveAmount": 331.61
       },
-      "instarem": {
-        "rate": 3.46032,
-        "fee": 0,
-        "markup": 0.6,
-        "receiveAmount": 346.03
-      },
       "wise": {
         "rate": 3.4858,
         "fee": 9.17,
@@ -5914,12 +5908,6 @@
         "markup": 2.83,
         "receiveAmount": 331.91
       },
-      "instarem": {
-        "rate": 3.45079,
-        "fee": 0,
-        "markup": 0.98,
-        "receiveAmount": 345.08
-      },
       "wise": {
         "rate": 3.4756,
         "fee": 8.43,
@@ -5936,12 +5924,6 @@
         "fee": 4,
         "markup": 1.9,
         "receiveAmount": 327.36
-      },
-      "instarem": {
-        "rate": 3.4496,
-        "fee": 0,
-        "markup": 0.76,
-        "receiveAmount": 344.96
       },
       "western-union": {
         "rate": 3.3898,
@@ -5972,12 +5954,6 @@
         "markup": 2.46,
         "receiveAmount": 332.23
       },
-      "instarem": {
-        "rate": 3.4496,
-        "fee": 0,
-        "markup": 0.74,
-        "receiveAmount": 344.96
-      },
       "wise": {
         "rate": 3.475,
         "fee": 8.4,
@@ -5994,12 +5970,6 @@
         "fee": 4,
         "markup": 2.05,
         "receiveAmount": 327.36
-      },
-      "instarem": {
-        "rate": 3.45705,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 345.7
       },
       "western-union": {
         "rate": 3.3898,
@@ -6042,12 +6012,6 @@
         "markup": 2.66,
         "receiveAmount": 330.92
       },
-      "instarem": {
-        "rate": 3.44524,
-        "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 344.52
-      },
       "wise": {
         "rate": 3.4705,
         "fee": 8.96,
@@ -6076,12 +6040,6 @@
         "fee": 1.99,
         "markup": 2.43,
         "receiveAmount": 331.37
-      },
-      "instarem": {
-        "rate": 3.43978,
-        "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 343.98
       },
       "wise": {
         "rate": 3.4651,
@@ -6333,22 +6291,22 @@
         "receiveAmount": 327.36
       },
       "taptap-send": {
-        "rate": 3.46,
+        "rate": 3.47,
         "fee": 0,
-        "markup": 0.15,
-        "receiveAmount": 346
+        "markup": -0.14,
+        "receiveAmount": 347
       },
       "western-union": {
-        "rate": 3.3819,
+        "rate": 3.3895,
         "fee": 1.99,
-        "markup": 2.4,
-        "receiveAmount": 331.46
+        "markup": 2.18,
+        "receiveAmount": 332.2
       },
       "wise": {
-        "rate": 3.4704,
-        "fee": 8.49,
-        "markup": -0.15,
-        "receiveAmount": 317.58
+        "rate": 3.4738,
+        "fee": 8.37,
+        "markup": -0.25,
+        "receiveAmount": 318.3
       }
     }
   }

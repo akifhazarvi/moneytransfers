@@ -18802,12 +18802,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 129.189,
-        "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 12918.92
-      },
       "lemfi": {
         "rate": 129.2,
         "fee": 0,
@@ -18956,12 +18950,6 @@
         "fee": 3.61,
         "markup": 0,
         "receiveAmount": 12545.16
-      },
-      "instarem": {
-        "rate": 129.189,
-        "fee": 0,
-        "markup": 0.74,
-        "receiveAmount": 12918.92
       }
     }
   },
@@ -19039,12 +19027,6 @@
         "fee": 3.61,
         "markup": 0.01,
         "receiveAmount": 12545.16
-      },
-      "instarem": {
-        "rate": 129.189,
-        "fee": 0,
-        "markup": 0.74,
-        "receiveAmount": 12918.92
       }
     }
   },
@@ -19122,12 +19104,6 @@
         "fee": 3.61,
         "markup": -0.02,
         "receiveAmount": 12547.95
-      },
-      "instarem": {
-        "rate": 129.003,
-        "fee": 0,
-        "markup": 0.89,
-        "receiveAmount": 12900.26
       }
     }
   },
@@ -19205,12 +19181,6 @@
         "fee": 3.61,
         "markup": -0.04,
         "receiveAmount": 12545.16
-      },
-      "instarem": {
-        "rate": 129.189,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 12918.92
       },
       "taptap-send": {
         "rate": 130,
@@ -19300,12 +19270,6 @@
         "fee": 0,
         "markup": 0.49,
         "receiveAmount": 12950
-      },
-      "instarem": {
-        "rate": 129.14,
-        "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 12913.96
       }
     }
   },
@@ -19389,12 +19353,6 @@
         "fee": 0,
         "markup": 0.46,
         "receiveAmount": 12950
-      },
-      "instarem": {
-        "rate": 129.189,
-        "fee": 0,
-        "markup": 0.7,
-        "receiveAmount": 12918.92
       }
     }
   },
@@ -20090,10 +20048,10 @@
         "receiveAmount": 12802.38
       },
       "western-union": {
-        "rate": 127.856,
+        "rate": 127.792,
         "fee": 1.99,
-        "markup": 1.98,
-        "receiveAmount": 12531.14
+        "markup": 2.03,
+        "receiveAmount": 12524.89
       },
       "xoom": {
         "rate": 125.341,

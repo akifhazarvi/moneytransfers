@@ -2943,16 +2943,22 @@
     "date": "2026-12-18",
     "providers": {
       "pandaremit": {
-        "rate": 4.621,
+        "rate": 4.6121,
         "fee": 8.99,
-        "markup": 0.62,
-        "receiveAmount": 420.56
+        "markup": 0.81,
+        "receiveAmount": 419.75
       },
       "taptap-send": {
-        "rate": 4.52,
+        "rate": 4.53,
         "fee": 0,
-        "markup": 2.79,
-        "receiveAmount": 452
+        "markup": 2.57,
+        "receiveAmount": 453
+      },
+      "western-union": {
+        "rate": 4.58488,
+        "fee": 1.99,
+        "markup": 1.39,
+        "receiveAmount": 449.36
       }
     }
   }

@@ -2,40 +2,40 @@
   "dataAsOf": "2026-12-18",
   "comparableCorridors": 216,
   "pairsTracked": 1089,
-  "contestedCorridorDays": 17446,
-  "providerDayObservations": 125936,
+  "contestedCorridorDays": 17437,
+  "providerDayObservations": 125442,
   "maxWindowDays": 91,
   "rows": [
     {
       "providerSlug": "taptap-send",
       "providerName": "TapTap Send",
-      "corridorsLed": 76,
+      "corridorsLed": 78,
       "corridorsQuoted": 163,
-      "wins": 5570,
+      "wins": 5597,
       "quotedDays": 11572,
-      "winRate": 48.13,
-      "avgShortfallPct": 0.48,
-      "leadRate": 46.63
+      "winRate": 48.37,
+      "avgShortfallPct": 0.47,
+      "leadRate": 47.85
     },
     {
       "providerSlug": "instarem",
       "providerName": "InstaReM",
-      "corridorsLed": 42,
+      "corridorsLed": 39,
       "corridorsQuoted": 79,
-      "wins": 3217,
-      "quotedDays": 6312,
-      "winRate": 50.97,
-      "avgShortfallPct": 0.47,
-      "leadRate": 53.16
+      "wins": 2984,
+      "quotedDays": 5827,
+      "winRate": 51.21,
+      "avgShortfallPct": 0.46,
+      "leadRate": 49.37
     },
     {
       "providerSlug": "lemfi",
       "providerName": "LemFi",
       "corridorsLed": 33,
       "corridorsQuoted": 89,
-      "wins": 2821,
+      "wins": 2856,
       "quotedDays": 7162,
-      "winRate": 39.39,
+      "winRate": 39.88,
       "avgShortfallPct": 0.89,
       "leadRate": 37.08
     },
@@ -44,10 +44,10 @@
       "providerName": "Wise",
       "corridorsLed": 20,
       "corridorsQuoted": 103,
-      "wins": 1964,
-      "quotedDays": 8626,
-      "winRate": 22.77,
-      "avgShortfallPct": 2.89,
+      "wins": 1978,
+      "quotedDays": 8617,
+      "winRate": 22.95,
+      "avgShortfallPct": 2.87,
       "leadRate": 19.42
     },
     {
@@ -55,10 +55,10 @@
       "providerName": "Western Union",
       "corridorsLed": 14,
       "corridorsQuoted": 127,
-      "wins": 693,
+      "wins": 726,
       "quotedDays": 10644,
-      "winRate": 6.51,
-      "avgShortfallPct": 3.77,
+      "winRate": 6.82,
+      "avgShortfallPct": 3.75,
       "leadRate": 11.02
     },
     {
@@ -66,10 +66,10 @@
       "providerName": "WorldRemit",
       "corridorsLed": 6,
       "corridorsQuoted": 55,
-      "wins": 441,
+      "wins": 448,
       "quotedDays": 4174,
-      "winRate": 10.57,
-      "avgShortfallPct": 2.56,
+      "winRate": 10.73,
+      "avgShortfallPct": 2.55,
       "leadRate": 10.91
     },
     {
@@ -77,9 +77,9 @@
       "providerName": "Paysend",
       "corridorsLed": 5,
       "corridorsQuoted": 58,
-      "wins": 645,
+      "wins": 657,
       "quotedDays": 4770,
-      "winRate": 13.52,
+      "winRate": 13.77,
       "avgShortfallPct": 2.32,
       "leadRate": 8.62
     },
@@ -88,11 +88,22 @@
       "providerName": "Revolut",
       "corridorsLed": 4,
       "corridorsQuoted": 38,
-      "wins": 250,
+      "wins": 256,
       "quotedDays": 3265,
-      "winRate": 7.66,
-      "avgShortfallPct": 2.01,
+      "winRate": 7.84,
+      "avgShortfallPct": 2,
       "leadRate": 10.53
+    },
+    {
+      "providerSlug": "remitly",
+      "providerName": "Remitly",
+      "corridorsLed": 4,
+      "corridorsQuoted": 104,
+      "wins": 461,
+      "quotedDays": 8907,
+      "winRate": 5.18,
+      "avgShortfallPct": 3.03,
+      "leadRate": 3.85
     },
     {
       "providerSlug": "bank-of-new-zealand-nz",
@@ -104,17 +115,6 @@
       "winRate": 42.43,
       "avgShortfallPct": 0.46,
       "leadRate": 60
-    },
-    {
-      "providerSlug": "remitly",
-      "providerName": "Remitly",
-      "corridorsLed": 3,
-      "corridorsQuoted": 104,
-      "wins": 430,
-      "quotedDays": 8907,
-      "winRate": 4.83,
-      "avgShortfallPct": 3.05,
-      "leadRate": 2.88
     },
     {
       "providerSlug": "transfergo",
@@ -135,7 +135,7 @@
       "wins": 161,
       "quotedDays": 5347,
       "winRate": 3.01,
-      "avgShortfallPct": 5.72,
+      "avgShortfallPct": 5.7,
       "leadRate": 2.82
     },
     {
@@ -154,9 +154,9 @@
       "providerName": "BNP Paribas",
       "corridorsLed": 1,
       "corridorsQuoted": 15,
-      "wins": 36,
+      "wins": 43,
       "quotedDays": 539,
-      "winRate": 6.68,
+      "winRate": 7.98,
       "avgShortfallPct": 2.17,
       "leadRate": 6.67
     },
@@ -165,10 +165,10 @@
       "providerName": "HSBC",
       "corridorsLed": 1,
       "corridorsQuoted": 21,
-      "wins": 89,
+      "wins": 107,
       "quotedDays": 1869,
-      "winRate": 4.76,
-      "avgShortfallPct": 5.73,
+      "winRate": 5.72,
+      "avgShortfallPct": 5.72,
       "leadRate": 4.76
     },
     {
@@ -179,7 +179,7 @@
       "wins": 68,
       "quotedDays": 1497,
       "winRate": 4.54,
-      "avgShortfallPct": 2.98,
+      "avgShortfallPct": 2.97,
       "leadRate": 5.56
     },
     {
@@ -187,10 +187,10 @@
       "providerName": "Skrill",
       "corridorsLed": 1,
       "corridorsQuoted": 60,
-      "wins": 138,
+      "wins": 144,
       "quotedDays": 3455,
-      "winRate": 3.99,
-      "avgShortfallPct": 3.5,
+      "winRate": 4.17,
+      "avgShortfallPct": 3.49,
       "leadRate": 1.67
     },
     {
@@ -198,10 +198,10 @@
       "providerName": "Ria Money Transfer",
       "corridorsLed": 1,
       "corridorsQuoted": 67,
-      "wins": 146,
+      "wins": 153,
       "quotedDays": 5984,
-      "winRate": 2.44,
-      "avgShortfallPct": 2.96,
+      "winRate": 2.56,
+      "avgShortfallPct": 2.94,
       "leadRate": 1.49
     },
     {
@@ -209,9 +209,9 @@
       "providerName": "Westpac",
       "corridorsLed": 0,
       "corridorsQuoted": 7,
-      "wins": 79,
+      "wins": 81,
       "quotedDays": 427,
-      "winRate": 18.5,
+      "winRate": 18.97,
       "avgShortfallPct": 2.45,
       "leadRate": 0
     },
@@ -220,9 +220,9 @@
       "providerName": "HSBC Singapore",
       "corridorsLed": 0,
       "corridorsQuoted": 4,
-      "wins": 56,
+      "wins": 61,
       "quotedDays": 364,
-      "winRate": 15.38,
+      "winRate": 16.76,
       "avgShortfallPct": 0.7,
       "leadRate": 0
     },
@@ -256,7 +256,7 @@
       "wins": 25,
       "quotedDays": 437,
       "winRate": 5.72,
-      "avgShortfallPct": 5.04,
+      "avgShortfallPct": 5.03,
       "leadRate": 0
     },
     {
@@ -275,10 +275,10 @@
       "providerName": "Sendwave",
       "corridorsLed": 0,
       "corridorsQuoted": 25,
-      "wins": 33,
+      "wins": 38,
       "quotedDays": 2202,
-      "winRate": 1.5,
-      "avgShortfallPct": 1.65,
+      "winRate": 1.73,
+      "avgShortfallPct": 1.64,
       "leadRate": 0
     },
     {
@@ -286,10 +286,10 @@
       "providerName": "MoneyGram",
       "corridorsLed": 0,
       "corridorsQuoted": 60,
-      "wins": 52,
+      "wins": 59,
       "quotedDays": 5132,
-      "winRate": 1.01,
-      "avgShortfallPct": 3.21,
+      "winRate": 1.15,
+      "avgShortfallPct": 3.19,
       "leadRate": 0
     },
     {
@@ -308,10 +308,10 @@
       "providerName": "XE Money Transfer",
       "corridorsLed": 0,
       "corridorsQuoted": 41,
-      "wins": 25,
+      "wins": 27,
       "quotedDays": 3216,
-      "winRate": 0.78,
-      "avgShortfallPct": 3.51,
+      "winRate": 0.84,
+      "avgShortfallPct": 3.5,
       "leadRate": 0
     },
     {
@@ -333,7 +333,7 @@
       "wins": 10,
       "quotedDays": 1827,
       "winRate": 0.55,
-      "avgShortfallPct": 6.01,
+      "avgShortfallPct": 5.99,
       "leadRate": 0
     },
     {
@@ -344,7 +344,7 @@
       "wins": 1,
       "quotedDays": 637,
       "winRate": 0.16,
-      "avgShortfallPct": 3.28,
+      "avgShortfallPct": 3.27,
       "leadRate": 0
     },
     {
@@ -355,7 +355,7 @@
       "wins": 1,
       "quotedDays": 1092,
       "winRate": 0.09,
-      "avgShortfallPct": 2.22,
+      "avgShortfallPct": 2.2,
       "leadRate": 0
     },
     {
@@ -388,7 +388,7 @@
       "wins": 0,
       "quotedDays": 819,
       "winRate": 0,
-      "avgShortfallPct": 2.46,
+      "avgShortfallPct": 2.43,
       "leadRate": 0
     },
     {
@@ -399,7 +399,7 @@
       "wins": 0,
       "quotedDays": 1775,
       "winRate": 0,
-      "avgShortfallPct": 58.14,
+      "avgShortfallPct": 58.12,
       "leadRate": 0
     },
     {
@@ -410,7 +410,7 @@
       "wins": 0,
       "quotedDays": 819,
       "winRate": 0,
-      "avgShortfallPct": 3.49,
+      "avgShortfallPct": 3.47,
       "leadRate": 0
     },
     {
@@ -421,7 +421,7 @@
       "wins": 0,
       "quotedDays": 3611,
       "winRate": 0,
-      "avgShortfallPct": 8.84,
+      "avgShortfallPct": 8.82,
       "leadRate": 0
     },
     {
@@ -432,7 +432,7 @@
       "wins": 0,
       "quotedDays": 223,
       "winRate": 0,
-      "avgShortfallPct": 9.9,
+      "avgShortfallPct": 9.85,
       "leadRate": 0
     },
     {
@@ -443,7 +443,7 @@
       "wins": 0,
       "quotedDays": 364,
       "winRate": 0,
-      "avgShortfallPct": 2.52,
+      "avgShortfallPct": 2.51,
       "leadRate": 0
     },
     {
@@ -454,7 +454,7 @@
       "wins": 0,
       "quotedDays": 546,
       "winRate": 0,
-      "avgShortfallPct": 2.42,
+      "avgShortfallPct": 2.41,
       "leadRate": 0
     },
     {
@@ -465,7 +465,7 @@
       "wins": 0,
       "quotedDays": 420,
       "winRate": 0,
-      "avgShortfallPct": 3.94,
+      "avgShortfallPct": 3.93,
       "leadRate": 0
     },
     {
@@ -487,7 +487,7 @@
       "wins": 0,
       "quotedDays": 170,
       "winRate": 0,
-      "avgShortfallPct": 1.26,
+      "avgShortfallPct": 1.25,
       "leadRate": 0
     },
     {
@@ -531,7 +531,7 @@
       "wins": 0,
       "quotedDays": 257,
       "winRate": 0,
-      "avgShortfallPct": 40.39,
+      "avgShortfallPct": 40.38,
       "leadRate": 0
     },
     {
@@ -542,7 +542,7 @@
       "wins": 0,
       "quotedDays": 474,
       "winRate": 0,
-      "avgShortfallPct": 40.95,
+      "avgShortfallPct": 40.94,
       "leadRate": 0
     },
     {
@@ -553,7 +553,7 @@
       "wins": 0,
       "quotedDays": 208,
       "winRate": 0,
-      "avgShortfallPct": 2.7,
+      "avgShortfallPct": 2.67,
       "leadRate": 0
     },
     {
@@ -564,7 +564,7 @@
       "wins": 0,
       "quotedDays": 251,
       "winRate": 0,
-      "avgShortfallPct": 6.04,
+      "avgShortfallPct": 6.02,
       "leadRate": 0
     },
     {
@@ -575,7 +575,7 @@
       "wins": 0,
       "quotedDays": 546,
       "winRate": 0,
-      "avgShortfallPct": 13.75,
+      "avgShortfallPct": 13.74,
       "leadRate": 0
     },
     {
@@ -597,7 +597,7 @@
       "wins": 0,
       "quotedDays": 416,
       "winRate": 0,
-      "avgShortfallPct": 16.62,
+      "avgShortfallPct": 16.61,
       "leadRate": 0
     },
     {
@@ -619,7 +619,7 @@
       "wins": 0,
       "quotedDays": 273,
       "winRate": 0,
-      "avgShortfallPct": 22.88,
+      "avgShortfallPct": 22.86,
       "leadRate": 0
     },
     {
@@ -630,7 +630,7 @@
       "wins": 0,
       "quotedDays": 312,
       "winRate": 0,
-      "avgShortfallPct": 23.86,
+      "avgShortfallPct": 23.85,
       "leadRate": 0
     },
     {
@@ -641,7 +641,7 @@
       "wins": 0,
       "quotedDays": 364,
       "winRate": 0,
-      "avgShortfallPct": 34.9,
+      "avgShortfallPct": 34.89,
       "leadRate": 0
     },
     {
@@ -652,7 +652,7 @@
       "wins": 0,
       "quotedDays": 771,
       "winRate": 0,
-      "avgShortfallPct": 36.11,
+      "avgShortfallPct": 36.1,
       "leadRate": 0
     },
     {
@@ -674,7 +674,7 @@
       "wins": 0,
       "quotedDays": 1001,
       "winRate": 0,
-      "avgShortfallPct": 4.16,
+      "avgShortfallPct": 4.14,
       "leadRate": 0
     },
     {
@@ -685,7 +685,7 @@
       "wins": 0,
       "quotedDays": 1001,
       "winRate": 0,
-      "avgShortfallPct": 4.17,
+      "avgShortfallPct": 4.14,
       "leadRate": 0
     },
     {
@@ -696,7 +696,7 @@
       "wins": 0,
       "quotedDays": 1092,
       "winRate": 0,
-      "avgShortfallPct": 16.2,
+      "avgShortfallPct": 16.18,
       "leadRate": 0
     },
     {
@@ -707,7 +707,18 @@
       "wins": 0,
       "quotedDays": 910,
       "winRate": 0,
-      "avgShortfallPct": 24.46,
+      "avgShortfallPct": 24.45,
+      "leadRate": 0
+    },
+    {
+      "providerSlug": "lloyds",
+      "providerName": "Lloyds Bank",
+      "corridorsLed": 0,
+      "corridorsQuoted": 8,
+      "wins": 0,
+      "quotedDays": 728,
+      "winRate": 0,
+      "avgShortfallPct": 11.18,
       "leadRate": 0
     },
     {
@@ -719,17 +730,6 @@
       "quotedDays": 114,
       "winRate": 0,
       "avgShortfallPct": 11.21,
-      "leadRate": 0
-    },
-    {
-      "providerSlug": "lloyds",
-      "providerName": "Lloyds Bank",
-      "corridorsLed": 0,
-      "corridorsQuoted": 8,
-      "wins": 0,
-      "quotedDays": 728,
-      "winRate": 0,
-      "avgShortfallPct": 11.19,
       "leadRate": 0
     },
     {
@@ -751,7 +751,7 @@
       "wins": 0,
       "quotedDays": 91,
       "winRate": 0,
-      "avgShortfallPct": 70.29,
+      "avgShortfallPct": 70.15,
       "leadRate": 0
     },
     {
@@ -773,7 +773,7 @@
       "wins": 0,
       "quotedDays": 289,
       "winRate": 0,
-      "avgShortfallPct": 20.38,
+      "avgShortfallPct": 20.39,
       "leadRate": 0
     },
     {
@@ -784,7 +784,7 @@
       "wins": 0,
       "quotedDays": 72,
       "winRate": 0,
-      "avgShortfallPct": 2.59,
+      "avgShortfallPct": 2.58,
       "leadRate": 0
     },
     {
@@ -795,7 +795,7 @@
       "wins": 0,
       "quotedDays": 637,
       "winRate": 0,
-      "avgShortfallPct": 2.79,
+      "avgShortfallPct": 2.77,
       "leadRate": 0
     },
     {
@@ -806,10 +806,10 @@
       "wins": 0,
       "quotedDays": 452,
       "winRate": 0,
-      "avgShortfallPct": 7.86,
+      "avgShortfallPct": 7.84,
       "leadRate": 0
     }
   ],
-  "rotatingCorridors": 79,
-  "stableCorridors": 137
+  "rotatingCorridors": 76,
+  "stableCorridors": 140
 }

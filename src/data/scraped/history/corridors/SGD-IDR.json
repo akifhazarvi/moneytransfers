@@ -5412,12 +5412,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 14231.9,
-        "fee": 0.62,
-        "markup": -0.25,
-        "receiveAmount": 1414366.92
-      },
       "ocbc": {
         "rate": 13902.5,
         "fee": 0,
@@ -5453,12 +5447,6 @@
         "markup": 0.3,
         "receiveAmount": 1377239.17
       },
-      "instarem": {
-        "rate": 14196.3,
-        "fee": 0.62,
-        "markup": 0.31,
-        "receiveAmount": 1410829.78
-      },
       "ocbc": {
         "rate": 13795,
         "fee": 0,
@@ -5470,12 +5458,6 @@
   {
     "date": "2026-12-05",
     "providers": {
-      "instarem": {
-        "rate": 14190.5,
-        "fee": 0.62,
-        "markup": 0.07,
-        "receiveAmount": 1410253.48
-      },
       "western-union": {
         "rate": 14169.5,
         "fee": 3,
@@ -5499,12 +5481,6 @@
   {
     "date": "2026-12-06",
     "providers": {
-      "instarem": {
-        "rate": 14205.1,
-        "fee": 0.62,
-        "markup": 0.12,
-        "receiveAmount": 1411704.13
-      },
       "ocbc": {
         "rate": 13803.6,
         "fee": 0,
@@ -5528,12 +5504,6 @@
   {
     "date": "2026-12-07",
     "providers": {
-      "instarem": {
-        "rate": 14207.6,
-        "fee": 0.62,
-        "markup": 0.08,
-        "receiveAmount": 1411952.48
-      },
       "ocbc": {
         "rate": 13879.2,
         "fee": 0,
@@ -5562,12 +5532,6 @@
         "fee": 0,
         "markup": 2.31,
         "receiveAmount": 1388205.5
-      },
-      "instarem": {
-        "rate": 14217,
-        "fee": 0.62,
-        "markup": -0.05,
-        "receiveAmount": 1412886.45
       },
       "western-union": {
         "rate": 14182.1,
@@ -5603,12 +5567,6 @@
         "fee": 0,
         "markup": 0.58,
         "receiveAmount": 1413772.3
-      },
-      "instarem": {
-        "rate": 14215.3,
-        "fee": 0.62,
-        "markup": 0.04,
-        "receiveAmount": 1412717.61
       }
     }
   },
@@ -5842,28 +5800,28 @@
     "date": "2026-12-18",
     "providers": {
       "hsbc-sg": {
-        "rate": 14034.7,
+        "rate": 14033.5,
         "fee": 0,
-        "markup": 0.88,
-        "receiveAmount": 1403468.9
+        "markup": 0.89,
+        "receiveAmount": 1403349.8
       },
       "western-union": {
-        "rate": 14119.8,
+        "rate": 14115.5,
         "fee": 3,
-        "markup": 0.28,
-        "receiveAmount": 1369618.76
+        "markup": 0.31,
+        "receiveAmount": 1369200.88
       },
       "ocbc": {
-        "rate": 13670.1,
+        "rate": 13669,
         "fee": 0,
-        "markup": 3.45,
-        "receiveAmount": 1367011
+        "markup": 3.46,
+        "receiveAmount": 1366895
       },
       "paypal": {
-        "rate": 13646.3,
-        "fee": 6.49,
-        "markup": 3.62,
-        "receiveAmount": 1276065.61
+        "rate": 13648.6,
+        "fee": 6.5,
+        "markup": 3.6,
+        "receiveAmount": 1276145.69
       }
     }
   }

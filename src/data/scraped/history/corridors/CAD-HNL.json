@@ -1818,10 +1818,16 @@
     "date": "2026-12-18",
     "providers": {
       "taptap-send": {
-        "rate": 18.3557,
+        "rate": 18.4443,
         "fee": 0,
-        "markup": 1.28,
-        "receiveAmount": 1835.57
+        "markup": 0.8,
+        "receiveAmount": 1844.43
+      },
+      "western-union": {
+        "rate": 18.1919,
+        "fee": 1.99,
+        "markup": 2.16,
+        "receiveAmount": 1782.99
       }
     }
   }

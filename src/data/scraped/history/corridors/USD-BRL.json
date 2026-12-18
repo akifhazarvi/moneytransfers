@@ -20638,12 +20638,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 5.55231,
-        "fee": 0,
-        "markup": 0.79,
-        "receiveAmount": 555.23
-      },
       "lemfi": {
         "rate": 5.58,
         "fee": 0,
@@ -20793,12 +20787,6 @@
         "markup": 0.69,
         "receiveAmount": 557.96
       },
-      "instarem": {
-        "rate": 5.62052,
-        "fee": 0,
-        "markup": -0.54,
-        "receiveAmount": 562.05
-      },
       "paypal": {
         "rate": 5.36018,
         "fee": 4.99,
@@ -20882,12 +20870,6 @@
         "markup": 1.38,
         "receiveAmount": 552.49
       },
-      "instarem": {
-        "rate": 5.66352,
-        "fee": 0,
-        "markup": 0.67,
-        "receiveAmount": 566.35
-      },
       "paypal": {
         "rate": 5.43227,
         "fee": 4.99,
@@ -20970,12 +20952,6 @@
         "fee": 1.75,
         "markup": 1.27,
         "receiveAmount": 552.49
-      },
-      "instarem": {
-        "rate": 5.66352,
-        "fee": 0,
-        "markup": 0.46,
-        "receiveAmount": 566.35
       },
       "paypal": {
         "rate": 5.43227,
@@ -21066,12 +21042,6 @@
         "markup": 4.81,
         "receiveAmount": 516.12
       },
-      "instarem": {
-        "rate": 5.66054,
-        "fee": 0,
-        "markup": 0.81,
-        "receiveAmount": 566.05
-      },
       "wise": {
         "rate": 5.70065,
         "fee": 1.82,
@@ -21160,12 +21130,6 @@
         "fee": 0.99,
         "markup": -0.41,
         "receiveAmount": 565.35
-      },
-      "instarem": {
-        "rate": 5.69812,
-        "fee": 0,
-        "markup": -0.2,
-        "receiveAmount": 569.81
       },
       "paypal": {
         "rate": 5.40039,
@@ -21261,12 +21225,6 @@
         "fee": 4.99,
         "markup": 4.26,
         "receiveAmount": 519.62
-      },
-      "instarem": {
-        "rate": 5.66387,
-        "fee": 0,
-        "markup": 0.85,
-        "receiveAmount": 566.39
       },
       "wise": {
         "rate": 5.69925,
@@ -22016,10 +21974,10 @@
         "receiveAmount": 557.24
       },
       "western-union": {
-        "rate": 5.53844,
+        "rate": 5.5242,
         "fee": 1.99,
-        "markup": 2.25,
-        "receiveAmount": 542.82
+        "markup": 2.5,
+        "receiveAmount": 541.43
       },
       "xoom": {
         "rate": 5.4927,
@@ -22046,10 +22004,10 @@
         "receiveAmount": 555.76
       },
       "remitly": {
-        "rate": 5.6456,
+        "rate": 5.6441,
         "fee": 3.99,
-        "markup": 0.36,
-        "receiveAmount": 542.03
+        "markup": 0.39,
+        "receiveAmount": 541.89
       },
       "revolut": {
         "rate": 5.62766,
@@ -22058,16 +22016,16 @@
         "receiveAmount": 558.55
       },
       "paypal": {
-        "rate": 5.44546,
+        "rate": 5.43495,
         "fee": 4.99,
-        "markup": 3.89,
-        "receiveAmount": 517.37
+        "markup": 4.08,
+        "receiveAmount": 516.37
       },
       "wise": {
-        "rate": 5.6832,
+        "rate": 5.67815,
         "fee": 1.82,
-        "markup": -0.3,
-        "receiveAmount": 557.98
+        "markup": -0.22,
+        "receiveAmount": 557.48
       }
     }
   }

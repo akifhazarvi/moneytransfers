@@ -10203,12 +10203,6 @@
         "markup": 5.69,
         "receiveAmount": 15412.96
       },
-      "instarem": {
-        "rate": 161.578,
-        "fee": 0,
-        "markup": 1.13,
-        "receiveAmount": 16157.85
-      },
       "remitly": {
         "rate": 162.582,
         "fee": 0.99,
@@ -10231,12 +10225,6 @@
         "fee": 0.99,
         "markup": -0.67,
         "receiveAmount": 16180.21
-      },
-      "instarem": {
-        "rate": 160.773,
-        "fee": 0,
-        "markup": 0.96,
-        "receiveAmount": 16077.27
       },
       "skrill": {
         "rate": 154.479,
@@ -10285,12 +10273,6 @@
         "markup": 1.84,
         "receiveAmount": 15385.7
       },
-      "instarem": {
-        "rate": 160.711,
-        "fee": 0,
-        "markup": 0.53,
-        "receiveAmount": 16071.11
-      },
       "skrill": {
         "rate": 154.453,
         "fee": 0,
@@ -10338,12 +10320,6 @@
         "markup": 2.38,
         "receiveAmount": 15383.32
       },
-      "instarem": {
-        "rate": 160.686,
-        "fee": 0,
-        "markup": 1.08,
-        "receiveAmount": 16068.63
-      },
       "western-union": {
         "rate": 160.151,
         "fee": 1.99,
@@ -10372,12 +10348,6 @@
         "fee": 0.99,
         "markup": -0.27,
         "receiveAmount": 16064.37
-      },
-      "instarem": {
-        "rate": 161.666,
-        "fee": 0,
-        "markup": 0.09,
-        "receiveAmount": 16166.59
       },
       "skrill": {
         "rate": 154.924,
@@ -10444,12 +10414,6 @@
         "markup": 2.44,
         "receiveAmount": 15358.65
       },
-      "instarem": {
-        "rate": 161.107,
-        "fee": 0,
-        "markup": 0.72,
-        "receiveAmount": 16110.66
-      },
       "remitly": {
         "rate": 162.019,
         "fee": 0.99,
@@ -10484,12 +10448,6 @@
         "fee": 0,
         "markup": 0.06,
         "receiveAmount": 16200
-      },
-      "instarem": {
-        "rate": 161.45,
-        "fee": 0,
-        "markup": 0.4,
-        "receiveAmount": 16145.03
       },
       "skrill": {
         "rate": 154.592,
@@ -10899,7 +10857,7 @@
       "lemfi": {
         "rate": 159,
         "fee": 0,
-        "markup": 0.15,
+        "markup": -0.02,
         "receiveAmount": 15900
       },
       "ria": {
@@ -10915,28 +10873,28 @@
         "receiveAmount": 15900
       },
       "skrill": {
-        "rate": 151.897,
+        "rate": 151.751,
         "fee": 0,
-        "markup": 4.45,
-        "receiveAmount": 15189.67
+        "markup": 4.55,
+        "receiveAmount": 15175.06
       },
       "western-union": {
-        "rate": 156.482,
+        "rate": 156.213,
         "fee": 1.99,
-        "markup": 1.57,
-        "receiveAmount": 15336.8
+        "markup": 1.74,
+        "receiveAmount": 15310.41
       },
       "remitly": {
-        "rate": 159.73,
+        "rate": 159.47,
         "fee": 0.99,
-        "markup": -0.47,
-        "receiveAmount": 15814.85
+        "markup": -0.31,
+        "receiveAmount": 15789.12
       },
       "xoom": {
-        "rate": 156.021,
+        "rate": 155.88,
         "fee": 2.99,
-        "markup": 1.86,
-        "receiveAmount": 15135.57
+        "markup": 1.95,
+        "receiveAmount": 15121.96
       }
     }
   }

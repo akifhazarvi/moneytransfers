@@ -5731,12 +5731,6 @@
   {
     "date": "2026-12-03",
     "providers": {
-      "instarem": {
-        "rate": 3.22397,
-        "fee": 0.55,
-        "markup": -0.37,
-        "receiveAmount": 320.62
-      },
       "paypal": {
         "rate": 3.05096,
         "fee": 6.46,
@@ -5766,12 +5760,6 @@
         "markup": -0.26,
         "receiveAmount": 323.01
       },
-      "instarem": {
-        "rate": 3.2341,
-        "fee": 0.55,
-        "markup": -0.38,
-        "receiveAmount": 321.63
-      },
       "uob": {
         "rate": 3.17836,
         "fee": 30,
@@ -5783,12 +5771,6 @@
   {
     "date": "2026-12-05",
     "providers": {
-      "instarem": {
-        "rate": 3.23328,
-        "fee": 0.55,
-        "markup": -0.04,
-        "receiveAmount": 321.55
-      },
       "hsbc-sg": {
         "rate": 3.22931,
         "fee": 0,
@@ -5812,12 +5794,6 @@
   {
     "date": "2026-12-06",
     "providers": {
-      "instarem": {
-        "rate": 3.23483,
-        "fee": 0.55,
-        "markup": -0.04,
-        "receiveAmount": 321.7
-      },
       "hsbc-sg": {
         "rate": 3.23085,
         "fee": 0,
@@ -5853,12 +5829,6 @@
         "markup": 1.24,
         "receiveAmount": 222.55
       },
-      "instarem": {
-        "rate": 3.2192,
-        "fee": 0.55,
-        "markup": 0,
-        "receiveAmount": 320.15
-      },
       "paypal": {
         "rate": 3.07492,
         "fee": 6.45,
@@ -5870,12 +5840,6 @@
   {
     "date": "2026-12-08",
     "providers": {
-      "instarem": {
-        "rate": 3.20324,
-        "fee": 0.55,
-        "markup": 0.52,
-        "receiveAmount": 318.56
-      },
       "paypal": {
         "rate": 3.07697,
         "fee": 6.45,
@@ -5910,12 +5874,6 @@
         "fee": 0,
         "markup": 0.25,
         "receiveAmount": 319.66
-      },
-      "instarem": {
-        "rate": 3.19921,
-        "fee": 0.55,
-        "markup": 0.17,
-        "receiveAmount": 318.16
       },
       "paypal": {
         "rate": 3.07133,
@@ -6113,22 +6071,22 @@
     "date": "2026-12-18",
     "providers": {
       "uob": {
-        "rate": 3.16995,
+        "rate": 3.16579,
         "fee": 30,
-        "markup": 1.28,
-        "receiveAmount": 221.9
+        "markup": 1.41,
+        "receiveAmount": 221.61
       },
       "hsbc-sg": {
-        "rate": 3.21406,
+        "rate": 3.20984,
         "fee": 0,
-        "markup": -0.09,
-        "receiveAmount": 321.41
+        "markup": 0.04,
+        "receiveAmount": 320.98
       },
       "paypal": {
-        "rate": 3.06962,
-        "fee": 6.49,
-        "markup": 4.41,
-        "receiveAmount": 287.04
+        "rate": 3.06977,
+        "fee": 6.5,
+        "markup": 4.4,
+        "receiveAmount": 287.02
       }
     }
   }
