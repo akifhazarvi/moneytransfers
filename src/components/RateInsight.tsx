@@ -235,12 +235,20 @@ export function RateHistorySection({
    */
   maxDays?: number;
 }) {
-  // Get top 5 providers by frequency in sparkline data
+  // Get top 5 providers by frequency in sparkline data. The mid-market line
+  // (`__mid-market__`, the XE benchmark) is not a provider: it is shown as its
+  // own reference column, never takes a provider's place and never wins the
+  // day's ✓ — nobody is paid at it. Until 2026-12-18 it did all three, headed
+  // "__mid Market__" (SEO audit). HistoricalRateChart treats it the same way.
+  const mid = insight.sparklines[MID_MARKET];
   const providersByDataPoints = Object.entries(insight.sparklines)
+    .filter(([slug]) => slug !== MID_MARKET)
     .sort((a, b) => b[1].length - a[1].length)
     .slice(0, 5);
 
   if (providersByDataPoints.length === 0) return null;
+  // Dates come from the longest series shown, the benchmark included.
+  const spine = mid && mid.length > (providersByDataPoints[0]?.[1].length ?? 0) ? mid : providersByDataPoints[0]?.[1];
 
   return (
     <section>
@@ -260,6 +268,11 @@ export function RateHistorySection({
               <th className="px-3 py-2.5 text-left font-semibold text-[var(--color-on-surface-variant)]">
                 Date
               </th>
+              {mid && (
+                <th className="px-3 py-2.5 text-right font-medium italic text-[var(--color-on-surface-muted)]">
+                  Mid-market (XE)
+                </th>
+              )}
               {providersByDataPoints.map(([slug]) => (
                 <th
                   key={slug}
@@ -276,6 +289,11 @@ export function RateHistorySection({
               <td className="px-3 py-2 text-[var(--color-on-surface-muted)]">
                 Trend
               </td>
+              {mid && (
+                <td className="px-3 py-2 text-right">
+                  <Sparkline data={mid} width={72} height={20} />
+                </td>
+              )}
               {providersByDataPoints.map(([slug, data]) => (
                 <td key={slug} className="px-3 py-2 text-right">
                   <Sparkline data={data} width={72} height={20} />
@@ -285,7 +303,7 @@ export function RateHistorySection({
             {/* Data rows — most recent first */}
             {[...Array.from({ length: Math.min(insight.totalDays, maxDays ?? insight.totalDays) }, (_, i) => insight.totalDays - 1 - i)]
               .map((dayIdx) => {
-                const sparkData = providersByDataPoints[0]?.[1];
+                const sparkData = spine;
                 if (!sparkData || dayIdx >= sparkData.length) return null;
                 const date = sparkData[dayIdx]?.date;
                 if (!date) return null;
@@ -305,6 +323,11 @@ export function RateHistorySection({
                     <td className="px-3 py-2 font-medium text-[var(--color-on-surface)]">
                       {formatDate(date)}
                     </td>
+                    {mid && (
+                      <td className="px-3 py-2 text-right tabular-nums italic text-[var(--color-on-surface-muted)]">
+                        {mid.find((d) => d.date === date)?.rate.toFixed(4) ?? "—"}
+                      </td>
+                    )}
                     {providersByDataPoints.map(([slug, data]) => {
                       const point = data.find((d) => d.date === date);
                       const isBest = point && point.rate === bestRate && bestRate > 0;
@@ -393,6 +416,9 @@ export function ProviderRateInsightLine({
 }
 
 // ── Helpers ─────────────────────────────────────────────────────
+
+/** The benchmark series build-rate-insights.ts adds beside the providers'. */
+const MID_MARKET = "__mid-market__";
 
 function providerName(slug: string): string {
   const p = providers.find((p) => p.slug === slug);
