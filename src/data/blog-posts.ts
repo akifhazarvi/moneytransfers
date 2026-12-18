@@ -13467,86 +13467,100 @@ const rawBlogPosts: BlogPost[] = [
     metaDescription:
       "Compare the real cost of sending $5,000 abroad via stablecoin (USDC/USDT), SWIFT wire, and Wise. Fees, speed, risks, and when each makes sense analyzed.",
     excerpt:
-      "Stablecoins are disrupting remittances, but are they actually cheaper than Wise or a bank wire? We ran the numbers on a $5,000 transfer across 5 corridors.",
+      "Sending USDC costs a fraction of a cent; buying it and cashing it out is where the cost sits. What $5,000 from the US delivers on five routes, and what a stablecoin route has to beat.",
     category: "Education",
-    readTime: "10 min read",
+    readTime: "9 min read",
     publishedAt: "2026-04-11",
-    updatedAt: "2026-04-11",
+    // 2026-12-18: the "5 corridors" heading had a table of methods and no
+    // corridors. The routes are now real ($5,000 tokens), Wise's "0% markup" is
+    // its own claim beside our measured median, and unsourced figures went.
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["stablecoin", "USDC", "wire transfer", "Wise", "comparison", "cryptocurrency", "remittance"],
     featuredImage: "/images/blog/stablecoin-vs-wire.jpg",
     sections: [
       {
         heading: "Can Stablecoins Really Beat Traditional Transfers?",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> For large transfers ($5,000+) between crypto-friendly corridors, stablecoins can be 50-80% cheaper than SWIFT wire transfers. But <a href="/companies/wise">Wise</a> and other specialist providers are often just as cheap with far less complexity. The right choice depends on your corridor, amount, and whether your recipient can easily convert stablecoins to local currency.</p></div>
-<p>Stablecoins — digital tokens pegged to the US dollar — processed over <strong>$27.6 trillion in transactions in 2024</strong> according to Visa. Mastercard's $1.8 billion acquisition of stablecoin infrastructure firm BVNK in March 2026 signals that traditional finance is taking stablecoins seriously as a payment rail.</p>
-<p>But for regular international money transfers, are stablecoins actually better? We compared the real cost across three methods on a $5,000 transfer.</p>`,
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> Moving USDC on Solana costs a fraction of a cent, but that is only the middle of the trip. The cost sits at the two ends: buying the stablecoin, and selling it for local currency where your recipient lives. On $5,000 from the US to India, <a href="/companies/wise">Wise</a> costs {{COST:wise:USD:INR:5000}} in total today ({{COST_PCT:wise:USD:INR:5000}}), so buying, sending and cashing out USDC has to cost less than that just to beat Wise, and on that route another provider pays more still. The banks we price cost more: on $100 and $1,000, Chase's quotes deliver a median {{BANK_MEDIAN:chase}} less than the best specialist on the same route.</p></div>
+<p>Mastercard's agreement to buy stablecoin infrastructure firm BVNK for up to $1.8 billion, <a href="https://www.mastercard.com/us/en/news-and-trends/press/2026/march/Mastercard-to-acquire-BVNK-to-connect-on-chain-payments-and-fiat-rails.html" target="_blank" rel="noopener noreferrer nofollow">announced in March 2026</a>, shows the card networks treating stablecoins as a payment rail. Whether one is cheaper for you today depends on the route, the amount, and how your recipient turns the coins into money they can spend.</p>`,
       },
       {
-        heading: "Cost Comparison: $5,000 Transfer to 5 Corridors",
-        content: `<p>We calculated the total cost (fees + exchange rate markup + gas/network fees) for sending $5,000 from the US:</p>
-<div class="table-wrapper"><table>
-<thead><tr><th>Method</th><th>Total Fee</th><th>Speed</th><th>Recipient Gets</th><th>Notes</th></tr></thead>
+        heading: "What $5,000 From the US Delivers on Five Routes",
+        content: `<p>These are today's quotes for $5,000 sent from the US to five countries. They set the bar a stablecoin route has to clear: it is worth the extra steps only if, after buying the stablecoin and cashing it out, it delivers more than the provider that pays the most.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">$5,000 from the US, {{QUOTE_DATE}}</h3>
+<table>
+<thead><tr><th>Route</th><th>Pays the most today</th><th>It delivers</th><th>Wise delivers</th><th>Wise's total cost</th></tr></thead>
 <tbody>
-<tr><td><strong>SWIFT wire (bank)</strong></td><td>$45-75 (fee) + 2-4% markup</td><td>3-5 business days</td><td>~$4,725-4,825</td><td>Receiving bank may charge $10-30 more</td></tr>
-<tr><td><strong>Wise</strong></td><td>$15-35 (total)</td><td>1-2 business days</td><td>~$4,965-4,985</td><td>Mid-market rate, 0% markup</td></tr>
-<tr><td><strong>USDC (Solana)</strong></td><td>~$0.01 (gas)</td><td>~2 seconds (on-chain)</td><td>$4,999.99 (in USDC)</td><td>Must convert to local currency at destination</td></tr>
-<tr><td><strong>USDT (Tron)</strong></td><td>~$1 (gas)</td><td>~3 seconds (on-chain)</td><td>$4,999 (in USDT)</td><td>Must convert to local currency at destination</td></tr>
+<tr><td>USD → INR (India)</td><td>{{BEST_PROVIDER:USD:INR:5000}}</td><td>{{BEST_RECEIVE:USD:INR:5000}}</td><td>{{RECEIVE:wise:USD:INR:5000}}</td><td>{{COST_PCT:wise:USD:INR:5000}}</td></tr>
+<tr><td>USD → MXN (Mexico)</td><td>{{BEST_PROVIDER:USD:MXN:5000}}</td><td>{{BEST_RECEIVE:USD:MXN:5000}}</td><td>{{RECEIVE:wise:USD:MXN:5000}}</td><td>{{COST_PCT:wise:USD:MXN:5000}}</td></tr>
+<tr><td>USD → PHP (Philippines)</td><td>{{BEST_PROVIDER:USD:PHP:5000}}</td><td>{{BEST_RECEIVE:USD:PHP:5000}}</td><td>{{RECEIVE:wise:USD:PHP:5000}}</td><td>{{COST_PCT:wise:USD:PHP:5000}}</td></tr>
+<tr><td>USD → KES (Kenya)</td><td>{{BEST_PROVIDER:USD:KES:5000}}</td><td>{{BEST_RECEIVE:USD:KES:5000}}</td><td>{{RECEIVE:wise:USD:KES:5000}}</td><td>{{COST_PCT:wise:USD:KES:5000}}</td></tr>
+<tr><td>USD → BRL (Brazil)</td><td>{{BEST_PROVIDER:USD:BRL:5000}}</td><td>{{BEST_RECEIVE:USD:BRL:5000}}</td><td>{{RECEIVE:wise:USD:BRL:5000}}</td><td>{{COST_PCT:wise:USD:BRL:5000}}</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">"Pays the most" is the provider, of all those we compare, that delivers the most for the same $5,000. "Wise's total cost" is its fee plus its exchange-rate margin against the mid-market rate, as a share of the $5,000. <a href="/methodology">How we collect and rank quotes</a>.</p>
+</div>
+<h3>Where each method charges you</h3>
+<div class="table-wrapper"><table>
+<thead><tr><th>Method</th><th>The transfer itself</th><th>Where the cost is</th></tr></thead>
+<tbody>
+<tr><td><strong>Bank wire (SWIFT)</strong></td><td>The bank's fee, and intermediary or receiving banks can deduct their own on the way</td><td>Mostly the exchange rate: in our data, Chase's quotes deliver a median {{BANK_MEDIAN:chase}} less than the best specialist on the same route, and Wells Fargo's {{BANK_MEDIAN:wells-fargo}} less (on $100 and $1,000)</td></tr>
+<tr><td><strong>Wise</strong></td><td>A fee shown before you pay</td><td>Wise says it adds no markup to the mid-market rate; across the routes we quote it on, we measure its median margin at {{AVG_MARKUP_PCT:wise}}</td></tr>
+<tr><td><strong>USDC on Solana</strong></td><td>A network fee of a fraction of a cent</td><td>Buying the USDC, and selling it for local currency at the other end</td></tr>
+<tr><td><strong>USDT on Tron</strong></td><td>A network fee of around $1, which moves with network demand</td><td>The same two ends: buying the USDT and cashing it out</td></tr>
 </tbody></table></div>
-<p><strong>The catch:</strong> Stablecoin gas fees are near-zero, but the comparison above is misleading. You need to add:</p>
+<p>Because the network fee is close to nothing, a stablecoin comparison turns on the two ends:</p>
 <ul>
-<li><strong>On-ramp cost:</strong> Buying USDC/USDT on an exchange costs 0.1-1.5% ($5-75 on $5,000)</li>
-<li><strong>Off-ramp cost:</strong> Converting stablecoins to local currency at the destination costs 0.5-3% depending on the country</li>
-<li><strong>Spread risk:</strong> In countries with restricted currency markets (Nigeria, Pakistan, Egypt), the stablecoin→local rate may differ from the official rate</li>
+<li><strong>Buying the stablecoin:</strong> an exchange's trading fee or spread, plus any card or deposit fee. If your money is already held in USDC, this step is gone and only the cash-out remains.</li>
+<li><strong>Cashing out:</strong> selling the stablecoin for local currency on an exchange or a peer-to-peer market, then withdrawing to a bank account or mobile wallet. This is where most of the cost sits, and it varies by country and exchange.</li>
+<li><strong>Exchange controls:</strong> in countries with restricted currency markets (Nigeria, Pakistan, Egypt), the rate you get selling a stablecoin can differ from the official rate.</li>
 </ul>`,
       },
       {
         heading: "When Stablecoins Win",
-        content: `<p>Stablecoins are clearly cheapest when:</p>
+        content: `<p>Stablecoins come out ahead when:</p>
 <ol>
-<li><strong>Both sender and recipient already hold crypto wallets</strong> — eliminates on/off-ramp costs</li>
-<li><strong>The corridor has high traditional fees</strong> — Africa-to-Africa or Middle East corridors with 7-10% traditional fees</li>
-<li><strong>Large amounts ($10,000+)</strong> — fixed fees on crypto exchanges become proportionally tiny</li>
-<li><strong>The recipient wants to hold USD-denominated value</strong> — no off-ramp needed</li>
-<li><strong>Speed is critical</strong> — 2-3 seconds vs 1-5 business days</li>
-</ol>
-<p>Bitso processed <strong>$6.5 billion in US-Mexico remittances</strong> via crypto rails in 2025 — primarily using stablecoins on the backend while giving senders and recipients a traditional interface.</p>`,
+<li><strong>Both sender and recipient already hold stablecoins:</strong> there is nothing to buy or cash out, so the near-free network fee is the whole cost.</li>
+<li><strong>The route is expensive by ordinary means:</strong> the World Bank's <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">Remittance Prices Worldwide</a> finds sub-Saharan Africa the costliest region to send money to, which leaves the most room for a cheaper route.</li>
+<li><strong>The amount is large:</strong> an exchange's fixed fees become a small share of the transfer.</li>
+<li><strong>The recipient wants to hold dollars:</strong> no cash-out is needed.</li>
+<li><strong>Speed matters:</strong> the network settles in seconds, though the cash-out can take longer depending on the exchange and the recipient's bank.</li>
+</ol>`,
       },
       {
         heading: "When Traditional Providers Win",
-        content: `<p>Wise and similar providers are better when:</p>
+        content: `<p>Wise and similar providers are the better choice when:</p>
 <ol>
-<li><strong>Your recipient doesn't have a crypto wallet</strong> — 95%+ of remittance recipients just want local currency in their bank</li>
-<li><strong>You need local currency delivery</strong> — Wise delivers directly to bank accounts in 80+ countries; stablecoins require an off-ramp</li>
-<li><strong>Regulatory clarity matters</strong> — Wise is regulated by FCA, FinCEN, ASIC etc. Stablecoin regulation is still emerging (GENIUS Act enforcement begins 2027)</li>
-<li><strong>The corridor is well-served</strong> — US→India, US→Mexico, US→Philippines have intense competition. Wise already costs &lt;1% on these routes</li>
-<li><strong>You send regularly</strong> — automated recurring transfers, rate alerts, and multi-currency accounts aren't available on crypto rails</li>
+<li><strong>Your recipient doesn't use crypto:</strong> most recipients want local currency in a bank account or mobile wallet, not tokens they then have to sell.</li>
+<li><strong>You want one company responsible from start to finish:</strong> a money transfer provider is licensed for the whole transfer, while a stablecoin route splits it across an exchange, a network and an off-ramp, each with its own terms.</li>
+<li><strong>The route is well served:</strong> on $5,000 from the US, Wise's total cost today is {{COST_PCT:wise:USD:INR:5000}} to India, {{COST_PCT:wise:USD:MXN:5000}} to Mexico and {{COST_PCT:wise:USD:PHP:5000}} to the Philippines, a small margin for a stablecoin route to undercut once it pays to buy and cash out.</li>
+<li><strong>You send regularly:</strong> a provider saves your recipient and repeats a transfer in a few taps, while a stablecoin route repeats every step each time.</li>
 </ol>`,
       },
       {
         heading: "The Regulatory Landscape: GENIUS Act and Beyond",
-        content: `<p>The <strong>GENIUS Act</strong> (Guiding and Establishing National Innovation for US Stablecoins), signed July 2025, creates the first comprehensive US framework for stablecoins. Key provisions:</p>
+        content: `<p>The <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1582" target="_blank" rel="noopener noreferrer">GENIUS Act</a> (Guiding and Establishing National Innovation for US Stablecoins), signed in July 2025, creates the first US framework for payment stablecoins. Key provisions:</p>
 <ul>
-<li>Stablecoin issuers must maintain 1:1 reserves in US Treasuries or cash</li>
-<li>Monthly reserve attestations by independent auditors</li>
-<li>Consumer protection requirements similar to bank deposits</li>
-<li>Full enforcement begins <strong>January 2027</strong></li>
+<li>Issuers must hold reserves of at least 1:1 in cash, bank deposits, short-dated Treasuries and similar safe assets</li>
+<li>Issuers publish the make-up of their reserves every month, examined by a registered public accounting firm</li>
+<li>If an issuer fails, stablecoin holders are paid from the reserves before other creditors. A stablecoin is still not a bank deposit and is not covered by deposit insurance</li>
+<li>The Act takes effect 18 months after signing (January 2027), or 120 days after regulators issue final rules if that comes first</li>
 </ul>
-<p>Globally, the EU's MiCA regulation, the UK's upcoming crypto licensing (September 2026), and Singapore's Payment Services Act already regulate stablecoin usage. This is making stablecoins increasingly viable for mainstream remittances — Mastercard's $1.8B BVNK acquisition is a bet on this future.</p>
-<p>For more on how regulation is evolving, see our <a href="/news/mastercard-bvnk-stablecoin-remittance-2026">Mastercard BVNK analysis</a> and <a href="/guides/money-transfer-safety-guide">safety guide</a>.</p>`,
+<p>Elsewhere, the EU's MiCA regulation and Singapore's Payment Services Act already cover stablecoins, and the UK is building its own regime. For more on how regulation is evolving, see our <a href="/news/mastercard-bvnk-stablecoin-remittance-2026">Mastercard BVNK analysis</a> and <a href="/guides/money-transfer-safety-guide">safety guide</a>.</p>`,
       },
       {
         heading: "Sources & Methodology",
-        content: `<p>Traditional transfer costs are based on real quotes collected from provider APIs and websites via automated scraping every 6 hours. Stablecoin costs include network gas fees (checked via Solscan and Tronscan), typical exchange on/off-ramp fees (Coinbase, Binance), and local conversion spreads.</p>
-<p>External sources: <a href="https://www.visa.com/" target="_blank" rel="noopener noreferrer nofollow">Visa stablecoin transaction data</a>, <a href="https://knomad.org/" target="_blank" rel="noopener noreferrer">KNOMAD/World Bank</a> remittance cost database, provider-published fee schedules. Use our <a href="/send-money">comparison tool</a> for current traditional provider rates.</p>`,
+        content: `<p>The provider figures are quotes for $5,000 from our comparison data, collected from provider APIs and websites every 6 hours (this page uses those of {{QUOTE_DATE}}). The bank figures compare Chase's and Wells Fargo's quotes with the best specialist on the same route in the same data, at $100 and $1,000. The stablecoin ends are not priced here: what it costs to buy and to cash out depends on the country, the exchange and how you pay, so check both before you compare. Network fees are typical costs for a USDC transfer on Solana and a USDT transfer on Tron; both move with network demand.</p>
+<p>External sources: the <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1582" target="_blank" rel="noopener noreferrer">GENIUS Act (S.1582)</a>, the World Bank's <a href="https://remittanceprices.worldbank.org/" target="_blank" rel="noopener noreferrer">Remittance Prices Worldwide</a>, and <a href="https://www.mastercard.com/us/en/news-and-trends/press/2026/march/Mastercard-to-acquire-BVNK-to-connect-on-chain-payments-and-fiat-rails.html" target="_blank" rel="noopener noreferrer nofollow">Mastercard's announcement</a> of the BVNK acquisition. Use our <a href="/send-money">comparison tool</a> for today's rates on your route.</p>`,
       },
     ],
     faqs: [
-      { question: "Are stablecoin transfers cheaper than Wise?", answer: "On-chain stablecoin transfers cost near-zero in gas fees, but you must add exchange on-ramp (0.1-1.5%) and off-ramp (0.5-3%) costs. For most corridors under $5,000, Wise's total cost of 0.5-1% is comparable or cheaper once you factor in all stablecoin costs." },
-      { question: "Can I send stablecoins to someone without a crypto wallet?", answer: "Not directly. The recipient needs a crypto wallet to receive USDC/USDT. Services like Bitso and Strike are building bridges that let senders use crypto rails while recipients receive local currency — but these are corridor-specific." },
+      { question: "Are stablecoin transfers cheaper than Wise?", answer: "Sending the stablecoin costs almost nothing; buying it and cashing it out do not. On $5,000 from the US to India, Wise's total cost today is {{COST:wise:USD:INR:5000}} ({{COST_PCT:wise:USD:INR:5000}}), so a stablecoin route is cheaper only if buying, sending and cashing out together cost less than that." },
+      { question: "Can I send stablecoins to someone without a crypto wallet?", answer: "Not directly. The recipient needs a crypto wallet or an exchange account to receive USDC/USDT. Services like Bitso and Strike are building bridges that let senders use crypto rails while recipients receive local currency, but these are corridor-specific." },
       { question: "Is sending stablecoins legal?", answer: "Yes, in most countries. The US GENIUS Act (2025) created a regulatory framework for stablecoins. The EU's MiCA regulation covers stablecoins in Europe. However, some countries (China, Bangladesh, Nepal) restrict crypto transactions. Always check local regulations." },
-      { question: "How fast are stablecoin transfers?", answer: "On-chain settlement takes 2-3 seconds on Solana or Tron. However, the total time includes buying USDC (minutes to hours depending on funding method) and converting to local currency at the destination (minutes to days depending on the off-ramp)." },
-      { question: "What's the cheapest way to send $5,000 abroad?", answer: "For most corridors, Wise offers the best combination of cost (0.5-1%), speed (1-2 days), and convenience. For crypto-native users on high-fee corridors, stablecoins can be cheaper. SWIFT wire transfers are the most expensive option at 2-5% total cost. Compare all options on our comparison tool." },
+      { question: "How fast are stablecoin transfers?", answer: "The network transfer settles in seconds on Solana or Tron. The total time also includes buying the stablecoin (minutes to hours depending on how you fund it) and converting it to local currency at the destination (minutes to days depending on the off-ramp)." },
+      { question: "What's the cheapest way to send $5,000 abroad?", answer: "It depends on the route: the provider that pays the most changes from route to route and from day to day. On $5,000 from the US to Mexico today, the top payout is {{BEST_RECEIVE:USD:MXN:5000}} from {{BEST_PROVIDER:USD:MXN:5000}}. A bank wire usually delivers less: in our data, Chase's quotes deliver a median {{BANK_MEDIAN:chase}} less than the best specialist on the same route. Compare your exact route and amount in our comparison tool." },
     ],
     relatedSlugs: ["wire-transfer-guide", "cheapest-way-to-send-money-internationally", "exchange-rate-markup-explained", "best-money-transfer-apps", "authorization-vs-settlement-stablecoins"],
   },
