@@ -14,7 +14,7 @@ import YouTubeEmbed from "@/components/YouTubeEmbed";
 import LazyHomeDynamicSection from "@/components/LazyHomeDynamicSection";
 import { HomeSelectionProvider } from "@/components/HomeSelectionContext";
 import MobileDetailsRail from "@/components/MobileDetailsRail";
-import { providers } from "@/data/providers";
+import { HIDDEN_PROVIDER_SLUGS, providers } from "@/data/providers";
 import { getAlternates } from "@/lib/i18n-metadata";
 import { seoDescription } from "@/lib/seo-title";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -23,6 +23,7 @@ import { COVERAGE } from "@/lib/site-stats";
 import ProviderLink from "@/components/ProviderLink";
 import { getGoUrl } from "@/lib/affiliate";
 import { CONSISTENCY_INDEX, CONSISTENCY_ROWS, TOP_LEADER } from "@/lib/consistency-index";
+import { MEASURED_MARKUPS } from "@/lib/remittance-cost-index";
 import { computeBankVsAppIndex } from "@/lib/bank-vs-app-index";
 
 /**
@@ -36,6 +37,20 @@ import { computeBankVsAppIndex } from "@/lib/bank-vs-app-index";
  * it.
  */
 const taptapLed = CONSISTENCY_ROWS.find((r) => r.providerSlug === "taptap-send")?.corridorsLed ?? 0;
+/**
+ * Where a listed provider stands by corridors led, and whether it quotes the
+ * most routes. Rule 5: who leads the most is data. The TapTap card said
+ * "second only to Wise" by hand from October, while TapTap led 76 corridors
+ * and Wise 20 (SEO audit 2026-12-18). Hidden providers are not ranked.
+ */
+const listedRows = CONSISTENCY_ROWS.filter((r) => !HIDDEN_PROVIDER_SLUGS.has(r.providerSlug));
+function leadStanding(slug: string): string {
+  const byLed = [...listedRows].sort((a, b) => b.corridorsLed - a.corridorsLed);
+  const i = byLed.findIndex((r) => r.providerSlug === slug);
+  return i === 0 ? ", more than any other provider" : i === 1 ? ` — second only to ${byLed[0].providerName}` : "";
+}
+const widestFootprint = [...listedRows].sort((a, b) => b.corridorsQuoted - a.corridorsQuoted)[0]?.providerSlug;
+const wiseMarkup = MEASURED_MARKUPS.get("wise");
 const wiseRow = CONSISTENCY_ROWS.find((r) => r.providerSlug === "wise");
 const wiseLeadClaim = wiseRow
   ? `Cheapest on ${wiseRow.corridorsLed} of the ${CONSISTENCY_INDEX.comparableCorridors} corridors we can compare${
@@ -497,15 +512,21 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 // corridors — the most of any provider, but a fifth of them, with Ria
                 // and TapTap Send close behind. Derived from the consistency index so
                 // the claim tracks the measurement instead of drifting from it.
-                { badge: "Best Rate", provider: "Wise", reason: `Uses the real mid-market rate with fees from 0.41%. ${wiseLeadClaim}`, slug: "wise", href: "/companies/wise", color: "var(--color-primary)" },
+                // "Best Rate" with "Uses the real mid-market rate with fees from
+                // 0.41%" crowned Wise by hand and printed its measured markup
+                // median as a fee (rule 5). Wise's own claim is attributed, our
+                // figure is read from the index.
+                { badge: "Low markup", provider: "Wise", reason: `Wise says it uses the mid-market rate${wiseMarkup ? `; we measure a ${wiseMarkup.markupMedianPct.toFixed(2)}% median markup across ${wiseMarkup.corridors} corridors, plus its fee` : ""}. ${wiseLeadClaim}`, slug: "wise", href: "/companies/wise", color: "var(--color-primary)" },
                 { badge: "Fastest", provider: "Remitly", reason: "Express transfers arrive in minutes on major corridors, across a 175+ country network. Guaranteed delivery times with a money-back promise.", slug: "remitly", href: "/companies/remitly", color: "var(--color-success)" },
                 { badge: "Cash Pickup", provider: "Western Union", reason: "350,000+ agent locations worldwide. Best option when your recipient doesn't have a bank account.", slug: "western-union", href: "/companies/western-union", color: "var(--color-warning)" },
                 { badge: "Large Transfers", provider: "OFX", reason: "Zero transfer fees on all amounts. Dedicated dealer support and competitive rates for transfers over $10,000.", slug: "ofx", href: "/companies/ofx", color: "var(--color-primary)" },
                 { badge: "Multi-Currency", provider: "Revolut", reason: "Hold, convert and send in 30+ currencies, with no Revolut exchange fee on weekdays inside your plan's allowance.", slug: "revolut", href: "/companies/revolut", color: "var(--color-success)" },
                 // MoneyGram held this slot on "trusted since 1940" while leading 0 of the 216
-                // comparable corridors. TapTap leads 40 — second only to Wise — and quotes 152,
-                // the widest footprint we measure. Swapped on the data, same as the guide.
-                { badge: "Widest Coverage", provider: "TapTap Send", reason: `Cheapest on ${taptapLed} corridors — second only to Wise — across the widest footprint we measure. Free above $250, and 95% arrive in under 3 minutes.`, slug: "taptap-send", href: "/companies/taptap-send", color: "var(--color-success)" },
+                // comparable corridors; TapTap took it on the data. Its standing and
+                // footprint are computed. "Free above $250" went (TapTap charged $1.99 on
+                // $1,000 USD→INR on 2026-12-18), as did "95% arrive in under 3 minutes",
+                // TapTap's own statistic printed as ours (rule 5).
+                { badge: "Widest Coverage", provider: "TapTap Send", reason: `Cheapest on ${taptapLed} corridors${leadStanding("taptap-send")}${widestFootprint === "taptap-send" ? ", across the widest footprint we measure" : ""}.`, slug: "taptap-send", href: "/companies/taptap-send", color: "var(--color-success)" },
               ].map((item) => (
                 // A card, not a single <Link>: the homepage carried ZERO affiliate
                 // links, so every one of these sent a ready-to-send visitor to a

@@ -342,7 +342,14 @@ function DefaultReview({
                 <h2 className="text-base font-semibold text-[var(--color-on-surface)] mb-4">
                   Our verdict on {provider.name}
                 </h2>
-                <p className="text-md text-[var(--color-on-surface-variant)] leading-relaxed">{review.editorVerdict}</p>
+                {/* HTML, like the editorial fields below: six verdicts link the
+                    providers they compare, and as a text child the reader saw
+                    `<a href="/companies/wise">Wise</a>` (SEO audit 2026-12-18).
+                    renderDataTokens() ends with gateBodyLinks() (rule 14). */}
+                <p
+                  className="text-md text-[var(--color-on-surface-variant)] leading-relaxed"
+                  dangerouslySetInnerHTML={{ __html: renderDataTokens(review.editorVerdict) }}
+                />
                 <h3 className="text-sm font-semibold text-[var(--color-on-surface)] mt-5 mb-2">{review.methodologyLabel ?? `How we tested ${provider.name}`}</h3>
                 <p className="text-md text-[var(--color-on-surface-variant)] leading-relaxed">{review.howWeTested}</p>
               </Card>
