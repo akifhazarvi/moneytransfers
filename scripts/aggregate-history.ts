@@ -38,6 +38,7 @@
 import fs from "fs";
 import path from "path";
 import { implausibilityReason, isSelfConsistent, unreadTapTapFee } from "../src/lib/quote-integrity";
+import { quotedWhileSuspended } from "../src/data/suspended-providers";
 import {
   compressLegacySnapshots,
   listSnapshotFiles,
@@ -247,6 +248,15 @@ function aggregateCorridors(files: string[]): void {
       if (q.sendAmount !== 100) continue;
       if (q.dateCollected && freshestMs - Date.parse(q.dateCollected) > STALE_AFTER_MS) {
         dropped.stale = (dropped.stale ?? 0) + 1;
+        continue;
+      }
+      // A suspended provider's rows are a feed's price for a service that was
+      // not sending money (Instarem from 2026-12-03; suspended-providers.ts).
+      // Judged on the snapshot's day too: the series files a row under that
+      // day, and a row collected on Dec 2 still rode in Dec 4's snapshot.
+      const suspendedSlug = normalizeSlug(q.providerSlug ?? "");
+      if (quotedWhileSuspended(suspendedSlug, fileDate) || quotedWhileSuspended(suspendedSlug, q.dateCollected)) {
+        dropped.suspended = (dropped.suspended ?? 0) + 1;
         continue;
       }
       const tier = sourceTier(q.source);

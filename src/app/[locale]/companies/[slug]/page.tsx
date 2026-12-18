@@ -413,6 +413,26 @@ function DefaultReview({
                     />
                   )}
                 </Card>
+
+                {editorial.questions && editorial.questions.length > 0 && (
+                  <Card>
+                    {/* Names its provider (rule 4); only providers with written questions carry it. */}
+                    <h2 className="text-base font-semibold text-[var(--color-on-surface)] mb-4">
+                      {provider.name}: questions answered from our quotes
+                    </h2>
+                    <div className="space-y-5">
+                      {editorial.questions.map((item) => (
+                        <div key={item.q}>
+                          <h3 className="text-md font-semibold text-[var(--color-on-surface)] mb-1">{item.q}</h3>
+                          <p
+                            className="text-md text-[var(--color-on-surface-variant)] leading-relaxed"
+                            dangerouslySetInnerHTML={{ __html: renderDataTokens(item.a) }}
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  </Card>
+                )}
               </>
             )}
 

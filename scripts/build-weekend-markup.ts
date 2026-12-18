@@ -32,6 +32,7 @@ import * as fs from "fs";
 import * as path from "path";
 
 import { listSnapshotFiles, readSnapshot } from "./lib/history-snapshots";
+import { quotedWhileSuspended } from "../src/data/suspended-providers";
 const SCRAPED = "src/data/scraped";
 const HISTORY_DIR = path.join(SCRAPED, "history");
 const MIDMARKET = path.join(SCRAPED, "history/midmarket-daily.json");
@@ -99,6 +100,7 @@ function main(): void {
       const dc = q.dateCollected;
       if (!dc || !q.exchangeRate || !q.sendCurrency || !q.receiveCurrency) { skipped++; continue; }
       const date = dc.slice(0, 10);
+      if (quotedWhileSuspended(q.providerSlug || q.provider, dc)) { skipped++; continue; }
       const mid = midRate(date, q.sendCurrency, q.receiveCurrency);
       if (!mid || mid <= 0) { skipped++; continue; }
       const markup = ((mid - q.exchangeRate) / mid) * 100;

@@ -35,6 +35,8 @@ import path from "path";
 import { listSnapshotFiles, readSnapshot } from "./lib/history-snapshots";
 import { PARALLEL_RATE_CURRENCIES } from "../src/lib/quote-integrity";
 import { HIDDEN_PROVIDER_SLUGS, providers as siteProviders } from "../src/data/providers";
+// Instarem suspended every service on 2026-12-03; Monito kept listing it.
+import { SUSPENDED_PROVIDERS, quotedWhileSuspended } from "../src/data/suspended-providers";
 
 const HISTORY_DIR = "src/data/scraped/history";
 const MIDMARKET = path.join(HISTORY_DIR, "midmarket-daily.json");
@@ -59,8 +61,6 @@ const MAX_GAP_DAYS = 7;
 const MIN_COST_PCT = -15;
 const MAX_COST_PCT = 30;
 const MAX_OFFER_PCT = 25;
-/** Instarem suspended every service on 2026-12-03; Monito kept listing it. */
-const SUSPENDED_FROM: Record<string, string> = { instarem: "2026-12-03" };
 /** Transfers in a year of monthly sending, the "stay with it" scenario. */
 const YEAR_OF_TRANSFERS = 12;
 
@@ -169,8 +169,9 @@ const obs: Obs[] = [];
 for (const q of lastOfDay.values()) {
   const day = dayOf(q.dateCollected);
   if (day < windowFrom) { excluded.outsideWindow++; continue; }
-  if (SUSPENDED_FROM[q.providerSlug] && day >= SUSPENDED_FROM[q.providerSlug]) { excluded.suspended++; continue; }
-  if (HIDDEN_PROVIDER_SLUGS.has(q.providerSlug) && !SUSPENDED_FROM[q.providerSlug]) { excluded.hiddenProvider++; continue; }
+  if (quotedWhileSuspended(q.providerSlug, day)) { excluded.suspended++; continue; }
+  // A suspended provider's days before its suspension are real quotes; other hidden providers are out.
+  if (HIDDEN_PROVIDER_SLUGS.has(q.providerSlug) && !SUSPENDED_PROVIDERS.some((p) => p.slug === q.providerSlug)) { excluded.hiddenProvider++; continue; }
   if (!(q.midMarketRate && q.midMarketRate > 0 && q.receiveAmount > 0)) { excluded.noMid++; continue; }
   const rates = usdRates(day);
   const perUsd = q.sendCurrency === "USD" ? 1 : rates?.[q.sendCurrency];

@@ -1028,9 +1028,14 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   still runs; `check-scrape-health` treats its file as a known outage (a warning,
   not a failure) until 2027-01-07 (`KNOWN_OUTAGES`), and warns the first run it
   returns rows. To restore it: drop `"instarem"` from `HIDDEN_PROVIDER_SLUGS`,
-  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry and
-  its `SUSPENDED_PROVIDERS` entry (`src/data/suspended-providers.ts`: the
-  one-line "suspended its service" note on every guide that still names it), and
+  re-add `/companies/instarem` to `HUB_CHILD_LINKS`, delete the outage entry,
+  set `until` (its last suspended day) on its `SUSPENDED_PROVIDERS` entry
+  (`src/data/suspended-providers.ts`), never delete it: the entry drives the
+  one-line "suspended its service" note on guides that name it, and its window
+  keeps the feeds' post-suspension rows out of history (`quotedWhileSuspended`
+  in aggregate-history.ts, the weekend-markup and first-transfer studies; owner
+  2026-12-18: "Best payout day INSTAREM (9 December 2026)" printed a price
+  nobody could pay), and
   decide whether it returns to /guides/best-apps-to-send-money-abroad-2027,
   /guides/how-to-choose-the-right-money-transfer-app (taken out 2026-12-13) and
   the six guide slots that said "Suspended in December 2026". Owner, 2026-12-18:

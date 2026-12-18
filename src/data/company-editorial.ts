@@ -61,6 +61,14 @@ export interface CompanyEditorial {
    * describes — Monito names continents, never corridors).
    */
   namedCorridors?: string;
+  /**
+   * The questions people put to search and AI assistants about this provider,
+   * each answered first with our figure (tokens) and then the caveat. Added
+   * 2026-12-18 for Western Union and TapTap Send. Each answer stands alone,
+   * since an assistant quotes one answer, not the page. Keep the wording
+   * distinct from the sections above (rule 3).
+   */
+  questions?: { q: string; a: string }[];
 }
 
 export const companyEditorial: Record<string, CompanyEditorial> = {
@@ -109,6 +117,28 @@ export const companyEditorial: Record<string, CompanyEditorial> = {
     },
     watchOut: `TapTap Send is a paid partner of SendMoneyCompare. That relationship pays for a highlighted placement; it does not change its position in any ranked table on this site, which is ordered by what the recipient receives. Treat the figures above as what we measured, and check a live quote for your own corridor, amount and payout method before sending — availability and final rates depend on your transfer.`,
     namedCorridors: `The corridors where it was the usual leader over the 91-day window: {{LEAD_PAIRS:taptap-send}}. That is the concrete version of the record above — not an adjective, a route list you can check your own corridor against.`,
+    questions: [
+      {
+        q: "Does TapTap Send charge a transfer fee?",
+        a: `On most of the routes we checked, no. In late September 2026 we priced nine major corridors at five amounts from $100 to $1,000 and seven were free at every amount; from the US to India it charges a flat {{FEE:taptap-send:USD:INR:1000}}. Its margin is in the rate: {{AVG_MARKUP_PCT:taptap-send}} median markup across the routes we price it on.`,
+      },
+      {
+        q: "Is TapTap Send cheaper than Western Union?",
+        a: `In our 91-day record TapTap Send delivered the most on {{LEADS_SHORT:taptap-send}} comparable corridors to Western Union's {{LEADS_SHORT:western-union}}. On $1,000 from the US to India the recipient got {{RECEIVE:taptap-send:USD:INR:1000}} with TapTap Send and {{RECEIVE:western-union:USD:INR:1000}} with Western Union. Western Union's case is its own agent network, for a recipient who will collect cash.`,
+      },
+      {
+        q: "How fast does TapTap Send deliver?",
+        a: `TapTap Send says 95% of its India transfers are received within three minutes (<a href="https://www.taptapsend.com/en/send-money-to/india" target="_blank" rel="noopener noreferrer nofollow">its India page, December 2025</a>). That is its figure: we measure price, not delivery time.`,
+      },
+      {
+        q: "Where can I send money with TapTap Send?",
+        a: `We price it on {{COSTCORRIDORS:taptap-send}} corridors (Wise: {{COSTCORRIDORS:wise}}), mostly remittance routes into Africa, South Asia and Latin America, and it delivered the most on {{LEADS:taptap-send}}, {{LEAD_RANK:taptap-send}}. It runs in the app only, with no web version.`,
+      },
+      {
+        q: "Does TapTap Send have a referral bonus?",
+        a: `Yes: you and the friend you invite each get a bonus once their first transfer completes, set by route and shown in the app, for up to 20 referrals in 30 days; rewards expire after 90 days (TapTap Send's referral terms, checked 18 October 2026). It publishes no standing sign-up bonus.`,
+      },
+    ],
   },
 
   xe: {
@@ -181,6 +211,28 @@ export const companyEditorial: Record<string, CompanyEditorial> = {
     },
     watchOut: `Western Union prices cash pickup differently from bank deposit, and card-funded transfers cost more than bank-funded ones, so quote your exact combination rather than assuming the average applies. Agent-level pricing is not something we observe. Check the collection location and the identification your recipient will need before sending — a better rate at an agent two hours away is worth nothing.`,
     namedCorridors: `The corridors it led over the 91-day window: {{LEAD_PAIRS:western-union}}. The pattern is specific rather than random — read the sending currency on each pair — and a reminder to check the actual list rather than assume a lead count spreads evenly across the routes you might care about.`,
+    questions: [
+      {
+        q: "How much does Western Union charge to send money to India?",
+        a: `Sent online from the US to an Indian bank account, its fee was {{FEE:western-union:USD:INR:1000}} in our latest quotes, so the cost sits in the exchange rate: $1,000 delivered {{RECEIVE:western-union:USD:INR:1000}}, {{COST_PCT:western-union:USD:INR:1000}} all-in. The most rupees for the same $1,000 came from {{BEST_PROVIDER:USD:INR:1000}} ({{BEST_RECEIVE:USD:INR:1000}}).`,
+      },
+      {
+        q: "How much does Western Union charge to send $1,000 to Mexico?",
+        a: `Sent online, a {{FEE:western-union:USD:MXN:1000}} fee, and the recipient gets {{RECEIVE:western-union:USD:MXN:1000}}, {{COST_PCT:western-union:USD:MXN:1000}} all-in. The top payout on that route was {{BEST_RECEIVE:USD:MXN:1000}} from {{BEST_PROVIDER:USD:MXN:1000}}. Cash pickup and card funding are priced separately.`,
+      },
+      {
+        q: "Is Western Union cheaper than Wise?",
+        a: `Not on most bank-to-bank routes: its median markup is {{AVG_MARKUP_PCT:western-union}} against {{AVG_MARKUP_PCT:wise}} for Wise. Route by route it varies: on $1,000 from the US to India it cost {{COST_PCT:western-union:USD:INR:1000}} all-in and Wise {{COST_PCT:wise:USD:INR:1000}}. It delivered the most on {{LEADS:western-union}}, {{LEAD_RANK:western-union}}.`,
+      },
+      {
+        q: "Can the money be collected in cash?",
+        a: `Yes, where it has agents: Western Union lists 600,000 agent locations worldwide and says many transfers are ready to collect within minutes (<a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">westernunion.com</a>, December 2026). The recipient shows government-issued photo ID and quotes the tracking number (MTCN). That cash network is what its higher markup pays for.`,
+      },
+      {
+        q: "Does Western Union have a first-transfer offer?",
+        a: `For senders in the US, yes: a $0 transfer fee on the first online transfer, not for Quick Collect, transfers within the US, credit cards or Google Play. Western Union notes it makes money from the exchange rate, which still applies (<a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">westernunion.com</a>, checked 18 December 2026). Our comparisons price its standard fee.`,
+      },
+    ],
   },
 
   moneygram: {

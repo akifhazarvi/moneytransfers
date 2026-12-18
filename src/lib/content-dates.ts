@@ -108,6 +108,8 @@ const FAMILY_PAGE_UPDATED: Record<string, string> = {
   "/companies/pnb-europe": "2026-10-18",
   "/companies/rbs": "2026-10-18",
   "/companies/revolut": "2026-10-18",            // verdict: Revolut's own rate, plan allowances and weekend fee
+  "/companies/western-union": "2026-12-18",      // questions answered from our quotes (fees to India/Mexico, vs Wise, cash, first-transfer offer)
+  "/companies/taptap-send": "2026-12-18",        // questions answered from our quotes (fees, vs Western Union, speed, coverage, referrals)
   "/iban/greenland": "2026-10-18",
   "/iban/faroe-islands": "2026-10-18",
   "/iban/liechtenstein": "2026-10-18",
