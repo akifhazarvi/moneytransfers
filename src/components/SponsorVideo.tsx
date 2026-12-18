@@ -11,6 +11,7 @@ import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { cookieCountry } from "@/lib/consent";
 import { COUNTRY_SEND_CURRENCY, geoSponsorship, sponsorOffer, type Sponsorship } from "@/data/sponsorships";
+import { useFeeFreeOnPage } from "@/components/useFeeFreeOnPage";
 
 // Pages that already carry the sponsor's cards, money paths and legal pages.
 const EXCLUDED = /^(?:\/[a-z]{2})?(?:\/?$|\/(?:send-money|go|out|privacy|terms|cookies)(?:\/|$))/;
@@ -68,6 +69,9 @@ export default function SponsorVideo() {
 
   const live = shown && shown.path === pathname ? shown : null;
   const video = live?.sponsorship.video;
+  // Never the "$0 first-transfer fee" line on a page that already shows the
+  // sponsor's quote with no fee (feeFreeMark; SponsorBar has the same rule).
+  const feeFreeHere = useFeeFreeOnPage(live?.sponsorship.provider);
   return (
     <div ref={anchor} className="max-w-[1200px] mx-auto px-4 sm:px-6">
       {live && video && (() => {
@@ -75,7 +79,7 @@ export default function SponsorVideo() {
         const from = COUNTRY_SEND_CURRENCY[live.country];
         const source = `sponsor_${provider}:video:${live.country.toLowerCase()}`;
         const href = getGoUrl(provider, { ...(from ? { sourceCurrency: from } : {}), clickref: source, ad: video.ad });
-        const offer = sponsorOffer(live.sponsorship, from);
+        const offer = sponsorOffer(live.sponsorship, from, null, feeFreeHere ? 0 : undefined);
         return (
           <aside
             className="sponsor-video sponsor-branded"

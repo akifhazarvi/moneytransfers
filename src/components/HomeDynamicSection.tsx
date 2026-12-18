@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { feeFreeMark } from "@/lib/fee-free-mark";
 import { useEffect, useMemo, useState } from "react";
 import { useHomeSelection } from "@/components/HomeSelectionContext";
 import { getProviderName, providers, type TransferQuote } from "@/data/providers";
@@ -201,7 +202,7 @@ export default function HomeDynamicSection() {
                               {name}
                               {isBest && <span className="text-2xs text-white bg-[var(--color-success-fill)] px-1.5 py-0.5 rounded font-bold uppercase tracking-wide">Best</span>}
                             </p>
-                            <p className="text-xs text-[var(--color-on-surface-variant)] mt-0.5">
+                            <p className="text-xs text-[var(--color-on-surface-variant)] mt-0.5" {...feeFreeMark(q)}>
                               {q.feeUnknown ? FEE_NOT_PUBLISHED : q.fee === 0 ? <span className="text-[var(--color-success-dark)] font-medium">No transfer fee</span> : `${q.fee.toFixed(2)} ${fromCurrency} fee`}
                               {" · "}{q.transferSpeed}
                             </p>
@@ -245,7 +246,7 @@ export default function HomeDynamicSection() {
                         <p className={`text-sm text-right tabular-nums ${q.isIndicative ? "text-[var(--color-on-surface-variant)]" : "text-[var(--color-on-surface)]"}`}>
                           {q.exchangeRate.toFixed(2)}{q.isIndicative && <span className="ml-0.5 text-2xs italic">{q.unranked ? unrankedLabel(q, "short").toLowerCase() : "est."}</span>}
                         </p>
-                        <p className={`text-sm text-right tabular-nums ${q.feeUnknown ? "text-[var(--color-on-surface-variant)]" : q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface)]"}`}>
+                        <p className={`text-sm text-right tabular-nums ${q.feeUnknown ? "text-[var(--color-on-surface-variant)]" : q.fee === 0 ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface)]"}`} {...feeFreeMark(q)}>
                           {q.feeUnknown ? "n/a" : q.fee.toFixed(2)}
                         </p>
                         <p className={`text-sm font-bold text-right tabular-nums ${isBest ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>

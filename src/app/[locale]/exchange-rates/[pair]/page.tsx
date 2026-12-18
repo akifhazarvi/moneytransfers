@@ -1,4 +1,5 @@
 import { seoDescription } from "@/lib/seo-title";
+import { feeFreeMark } from "@/lib/fee-free-mark";
 import { providersComparedPhrase } from "@/lib/provider-counts";
 import { robotsFor } from "@/lib/seo-indexing";
 import Breadcrumb from "@/components/Breadcrumb";
@@ -637,7 +638,7 @@ export default async function ExchangeRatePairPage({ params }: Props) {
                           {getProviderName(q.providerSlug)}
                         </Link>
                         {i === 0 && <span className="ml-2 text-2xs font-medium text-[var(--color-primary)] bg-[var(--color-primary-surface)] px-2 py-0.5 rounded-full">Best rate</span>}
-                        <p className="text-2xs text-[var(--color-on-surface-variant)] mt-0.5 tabular-nums">
+                        <p className="text-2xs text-[var(--color-on-surface-variant)] mt-0.5 tabular-nums" {...feeFreeMark(q)}>
                           Rate {q.exchangeRate.toFixed(4)} · {q.fee === 0 ? "No fee" : `${q.fee.toFixed(2)} ${p.from} fee`} · {q.transferSpeed}
                         </p>
                       </div>
@@ -674,7 +675,7 @@ export default async function ExchangeRatePairPage({ params }: Props) {
                           {i === 0 && <span className="ml-2 text-2xs font-medium text-[var(--color-primary)] bg-[var(--color-primary-surface)] px-2 py-0.5 rounded-full">Best rate</span>}
                         </td>
                         <td className="py-3 px-4 text-right font-mono text-[var(--color-on-surface)]">{q.exchangeRate.toFixed(4)}</td>
-                        <td className="py-3 px-4 text-right text-[var(--color-on-surface-variant)]">{q.fee === 0 ? "Free" : `${q.fee.toFixed(2)} ${p.from}`}</td>
+                        <td className="py-3 px-4 text-right text-[var(--color-on-surface-variant)]" {...feeFreeMark(q)}>{q.fee === 0 ? "Free" : `${q.fee.toFixed(2)} ${p.from}`}</td>
                         <td className="py-3 px-4 text-right font-medium text-[var(--color-primary)] tabular-nums">{q.receiveAmount.toLocaleString(undefined, { maximumFractionDigits: 2 })} {p.to}</td>
                         <td className="py-3 pl-4 text-right text-[var(--color-on-surface-variant)]">{q.transferSpeed}</td>
                       </tr>

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { feeFreeMark } from "@/lib/fee-free-mark";
 import { useEffect, useState } from "react";
 import { getProviderName, providers, type TransferQuote } from "@/data/providers";
 import { fetchQuotes } from "@/lib/fetch-quotes";
@@ -143,7 +144,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
                 </div>
                 <p className={`text-2xs mt-0.5 ${
                   q.fee === 0 && !q.feeUnknown ? "text-[var(--color-success-dark)] font-medium" : "text-[var(--color-on-surface-variant)]"
-                }`}>
+                }`} {...feeFreeMark(q)}>
                   {feeLabel} · {q.transferSpeed}
                 </p>
               </div>

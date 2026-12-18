@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore, useState } from "react";
+import { useRef, useSyncExternalStore, useState } from "react";
 import Image from "next/image";
 import { X } from "lucide-react";
 import ProviderLink from "@/components/ProviderLink";
@@ -10,6 +10,7 @@ import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { cookieCountry } from "@/lib/consent";
 import { COUNTRY_SEND_CURRENCY, geoSponsorship, sponsorOffer } from "@/data/sponsorships";
+import { useFeeFreeOnPage } from "@/components/useFeeFreeOnPage";
 
 const subscribeNever = () => () => {};
 
@@ -31,11 +32,19 @@ const subscribeNever = () => () => {};
 export default function SponsorBar() {
   const mounted = useSyncExternalStore(subscribeNever, () => true, () => false);
   const [closed, setClosed] = useState(false);
+  const country = mounted ? cookieCountry(document.cookie) : null;
+  const sponsorship = geoSponsorship(country);
+  // The page already prints the sponsor's quote with no transfer fee
+  // (feeFreeMark): its "$0 fee on your first transfer" would sit above a $0
+  // quote (SEO audit 2026-12-18, SXO-04), so the bar says its plain line.
+  const feeFreeHere = useFeeFreeOnPage(sponsorship?.provider);
+  // The view pixel counts the creative shown when the bar first appears. The
+  // offer can drop later (results load, the reader changes route), and a new
+  // creative would fire the pixel again for the same placement.
+  const pixelAd = useRef<{ ad?: string } | null>(null);
   if (!mounted || closed) return null;
   const root = document.documentElement;
   if (root.hasAttribute("data-sbar-off")) return null;
-  const country = cookieCountry(document.cookie);
-  const sponsorship = geoSponsorship(country);
   if (!sponsorship?.bar || !country) return null;
 
   const { provider, name, brand } = sponsorship;
@@ -44,7 +53,8 @@ export default function SponsorBar() {
   // The sponsor's own offer where it covers this country (US: $0 fee on the
   // first online transfer), printed as its claim with a link to its terms;
   // the bar is then counted under the offer's creative at the network.
-  const offer = sponsorOffer(sponsorship, from);
+  const offer = sponsorOffer(sponsorship, from, null, feeFreeHere ? 0 : undefined);
+  pixelAd.current ??= { ad: offer?.ad };
   const href = getGoUrl(provider, { ...(from ? { sourceCurrency: from } : {}), clickref: source, ...(offer ? { ad: offer.ad } : {}) });
   const termsHref = offer ? getGoUrl(provider, { clickref: `${source}:terms`, ad: offer.ad, page: offer.page }) : "";
   const close = () => {
@@ -62,7 +72,7 @@ export default function SponsorBar() {
       style={{ ["--sp-bg" as string]: brand.bg, ["--sp-fg" as string]: brand.fg, ["--sp-btn" as string]: brand.button, ["--sp-btn-fg" as string]: brand.buttonText }}
     >
       <ConversionImpression source={source} corridor="" provider={provider} placement="sponsor" />
-      <SponsorImpression sponsorship={sponsorship} ad={offer?.ad} />
+      <SponsorImpression sponsorship={sponsorship} ad={pixelAd.current.ad} />
       <div className="sponsor-bar-inner">
         <span className="sponsor-bar-logo"><Image src={providerLogo(provider)} alt="" width={22} height={22} /></span>
         <div className={offer ? "sponsor-bar-id has-offer" : "sponsor-bar-id"}>
