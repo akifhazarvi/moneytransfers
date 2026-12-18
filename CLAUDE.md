@@ -697,7 +697,11 @@ its second card after the list, and the video yields to any card. **An
 from westernunion.com 2026-12-18) prints in the sponsor's words with its
 conditions and an "Offer terms" link (`/go?page=`), counted under its own
 creative (3957404), and never beside a quote that already shows no fee
-(`sponsorOffer()`; WU charges $0 on USD→INR). Recheck it on the sponsor's site
+(`sponsorOffer()`; WU charges $0 on USD→INR at $1,000). The bar and video, mounted
+once in the layout, read what the page prints: every fee label marks itself
+`feeFreeMark()` (`data-fee-free=<slug>`), and `useFeeFreeOnPage()` drops the
+offer while the sponsor shows at no fee, so a new quote renderer must spread
+it too (2026-12-18). Recheck it on the sponsor's site
 before the term's end; quotes keep the standard fee. **One sponsor per
 page** (owner: "weird how do 2 sponsors same time"): where the sponsor's card
 runs, TapTap's Sponsored card does not (`routeSponsorPlacement()` in

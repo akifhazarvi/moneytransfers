@@ -1,4 +1,5 @@
 import { CORRIDOR_CONTENT_DATE } from "@/lib/content-dates";
+import { feeFreeMark } from "@/lib/fee-free-mark";
 import Link from "@/components/EligibleLink";
 import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 import { robotsFor, bingIndexable } from "@/lib/seo-indexing";
@@ -1708,6 +1709,7 @@ export default async function CorridorPage({ params }: Props) {
                   <div
                     key={q.providerSlug}
                     data-ranked-row="main"
+                    {...feeFreeMark(q)}
                     data-receive={q.receiveAmount}
                     data-indicative={q.isIndicative ? "1" : undefined}
                     data-collapsed-row={collapsedRows.has(q.providerSlug) ? "" : undefined}
@@ -2329,6 +2331,7 @@ export default async function CorridorPage({ params }: Props) {
                                 <tr
                                   key={q.providerSlug}
                                   data-ranked-row={`example-${amount}`}
+                                  {...feeFreeMark(q)}
                                   data-receive={q.receiveAmount}
                                   data-indicative={q.isIndicative ? "1" : undefined}
                                   className={`border-t border-[var(--color-outline)] ${i === 0 ? "bg-[var(--color-success-surface-dim)]" : ""}`}

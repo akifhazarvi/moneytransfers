@@ -1,6 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import { feeFreeMark } from "@/lib/fee-free-mark";
 import Image from "next/image";
 import { Star } from "lucide-react";
 import Link from "@/components/EligibleLink";
@@ -103,6 +104,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
   const money = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
   const proof = ratingsLine(provider);
   const priced = quote && !quote.feeUnknown && quote.receiveAmount > 0;
+  const feeFree = priced ? feeFreeMark({ providerSlug: provider, fee: quote.fee }) : {};
   const receiveText = priced ? `${quote.receiveAmount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${quote.toCurrency}` : "";
   const feeText = priced ? (quote.fee === 0 ? "no transfer fee" : `${money(quote.fee)} ${quote.fromCurrency} fee`) : "";
   const terms = priced ? `for ${money(quote.sendAmount)} ${quote.fromCurrency} · ${feeText} · rate ${quote.exchangeRate.toFixed(4)}` : "";
@@ -113,7 +115,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
 
   if (variant === "strip") {
     return (
-      <aside className="sponsor-strip sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+      <aside className="sponsor-strip sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet {...feeFree}>
         <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
         <SponsorImpression sponsorship={sponsorship} ad={ad} />
         <div className="sponsor-strip-head">
@@ -137,7 +139,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
   }
 
   const card = (
-    <aside className={offer ? "conversion-spotlight sponsor-card sponsor-branded has-offer" : "conversion-spotlight sponsor-card sponsor-branded"} style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+    <aside className={offer ? "conversion-spotlight sponsor-card sponsor-branded has-offer" : "conversion-spotlight sponsor-card sponsor-branded"} style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet {...feeFree}>
       <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
         <SponsorImpression sponsorship={sponsorship} ad={ad} />
       <div className="conversion-spotlight-heading">
