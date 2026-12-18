@@ -218,7 +218,7 @@ export const companyEditorial: Record<string, CompanyEditorial> = {
       },
       {
         q: "How much does Western Union charge to send $1,000 to Mexico?",
-        a: `Sent online, a {{FEE:western-union:USD:MXN:1000}} fee, and the recipient gets {{RECEIVE:western-union:USD:MXN:1000}}, {{COST_PCT:western-union:USD:MXN:1000}} all-in. The top payout on that route was {{BEST_RECEIVE:USD:MXN:1000}} from {{BEST_PROVIDER:USD:MXN:1000}}. Cash pickup and card funding are priced separately.`,
+        a: `Sent online, a {{FEE:western-union:USD:MXN:1000}} fee, and the recipient gets {{RECEIVE:western-union:USD:MXN:1000}}, {{COST_PCT:western-union:USD:MXN:1000}} all-in. The top payout on that route was {{BEST_RECEIVE:USD:MXN:1000}} from {{BEST_PROVIDER:USD:MXN:1000}}. Collected in cash instead, the same $1,000 comes to {{CASH_PICKUP:western-union:USD:MXN:1000}}.`,
       },
       {
         q: "Is Western Union cheaper than Wise?",
@@ -226,7 +226,7 @@ export const companyEditorial: Record<string, CompanyEditorial> = {
       },
       {
         q: "Can the money be collected in cash?",
-        a: `Yes, where it has agents: Western Union lists 600,000 agent locations worldwide and says many transfers are ready to collect within minutes (<a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">westernunion.com</a>, December 2026). The recipient shows government-issued photo ID and quotes the tracking number (MTCN). That cash network is what its higher markup pays for.`,
+        a: `Yes, where it has agents: Western Union lists 600,000 agent locations worldwide and says many transfers are ready to collect within minutes (<a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">westernunion.com</a>, December 2026). The recipient shows government-issued photo ID and quotes the tracking number (MTCN). From the US, $1,000 collected in cash in India comes to {{CASH_PICKUP:western-union:USD:INR:1000}}, in our latest read of its own price list. That cash network is what its higher markup pays for.`,
       },
       {
         q: "Does Western Union have a first-transfer offer?",

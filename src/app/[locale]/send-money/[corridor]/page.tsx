@@ -47,6 +47,7 @@ import {
   popularCorridors,
 } from "@/data/providers";
 import { generateQuotes } from "@/lib/quotes-engine";
+import { cashPickupFor, cashPickupLine } from "@/lib/cash-pickup";
 import { tiedAboveLargerPayout } from "@/lib/rank-quotes";
 import TiedNote from "@/components/TiedNote";
 import { getBankRates, hasBankRates, getBankRatesSourceUrl } from "@/lib/bank-rates";
@@ -1693,6 +1694,9 @@ export default async function CorridorPage({ params }: Props) {
                 const isBest = i === 0;
                 const markup = midRate > 0 ? ((midRate - q.exchangeRate) / midRate) * 100 : 0;
                 const tiedAhead = tiedMarks.has(q.providerSlug);
+                // A labelled extra price, never ranked (src/lib/cash-pickup.ts).
+                const cash = q.isIndicative ? null : cashPickupFor(q.providerSlug, fromCurrency, toCurrency, sampleAmount);
+                const cashLine = cash ? cashPickupLine(cash, receiveSymbol) : null;
 
                 const rowBg = isBest ? "bg-[var(--color-success-surface-dim)]" : "";
                 const borderTop = i === 0 ? "" : "border-t border-[var(--color-outline)]";
@@ -1726,6 +1730,7 @@ export default async function CorridorPage({ params }: Props) {
                             <SponsoredTag provider={q.providerSlug} from={fromCurrency} to={toCurrency} />
                           </p>
                           <p className="text-2xs text-[var(--color-on-surface-variant)] mt-0.5 truncate">{q.transferSpeed}</p>
+                          {cashLine && <p className="text-2xs text-[var(--color-on-surface-variant)] mt-0.5" data-cash-pickup="">{cashLine}</p>}
                           {q.isIndicative && <IndicativeRowNote quote={q} />}
                           {tiedAhead && <TiedNote rating={q.rating} />}
                           {isBest && (
@@ -1817,6 +1822,7 @@ export default async function CorridorPage({ params }: Props) {
                               </span>
                             )}
                           </div>
+                          {cashLine && <p className="text-2xs text-[var(--color-on-surface-variant)]" data-cash-pickup="">{cashLine}</p>}
                           {q.isIndicative && <IndicativeRowNote quote={q} />}
                           {tiedAhead && <TiedNote rating={q.rating} />}
                           {badgeByProvider[q.providerSlug] && (

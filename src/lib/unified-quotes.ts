@@ -37,6 +37,7 @@ import lemfiQuotes from "@/data/scraped/lemfi-quotes.json";
 import unplexQuotes from "@/data/scraped/unplex-quotes.json";
 import remitroutesQuotes from "@/data/scraped/remitroutes-quotes.json";
 import gulfQuotes from "@/data/scraped/gulf-quotes.json";
+import westernUnionQuotes from "@/data/scraped/western-union-quotes.json";
 import nalaRates from "@/data/scraped/nala-rates.json";
 import xeRatesData from "@/data/scraped/xe-midmarket-rates.json";
 import trustpilotData from "@/data/scraped/trustpilot-ratings.json";
@@ -391,7 +392,7 @@ const ALL_SOURCE_ROWS: unknown[][] = [
   ofxQuotes, instaremQuotes, xoomQuotes, taptapsendQuotes, wiseDirectQuotes,
   aceQuotes, riaQuotes, remitlyQuotes, pandaremitQuotes, skyremitQuotes,
   lemfiQuotes, unplexQuotes, wiseComparisonQuotes, monitoQuotes, exiapQuotes,
-  remitroutesQuotes, gulfQuotes, nalaRates,
+  remitroutesQuotes, gulfQuotes, westernUnionQuotes, nalaRates,
 ] as unknown[][];
 const STALE_AFTER_MS = 72 * 3600_000;
 let freshestCollectedMs = 0;
@@ -404,6 +405,17 @@ for (const rows of ALL_SOURCE_ROWS) {
 // A row stamped in the future (clock skew, a malformed date) must not become
 // the reference and mark every real row stale.
 freshestCollectedMs = Math.min(freshestCollectedMs, Date.now());
+
+/**
+ * True when a row collected at `iso` is past the 72h stale gate, measured as
+ * addQuotes() measures it. For data kept beside the ranked rows (cash-pickup
+ * prices, src/lib/cash-pickup.ts), so a scraper that stops cannot leave its
+ * figures on a page after its ranked rows have been quarantined.
+ */
+export function collectedTooOld(iso: string | undefined): boolean {
+  const t = Date.parse(iso ?? "");
+  return !Number.isFinite(t) || freshestCollectedMs - t > STALE_AFTER_MS;
+}
 
 // Load sources in priority order (lower priority number = preferred).
 // Four tiers, most-trusted first — a quote from a better tier wins the dedup for
@@ -427,6 +439,11 @@ addQuotes(remitlyQuotes as unknown[], 1, "remitly-browser");
 // Al Ansari Exchange — first-party prices from each operator's own site.
 // See scripts/scrape-gulf.ts.
 addQuotes(gulfQuotes as unknown[], 1, "gulf-direct");
+// US and Canadian senders: Western Union's own price catalog, bank deposit paid
+// from a bank account (the price the feeds showed for it). Cash pickup is in
+// western-union-cash-pickup.json, a labelled extra price that is never ranked
+// (src/lib/cash-pickup.ts). See scripts/scrape-western-union.ts.
+addQuotes(westernUnionQuotes as unknown[], 1, "wu-catalog");
 addQuotes(pandaremitQuotes as unknown[], 1, "pandaremit-api");
 addQuotes(skyremitQuotes as unknown[], 1, "skyremit-api");
 addQuotes(lemfiQuotes as unknown[], 1, "lemfi-api");

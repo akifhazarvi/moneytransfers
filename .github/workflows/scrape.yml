@@ -6,7 +6,7 @@ on:
     # a single daily cron that was true at the median gap (5.4h) and false at
     # the tail (20.4h overnight), because the three scrape workflows all fired
     # between 00:00 and 06:00 UTC and then nothing ran for the rest of the day.
-    # Job cap is 105 minutes, so four runs never overlap.
+    # Job cap is 110 minutes, so four runs never overlap.
     - cron: '0 0,6,12,18 * * *'
   workflow_dispatch:
 
@@ -32,9 +32,10 @@ jobs:
     # job, so remaining steps are skipped regardless of their conditions. The
     # only real protection is keeping the budget sum below the cap.
     #
-    # Current budget: 67 (scrapers) + 30 (tail) + 6 (orphan sweep, health,
-    # IndexNow, final gate) + ~1 (checkout/npm ci) = ~104 < 105.
-    timeout-minutes: 105
+    # Current budget: 70 (scrapers) + 30 (tail) + 6 (orphan sweep, health,
+    # IndexNow, final gate) + ~1 (checkout/npm ci) = ~107 < 110. Raised from
+    # 105 on 2026-12-18 for the Western Union step (3); runs are 6h apart.
+    timeout-minutes: 110
 
     env:
       # Single source of truth for what "Commit scraped data" stages, verified
@@ -181,6 +182,15 @@ jobs:
         timeout-minutes: 3
         continue-on-error: true
 
+      # US and Canadian senders: Western Union's own price catalog (the endpoint
+      # the Gulf step reads). Bank deposit is ranked; cash pickup goes to
+      # western-union-cash-pickup.json, a labelled extra price never ranked.
+      # 172 requests 3-wide, observed ~1m locally (2026-12-18).
+      - name: Scrape Western Union (US + Canada price catalog)
+        run: timeout -k 15s 150s npx tsx scripts/scrape-western-union.ts
+        timeout-minutes: 3
+        continue-on-error: true
+
       # Hit its 10m cap on every run from Sep 25 2026 (825 serial requests to a
       # slowing upstream). Now concurrent (~3.5m locally), with a soft budget so
       # it writes partial results + carries forward instead of being killed.
@@ -212,6 +222,7 @@ jobs:
           exiap-quotes.json remitly-quotes.json pandaremit-quotes.json
           skyremit-quotes.json lemfi-quotes.json nala-rates.json
           remitroutes-quotes.json gulf-quotes.json
+          western-union-quotes.json western-union-cash-pickup.json
         timeout-minutes: 2
         continue-on-error: true
 

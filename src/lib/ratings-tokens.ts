@@ -36,6 +36,7 @@ import { getBankAggregateStats, getBankCorridorQuotes } from "@/lib/bank-compari
 import { renderSpeedTokens } from "@/lib/delivery-speed";
 import { unrankedLabel } from "@/lib/unranked-quotes";
 import { activeSponsorship } from "@/data/sponsorships";
+import { cashPickupFor, type CashPrice } from "@/lib/cash-pickup";
 
 export interface StoreRating {
   score: number | null;
@@ -215,6 +216,9 @@ ${body}
 // use, so an article can quote a figure without owning it.
 //
 //   {{RECEIVE:wise:USD:INR:1000}}          ₹93,867
+//   {{CASH_PICKUP:western-union:USD:INR:1000}}  "₹91,341 (a $5.99 fee) paid from a
+//        bank account, or ₹90,510 (a $5.99 fee) by debit card": collected in cash,
+//        from the provider's own catalog (src/lib/cash-pickup.ts); never ranked
 //   {{FEE:wise:USD:INR:1000}}              $6.85
 //   {{MARKUP:wise:USD:INR:1000}}           0%  |  0.32%  |  below mid-market
 //   {{COST:wise:USD:INR:1000}}             $6.85   (fee + markup, send currency)
@@ -534,6 +538,23 @@ function unpriced(match: string, slugs: string[], from: string, to: string): str
     console.warn(`[ratings-tokens] no valid quote for ${match}; the claim around it is dropped this build`);
   }
   return UNPRICED;
+}
+
+/**
+ * {{CASH_PICKUP:western-union:USD:INR:1000}}: what the recipient collects in
+ * cash for the same total outlay, paid from a bank account and by debit card
+ * (they can differ a lot: US→GBP $1,000 on 2026-12-18 was 0.7659 vs 0.7084).
+ * Only at an amount the catalog priced; a gap drops the claim like {{RECEIVE}}.
+ */
+function renderCashPickupToken(match: string, slug: string, from: string, to: string, amount: number): string {
+  const cp = cashPickupFor(slug, from, to, amount);
+  if (!cp) return unpriced(match, [slug], from, to);
+  const part = (p: CashPrice) => `${fmtMoney(to, p.receiveAmount)} (${p.fee === 0 ? "no fee" : `a ${fmtMoney(from, p.fee, 2)} fee`})`;
+  const { bank, card } = cp;
+  if (bank && card && bank.fee === card.fee && Math.abs(bank.receiveAmount - card.receiveAmount) <= bank.receiveAmount * 0.0005) {
+    return `${part(bank)} paid from a bank account or by debit card`;
+  }
+  return [bank && `${part(bank)} paid from a bank account`, card && `${part(card)} by debit card`].filter(Boolean).join(", or ");
 }
 
 /**
@@ -1448,6 +1469,10 @@ export function renderDataTokens(html: string): string {
 
   // Delivery speed: archived promises and our timed test transfers (delivery-speed.ts).
   out = renderSpeedTokens(out);
+
+  out = out.replace(/\{\{CASH_PICKUP:([a-z0-9-]+):([A-Z]{3}):([A-Z]{3}):(\d+)\}\}/g, (match, slug: string, from: string, to: string, amt: string) =>
+    renderCashPickupToken(match, slug, from, to, Number(amt)),
+  );
 
   // {{SPONSOR_OFFER:western-union}}, {{SPONSOR_NOTE:western-union}}: a paying
   // sponsor's own offer and our disclosure, read from sponsorships.ts, so a

@@ -1005,7 +1005,20 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   API, secret `REMITLY_PRICES_API_KEY`, for that same method), `scrape-pandaremit`, `scrape-skyremit`,
   `scrape-lemfi`, `scrape-remitroutes`, `scrape-gulf` (Gulf senders:
   Western Union SA/AE/KW/BH, e& money, Al Ansari — rate-only operators need a
-  published fee in `PUBLISHED_FEES` or they are not shown), `scrape-nala`
+  published fee in `PUBLISHED_FEES` or they are not shown),
+  `scrape-western-union` (2026-12-18, owner: US and Canadian senders from
+  WU's own price catalog, the Gulf endpoint with client WUCOM/WWEB. The ranked
+  row is bank deposit paid from a bank account, the price the feeds showed:
+  US ACH `AC`, Canada Interac e-Transfer `IR`, then Plaid `PA`. Cash pickup
+  goes to `western-union-cash-pickup.json`, deliberately not `*-quotes.json`,
+  so it is never ranked and never in history: `src/lib/cash-pickup.ts` prints
+  it as a labelled line under WU's corridor row and `{{CASH_PICKUP:slug:FROM:TO:AMOUNT}}`,
+  only at an amount the catalog priced and only while as fresh as the ranked
+  rows, bank-funded AND debit-card price, because they differ (US→GBP $1,000
+  cash: 0.7659 vs 0.7084). A `pricing_context` flag other than `S` is skipped
+  as a possible promotion. First run vs the feeds: 68 of 76 rows equal; WU's
+  own CAD→USD price ($0.99 at 0.6893, Interac) and USD→ARS fee ($46.99) were
+  what the feeds missed), `scrape-nala`
   (2026-12-14: NALA's public rate feed, its own rates plus its readings of
   competitors' sites. **No fee**, and NALA publishes none, so every row is
   `feePublished: false` → unranked `rate-only`, printed "Fee not published",

@@ -85,7 +85,7 @@ export const normalizeSlug = (s: string) => SLUG_ALIASES[s] || s;
 function sourceTier(source: string | undefined): number | null {
   const src = source ?? "";
   if (src === "compareremit") return null;
-  if (/^(ofx-api|instarem-api|xoom-browser|taptapsend|wise-direct|ace-|ria-|remitly-|pandaremit|skyremit|lemfi|unplex)/.test(src)) return 1;
+  if (/^(ofx-api|instarem-api|xoom-browser|taptapsend|wise-direct|ace-|ria-|remitly-|pandaremit|skyremit|lemfi|unplex|wu-catalog)/.test(src)) return 1;
   if (src.startsWith("wise-comparison")) return 2;
   if (src.startsWith("monito")) return 3;
   if (src.startsWith("exiap")) return 4;
