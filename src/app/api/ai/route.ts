@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { providers, currencies, getProviderName } from "@/data/providers";
+import { currencies, getProviderName, listableProviders } from "@/data/providers";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { COVERAGE } from "@/lib/site-stats";
 import { allCorridors } from "@/data/corridors";
@@ -185,8 +185,10 @@ export async function GET(request: Request) {
     });
   }
 
-  // Default: return provider summaries and key facts
-  const providerSummaries = providers.map((p) => ({
+  // Default: return provider summaries and key facts. Listable providers only:
+  // `providers` handed AI assistants Instarem (suspended since 2026-12-03),
+  // Unplex and SBI, which every page withholds (SEO audit 2026-12-18).
+  const providerSummaries = listableProviders().map((p) => ({
     name: p.name,
     slug: p.slug,
     description: p.description,
