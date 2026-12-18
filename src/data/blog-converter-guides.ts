@@ -263,7 +263,7 @@ export const converterGuides: BlogPost[] = [
     title: "Live Currency Converter vs Your Bank's App for Travel",
     metaTitle: "Currency Converter vs Bank App: Which Rate Wins?",
     metaDescription:
-      "Your bank's app shows a rate — but hides a 2–4% markup. A live mid-market converter reveals the real rate so you know what you pay before spending abroad.",
+      "Your bank's app quotes a rate with its markup already built in. Check a live mid-market converter first and you see the real cost before you spend abroad.",
     excerpt:
       "Bank apps show exchange rates that already include 2–4% markup. A live mid-market converter reveals the real rate — and the gap is how much your bank is quietly taking.",
     category: "Education",

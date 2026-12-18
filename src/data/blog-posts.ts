@@ -3812,7 +3812,7 @@ const rawBlogPosts: BlogPost[] = [
     title: "How to Send Money to the Philippines",
     metaTitle: "Send Money to the Philippines from the USA: Rates & GCash",
     metaDescription:
-      "Who pays the most pesos from the US today, how bank, GCash, Maya and cash pickup payouts work, the details you need, delivery times and BSP rules.",
+      "Compare what each provider delivers in pesos from the US, how bank deposit, GCash, Maya and cash pickup work, what to ask your recipient for, and BSP rules.",
     excerpt:
       "Which service pays the most pesos from the US today, how bank, GCash, Maya and cash pickup payouts differ, what your recipient must give you, how long a transfer takes, and the Philippine and US rules that apply.",
     category: "Corridors",
@@ -4310,7 +4310,7 @@ const rawBlogPosts: BlogPost[] = [
     title: "Six Ways to Send Money from USA to Mexico",
     metaTitle: "6 Ways to Send Money from the USA to Mexico, Compared by Method",
     metaDescription:
-      "Six ways to send money from the USA to Mexico — apps, wires, cash pickup, SPEI, debit cards and mobile wallets — and which method suits which sender.",
+      "Six options for sending dollars to Mexico, from apps and SPEI deposits to wires, cash pickup, debit cards and mobile wallets, and which suits which sender.",
     excerpt:
       "Apps, bank wires, cash pickup, SPEI deposits, debit cards, mobile wallets — we compared the real cost of all six ways to send money from the USA to Mexico, including a dedicated look at Ria.",
     category: "Corridors",
@@ -15815,7 +15815,7 @@ const rawBlogPosts: BlogPost[] = [
     title: "CNY Outbound Transfer Apps Compared: SkyRemit, Wise, UnionPay",
     metaTitle: "Apps to Send Money from China Compared: SkyRemit, Wise, UnionPay",
     metaDescription:
-      "SkyRemit, Wise, UnionPay, Panda Remit and Chinese bank apps compared for sending CNY out of China: fees, limits and what each one is actually good for.",
+      "Sending CNY out of China? SkyRemit, Wise, UnionPay, Panda Remit and Chinese bank apps side by side: fees, limits, and the kind of transfer each one suits.",
     excerpt:
       "Not all money transfer apps work in China, and not all that work are worth using. Here's our ranked comparison of every major app for CNY outbound transfers — with fees, limits, and what each one is actually good for.",
     category: "Reviews",
@@ -17815,7 +17815,7 @@ const rawBlogPosts: BlogPost[] = [
     title: "How Much Money Will My Family Receive After Fees and Exchange Rates?",
     metaTitle: "How Much Will My Family Receive After Fees? (2027)",
     metaDescription:
-      "The best way to see how much money your family actually receives after fees and exchange-rate markup — ranked by recipient payout, from our own live quotes and quote history.",
+      "How much your family gets once the fee and the exchange-rate markup are taken: providers ranked by recipient payout, from our live quotes and quote history.",
     excerpt:
       "The only number that matters is what lands in your family's account — fee and exchange-rate markup combined. Here's the best way to see it before you send, and what our own quote history shows the wrong pick really costs.",
     category: "Guides",
