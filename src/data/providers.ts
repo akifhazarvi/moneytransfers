@@ -112,7 +112,7 @@ export const providers: Provider[] = [
     logo: "/logos/wise.svg",
     rating: 4.7,
     ratingLabel: "Excellent",
-    description: "Wise (formerly TransferWise) offers transparent, low-cost international money transfers using the real mid-market exchange rate with no hidden markups.",
+    description: "Wise (formerly TransferWise) offers low-cost international money transfers and says it uses the real mid-market exchange rate with no hidden markups.",
     founded: 2011,
     headquarters: "London, UK",
     regulated: true,

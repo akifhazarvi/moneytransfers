@@ -10,7 +10,7 @@ import { providers } from "@/data/providers";
 
 // Revalidate every 6 hours — matches scraper cadence
 export const revalidate = 21600;
-import { getGoUrl } from "@/lib/affiliate";
+import { getGoUrl, publishedProviderWebsite } from "@/lib/affiliate";
 import ProviderLink from "@/components/ProviderLink";
 import { generateComparisonContent, measurePair } from "@/lib/comparison-content";
 import Container from "@/components/Container";
@@ -310,7 +310,11 @@ function DefaultComparison({
               "@id": `https://sendmoneycompare.com/companies/${provider.slug}#financialservice`,
               name: provider.name,
               description: provider.description,
-              url: `https://sendmoneycompare.com/companies/${provider.slug}`,
+              // The provider's own site, as the canonical node on
+              // /companies/[slug] publishes it: two copies of one @id must not
+              // disagree on its url (SEO audit 2026-12-18: this one said our
+              // review page, the other wise.com).
+              url: publishedProviderWebsite(provider.slug, provider.website, "structured_data"),
               // FinancialService is a LocalBusiness subclass, so validators
               // require an address. Same headquarters value the canonical node
               // on /companies/[slug] uses, keeping the two copies consistent.
