@@ -7,6 +7,8 @@ import SeeAllProvidersLink from "./SeeAllProvidersLink";
 import { providerLogo } from "@/lib/provider-logo";
 import ProviderCrossSell from "@/components/ProviderCrossSell";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorCard from "@/components/SponsorCard";
+import { routeSponsorPlacement } from "@/lib/sponsor-placement";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import { partnerQuoteFrom } from "@/lib/partner-quote";
 import { crossSellComparisonHref } from "@/lib/provider-cross-sell";
@@ -80,6 +82,9 @@ export default function InlineProviderQuotes({
   // source is "guide:<slug>" or a plain surface name — extract slug if present
   const pageSlug = source.startsWith("guide:") ? source.slice(6) : source;
   const best = quotes[0];
+  // One sponsor per page: on a route a running sponsorship covers, its card
+  // takes the partner slot below the table (src/lib/sponsor-placement.ts).
+  const sponsor = crossSell && !only ? routeSponsorPlacement(from, to, amount, all) : undefined;
   const measured = quotes.filter((quote) => !quote.isIndicative);
   const payouts = measured.map((quote) => quote.receiveAmount);
   const savings = payouts.length > 1 ? Math.max(...payouts) - Math.min(...payouts) : 0;
@@ -165,7 +170,14 @@ export default function InlineProviderQuotes({
         only commercial disclosure on them, and removing it would strip the
         disclosure from a ranked table of affiliate links. Swapping keeps the
         page honest while still showing the partner once instead of twice. */}
-    {crossSell && (only
+    {sponsor ? (
+      <>
+        <SponsorCard sponsorship={sponsor.sponsorship} surface={`inline:${source}`} route={sponsor.route} quote={sponsor.quote} />
+        {/* The card renders in the browser only; the table's affiliate links
+            keep a disclosure in the page HTML (see the note above). */}
+        <div className="my-6"><AffiliateDisclosure /></div>
+      </>
+    ) : crossSell && (only
       ? (
         <ProviderCrossSell
           source={source} placement="inline" context={{ from, to, amount }}

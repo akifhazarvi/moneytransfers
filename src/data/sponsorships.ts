@@ -7,10 +7,16 @@
  * comparison (/send-money, corridor pages, home), its card on its own pages,
  * and (with `direct`) clicks from our pages that skip the /go review page.
  *
- * It adds placements and never takes one from TapTap Send (owner, 2026-12-17:
- * "give as much highlight to both"). TapTap keeps every spotlight it had,
- * including on the sponsor's own pages and review page, and its own slot stays
- * above the sponsor's where both sit in one list. Why TapTap draws more clicks
+ * One sponsor per page (owner, 2026-12-17: "weird how do 2 sponsors same
+ * time"; "all our traffic … towards WU … huge visibility"). Where a page's paid
+ * slot is priced on a covered route (routeSponsorPlacement in
+ * src/lib/sponsor-placement.ts), or the page is the sponsor's own, the
+ * sponsor's card takes the slot and TapTap's Sponsored card is not shown on
+ * that page. TapTap keeps what it earns there (its row, its rank, the hero's
+ * "Top-ranked estimate" card when it leads) and keeps every paid slot on
+ * routes and pages the sponsorship does not cover, including the review page
+ * of any other provider: offered there on its measured payout, it is not
+ * replaced by a sponsor that would usually pay the reader less. Why TapTap draws more clicks
  * (GA4 Sep 18–Dec 16, ex CN/SG: TapTap 110 provider_clicked, Western Union
  * 25): it tops many routes, so it owns the hero button and row 1; its /go goes
  * straight to TapTap; and it has a spotlight on ~20 surfaces. Western Union
@@ -22,7 +28,9 @@
  * India, Mexico, Guatemala and the Philippines; the owner chose the broader
  * test: every US route we hold a Western Union quote for, with the four
  * priority routes reported apart. Its Impact program pays on new customers in
- * the US and Canada only, which is why the card runs for USD senders.
+ * the US and Canada only, which is why the card runs for USD senders. The
+ * owner started it on 2026-12-18, two weeks ahead of the paid term (the bonus
+ * was paid in December, and new customers earn $20 each from day one).
  *
  * Dates are UTC calendar days, both inclusive. Static pages read them at build
  * time: data builds land at least once a UTC day, so a start or end date takes
@@ -42,7 +50,7 @@ export interface Sponsorship {
   priorityRoutes: readonly string[];
   /** While active, a click from our own pages (valid click token) skips the review page. */
   direct: boolean;
-  /** While active, the sponsor's own pages carry its card, above TapTap's spotlight (which stays). */
+  /** While active, the sponsor's own review/compare/alternatives pages carry its card, in place of TapTap's. */
   ownPages: boolean;
 }
 
@@ -50,7 +58,7 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
   {
     provider: "western-union",
     name: "Western Union",
-    start: "2027-01-01",
+    start: "2026-12-18",
     end: "2027-03-31",
     senders: ["USD"],
     priorityRoutes: ["USD-INR", "USD-MXN", "USD-GTQ", "USD-PHP"],

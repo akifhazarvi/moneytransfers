@@ -1320,6 +1320,11 @@ export default async function CorridorPage({ params }: Props) {
       )?.slug
     : undefined;
   const hubMode = !!usdTwinSlug;
+  // One sponsor per page (src/data/sponsorships.ts): decided here, at build,
+  // for the hero strip, the card after the list and TapTap's spotlight alike,
+  // so the three always agree on which sponsor the page carries.
+  const pageSponsor = hubMode ? undefined : routeSponsorship(fromCurrency, toCurrency);
+  const sponsorShown = !!pageSponsor && quotes[0]?.providerSlug !== pageSponsor.provider && quotes.some((q) => q.providerSlug === pageSponsor.provider);
   const originRows = (() => {
     if (!hubMode) return [];
     const groups = new Map<string, { from: string; amount: number; routes: { slug: string; country: string }[] }>();
@@ -1539,6 +1544,7 @@ export default async function CorridorPage({ params }: Props) {
         headingPrefix={headingPrefix}
         headingSuffix={headingSuffix}
         corridorSlug={slug}
+        sponsor={sponsorShown ? pageSponsor : undefined}
       />
 
       {/* ─── AI-Citable Answer Block ─── */}
@@ -1902,12 +1908,11 @@ export default async function CorridorPage({ params }: Props) {
               out where the sponsor already tops that list (a second copy of
               the #1 row), on currency-twin hubs, and where we hold no quote. */}
           {(() => {
-            const sponsor = hubMode ? undefined : routeSponsorship(fromCurrency, toCurrency);
-            const row = sponsor ? quotes.find((q) => q.providerSlug === sponsor.provider) : undefined;
-            if (!sponsor || !row || quotes[0]?.providerSlug === sponsor.provider) return null;
+            const row = pageSponsor ? quotes.find((q) => q.providerSlug === pageSponsor.provider) : undefined;
+            if (!sponsorShown || !pageSponsor || !row) return null;
             return (
               <SponsorCard
-                sponsorship={sponsor}
+                sponsorship={pageSponsor}
                 surface="corridor"
                 route={{ from: fromCurrency, to: toCurrency, amount: row.sendAmount }}
                 quote={{ fromCurrency, toCurrency, sendAmount: row.sendAmount, receiveAmount: row.receiveAmount, exchangeRate: row.exchangeRate, fee: row.fee, feeUnknown: row.feeUnknown }}
@@ -3251,7 +3256,9 @@ export default async function CorridorPage({ params }: Props) {
           page rather than a pointer to one the reader has not met. Visibility
           is unaffected — it is at the top of the table — and paid placement
           stays disclosed by the <AffiliateDisclosure /> beside that table. */}
-      {best?.providerSlug !== "taptap-send" && (
+      {/* One sponsor per page: where a sponsorship's card runs on this route,
+          TapTap's spotlight steps aside (src/data/sponsorships.ts). */}
+      {best?.providerSlug !== "taptap-send" && !sponsorShown && (
       <PartnerFeatureBlock
         source={`taptap_spotlight:corridor:${slug}`}
         variant="section"

@@ -4,6 +4,8 @@ import Container from "@/components/Container";
 import GuideContents, { type GuideSection } from "@/components/GuideContents";
 import GuideReadingProgress from "@/components/GuideReadingProgress";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorCard from "@/components/SponsorCard";
+import { routeSponsorPlacement } from "@/lib/sponsor-placement";
 import { getPartnerQuote, DEFAULT_PARTNER_CORRIDOR } from "@/lib/partner-quote";
 import Link from "@/components/EligibleLink";
 import { ArrowLeft } from "lucide-react";
@@ -44,6 +46,10 @@ export default function GuideResearchLayout({ children, slug }: { children: Reac
   // remittance app off a currency-outlook page, and the card's own copy makes
   // no corridor claim. See [[project_taptap_earned_highlight_sep11]].
 
+  // One sponsor per page: the partner slot is priced on DEFAULT_PARTNER_CORRIDOR,
+  // so a sponsorship covering that route takes it (src/lib/sponsor-placement.ts).
+  const sponsor = routeSponsorPlacement(DEFAULT_PARTNER_CORRIDOR.from, DEFAULT_PARTNER_CORRIDOR.to, DEFAULT_PARTNER_CORRIDOR.amount);
+
   return (
     <Container className="guide-research-layout">
       <GuideReadingProgress />
@@ -55,12 +61,16 @@ export default function GuideResearchLayout({ children, slug }: { children: Reac
           {/* After the first full section rather than above it: the round-2
               SEO brief (2026-09-24) asked for the article's own data to lead
               and the partner unit to follow. */}
-          <PartnerFeatureBlock
-            source={`taptap_spotlight:guide:${slug}`}
-            variant="inline"
-            quote={getPartnerQuote()}
-            linkContext={DEFAULT_PARTNER_CORRIDOR}
-          />
+          {sponsor ? (
+            <SponsorCard sponsorship={sponsor.sponsorship} surface={`guide:${slug}`} route={sponsor.route} quote={sponsor.quote} />
+          ) : (
+            <PartnerFeatureBlock
+              source={`taptap_spotlight:guide:${slug}`}
+              variant="inline"
+              quote={getPartnerQuote()}
+              linkContext={DEFAULT_PARTNER_CORRIDOR}
+            />
+          )}
           {firstSection >= 0 && content.slice(partnerAt)}
           <InstallSlot placement="guide-research-end" />
 

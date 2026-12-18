@@ -660,13 +660,16 @@ valid click token is sent to the provider's plain site
 times a day per provider.
 
 **Sponsorships** (`src/data/sponsorships.ts`; Western Union, USD routes,
-2027-01-01 → 03-31, owner 2026-12-17): a paid term adds "Sponsored"
+2026-12-18 → 2027-03-31, owner 2026-12-17): a paid term adds "Sponsored"
 placements (client-only `SponsorCard`: corridor hero strip, a card beside each
-comparison and on home, a `SponsoredTag` on its own row, its own review and
-compare pages) and, with `direct`, token clicks skip this review page. It
-never takes a placement from TapTap Send: TapTap keeps every spotlight,
-including on the sponsor's pages and review page, and its slot stays above the
-sponsor's in one list. Ranking, quotes and sort order are untouched (rules
+comparison, on home and in guides whose table prices a covered route, a
+`SponsoredTag` on its own row, its own review, compare and /go review pages)
+and, with `direct`, token clicks skip this review page. **One sponsor per
+page** (owner: "weird how do 2 sponsors same time"): where the sponsor's card
+runs, TapTap's Sponsored card does not (`routeSponsorPlacement()` in
+`src/lib/sponsor-placement.ts`). TapTap keeps what it earns there (row, rank,
+the hero's top-ranked card) and every paid slot elsewhere, including other
+providers' review pages, where it is offered on its measured payout. Ranking, quotes and sort order are untouched (rules
 5–6). Clicks carry Impact `subId2` = route and `subId3` =
 `sponsor_<slug>:<surface>:<priority|other>`.
 

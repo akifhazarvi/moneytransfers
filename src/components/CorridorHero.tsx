@@ -10,7 +10,7 @@ import { getProviderName, providers, type TransferQuote } from "@/data/providers
 import { trackProviderClicked } from "@/lib/analytics";
 import { providerLogo } from "@/lib/provider-logo";
 import SponsorCard from "@/components/SponsorCard";
-import { routeSponsorship } from "@/data/sponsorships";
+import type { Sponsorship } from "@/data/sponsorships";
 
 interface Props {
   headingFrom: string;
@@ -33,6 +33,8 @@ interface Props {
   headingPrefix: string;
   headingSuffix?: string | null;
   corridorSlug: string;
+  /** The page's sponsor (decided by the page, src/data/sponsorships.ts), when one runs here. */
+  sponsor?: Sponsorship;
 }
 
 /** A meta-line item with its "|" separator drawn in its left margin (see the meta line). */
@@ -77,12 +79,12 @@ export default function CorridorHero({
   headingPrefix,
   headingSuffix,
   corridorSlug,
+  sponsor,
 }: Props) {
   const bestName = best ? getProviderName(best.providerSlug) : null;
-  // A running sponsorship's strip under the top-ranked card (src/data/
-  // sponsorships.ts), priced from the sponsor's own row in `quotes`. Not where
-  // the sponsor is that card, nor on hubs (they pass no quotes).
-  const sponsor = routeSponsorship(fromCurrency, toCurrency);
+  // The page's sponsor strip under the top-ranked card, priced from the
+  // sponsor's own row in `quotes`. Not where the sponsor is that card, nor on
+  // hubs (they pass no quotes).
   const sponsorRow = sponsor && best?.providerSlug !== sponsor.provider ? quotes.find((q) => q.providerSlug === sponsor.provider) : undefined;
   const bestProvider = best ? providers.find((p) => p.slug === best.providerSlug) : null;
   const bestLogo = best ? providerLogo(best.providerSlug, bestProvider?.logo) : null;

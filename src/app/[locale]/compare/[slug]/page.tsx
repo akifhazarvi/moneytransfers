@@ -886,14 +886,13 @@ function DefaultComparison({
           read as the comparison being bought. No corridor is in scope, so the
           no-quote variant renders. */}
       {/* A sponsor under comparison (src/data/sponsorships.ts, `ownPages`)
-          carries its own card here for its term, above TapTap's, which stays. */}
+          carries its own card here for its term, in place of TapTap's: one
+          paid card per slot, never two stacked (owner, 2026-12-17). */}
       {(() => {
         const sponsor = [a.slug, b.slug].map((s) => activeSponsorship(s)).find((s) => s?.ownPages);
-        return sponsor ? <SponsorCard sponsorship={sponsor} surface="compare" /> : null;
+        if (sponsor) return <SponsorCard sponsorship={sponsor} surface="compare" />;
+        return a.slug !== "taptap-send" && b.slug !== "taptap-send" ? <PartnerFeatureBlock source="taptap_spotlight:compare-slug" variant="card" /> : null;
       })()}
-      {a.slug !== "taptap-send" && b.slug !== "taptap-send" && (
-        <PartnerFeatureBlock source="taptap_spotlight:compare-slug" variant="card" />
-      )}
     </Container>
     </>
   );

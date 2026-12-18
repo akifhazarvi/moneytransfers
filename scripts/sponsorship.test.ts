@@ -7,7 +7,7 @@ import { activeSponsorship, routeSponsorship, routeTier } from "../src/data/spon
 // Run: npx tsx --test scripts/sponsorship.test.ts
 
 const IN_TERM = "2027-01-15";
-const BEFORE = "2026-12-20";
+const BEFORE = "2026-12-17"; // the day before the term starts (2026-12-18)
 const AFTER = "2027-04-01";
 
 test("Western Union goes through its Impact link and lands on the sender's own country page", () => {

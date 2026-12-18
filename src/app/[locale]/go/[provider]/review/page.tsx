@@ -13,6 +13,7 @@ import { partnerQuoteFrom } from "@/lib/partner-quote";
 import { providerLogo } from "@/lib/provider-logo";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { DIRECT_PROVIDERS, providerDisplayName } from "@/lib/redirect-decision";
+import { activeSponsorship } from "@/data/sponsorships";
 import "./review.css";
 
 /**
@@ -95,10 +96,11 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
   // TapTap is the offer, so it is not offered to itself (a TapTap hit only
   // lands here when the route held back a self-identifying crawler), nor where
   // TapTap cannot send from the visitor's currency.
-  // A sponsor's clicks from our pages skip this page while its term runs
-  // (src/data/sponsorships.ts, `direct`); one that still lands here (no valid
-  // click token) sees TapTap offered like any other provider's.
-  const partnerShown = !DIRECT_PROVIDERS.has(provider) && (!route || tapTapSendsFrom(route.from));
+  // One sponsor per page: a sponsor's own way out (src/data/sponsorships.ts,
+  // `ownPages`) offers no TapTap while its term runs. Its clicks from our
+  // pages skip this page anyway (`direct`); only tokenless hits land here.
+  const sponsorPage = activeSponsorship(provider)?.ownPages === true;
+  const partnerShown = !DIRECT_PROVIDERS.has(provider) && !sponsorPage && (!route || tapTapSendsFrom(route.from));
   const partnerQuote = partnerShown && route ? partnerQuoteFrom(quotes, route.from, route.to) : undefined;
   const partner = !partnerShown ? "none" : partnerQuote ? "quote" : "card";
   // Said only when measured: both payouts for the same amount, TapTap's higher.

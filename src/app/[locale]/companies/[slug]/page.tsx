@@ -624,12 +624,13 @@ function DefaultReview({
           no-quote variant renders: site-wide measured facts, no numbers. */}
       {/* A provider sponsoring us (src/data/sponsorships.ts, `ownPages`)
           carries its own card here for the term it paid for, labelled
-          Sponsored and saying what we earn. TapTap's spotlight stays below it
-          (owner, 2026-12-17: a sponsor adds a placement, never takes TapTap's). */}
-      {activeSponsorship(slug)?.ownPages && (
+          Sponsored and saying what we earn, in place of TapTap's: two
+          competing paid cards stacked on one provider's page read as clutter
+          (owner, 2026-12-17). TapTap's company-review spotlight drew 18 views
+          and 3 clicks in 90 days across all 16 reviews. */}
+      {activeSponsorship(slug)?.ownPages ? (
         <SponsorCard sponsorship={activeSponsorship(slug)!} surface="company-review" variant="section" showReviewLink={false} />
-      )}
-      {slug !== "taptap-send" && (
+      ) : slug !== "taptap-send" && (
         <PartnerFeatureBlock source="taptap_spotlight:company-review" variant="section" />
       )}
 

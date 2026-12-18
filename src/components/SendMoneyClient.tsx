@@ -496,7 +496,11 @@ function SendMoneyContent() {
   const sponsor = routeSponsorship(fromCurrency, toCurrency);
   const sponsorQuote = sponsor ? quotes.find(q => q.providerSlug === sponsor.provider && q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount && !q.feeUnknown) : undefined;
   const sponsorRank = sponsor ? filteredQuotes.findIndex(q => q.providerSlug === sponsor.provider) : -1;
-  const sponsorSlot = sponsorRank === 0 ? -1 : Math.min(sponsorRank === 1 ? 2 : 1, filteredQuotes.length - 1);
+  // One sponsor per page: the sponsor's card takes TapTap's slot after row 1
+  // (after row 3 where the sponsor IS row 2, so the card never touches its own
+  // row); none where the sponsor is first, and then TapTap's card shows.
+  const sponsorSlot = !sponsorQuote || sponsorRank === 0 ? -1 : Math.min(sponsorRank === 1 ? 2 : 0, filteredQuotes.length - 1);
+  const sponsorShown = !!sponsor && sponsorSlot >= 0;
 
   const activeFilterCount = [speedFilter, feeFilter, ratingFilter, paymentMethod, referralFilter].filter(Boolean).length + (selectedProviders.length > 0 ? 1 : 0);
 
@@ -778,19 +782,14 @@ function SendMoneyContent() {
                 />
                 {/* The ranked result answers the search first; a clearly labelled
                     partner placement follows it without changing the ranking. */}
-                {index === 0 && partnerQuote && quote.providerSlug !== "taptap-send" && (
+                {index === 0 && partnerQuote && quote.providerSlug !== "taptap-send" && !sponsorShown && (
                   <PartnerFeatureBlock
                     source="taptap_spotlight:send-money"
                     variant="card"
                     quote={{ fromCurrency, toCurrency, sendAmount: amount, receiveAmount: partnerQuote.receiveAmount, exchangeRate: partnerQuote.exchangeRate, fee: partnerQuote.fee }}
                   />
                 )}
-                {/* The sponsor's card after the second result, one below TapTap's
-                    card (owner, 2026-12-17: both get a spotlight, neither loses
-                    one). After the third where the sponsor IS the second row,
-                    so the card never sits under its own row; never where the
-                    sponsor is first. */}
-                {sponsor && sponsorQuote && sponsorSlot >= 0 && index === sponsorSlot && (
+                {sponsor && sponsorQuote && sponsorShown && index === sponsorSlot && (
                   <SponsorCard
                     sponsorship={sponsor}
                     surface="send-money"

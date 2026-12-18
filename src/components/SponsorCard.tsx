@@ -38,9 +38,8 @@ import trustpilotRatings from "@/data/scraped/trustpilot-ratings.json";
  * Variants: "card" in a list, "section" as a page block, "strip" (one line and
  * a button) under the corridor hero's top-ranked card.
  *
- * It adds to TapTap's placements, never replaces one (owner, 2026-12-17: "give
- * as much highlight to both"): TapTap keeps its spotlight on every page that
- * had it, the sponsor's own pages and review page included.
+ * One sponsor per page: where this card runs, TapTap's Sponsored card does not
+ * (src/data/sponsorships.ts, src/lib/sponsor-placement.ts).
  */
 
 export interface SponsorQuote {

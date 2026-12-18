@@ -31,6 +31,8 @@ import InlineProviderQuotes from "@/components/InlineProviderQuotes";
 import { shortListRows } from "@/lib/comparison-cap";
 import InlineQuotesImpression from "@/components/InlineQuotesImpression";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorCard from "@/components/SponsorCard";
+import { routeSponsorPlacement } from "@/lib/sponsor-placement";
 import FreelancerCostCalculator from "@/components/FreelancerCostCalculator";
 import SettlementRace from "@/components/SettlementRace";
 import { BUSINESS_FX_SLUGS } from "@/lib/business-fx-index";
@@ -249,6 +251,11 @@ export default async function BlogPostPage({ params }: Props) {
       : all;
   })();
   const inlineQuoteProviderCount = shortListRows(inlineQuoteScoped, 5).length;
+  // One sponsor per page: where the route this guide prices is covered by a
+  // running sponsorship, its card takes the partner slot (src/lib/sponsor-placement.ts).
+  const guideSponsor = inlineQuoteCorridor.business
+    ? undefined
+    : routeSponsorPlacement(inlineQuoteCorridor.from, inlineQuoteCorridor.to, inlineQuoteCorridor.amount, inlineQuoteScoped);
   /**
    * The partner's own live quote for whatever corridor this guide's widget
    * sells, so the spotlight at the end of the article can show a real rate and
@@ -472,7 +479,10 @@ export default async function BlogPostPage({ params }: Props) {
                 {/* Partner spotlight sits AFTER the price comparison, not above
                     it: the comparison is what readers come for, and the round-2
                     SEO brief (2026-09-24) asked for it to lead. */}
-                {i === Math.min(1, post.sections.length - 1) && (
+                {i === Math.min(1, post.sections.length - 1) && guideSponsor && (
+                  <SponsorCard sponsorship={guideSponsor.sponsorship} surface={`guide:${slug}`} route={guideSponsor.route} quote={guideSponsor.quote} />
+                )}
+                {i === Math.min(1, post.sections.length - 1) && !guideSponsor && (
                   <PartnerFeatureBlock
                     source={`taptap_spotlight:guide:${slug}`}
                     variant="inline"
