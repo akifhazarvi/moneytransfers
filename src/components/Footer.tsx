@@ -280,6 +280,24 @@ export default function Footer() {
             <div className="flex flex-wrap items-center gap-4">
               <InstallAppButton variant="footer" />
               <LazyTrustpilot />
+              {/* FoundrList listing badge (owner, 2026-12-18). The image is
+                  their SVG endpoint, allowed in the CSP's img-src (middleware). */}
+              <a
+                href="https://foundrlist.com/product/sendmoneycompare?utm_source=badge&utm_medium=embed"
+                target="_blank"
+                rel="noopener"
+                className="inline-flex"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="https://foundrlist.com/api/badge/sendmoneycompare"
+                  alt="Featured on FoundrList"
+                  width={150}
+                  height={48}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </a>
               <span className="text-xs text-white/55 whitespace-nowrap">
                 {t("copyright", { year: new Date().getFullYear() })}
               </span>
