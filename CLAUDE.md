@@ -1012,9 +1012,13 @@ indexed → 31) was traced to, and every cleanup since has been an instance of i
   US ACH `AC`, Canada Interac e-Transfer `IR`, then Plaid `PA`. Cash pickup
   goes to `western-union-cash-pickup.json`, deliberately not `*-quotes.json`,
   so it is never ranked and never in history: `src/lib/cash-pickup.ts` prints
-  it as a labelled line under WU's corridor row and `{{CASH_PICKUP:slug:FROM:TO:AMOUNT}}`,
-  only at an amount the catalog priced and only while as fresh as the ranked
-  rows, bank-funded AND debit-card price, because they differ (US→GBP $1,000
+  it as a labelled line under WU's row (corridor pages, and /send-money via a
+  `cashPickup` field /api/quotes adds; ProviderCard reads the client-safe
+  `cash-pickup-line.ts`) and `{{CASH_PICKUP:slug:FROM:TO:AMOUNT}}`,
+  only at an amount the catalog priced (fees are tiered: never interpolated),
+  only while as fresh as the ranked rows, priced like the row beside it (its
+  markup vs the collection mid, applied to the same live or build rate),
+  bank-funded AND debit-card price, because they differ (US→GBP $1,000
   cash: 0.7659 vs 0.7084). A `pricing_context` flag other than `S` is skipped
   as a possible promotion. First run vs the feeds: 68 of 76 rows equal; WU's
   own CAD→USD price ($0.99 at 0.6893, Interac) and USD→ARS fee ($46.99) were

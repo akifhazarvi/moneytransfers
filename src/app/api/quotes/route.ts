@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { generateQuotes } from "@/lib/quotes-engine";
+import { cashPickupFor } from "@/lib/cash-pickup";
 
 // Quotes only change when scrapers run (every 6h) and the build embeds a fresh
 // dataset, so this is safe to cache aggressively at the CDN. The static import
@@ -59,9 +60,16 @@ export async function GET(req: Request) {
   // for the lists that print "Fee not published" (see generateQuotes).
   const rateOnly = searchParams.get("rateOnly") === "1";
 
-  // Single-corridor form: return a flat list (the common case).
+  // Single-corridor form: return a flat list (the common case). A provider
+  // whose own catalog prices cash pickup at this exact amount carries it as
+  // `cashPickup` (Western Union, src/lib/cash-pickup.ts): a labelled extra line
+  // on its row, priced at the same live rate, never part of the ranking.
   if (tos.length === 1) {
-    return NextResponse.json({ quotes: generateQuotes(amount, from, tos[0], liveRates, { rateOnly }) });
+    const quotes = generateQuotes(amount, from, tos[0], liveRates, { rateOnly }).map((q) => {
+      const cp = q.isIndicative ? null : cashPickupFor(q.providerSlug, from, tos[0], amount, liveRates);
+      return cp ? { ...q, cashPickup: { bank: cp.bank, card: cp.card } } : q;
+    });
+    return NextResponse.json({ quotes });
   }
 
   // Multi-corridor form: keyed by corridor so the client can match each one.

@@ -59,6 +59,9 @@
 .conversion-row-compare { grid-column: 1 / -1; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 12px; color: var(--color-on-surface-variant); cursor: pointer; border-top: 1px solid var(--color-outline); margin-top: 6px; }
 .conversion-row-compare input { width: 16px; height: 16px; accent-color: #166344; }
 .conversion-row > .conversion-result-details { padding-top: 12px; margin-top: 2px; }
+/* Cash pickup under a row (Western Union): a labelled extra price, never ranked. */
+.conversion-row-cash { grid-column: 2 / -1; font-size: 11px; line-height: 1.4; color: var(--color-on-surface-variant); }
+.conversion-result-payout small.conversion-result-cash { margin-top: 4px; }
 .conversion-row :focus-visible { outline: 3px solid #48a981; outline-offset: 2px; }
 .conversion-text-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; min-height: 44px; }
 /* Sponsored TapTap block. Same shape as a result card (name left, payout

@@ -9,66 +9,66 @@
  * rank unlike things. The file is not named *-quotes.json, so history and
  * leaders never read it either.
  *
- * Shown only at an amount the catalog priced (fees are tiered, so a price is
- * never scaled to another amount), only while it is as fresh as the ranked rows
- * (collectedTooOld), and never for a hidden provider.
+ * Priced the way generateQuotes() prices the ranked row beside it: the cash
+ * rate's markup against the collection-time mid-market rate, applied to the
+ * same base rate (the live rate on /send-money, the build's rate elsewhere), so
+ * the gap between the two lines is the product's, not the market's movement.
+ *
+ * Shown only at an amount the catalog priced: Western Union's cash fees are
+ * tiered (US→INR $2.99 at $100, $4.99 at $500, $5.99 at $1,000), so a fee
+ * interpolated between two amounts would be one it never charges. Only while as
+ * fresh as the ranked rows (collectedTooOld), never for a hidden provider.
  */
 import cashRows from "@/data/scraped/western-union-cash-pickup.json";
-import { HIDDEN_PROVIDER_SLUGS } from "@/data/providers";
-import { collectedTooOld } from "@/lib/unified-quotes";
+import { getExchangeRate, HIDDEN_PROVIDER_SLUGS } from "@/data/providers";
+import { collectedTooOld, getMidMarketRate } from "@/lib/unified-quotes";
+import type { CashPrice, CashPickupPrices } from "@/lib/cash-pickup-line";
 
-export interface CashPrice {
-  fundIn: string;
-  paymentMethod: string;
-  fee: number;
-  exchangeRate: number;
-  /** For a total outlay of sendAmount: (sendAmount − fee) × rate. */
-  receiveAmount: number;
-}
+export { cashPickupLine } from "@/lib/cash-pickup-line";
+export type { CashPrice, CashPickupPrices } from "@/lib/cash-pickup-line";
 
-export interface CashPickup {
+export interface CashPickup extends CashPickupPrices {
   providerSlug: string;
   sendCurrency: string;
   receiveCurrency: string;
   receiveCountry: string;
   sendAmount: number;
-  /** Paid from a bank account (US ACH; Canada Interac e-Transfer or online banking). */
-  bank: CashPrice | null;
-  /** Paid by debit card. */
-  card: CashPrice | null;
   dateCollected: string;
 }
 
 const ROWS = cashRows as unknown as CashPickup[];
 
-export function cashPickupFor(slug: string, from: string, to: string, amount: number): CashPickup | null {
+/** Restate one catalog price at `baseRate`, as quotes-engine priceProvider() does. */
+function restate(p: CashPrice | null, amount: number, from: string, to: string, baseRate: number): CashPrice | null {
+  if (!p) return null;
+  const mid = getMidMarketRate(from, to);
+  const markupPct = mid > 0 ? Math.round(((mid - p.exchangeRate) / mid) * 10000) / 100 : 0;
+  const rate = baseRate * (1 - markupPct / 100);
+  return {
+    ...p,
+    exchangeRate: Math.round(rate * 10000) / 10000,
+    receiveAmount: Math.round(Math.max(0, amount - p.fee) * rate * 100) / 100,
+  };
+}
+
+/**
+ * The cash-pickup prices for one provider, route and amount, or null.
+ * `liveRates` is generateQuotes()'s: USD-based mid-market rates for the pair.
+ */
+export function cashPickupFor(
+  slug: string,
+  from: string,
+  to: string,
+  amount: number,
+  liveRates?: Record<string, number>,
+): CashPickup | null {
   if (HIDDEN_PROVIDER_SLUGS.has(slug)) return null;
   const row = ROWS.find(
     (r) => r.providerSlug === slug && r.sendCurrency === from && r.receiveCurrency === to && r.sendAmount === amount,
   );
   if (!row || (!row.bank && !row.card) || collectedTooOld(row.dateCollected)) return null;
-  return row;
-}
-
-/** Two cash prices closer than this (share of payout) are printed as one. */
-const SAME_PRICE = 0.0005;
-
-const money = (symbol: string, n: number) =>
-  `${symbol}${n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
-
-/**
- * One line for a comparison row: "Cash pickup: ₹91,341.20 paid from a bank
- * account · ₹90,510.36 by debit card". Payouts are for the row's own outlay,
- * fees included, as every figure in the row is.
- */
-export function cashPickupLine(cp: CashPickup, receiveSymbol: string): string {
-  const { bank, card } = cp;
-  if (bank && card && Math.abs(bank.receiveAmount - card.receiveAmount) <= bank.receiveAmount * SAME_PRICE) {
-    return `Cash pickup: ${money(receiveSymbol, bank.receiveAmount)} (bank account or debit card)`;
-  }
-  const parts = [
-    bank ? `${money(receiveSymbol, bank.receiveAmount)} paid from a bank account` : null,
-    card ? `${money(receiveSymbol, card.receiveAmount)} by debit card` : null,
-  ].filter(Boolean);
-  return `Cash pickup: ${parts.join(" · ")}`;
+  const baseRate = liveRates ? (liveRates[to] || 1) / (liveRates[from] || 1) : getExchangeRate(from, to);
+  const bank = restate(row.bank, amount, from, to, baseRate);
+  const card = restate(row.card, amount, from, to, baseRate);
+  return { ...row, bank, card };
 }

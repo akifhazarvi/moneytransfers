@@ -15,6 +15,7 @@ import ProviderLink from "@/components/ProviderLink";
 import TiedNote from "@/components/TiedNote";
 import SponsoredTag from "@/components/SponsoredTag";
 import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
+import { cashPickupLine } from "@/lib/cash-pickup-line";
 
 interface Props {
   quote: TransferQuote;
@@ -54,6 +55,8 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
     sourceAmount: quote.sendAmount, clickref: "results",
   });
   const payout = `${receiveCurrencySymbol}${quote.receiveAmount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  // Cash collected at an agent: a labelled extra price, never ranked (src/lib/cash-pickup.ts).
+  const cashLine = quote.cashPickup ? cashPickupLine(quote.cashPickup, receiveCurrencySymbol) : null;
   const toggle = () => { setExpanded(!expanded); if (!expanded) trackProviderExpanded(quote.providerSlug, rank, `${quote.sendCurrency}-${quote.receiveCurrency}`); };
   const details = expanded && (
     <div className="conversion-result-details" id={detailsId}>
@@ -94,6 +97,7 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
         <button type="button" className="conversion-row-toggle" aria-expanded={expanded} aria-controls={detailsId} aria-label={`${expanded ? "Hide" : "Show"} ${name} transfer details`} onClick={toggle}>
           <ChevronDown size={16} aria-hidden="true" style={{ transform: expanded ? "rotate(180deg)" : undefined }} />
         </button>
+        {cashLine && <p className="conversion-row-cash" data-cash-pickup="">{cashLine}</p>}
         {expanded && onCompareToggle && (
           <label className="conversion-row-compare"><input type="checkbox" checked={!!compareSelected} disabled={compareDisabled && !compareSelected} onChange={() => onCompareToggle(quote.providerSlug)} />Compare side by side</label>
         )}
@@ -115,6 +119,7 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
         <span>{quote.isIndicative ? "Indicative recipient amount" : "Recipient gets"}</span>
         <strong>{payout}</strong>
         <small>{quote.receiveCurrency} · after transfer fees</small>
+        {cashLine && <small className="conversion-result-cash" data-cash-pickup="">{cashLine}</small>}
       </div>
       <dl className="conversion-result-facts">
         <div><dt>Transfer fee</dt><dd>{fee}</dd></div>

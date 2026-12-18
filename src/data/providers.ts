@@ -1,3 +1,5 @@
+import type { CashPickupPrices } from "@/lib/cash-pickup-line";
+
 export interface Provider {
   slug: string;
   name: string;
@@ -63,6 +65,10 @@ export interface TransferQuote {
   /** Informational promo note (e.g. a better first-transfer rate). The
    * comparison rate stays standard; this is surfaced as a small badge. */
   promoNote?: string;
+  /** Cash collected at an agent, for the same outlay: a labelled extra price,
+   *  never ranked. Set only by /api/quotes, at an amount the provider's own
+   *  catalog priced (src/lib/cash-pickup.ts); Western Union only so far. */
+  cashPickup?: CashPickupPrices;
 }
 
 /**
