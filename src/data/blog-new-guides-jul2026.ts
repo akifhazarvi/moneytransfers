@@ -10,7 +10,10 @@ export const newGuidesJul2026: BlogPost[] = [
   // ============================================================
   // A. UK to Nigeria — July 2026 Rate Update Deep Dive
   // DIFFERENTIATED from existing "send-money-uk-to-nigeria-guide" (March 2026)
-  // Angle: Lemfi-first ranking with July live data; that guide ranks Wise first.
+  // Angle: LemFi, TapTap Send and Wise side by side, ranked by measured payout.
+  // Written "Lemfi-first" on July data; "Lemfi now leads Wise" stayed in its
+  // description and excerpt until 2026-12-18, when LemFi ranked 9th of 13 on
+  // £1,000 and Wise 6th. Who leads is a token, never typed (head-to-head).
   // Slug chosen to avoid slug collision with existing guide.
   // ============================================================
   {
@@ -18,13 +21,13 @@ export const newGuidesJul2026: BlogPost[] = [
     title: "Best Apps to Send Money UK to Nigeria July 2026: Lemfi vs TapTap Send vs Wise",
     metaTitle: "Best Apps to Send Money UK to Nigeria 2026: LemFi, TapTap Send, Wise",
     metaDescription:
-      "July 2026 GBP→NGN rate update: Lemfi now edges Wise on UK-to-Nigeria for most amounts. We ranked {{ROUTE_PROVIDERS:GBP:NGN}} by naira received — not just fee — with live data.",
+      "Which app pays the most naira for your pounds? We rank {{ROUTE_PROVIDERS:GBP:NGN}} on GBP→NGN, LemFi, TapTap Send and Wise included, by what your family receives.",
     excerpt:
-      "GBP→NGN rates shifted in July 2026 — Lemfi now leads Wise for UK-to-Nigeria on most amounts under £3,000. We compare {{ROUTE_PROVIDERS:GBP:NGN}} by naira received, speed, and cash pickup availability.",
+      "GBP→NGN compared on the naira delivered, not the fee: {{ROUTE_PROVIDERS:GBP:NGN}} quote the route, and which of them pays most changes from week to week. Speed and cash pickup are set out beside the prices.",
     category: "Guides",
     readTime: "10 min read",
     publishedAt: "2026-07-01",
-    updatedAt: "2026-10-29",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["UK to Nigeria", "GBP to NGN", "Nigerian transfer", "Lemfi", "TapTap Send", "Remitly", "best rates"],
     featuredImage: "/images/blog/send-money-uk-to-nigeria.jpg",
@@ -63,7 +66,7 @@ export const newGuidesJul2026: BlogPost[] = [
 </table>
 <p class="blog-footnote">Rates are indicative — markups shift with the NGN parallel market. <a href="/send-money">Get live GBP→NGN quotes →</a></p>
 </div>
-<p><strong>The bottom line:</strong> Lemfi and TapTap Send are the value leaders for UK→Nigeria right now. Wise is the most transparent on rate (0% markup) but charges a flat fee that makes it less competitive on smaller amounts. Western Union and UK banks are consistently the most expensive by total cost.</p>`,
+<p><strong>The bottom line:</strong> the table, not a brand name, says which app to use today. Between LemFi and Wise, {{CHEAPER:lemfi:wise:GBP:NGN:1000}} delivered {{RECEIVE_DIFF:lemfi:wise:GBP:NGN:1000}} more than {{PRICIER:lemfi:wise:GBP:NGN:1000}} on £1,000 in the {{QUOTE_DATE}} quotes, counting Wise's {{FEE:wise:GBP:NGN:1000}} fee.</p>`,
       },
       {
         heading: "Why GBP→NGN Rates Are So Hard to Compare",
@@ -117,7 +120,7 @@ export const newGuidesJul2026: BlogPost[] = [
       {
         question: "What is the cheapest way to send money from UK to Nigeria?",
         answer:
-          "In July 2026, <a href=\"/companies/lemfi\">Lemfi</a> and <a href=\"/companies/taptap-send\">TapTap Send</a> offer the best GBP→NGN rates with zero transfer fees. On a £1,000 transfer they typically deliver ₦30,000–₦50,000 more than Remitly or WorldRemit, and £100,000+ more than UK high-street banks. Always <a href=\"/send-money\">compare at your exact amount</a> as rates shift daily.",
+          "The answer changes from day to day and with the amount. On {{QUOTE_DATE}}, {{BEST_PROVIDER:GBP:NGN:1000}} paid the most naira for £1,000: {{BEST_RECEIVE:GBP:NGN:1000}}. Of <a href=\"/companies/lemfi\">LemFi</a> and <a href=\"/companies/wise\">Wise</a>, {{CHEAPER:lemfi:wise:GBP:NGN:1000}} delivered more. <a href=\"/send-money\">Compare at your exact amount</a> before you send.",
       },
       {
         question: "How long does a UK to Nigeria transfer take?",
@@ -639,7 +642,7 @@ export const newGuidesJul2026: BlogPost[] = [
     category: "Research",
     readTime: "10 min read",
     publishedAt: "2026-07-01",
-    updatedAt: "2026-07-01",
+    updatedAt: "2026-12-18",
     author: "Ahsan Mukhtar",
     tags: ["remittance fees", "World Bank data", "average transfer cost", "2026 statistics", "cost comparison", "G20 SDG"],
     featuredImage: "/images/blog/global-remittance-trends.jpg",
@@ -701,8 +704,8 @@ export const newGuidesJul2026: BlogPost[] = [
 <li><strong>Highest observed cost (outside banks):</strong> ~4.5% on select African/Pacific corridors</li>
 <li><strong>Bank average observed:</strong> 3.5–5.5% markup + $15–$45 flat fee = 11–16% on a $200 transfer</li>
 </ul>
-<p class="citable-passage">The most important finding from our data: <strong>the cheapest provider per corridor changes regularly</strong>. Instarem beats Wise on AUD→INR most of the time; Remitly or Xoom beats Wise on USD→INR; Lemfi beats everyone on GBP→NGN. There is no single "cheapest" provider globally — the only way to find the best rate is to compare at your exact amount and corridor at the time of your transfer.</p>
-<p>This is why we built a <a href="/send-money">real-time comparison tool</a> rather than a static ranking — and why we update all provider quotes every 6 hours from live APIs and scrapers.</p>`,
+<p class="citable-passage">The most important finding from our data: <strong>the cheapest provider per corridor changes regularly</strong>. The usual leader is {{CORRIDOR_LEADER_SHORT:AUD:INR}} on AUD→INR, {{CORRIDOR_LEADER_SHORT:USD:INR}} on USD→INR and {{CORRIDOR_LEADER_SHORT:GBP:NGN}} on GBP→NGN. There is no single "cheapest" provider globally — the only way to find the best rate is to compare at your exact amount and corridor at the time of your transfer.</p>
+<p>This is why we built a <a href="/send-money">real-time comparison tool</a> rather than a static ranking — and why we collect every provider's quotes every 6 hours from live APIs and scrapers.</p>`,
       },
       {
         heading: "The $870 Billion Question: Could Cheaper Remittances Be Transformational?",
@@ -774,7 +777,7 @@ export const newGuidesJul2026: BlogPost[] = [
     category: "Guides",
     readTime: "11 min read",
     publishedAt: "2026-07-01",
-    updatedAt: "2026-07-01",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["best money transfer to Nigeria", "NGN rate", "Nigerian remittance", "Lemfi", "TapTap Send", "USA to Nigeria", "UK to Nigeria"],
     featuredImage: "/images/blog/send-money-to-nigeria.jpg",
@@ -873,7 +876,7 @@ export const newGuidesJul2026: BlogPost[] = [
       {
         question: "What is the best app to send money to Nigeria in 2026?",
         answer:
-          "From the UK, <a href=\"/companies/lemfi\">Lemfi</a> offers the best NGN rate with zero fees. From the US, <a href=\"/companies/taptap-send\">TapTap Send</a> and <a href=\"/companies/remitly\">Remitly</a> are the top picks. From Canada and Australia, Remitly leads. Always <a href=\"/send-money\">compare live at your exact amount</a> — NGN rates shift frequently.",
+          "It depends on the country you send from. Counting the days each app paid the most naira, the leader from the UK is {{CORRIDOR_LEADER_SHORT:GBP:NGN}}, from the US {{CORRIDOR_LEADER_SHORT:USD:NGN}}, from Canada {{CORRIDOR_LEADER_SHORT:CAD:NGN}} and from Australia {{CORRIDOR_LEADER_SHORT:AUD:NGN}}. Always <a href=\"/send-money\">compare live at your exact amount</a> — NGN rates shift frequently.",
       },
       {
         question: "How long does it take to send money to Nigeria?",

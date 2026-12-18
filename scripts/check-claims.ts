@@ -61,6 +61,10 @@
  *   provider-best-rate "Wise offers the best KRW rates", "Instarem often has the
  *                   most competitive SGD/BDT rates" — a provider crowned on a
  *                   route by hand. Use {{CORRIDOR_LEADER:FROM:TO}}.
+ *   head-to-head    "Lemfi now leads Wise for UK-to-Nigeria", "Instarem beats
+ *                   Wise on AUD→INR": one provider beating another, typed.
+ *                   Use {{CHEAPER:a:b:FROM:TO:AMT}} / {{RECEIVE_DIFF:…}} or
+ *                   {{CORRIDOR_LEADER_SHORT:FROM:TO}}.
  *
  * Scope: src/**\/*.ts(x) except scraped data, comment lines, and
  * ai-prompt-benchmark.ts (prompts we send to AI assistants, not page copy);
@@ -202,6 +206,10 @@ const HARD: Rule[] = [
   { id: "speed-fallback", re: /\|\|\s*"\d+\s*-\s*\d+\s+(?:business\s+)?days"/g },
 ];
 
+// Providers as content names them, case as written ("Lemfi" is legacy copy).
+const H2H_NAMES =
+  "Wise|Remitly|LemFi|Lemfi|TapTap(?:\\s+Send)?|Instarem|InstaReM|WorldRemit|Western\\s+Union|MoneyGram|Ria|Xoom|OFX|Paysend|TransferGo|Sendwave|Revolut|XE|Xe|CurrencyFair|Atlantic\\s+Money|Panda\\s?Remit|Mukuru|NALA|Nala|SkyRemit|Skrill|PayPal";
+
 const RATCHET: Rule[] = [
   // "95% of transfers delivered in under 3 minutes": a provider's speed
   // statistic stated as our fact. TapTap Send and Wise do publish such figures
@@ -222,14 +230,34 @@ const RATCHET: Rule[] = [
   // are HARD above. Replace with {{CORRIDOR_LEADER:…}} as you touch them.
   // Questions ("Which provider has the best rate?") and generic subjects
   // ("a platform that offers the best rate for GBP-to-INR") are not claims.
+  // Widened 2026-12-18: a pair written "GBP→NGN" or "AED to PKR" went unseen
+  // ("Lemfi and TapTap Send offer the best GBP→NGN rates", a guide FAQ, with
+  // LemFi 9th of 13 on £1,000); one legacy copy joined the baseline.
   {
     id: "provider-best-rate",
-    re: /\b(?:offers?|provides?|gives?|has|have)\s+(?:the\s+)?(?:best|tightest|most\s+competitive)\s+(?:[A-Z]{3}(?:\/[A-Z]{3})?\s+)?(?:exchange\s+rates?|rates?|spreads?|(?:exchange\s+rate\s+)?margins?)\b/gi,
+    re: /\b(?:offers?|provides?|gives?|has|have)\s+(?:the\s+)?(?:best|tightest|most\s+competitive)\s+(?:[A-Z]{3}(?:\s*(?:\/|→|to)\s*[A-Z]{3})?\s+)?(?:exchange\s+rates?|rates?|spreads?|(?:exchange\s+rate\s+)?margins?)\b/gi,
     allow: (before, _m, after) =>
       /^[^.!]*\?/.test(after) ||
       NEGATED.test(before) ||
       NO_SINGLE.test(before) ||
       /\b(?:which|who|whichever|what|that|some|any)\s+(?:\w+\s+){0,2}(?:(?:often|usually|typically|tends? to)\s+)?$/i.test(before),
+  },
+  // "Lemfi now leads Wise for UK-to-Nigeria on most amounts", typed on July
+  // data, was still the excerpt and description of
+  // /guides/best-apps-send-money-uk-to-nigeria-2026 on 2026-12-18, when LemFi
+  // paid 9th of 13 on £1,000 and Wise 6th; a citable passage said "Lemfi beats
+  // everyone on GBP→NGN" and "Instarem beats Wise on AUD→INR" (Instarem
+  // suspended since 2026-12-03). Who beats whom on a route is data. A token or
+  // an ISO date in the same sentence passes ("overtook Wise … on 2026-10-03").
+  // Feature comparisons ("XE beats Revolut for forward contracts") count until
+  // reworded.
+  {
+    id: "head-to-head",
+    re: new RegExp(
+      `\\b(?:${H2H_NAMES})(?:'s)?\\s+(?:now\\s+|currently\\s+|often\\s+|usually\\s+|typically\\s+|generally\\s+|regularly\\s+|still\\s+)?(?:leads|edges(?:\\s+out)?|beats|overtook|overtakes|outperforms|outprices|undercuts|tops)\\s+(?:the\\s+)?(?:${H2H_NAMES}|everyone|every\\s+other\\s+provider|all\\s+(?:other\\s+)?providers|the\\s+(?:field|rest))\\b`,
+      "g",
+    ),
+    allow: (_b, _m, after) => /\{\{|\b20\d\d-\d\d-\d\d\b/.test(after.split(/[.!?]/)[0]),
   },
   // Both word orders. Until 2026-10-16 only "3–5% markup" counted, so "a markup
   // of 3–5%" and "markup (…, usually 0.3%–4%)" went unseen — and rewording one
@@ -329,7 +357,7 @@ const errors: string[] = [];
 for (const h of hard) errors.push(`${h.rule}: ${h.file}:${h.line}  …${h.text}…`);
 for (const [id, n] of Object.entries(counts)) {
   const max = baseline[id] ?? 0;
-  if (n > max) errors.push(`${id}: ${n} hand-typed figures, baseline ${max} — new content must use a data token${id === "speed-statistic" ? " or link the provider's own source" : id === "zero-markup" ? ' — attribute it ("Wise says…") beside {{AVG_MARKUP_PCT:slug}}' : ""}`);
+  if (n > max) errors.push(`${id}: ${n} hand-typed figures, baseline ${max} — new content must use a data token${id === "speed-statistic" ? " or link the provider's own source" : id === "zero-markup" ? ' — attribute it ("Wise says…") beside {{AVG_MARKUP_PCT:slug}}' : id === "head-to-head" ? " — write {{CHEAPER:a:b:FROM:TO:AMT}} or {{CORRIDOR_LEADER_SHORT:FROM:TO}}" : ""}`);
   else if (n < max) console.log(`check:claims — ${id} fell ${max} → ${n}; lower the baseline with --update-baseline`);
 }
 
