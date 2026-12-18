@@ -257,17 +257,17 @@ export const corridorGuides2: BlogPost[] = [
     category: "Corridors",
     readTime: "10 min read",
     publishedAt: "2026-03-18",
-    updatedAt: "2026-03-18",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["Kenya", "KES", "remittance", "USD to KES", "M-Pesa", "corridor guide", "send money to Kenya"],
     featuredImage: "/images/blog/send-money-to-kenya.jpg",
     sections: [
       {
         heading: "Why M-Pesa Makes Kenya the Easiest Country to Send Money To",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <strong>Sendwave</strong> pays into M-Pesa for a {{FEE:sendwave:USD:KES:1000}} fee on $1,000, and <a href="/companies/wise">Wise</a> applies no exchange-rate markup — but on measured payouts the corridor's most frequent leader is {{CORRIDOR_LEADER:USD:KES}}. Today the cheapest and dearest providers on $1,000 are {{SPREAD:USD:KES:1000}} apart. Always choose <strong>M-Pesa delivery</strong> — it arrives in seconds. <a href="/send-money/usa-to-kenya">Compare live USD to KES rates →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> The top payout on $1,000 to Kenya in our latest quotes is {{BEST_RECEIVE:USD:KES:1000}} from {{BEST_PROVIDER:USD:KES:1000}}, and ranked by days on top across about three months, the route's leader is {{CORRIDOR_LEADER_SHORT:USD:KES}}. TapTap Send, Western Union, Remitly, Wise, Sendwave, WorldRemit and Xoom each say they pay straight into M-Pesa. Today the cheapest and dearest providers on $1,000 are {{SPREAD:USD:KES:1000}} apart. Always choose <strong>M-Pesa delivery</strong> — it arrives in seconds. <a href="/send-money/usa-to-kenya">Compare live USD to KES rates →</a></p></div>
 <p>If you're sending money to Kenya from the US, you have a major advantage: <strong>M-Pesa</strong>. With about <strong>41 million</strong> one-month active customers and more than 333,000 agents (<a href="https://www.safaricom.co.ke/images/Downloads/2026-Annual-Report.pdf" target="_blank" rel="noopener noreferrer">Safaricom, year to March 2026</a>), M-Pesa is the world's most successful mobile money platform. Your transfer arrives in your recipient's phone in <strong>seconds</strong>, and they can use it instantly for bills, shopping, or cash withdrawal at an agent.</p>
 <p>This puts Kenya ahead of almost every other remittance corridor on speed and convenience. But it doesn't mean all providers are equal — the payout table below shows how far apart they sit on the same $1,000.</p>
-<p>The US is Kenya's single largest remittance source: about <strong>US$2.7 billion</strong> of the US$5.04 billion Kenya received in 2025, by the <a href="https://www.centralbank.go.ke/diaspora-remittances/" target="_blank" rel="noopener noreferrer">Central Bank of Kenya's</a> source data. This guide compares the 6 best providers for USD-to-KES transfers. See our <a href="/guides/how-to-send-money-abroad">how to send money abroad guide</a> for general advice.</p>`,
+<p>The US is Kenya's single largest remittance source: about <strong>US$2.7 billion</strong> of the US$5.04 billion Kenya received in 2025, by the <a href="https://www.centralbank.go.ke/diaspora-remittances/" target="_blank" rel="noopener noreferrer">Central Bank of Kenya's</a> source data. This guide compares every provider we price on USD to KES. See our <a href="/guides/how-to-send-money-abroad">how to send money abroad guide</a> for general advice.</p>`,
       },
       {
         heading: "Best Providers for USD to KES Transfers",
@@ -278,8 +278,22 @@ export const corridorGuides2: BlogPost[] = [
 </div>
 <h3>Sendwave — built around M-Pesa</h3>
 <p>Pays straight into an M-Pesa wallet and charges {{FEE:sendwave:USD:KES:1000}} on $1,000 today, delivering {{RECEIVE:sendwave:USD:KES:1000}}; its margin sits in the exchange rate rather than the fee.</p>
-<h3><a href="/companies/wise">Wise</a> — mid-market rate, visible fee</h3>
-<p>Converts at the mid-market rate and charges {{FEE:wise:USD:KES:1000}} on $1,000 as a separate fee, paying out to M-Pesa as well as Kenyan bank accounts.</p>`,
+<h3><a href="/companies/taptap-send">TapTap Send</a> — M-Pesa, Airtel Money or a bank, from six markets</h3>
+<p>TapTap Send says you can "Send from the UK, EU, US, Canada, Australia or UAE to M-Pesa, Airtel Money, or any Kenyan bank" (<a href="https://www.taptapsend.com/send-money-to/kenya" target="_blank" rel="noopener noreferrer nofollow">TapTap Send</a>). On $1,000 from the US it charges {{FEE:taptap-send:USD:KES:1000}} and delivers {{RECEIVE:taptap-send:USD:KES:1000}}. It finishes first most often on {{LEADS_SHORT:taptap-send}} routes we track, {{LEAD_RANK:taptap-send}}; from the UK to Kenya it delivers {{RECEIVE:taptap-send:GBP:KES:1000}} for £1,000, where the top payout is {{BEST_RECEIVE:GBP:KES:1000}}.</p>
+<h3><a href="/companies/wise">Wise</a> — visible fee, personal M-Pesa wallets</h3>
+<p>Wise shows its {{FEE:wise:USD:KES:1000}} fee on $1,000 up front and says its rate is the mid-market one; the median markup we record on Wise quotes, all routes together, is {{AVG_MARKUP_PCT:wise}}. It pays out to Kenyan bank accounts and to "personal M-PESA wallets" (<a href="https://wise.com/help/articles/2932362/guide-to-kes-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise KES guide</a>).</p>
+<h3><a href="/companies/western-union">Western Union</a> — M-Pesa online, in the app or at an agent</h3>
+<p>Western Union says "You can send money to M-Pesa with Western Union online, through our app, or at an agent location" (<a href="https://www.westernunion.com/us/en/providers/m-pesa.html" target="_blank" rel="noopener noreferrer nofollow">westernunion.com</a>), and it also pays out to Airtel and Equitel wallets and in cash. Online, $1,000 to Kenya carries a {{FEE:western-union:USD:KES:1000}} fee and delivers {{RECEIVE:western-union:USD:KES:1000}} in our quotes. It suits a sender who wants to pay in cash at a counter in the US, though a cash-funded transfer from the US carries the 1% remittance tax.</p>
+{{SPONSOR_NOTE:western-union}}`,
+      },
+      {
+        heading: "Cheapest Way to Send Money to M-Pesa from the US",
+        content: `<p>Seven providers in our data say on their own Kenya pages that they pay straight into an M-Pesa wallet from the US: TapTap Send, Western Union, Remitly, Wise, Sendwave, WorldRemit and Xoom. This is what $1,000 delivers with each of them, highest first, in quotes collected {{QUOTE_DATE}}:</p>
+<ul>
+{{QUOTE_LIST:USD:KES:1000:taptap-send,western-union,remitly,wise,sendwave,worldremit,xoom}}
+</ul>
+<p>These are each provider's standard price for the route; an M-Pesa payout can be priced differently, so check the amount shown before you pay. Paysend says it pays into "digital wallets" in Kenya without naming M-Pesa on its US page, and LemFi's help centre names M-Pesa only as an example of mobile money, so confirm the wallet with either before you send.</p>
+<p><strong>Limits.</strong> Sendwave says you can make two KSh 250,000 transfers a day to a single M-Pesa account (<a href="https://www.sendwave.com/en-us/countries/kenya" target="_blank" rel="noopener noreferrer nofollow">Sendwave</a>), and Wise's M-Pesa page says up to KSh 150,000 per transaction (<a href="https://wise.com/us/send-money/send-money-to-m-pesa" target="_blank" rel="noopener noreferrer nofollow">Wise</a>). M-Pesa applies its own wallet limits on top, described below.</p>`,
       },
       {
         heading: "M-Pesa: Why It Matters for Kenya Transfers",
@@ -363,18 +377,18 @@ export const corridorGuides2: BlogPost[] = [
     metaDescription:
       "Send USD to EGP in 2026 after Egypt's currency reforms. Compare fees and rates from {{ROUTE_PROVIDERS:USD:EGP}} — bank deposit, Vodafone Cash, and InstaPay options.",
     excerpt:
-      "Two years after Egypt floated the pound, USD→EGP transfers are cheap, fast and legal. On $1,000 the cheapest provider delivers EGP 52,400 vs EGP 50,200 for the most expensive — here's how to keep every Egyptian pound.",
+      "Two years after Egypt floated the pound, USD→EGP transfers are cheap, fast and legal. Here's who delivers the most Egyptian pounds on $1,000 today, from the US and the UK, and how to keep every one of them.",
     category: "Corridors",
     readTime: "14 min read",
     publishedAt: "2026-03-18",
-    updatedAt: "2026-05-14",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["Egypt", "EGP", "remittance", "USD to EGP", "corridor guide", "send money to Egypt", "InstaPay", "Vodafone Cash", "IMF Egypt", "2026"],
     featuredImage: "/images/blog/send-money-to-egypt.svg",
     sections: [
       {
         heading: "Quick Answer: Cheapest Way to Send USD to Egypt",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> On a $1,000 USD→EGP transfer, the cheapest of the {{PROVIDER_TALLY:USD:EGP:1000}} providers quoting the route right now is <strong>{{BEST_PROVIDER:USD:EGP:1000}}</strong>, delivering <strong>{{BEST_RECEIVE:USD:EGP:1000}}</strong> against a mid-market rate of {{MID_RATE:USD:EGP}} EGP/USD. <a href="/companies/wise">Wise</a> pays the mid-market rate net of a {{FEE:wise:USD:EGP:1000}} fee, delivering {{RECEIVE:wise:USD:EGP:1000}} — competitive, but not automatically the cheapest on this corridor, so check before you send. <a href="/companies/taptap-send">TapTap Send</a> and <a href="/companies/remitly">Remitly</a> deliver to bank accounts, Vodafone Cash, or cash pickup in minutes via Egypt's <strong>InstaPay</strong> network. The gap between the cheapest and dearest provider is <strong>{{SPREAD:USD:EGP:1000}}</strong> on $1,000. Quotes as at {{QUOTE_DATE}}. Egypt's pound is now stable post-IMF program — formal channels are the safe choice. <a href="/send-money/send-money-to-egypt">Compare live USD to EGP rates →</a></p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> On a $1,000 USD→EGP transfer, the cheapest of the {{PROVIDER_TALLY:USD:EGP:1000}} providers quoting the route right now is <strong>{{BEST_PROVIDER:USD:EGP:1000}}</strong>, delivering <strong>{{BEST_RECEIVE:USD:EGP:1000}}</strong> against a mid-market rate of {{MID_RATE:USD:EGP}} EGP/USD. <a href="/companies/wise">Wise</a> quotes what it calls the mid-market rate plus a {{FEE:wise:USD:EGP:1000}} fee, which leaves {{RECEIVE:wise:USD:EGP:1000}} — competitive, but not automatically the cheapest on this corridor, so check before you send. <a href="/companies/taptap-send">TapTap Send</a> and <a href="/companies/remitly">Remitly</a> deliver to bank accounts, Vodafone Cash, or cash pickup in minutes via Egypt's <strong>InstaPay</strong> network. The gap between the cheapest and dearest provider is <strong>{{SPREAD:USD:EGP:1000}}</strong> on $1,000. Quotes as at {{QUOTE_DATE}}. Egypt's pound is now stable post-IMF program — formal channels are the safe choice. <a href="/send-money/send-money-to-egypt">Compare live USD to EGP rates →</a></p></div>
 <p>Two years after the most violent currency reform in Egypt's modern history — the <strong>March 6, 2024</strong> float that took the pound from ~31 to ~50 per US dollar overnight — sending USD to Egypt is finally cheap, fast and fully legal. The parallel-market premium that once stretched to <strong>~100%</strong> has collapsed to under <strong>1%</strong>. Remittances hit a record <strong>$41.5 billion</strong> in calendar year 2025, up 40.5% YoY (<a href="https://www.cbe.org.eg/en/news-publications/news/2026/01/05/08/30/remittances-january-november-2025" target="_blank" rel="noopener noreferrer">Central Bank of Egypt</a>). This guide covers what changed, which providers win on $1,000, and how Egypt's instant-payment rail <strong>InstaPay</strong> is rewriting the last-mile.</p>`,
       },
       {
@@ -393,35 +407,21 @@ export const corridorGuides2: BlogPost[] = [
 <p>Translation for senders: the EGP isn't going back. The 50+ rate is the post-reform reality, and the IMF program plus rebuilt reserves make a return to the pre-2024 mess very unlikely. Informal channels (hawala, gold smuggling) have collapsed — the formal-channel share of remittances has risen to <strong>over 85%</strong>.</p>`,
       },
       {
-        heading: "Best USD to EGP Providers in May 2026 ($1,000 transfer)",
+        heading: "USD to EGP Today: What $1,000 Delivers With Each Provider",
         content: `<div class="blog-table-box">
-<h3 style="margin-top: 0;">Live Comparison: Sending $1,000 USD to Egypt</h3>
-<table>
-<thead><tr><th>Provider</th><th>Fee</th><th>Effective Rate</th><th>EGP Received</th><th>Speed</th><th>Methods</th></tr></thead>
-<tbody>
-<tr class="blog-row-highlight"><td><strong><a href="/companies/wise">Wise</a></strong></td><td>~$10.73</td><td>52.94 (mid-market)</td><td><strong>~EGP 52,378</strong></td><td>Minutes–same day</td><td>Bank deposit (IBAN)</td></tr>
-<tr><td><strong><a href="/companies/taptap-send">TapTap Send</a></strong></td><td>$0–1</td><td>~52.30 promo</td><td>~EGP 52,300</td><td>Minutes</td><td>Bank, Vodafone Cash, FawryPlus cash</td></tr>
-<tr><td><strong><a href="/companies/remitly">Remitly</a></strong></td><td>$0–3.99</td><td>52.30 promo / 50.5 standard</td><td>~EGP 52,085 (promo)</td><td>Express min / Economy 3–5d</td><td>Bank, cash pickup, wallet</td></tr>
-<tr><td><strong><a href="/companies/instarem">Instarem</a></strong></td><td>$0–3</td><td>~52.0 (0.3–1% markup)</td><td>~EGP 52,000</td><td>1–2 days</td><td>Bank deposit</td></tr>
-<tr><td><strong>Ria Money Transfer</strong></td><td>$3</td><td>52.09</td><td>~EGP 52,086</td><td>1–2d bank / min cash</td><td>Bank, cash pickup</td></tr>
-<tr><td><strong><a href="/companies/worldremit">WorldRemit</a></strong></td><td>$1.99–3.99</td><td>~51.8</td><td>~EGP 51,400</td><td>Min–1 day</td><td>Bank, Vodafone Cash, cash</td></tr>
-<tr><td><strong><a href="/companies/western-union">Western Union</a></strong></td><td>$0 first transfer</td><td>~51.5</td><td>~EGP 51,500</td><td>Min cash / 1–3d bank</td><td>5,000+ retail, NBE/Banque Misr/CIB</td></tr>
-<tr><td>Pangea</td><td>$2.99</td><td>~51.5</td><td>~EGP 51,200</td><td>Minutes</td><td>Bank, cash pickup</td></tr>
-<tr><td><strong><a href="/companies/moneygram">MoneyGram</a></strong></td><td>$1.99–6.99</td><td>~51.0</td><td>~EGP 50,800</td><td>Min cash / 1d bank</td><td>Bank, cash pickup</td></tr>
-<tr><td><strong><a href="/companies/xoom">Xoom (PayPal)</a></strong></td><td>$4.99 (bank)</td><td>51.04</td><td>~EGP 50,782</td><td>Same-day if before noon EG</td><td>Bank, cash pickup</td></tr>
-<tr><td><strong><a href="/companies/ofx">OFX</a></strong></td><td>$0</td><td>50.48</td><td>~EGP 50,228</td><td>1–2 business days</td><td>Bank only</td></tr>
-</tbody>
-</table>
-<p class="blog-footnote">Rates from sendmoneycompare scraped quotes + provider site checks, May 13, 2026. <a href="/send-money/send-money-to-egypt">See live USD to EGP rates →</a></p>
+<h3 style="margin-top: 0;">Each provider's payout in Egypt on a $1,000 transfer</h3>
+{{QUOTE_TABLE:USD:EGP:1000}}
+<p class="blog-footnote">Pounds received for a total outlay of $1,000, fee included, from providers' own calculators and comparison feeds; read {{QUOTE_DATE}}, collected every {{REFRESH_HOURS}} hours. <a href="/send-money/send-money-to-egypt">See live USD to EGP rates →</a></p>
 </div>
-<p><strong>Headline gap:</strong> Wise (~EGP 52,378) vs OFX (~EGP 50,228) on $1,000 = <strong>~EGP 2,150 difference (≈4.3%)</strong> between the cheapest and most expensive mainstream online providers. Versus Western Union retail cash pickup (which can include rate markups closer to 49.5 EGP/USD), the gap widens to <strong>EGP 3,000+ (~6%)</strong>.</p>
+<p><strong>The gap:</strong> today the top and bottom quotes on $1,000 are {{SPREAD:USD:EGP:1000}} apart. Count days on top instead of one day's quote, and Egypt's usual winner from the US is {{CORRIDOR_LEADER_SHORT:USD:EGP}}.</p>
 <p><strong>Who to use when:</strong></p>
 <ul>
-<li><strong>Above $500:</strong> <a href="/companies/wise">Wise</a> — mid-market rate compounds in your favour</li>
-<li><strong>Under $500 with promo:</strong> <a href="/companies/taptap-send">TapTap Send</a> or <a href="/companies/remitly">Remitly</a> first-transfer rates can match Wise</li>
-<li><strong>Recipient has no bank account:</strong> <a href="/companies/western-union">Western Union</a> retail cash at 5,000+ Egyptian locations</li>
+<li><strong>Bank deposit:</strong> start at the top of the table, {{BEST_PROVIDER:USD:EGP:1000}} on $1,000 today and {{BEST_PROVIDER:USD:EGP:100}} on $100, and check again at your own amount.</li>
+<li><strong>Recipient has no bank account:</strong> <a href="/companies/western-union">Western Union</a> hands over Egyptian pounds in cash at its agents. Online, its bank transfer leaves {{RECEIVE:western-union:USD:EGP:1000}} on $1,000 in our quotes; the cash price is set separately, so look at the amount to collect before paying.</li>
 <li><strong>Mobile-wallet delivery:</strong> WorldRemit or TapTap Send → Vodafone Cash (62.7% market share)</li>
-</ul>`,
+</ul>
+<h3>Sending pounds from the UK to Egypt</h3>
+<p>Fewer providers price sterling to Egypt than dollars, so a sender in Britain has a shorter list to choose from. <a href="/companies/taptap-send">TapTap Send</a> puts {{RECEIVE:taptap-send:GBP:EGP:1000}} in an Egyptian account for £1,000 in our latest quotes, and the pound route's most frequent leader by days on top is {{CORRIDOR_LEADER_SHORT:GBP:EGP}}. <a href="/send-money/uk-to-egypt">Compare GBP to EGP at your amount →</a></p>`,
       },
       {
         heading: "InstaPay: Egypt's Instant Payment Network — Why It Matters",
@@ -547,7 +547,7 @@ export const corridorGuides2: BlogPost[] = [
       },
     ],
     faqs: [
-      { question: "What is the cheapest way to send USD to Egypt in 2026?", answer: "Wise is the cheapest for transfers above $300 — it uses the mid-market USD/EGP rate (~52.94) with a transparent ~$10.73 fee on $1,000, delivering roughly EGP 52,378. TapTap Send and Remitly match Wise on promotional first-transfer rates and add Vodafone Cash or cash-pickup delivery. The cheapest-vs-most-expensive online gap is roughly EGP 2,150 (4.3%) on $1,000." },
+      { question: "What is the cheapest way to send USD to Egypt in 2026?", answer: "On $1,000 the top payout in our latest quotes is from {{BEST_PROVIDER:USD:EGP:1000}}, delivering {{BEST_RECEIVE:USD:EGP:1000}}, and the route's leader on the most days in roughly three months is {{CORRIDOR_LEADER_SHORT:USD:EGP}}. Wise adds a {{FEE:wise:USD:EGP:1000}} fee to what it calls the mid-market rate, so $1,000 with Wise leaves {{RECEIVE:wise:USD:EGP:1000}}. The gap between the top and bottom quotes is {{SPREAD:USD:EGP:1000}} on $1,000, so compare at your amount before you send." },
       { question: "How long does it take to send money to Egypt?", answer: "Most digital transfers arrive same-day. Wise to InstaPay-connected Egyptian banks (NBE, Banque Misr, CIB) is typically near-instant during business hours. TapTap Send delivers to Vodafone Cash in minutes. Western Union cash pickup is available within minutes at 5,000+ Egyptian retail locations. Bank-only OFX takes 1–2 business days." },
       { question: "What's the current USD to EGP exchange rate?", answer: "As of May 13, 2026, the interbank USD/EGP rate is 52.94 (Trading Economics), with the parallel/street rate at ~53.21 — a spread of under 1%. This is dramatically tighter than the ~100% spread that existed before Egypt's March 6, 2024 currency float. The EGP has weakened ~5% over the past 12 months under the IMF program-anchored managed float." },
       { question: "Can I send USD to a bank account in Egypt?", answer: "Standard Egyptian bank accounts receive EGP only — providers convert USD to EGP at their effective rate. Some banks (CIB, HSBC Egypt) offer foreign-currency accounts that can receive and hold USD, but these require separate account setup. For most senders, the standard EGP-denominated receipt is what you want." },

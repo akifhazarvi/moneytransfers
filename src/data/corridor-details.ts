@@ -1161,7 +1161,7 @@ const countryDetailsMap: Record<string, CountryDetails> = {
         "Source of funds documentation for large amounts",
       ],
       importantNotes: [
-        "The Dominican Republic receives over $10 billion annually in remittances, primarily from the US.",
+        "The Dominican Republic received US$11.87 billion in remittances in 2025, more than 80% of it from the United States (Banco Central de la República Dominicana, March 2026).",
         "The Dominican peso (DOP) has experienced gradual depreciation — compare exchange rates carefully.",
         "Cash pickup is the most widely used method, with agent locations in every major town.",
         "Some providers offer deposit directly to popular Dominican banks within minutes.",

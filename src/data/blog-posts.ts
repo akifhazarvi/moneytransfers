@@ -270,7 +270,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Guides",
     readTime: "10 min read",
     publishedAt: "2026-01-15",
-    updatedAt: "2026-12-07",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["cheap transfers", "fees", "comparison", "best rates", "international transfers"],
     featuredImage: "/images/blog/cheapest-way-to-send-money.jpg",
@@ -303,7 +303,7 @@ const rawBlogPosts: BlogPost[] = [
 <h3>Small Transfers ($100–$500)</h3>
 <p>For small amounts, flat fees matter most. On $100 to India today, Wise charges a visible fee of {{FEE:wise:USD:INR:100}}, a total cost of {{COST_PCT:wise:USD:INR:100}} of the transfer; on $1,000 its total cost falls to {{COST_PCT:wise:USD:INR:1000}}. Providers that charge no fee on small transfers usually price through a wider exchange-rate margin instead, so compare the amount that arrives, not the fee.</p>
 <h3>Medium Transfers ($500–$5,000)</h3>
-<p>Here the exchange rate starts to outweigh the fee. Wise says it adds no markup to the mid-market rate and charges a visible fee instead; across the corridors we quote it on, we measure its median margin at {{AVG_MARKUP_PCT:wise}}. Remitly's fee on $1,000 to India is {{FEE:remitly:USD:INR:1000}}, and it takes its margin in the rate: a median {{AVG_MARKUP_PCT:remitly}} across its corridors. Neither model is cheaper everywhere: the table below shows who paid the most on six popular routes today.</p>
+<p>Here the exchange rate starts to outweigh the fee. Wise says it adds no markup to the mid-market rate and charges a visible fee instead; across the corridors we quote it on, we measure its median margin at {{AVG_MARKUP_PCT:wise}}. Remitly's fee on $1,000 to India is {{FEE:remitly:USD:INR:1000}}, and it takes its margin in the rate: a median {{AVG_MARKUP_PCT:remitly}} across its corridors. Neither model is cheaper everywhere: the table below shows who paid the most on eleven routes today.</p>
 <h3>Large Transfers ($5,000+)</h3>
 <p>For large transfers, the exchange rate markup becomes the dominant cost, and a few tenths of a percent is real money: 0.5% of $10,000 is $50. Currency brokers such as <strong>OFX</strong> and <strong>TorFX</strong> are built for larger transfers, so get their quote as well and compare the amount that arrives with the specialists in our <a href="/send-money">comparison</a>.</p>`,
       },
@@ -320,11 +320,27 @@ const rawBlogPosts: BlogPost[] = [
 <tr><td>GBP → EUR</td><td>{{BEST_PROVIDER:GBP:EUR:1000}}</td><td>{{BEST_RECEIVE:GBP:EUR:1000}}</td><td>{{SPREAD:GBP:EUR:1000}}</td></tr>
 <tr><td><a href="/send-money/uk-to-india">GBP → INR</a></td><td>{{BEST_PROVIDER:GBP:INR:1000}}</td><td>{{BEST_RECEIVE:GBP:INR:1000}}</td><td>{{SPREAD:GBP:INR:1000}}</td></tr>
 <tr><td><a href="/send-money/canada-to-india">CAD → INR</a></td><td>{{BEST_PROVIDER:CAD:INR:1000}}</td><td>{{BEST_RECEIVE:CAD:INR:1000}}</td><td>{{SPREAD:CAD:INR:1000}}</td></tr>
+<tr><td><a href="/send-money/send-money-to-dominican-republic">USD → DOP</a></td><td>{{BEST_PROVIDER:USD:DOP:1000}}</td><td>{{BEST_RECEIVE:USD:DOP:1000}}</td><td>{{SPREAD:USD:DOP:1000}}</td></tr>
+<tr><td><a href="/send-money#from=EUR&to=COP&amount=1000">EUR → COP</a></td><td>{{BEST_PROVIDER:EUR:COP:1000}}</td><td>{{BEST_RECEIVE:EUR:COP:1000}}</td><td>{{SPREAD:EUR:COP:1000}}</td></tr>
+<tr><td><a href="/send-money/usa-to-kenya">USD → KES</a></td><td>{{BEST_PROVIDER:USD:KES:1000}}</td><td>{{BEST_RECEIVE:USD:KES:1000}}</td><td>{{SPREAD:USD:KES:1000}}</td></tr>
+<tr><td><a href="/send-money/uae-to-india">AED → INR</a></td><td>{{BEST_PROVIDER:AED:INR:1000}}</td><td>{{BEST_RECEIVE:AED:INR:1000}}</td><td>{{SPREAD:AED:INR:1000}}</td></tr>
+<tr><td><a href="/send-money#from=CAD&to=USD&amount=1000">CAD → USD</a></td><td>{{BEST_PROVIDER:CAD:USD:1000}}</td><td>{{BEST_RECEIVE:CAD:USD:1000}}</td><td>{{SPREAD:CAD:USD:1000}}</td></tr>
 </tbody>
 </table>
 <p class="blog-footnote">"Gap to the lowest quote" is what the recipient would lose with the lowest payout we hold for the same route and amount. <a href="/methodology">How we collect and rank quotes</a>.</p>
 </div>
+<p>One day's winner can be a fluke, so here is who topped each of the last five rows on the most days across roughly three months of quotes: from the US to the Dominican Republic, {{CORRIDOR_LEADER_SHORT:USD:DOP}}; from the eurozone (Spain, Germany, France) to Colombia, {{CORRIDOR_LEADER_SHORT:EUR:COP}}; from the US to Kenya, {{CORRIDOR_LEADER_SHORT:USD:KES}}; from the UAE to India, {{CORRIDOR_LEADER_SHORT:AED:INR}}; and from Canada to the US, {{CORRIDOR_LEADER_SHORT:CAD:USD}}.</p>
+<p>Two names keep appearing in that column. Across all routes in our data, <a href="/companies/taptap-send">TapTap Send</a> is on top for {{LEADS_SHORT:taptap-send}}, {{LEAD_RANK:taptap-send}}; <a href="/companies/western-union">Western Union</a> tops {{LEADS_SHORT:western-union}}, {{LEAD_RANK:western-union}}.</p>
 <p>Always compare at your exact amount — rankings shift significantly between $100 and $10,000. Use our <a href="/send-money">comparison of providers by destination country</a> with your real transfer details.</p>`,
+      },
+      {
+        heading: "Cheapest Way to Send Money to Someone Without a Bank Account",
+        content: `<p>The quotes above are each provider's standard price for the route. A recipient without a bank account can still be paid in two other ways, and each is priced on its own terms, so compare the amount that will actually be collected.</p>
+<h3>Cash pickup at an agent</h3>
+<p>Cash pickup suits a recipient who lives near an agent and wants notes in hand. <a href="/companies/western-union">Western Union</a> gives a count of 600,000 agent locations on its US site (<a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">westernunion.com, December 2026</a>); MoneyGram and Ria run agent networks too. Western Union prices pickup separately from the bank-deposit quote we rank, and its median exchange-rate markup on the routes we track is {{AVG_MARKUP_PCT:western-union}}, so read the amount to collect on the final screen before paying. A US sender who hands the agent cash also owes the 1% remittance tax described above; paying from a bank account or debit card is exempt.</p>
+<h3>Mobile money wallets</h3>
+<p>Where the recipient has a mobile wallet, such as M-Pesa in Kenya or GCash in the Philippines, the money lands on their phone with no branch or agent involved. <a href="/companies/taptap-send">TapTap Send</a>, which lists "bank deposits, mobile money, and cash pickups" among its payouts (<a href="https://www.taptapsend.com/" target="_blank" rel="noopener noreferrer nofollow">taptapsend.com</a>), has a median markup of {{AVG_MARKUP_PCT:taptap-send}} in our quotes. On $1,000 from the US to Kenya it delivers {{RECEIVE:taptap-send:USD:KES:1000}}; {{PROVIDER_TALLY:USD:KES:1000}} providers quote that route, and the top payout is {{BEST_RECEIVE:USD:KES:1000}}.</p>
+{{SPONSOR_NOTE:western-union}}`,
       },
       {
         heading: "How Can You Reduce Transfer Costs?",
@@ -1291,6 +1307,27 @@ const rawBlogPosts: BlogPost[] = [
 <p><a href="/companies/ofx">OFX</a> (formerly OzForex) specializes in large transfers for businesses and individuals. They offer no transfer fees, dedicated dealers for transfers over $10,000, and forward contracts to lock in exchange rates.</p>
 <p><strong>Best for:</strong> Large transfers ($10,000+), business payments, and property purchases abroad. Dedicated dealer support.</p>
 <p><strong>Drawbacks:</strong> Higher markup than specialist remittance services. Minimum transfer amounts in some corridors.</p>\n<p><a href="/go/ofx?src=best_apps_guide" target="_blank" rel="noopener noreferrer nofollow sponsored" class="smc-send">Send with OFX</a></p>`,
+      },
+      {
+        heading: "Setting Up Recurring Transfers: Which Apps Repeat a Payment",
+        content: `<p>For a monthly allowance, rent or school fees, a transfer that repeats on its own saves re-entering the details each time. Few apps offer it to personal customers, and the ones that do work differently. This is what each provider's own pages say, read 18 December 2026:</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">Recurring international transfers for personal customers</h3>
+<table>
+<thead><tr><th>Provider</th><th>Repeats automatically?</th><th>Exchange rate on each transfer</th></tr></thead>
+<tbody>
+<tr><td><a href="/companies/wise">Wise</a></td><td>Yes, set up on the web or in the app: you choose "one-time or recurring" with start and end dates. Not available to Chinese yuan. (<a href="https://wise.com/help/articles/2978063/what-are-scheduled-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise</a>)</td><td>Not locked: Wise says it "cannot guarantee a rate at the time you schedule the transfer"</td></tr>
+<tr><td><a href="/companies/taptap-send">TapTap Send</a></td><td>Yes from the UK, the EU and Canada: its terms say "You may set up a recurring Transfer by entering the recipient details, the frequency of the Transfer and amount" (<a href="https://www.taptapsend.com/en/legal/eea/v6-en" target="_blank" rel="noopener noreferrer nofollow">EEA terms</a>). Its US terms cover one-off payments only; every market has a Send Again button.</td><td>Not locked: its standard rate at the time of each conversion</td></tr>
+<tr><td><a href="/companies/western-union">Western Union</a></td><td>Reminders, not automatic transfers, in the US: "You can set transfer reminders for every week, every other week, and every month", and you review and complete each transfer yourself (<a href="https://www.westernunion.com/us/en/frequently-asked-questions/faq-profile-registration-and-management.html" target="_blank" rel="noopener noreferrer nofollow">WU US help</a>). Send again repeats a past transfer.</td><td>Today's rate each time you complete one</td></tr>
+<tr><td><a href="/companies/ofx">OFX</a></td><td>Yes, for up to 12 months, set up by an OFX dealer from a Regular Payment Form rather than in the app (<a href="https://www.ofx.com/en-us/faqs/how-do-i-set-up-a-recurring-transfer/" target="_blank" rel="noopener noreferrer nofollow">OFX</a>)</td><td>Locked up front with a deposit, or the rate on the day of each payment</td></tr>
+<tr><td><a href="/companies/xe">Xe</a></td><td>Yes, by phone only ("Regular Payments Abroad"), monthly or quarterly (<a href="https://www.xe.com/en-us/faq/topic/sending-money/" target="_blank" rel="noopener noreferrer nofollow">Xe</a>)</td><td>Fixed for the whole period</td></tr>
+<tr><td><a href="/companies/remitly">Remitly</a></td><td>We found no automatic schedule on its pages; "Repeat send" re-sends to a saved recipient in a few taps</td><td>Today's rate each time</td></tr>
+<tr><td><a href="/companies/moneygram">MoneyGram</a></td><td>No: "you can't schedule recurring transfers"; it offers send again instead (<a href="https://www.moneygram.com/us/en/help-center/faq/send-receive/general-questions/can-i-schedule-a-recurring-send-to-send-money-transfers-on-a-weekly-or" target="_blank" rel="noopener noreferrer nofollow">MoneyGram</a>)</td><td>Today's rate each time</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">From each provider's own help, product or legal pages. Xoom, Revolut and WorldRemit are left out because we could not confirm either way from their own pages.</p>
+</div>
+<p><strong>Check a standing transfer now and then.</strong> An automatic transfer goes through at whatever price the provider charges that day, and the cheapest provider moves: on {{ROTATION_RATE}} of the corridors we compare, today's top payout comes from a provider other than the route's usual leader. A locked rate (OFX with a deposit, Xe) protects you from the exchange rate moving, not from another provider paying more. Compare your route every few months in our <a href="/send-money">live comparison</a>.</p>`,
       },
       {
         heading: "Providers to Avoid",
@@ -2474,7 +2511,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Reviews",
     readTime: "12 min read",
     publishedAt: "2026-03-14",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: [
       "best transfer services",
@@ -2534,6 +2571,30 @@ const rawBlogPosts: BlogPost[] = [
 <li><strong>XE</strong> leads {{LEADS_SHORT:xe}}, <strong>MoneyGram</strong> {{LEADS_SHORT:moneygram}} and <strong>OFX</strong> {{LEADS_SHORT:ofx}}: services that quote fewer of these routes, or price above the leader on them.</li>
 </ul>
 <p>A lead is a habit, not a guarantee: on {{ROTATION_RATE}} of routes, today's top payout comes from a service other than the route's usual leader, and a count of routes says nothing about yours. The full table, with each provider's average shortfall on the days it does not lead, is our <a href="/provider-consistency">Provider Consistency Index</a>.</p>`,
+  },
+  {
+    heading: "Most Popular Money Transfer Companies, by Their Own Figures",
+    content: `<p>Which money transfer companies are the biggest? No two publish the same measure: some count customers active in a quarter or a year, one counts every retail account, and the agent networks count locations. This table gives each company's own figure with its period, not a ranking, and sets beside it the one number we measure the same way for all of them.</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">The largest money transfer companies, as each describes itself</h3>
+<table>
+<thead><tr><th>Company</th><th>What it publishes</th><th>Period</th><th>Corridors it most often leads in our quotes</th></tr></thead>
+<tbody>
+<tr><td><a href="/companies/western-union">Western Union</a></td><td>About 360,000 locations that handled a money transfer in the previous 12 months, in more than 200 countries and territories (its website lists 600,000 agent locations); 285.9 million consumer money transfers; $107.4 billion sent across borders</td><td>2025, annual report</td><td>{{LEADS_SHORT:western-union}}</td></tr>
+<tr><td>Ria (Euronet)</td><td>More than 639,000 locations; sends from about 143 countries and pays out in 207 countries and territories</td><td>2025, Euronet annual report</td><td>{{LEADS_SHORT:ria}}</td></tr>
+<tr><td><a href="/companies/moneygram">MoneyGram</a></td><td>"60 million active customers", 480,000+ retail locations, 200+ countries and territories</td><td>Undated, corporate site</td><td>{{LEADS_SHORT:moneygram}}</td></tr>
+<tr><td><a href="/companies/revolut">Revolut</a></td><td>68.3 million retail customers in 39 countries: every retail account, not only people who send money abroad</td><td>31 December 2025</td><td>{{LEADS_SHORT:revolut}}</td></tr>
+<tr><td><a href="/companies/wise">Wise</a></td><td>18.9 million active customers (at least one cross-border transaction in the year); $243.5 billion cross-border volume; sends to 140+ countries</td><td>Year to 31 March 2026</td><td>{{LEADS_SHORT:wise}}</td></tr>
+<tr><td><a href="/companies/remitly">Remitly</a></td><td>10.3 million active customers (at least one transaction in the quarter); $24.4 billion send volume; more than 175 countries</td><td>July to September 2026</td><td>{{LEADS_SHORT:remitly}}</td></tr>
+<tr><td>Zepz (<a href="/companies/worldremit">WorldRemit</a>, Sendwave)</td><td>"Over 9 million customers"; more than 50 million transactions in 2025; sends from 50+ countries to 130+</td><td>Undated, company site</td><td>WorldRemit {{LEADS_SHORT:worldremit}}, Sendwave {{LEADS_SHORT:sendwave}}</td></tr>
+<tr><td><a href="/companies/taptap-send">TapTap Send</a></td><td>No customer count ("trusted by millions of customers"); live in the UK, US, Canada, Australia, the UAE and the EU, sending to 90+ destinations</td><td>Undated, company site</td><td>{{LEADS_SHORT:taptap-send}}</td></tr>
+<tr><td><a href="/companies/xoom">Xoom</a> (PayPal)</td><td>No customer count; sends to 160+ countries</td><td>Undated, PayPal site</td><td>{{LEADS_SHORT:xoom}}</td></tr>
+</tbody>
+</table>
+<p class="blog-footnote">Company figures read from each company's own filing or site on 18 December 2026 (listed under Sources). "Countries" is not one measure: Western Union, MoneyGram and Ria count countries with locations or payouts; Wise, TapTap Send and Xoom count destinations they send to; Revolut counts countries it operates in. The last column is our own count over the last 91 days of quotes.</p>
+</div>
+<p>Two readings. For cash pickup, the network is the point: Western Union, Ria and MoneyGram each count locations in the hundreds of thousands, and the last column shows how often each of them also pays the most on a route we price. For price, a big customer base guarantees nothing: TapTap Send gives no customer count at all, yet in our quotes it heads {{LEADS_SHORT:taptap-send}} routes, {{LEAD_RANK:taptap-send}}.</p>
+{{SPONSOR_NOTE:western-union}}`,
   },
   {
     heading: "Best Banks for Money Transfers: Wire Fees and Measured Margins",
@@ -2628,6 +2689,7 @@ const rawBlogPosts: BlogPost[] = [
     content: `<p><strong>Our data.</strong> Markups, all-in costs, route leads and live payouts are SendMoneyCompare's own measurements: quotes collected every {{REFRESH_HOURS}} hours from providers' own calculators and comparison feeds, restated as what the recipient gets for the amount sent (<a href="/methodology">methodology</a>). Median markup is taken across every route and amount we quote a service on; all-in cost on $1,000 is the <a href="/remittance-cost-index">Remittance Cost Index</a> average; route leads come from the <a href="/provider-consistency">Provider Consistency Index</a> over the last 91 days; bank gaps compare each bank's quote with the best online service quoted beside it. Trustpilot scores are read from each provider's <a href="https://www.trustpilot.com" target="_blank" rel="noopener noreferrer nofollow">Trustpilot</a> profile.</p>
 <p><strong>Provider pages, read 13 December 2026.</strong> <a href="https://wise.com/us/pricing/" target="_blank" rel="noopener noreferrer nofollow">Wise pricing</a> and <a href="https://wise.com/help/articles/2932150/usd-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise USD transfers</a>; <a href="https://www.ofx.com/en-us/faqs/are-there-any-transfer-fees" target="_blank" rel="noopener noreferrer nofollow">OFX transfer fees</a>, <a href="https://www.ofx.com/en-us/faqs/what-is-the-maximum-amount-you-can-transfer/" target="_blank" rel="noopener noreferrer nofollow">maximum</a>, <a href="https://www.ofx.com/en-us/faqs/what-is-the-minimum-transfer-amount/" target="_blank" rel="noopener noreferrer nofollow">minimum</a> and <a href="https://www.ofx.com/en-us/" target="_blank" rel="noopener noreferrer nofollow">home page</a>; <a href="https://www.torfx.com/" target="_blank" rel="noopener noreferrer nofollow">TorFX</a>; <a href="https://www.currenciesdirect.com/en/personal" target="_blank" rel="noopener noreferrer nofollow">Currencies Direct</a>; <a href="https://www.xe.com/send-money/" target="_blank" rel="noopener noreferrer nofollow">XE</a>; <a href="https://www.westernunion.com/us/en/home.html" target="_blank" rel="noopener noreferrer nofollow">Western Union</a>; <a href="https://corporate.moneygram.com/about" target="_blank" rel="noopener noreferrer nofollow">MoneyGram</a>; <a href="https://www.riamoneytransfer.com/en-us/" target="_blank" rel="noopener noreferrer nofollow">Ria</a>; <a href="https://www.remitly.com/us/en" target="_blank" rel="noopener noreferrer nofollow">Remitly</a>; <a href="https://www.worldremit.com/en-us" target="_blank" rel="noopener noreferrer nofollow">WorldRemit</a>; <a href="https://www.taptapsend.com/" target="_blank" rel="noopener noreferrer nofollow">TapTap Send</a>. LemFi's pages refused automated access, so this page states only what we measure for it.</p>
 <p><strong>Banks, read 13 December 2026.</strong> <a href="https://www.chase.com/content/dam/chase-ux/documents/personal/checking/ABSF-en.pdf" target="_blank" rel="noopener noreferrer nofollow">Chase Additional Banking Services and Fees</a>, <a href="https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/" target="_blank" rel="noopener noreferrer nofollow">Bank of America Personal Schedule of Fees</a>, <a href="https://www.wellsfargo.com/fetch-pdf?formNumber=CNS2013&amp;subProductCode=ANY" target="_blank" rel="noopener noreferrer nofollow">Wells Fargo Consumer Account Fee and Information Schedule</a>, <a href="https://www.hsbc.co.uk/international/money-transfer/" target="_blank" rel="noopener noreferrer nofollow">HSBC UK</a>, <a href="https://www.barclays.co.uk/ways-to-bank/international-bank-transfers/" target="_blank" rel="noopener noreferrer nofollow">Barclays</a>, <a href="https://www.natwest.com/banking-with-natwest/how-to/send-money-abroad.html" target="_blank" rel="noopener noreferrer nofollow">NatWest</a>.</p>
+<p><strong>Company figures, read 18 December 2026.</strong> Western Union <a href="https://www.sec.gov/Archives/edgar/data/1365135/000119312526061340/wu-20251231.htm" target="_blank" rel="noopener">2025 annual report (Form 10-K)</a> and <a href="https://s21.q4cdn.com/100551446/files/doc_financials/2025/q4/4Q25-Presentation.pdf" target="_blank" rel="noopener">fourth-quarter 2025 presentation</a>; Euronet <a href="https://www.sec.gov/Archives/edgar/data/1029199/000155485526000131/eeft-20251231.htm" target="_blank" rel="noopener">2025 annual report (Form 10-K)</a> for Ria; <a href="https://corporate.moneygram.com/about" target="_blank" rel="noopener noreferrer nofollow">MoneyGram corporate site</a>; <a href="https://assets.revolut.com/pdf/annualreport2025.pdf" target="_blank" rel="noopener noreferrer nofollow">Revolut Annual Report 2025</a>; Wise <a href="https://www.sec.gov/Archives/edgar/data/2099039/000119312526282767/d117224dex991.htm" target="_blank" rel="noopener">results for the year to March 2026</a> and <a href="https://wise.com/us/" target="_blank" rel="noopener noreferrer nofollow">wise.com</a>; Remitly <a href="https://www.sec.gov/Archives/edgar/data/0001782170/000162828026070130/rely3q26-earningspr.htm" target="_blank" rel="noopener">third-quarter 2026 results</a>; <a href="https://zepz.io" target="_blank" rel="noopener noreferrer nofollow">Zepz</a>; <a href="https://www.taptapsend.com/en/about-us" target="_blank" rel="noopener noreferrer nofollow">TapTap Send, about us</a>; <a href="https://www.paypal.com/us/digital-wallet/send-receive-money/send-money-internationally" target="_blank" rel="noopener noreferrer nofollow">PayPal, send money internationally</a> for Xoom.</p>
 <p><strong>Regulators and news.</strong> <a href="https://www.consumerfinance.gov/consumer-tools/sending-money/" target="_blank" rel="noopener">CFPB, sending money abroad</a>; <a href="https://www.consumerfinance.gov/rules-policy/regulations/1005/33/" target="_blank" rel="noopener">Regulation E, 12 CFR 1005.33</a>; <a href="https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill" target="_blank" rel="noopener">IRS on the remittance transfer tax</a>; <a href="https://www.fca.org.uk/firms/financial-services-register" target="_blank" rel="noopener">FCA Financial Services Register</a>; <a href="https://sg.news.yahoo.com/instarem-suspends-services-freezes-amaze-102642532.html" target="_blank" rel="noopener">The Straits Times on Instarem</a>. Rates and fees change without notice; the quote a provider shows you before you pay is the one that applies.</p>`,
   },
 ],
@@ -3756,7 +3818,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "11 min read",
     publishedAt: "2026-03-15",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["Philippines", "PHP", "remittance", "USD to PHP", "GCash", "corridor guide", "send money to Philippines"],
     featuredImage: "/images/blog/send-money-to-philippines.jpg",
@@ -3785,7 +3847,7 @@ const rawBlogPosts: BlogPost[] = [
 <h3>Bank deposit</h3>
 <p>Pesos go into the recipient's savings or current account. Xoom says a deposit "will typically arrive in minutes to BDO, Metrobank and PNB" and "typically in hours to all other banks in the Philippines" (<a href="https://www.xoom.com/philippines/send-money" target="_blank" rel="noopener noreferrer nofollow">Xoom</a>). Wise allows up to ₱70 million per transfer to a Philippine bank account (<a href="https://wise.com/help/articles/2932333/guide-to-php-transfers" target="_blank" rel="noopener noreferrer nofollow">Wise PHP guide</a>). For a large one-off sum such as tuition or a property payment, a bank account avoids the wallet limits described below.</p>
 <h3>GCash or Maya wallet</h3>
-<p>Pesos land in the wallet registered to the recipient's mobile number. Remitly names GCash and Maya among its mobile wallet payouts (<a href="https://www.remitly.com/us/en/philippines" target="_blank" rel="noopener noreferrer nofollow">Remitly</a>), Xoom lists GCash and PayMaya with Coins, U-mobile and GrabPay, Western Union names "GCash, Maya, and many more", and Wise sends PHP to GCash or Maya. Xoom says wallet transfers "are typically completed in minutes". The catch is the cap: Wise allows ₱50,000 per wallet transfer, Western Union says "You can send up to 5k PHP to mobile wallets", and the wallet applies its own limits on top (see <a href="#gcash-and-maya-limits-that-can-stop-a-transfer-to-the-philippines">GCash and Maya limits</a>).</p>
+<p>Pesos land in the wallet registered to the recipient's mobile number. <a href="/companies/taptap-send">TapTap Send</a> delivers to "GCash, Maya (PayMaya), any Philippine bank including BDO, BPI and Metrobank, or cash pickup at Cebuana Lhuillier" (<a href="https://www.taptapsend.com/send-money-to/philippines" target="_blank" rel="noopener noreferrer nofollow">TapTap Send</a>). Remitly names GCash and Maya among its mobile wallet payouts (<a href="https://www.remitly.com/us/en/philippines" target="_blank" rel="noopener noreferrer nofollow">Remitly</a>), Xoom lists GCash and PayMaya with Coins, U-mobile and GrabPay, Western Union names "GCash, Maya, and many more", and Wise sends PHP to GCash or Maya. Xoom says wallet transfers "are typically completed in minutes". The catch is the cap: Wise allows ₱50,000 per wallet transfer, Western Union says "You can send up to 5k PHP to mobile wallets", and the wallet applies its own limits on top (see <a href="#gcash-and-maya-limits-that-can-stop-a-transfer-to-the-philippines">GCash and Maya limits</a>).</p>
 <h3>Cash pickup</h3>
 <p>The recipient collects pesos at a pawnshop or agent counter. Remitly lists Cebuana Lhuillier and Palawan Pawnshop among its pickup partners; Xoom lists Cebuana Lhuillier and M. Lhuillier and says the money is "typically available in minutes". To collect a Western Union transfer, receivers "typically need the tracking number (MTCN) and a valid ID"; Western Union says it no longer charges receivers for cash pickup, though "Receiver charges may still be applied at select agent locations" (<a href="https://www.westernunion.com/us/en/send-money-to-philippines.html" target="_blank" rel="noopener noreferrer nofollow">Western Union</a>).</p>
 <h3>Home delivery</h3>
@@ -3821,6 +3883,17 @@ const rawBlogPosts: BlogPost[] = [
 <li><strong>Your provider's wallet cap:</strong> ₱50,000 per transfer with Wise; up to ₱5,000 with Western Union.</li>
 </ul>
 <p><strong>Before a wallet transfer, ask the recipient to check three things in the app:</strong> that the account is fully verified (GCash) or upgraded (Maya), the limit the app shows for their account, and how much room is left under it. For a sum the wallet cannot take, send to a bank account instead. If a transfer is refused, contact your provider with the transfer reference before you send again, or the second attempt can hit the same limit.</p>`,
+  },
+  {
+    heading: "PayPal to GCash: how it works and what it costs",
+    content: `<p>GCash lets a fully verified user link one Philippine PayPal account and cash in from it inside the GCash app (<a href="https://gcash.com/services/cash-in/global-wallets" target="_blank" rel="noopener noreferrer nofollow">GCash</a>). So a sender in the US can pay a relative's PayPal account and the relative moves the money into GCash. It works, but there are three charges on the way:</p>
+<ol>
+<li><strong>Sending from the US.</strong> PayPal charges 5% on an international personal payment paid from a PayPal balance or bank account, at least $0.99 and at most $4.99. If the recipient receives pesos, it also adds a 4.00% currency conversion spread to its base exchange rate (<a href="https://www.paypal.com/us/digital-wallet/paypal-consumer-fees" target="_blank" rel="noopener noreferrer nofollow">PayPal US consumer fees</a>, updated 19 May 2026).</li>
+<li><strong>Converting in the Philippines.</strong> If the money arrives in dollars instead, PayPal Philippines charges 3.0% above its base rate to convert the balance (<a href="https://www.paypal.com/ph/webapps/mpp/paypal-fees" target="_blank" rel="noopener noreferrer nofollow">PayPal Philippines fees</a>, updated 28 October 2026). GCash tells users to convert PayPal funds into pesos first; PayPal's help page says to convert to a supported currency, such as USD or PHP, before transferring.</li>
+<li><strong>Cashing in to GCash.</strong> GCash charges 1% of the amount, a fee in force since 4 March 2024. PayPal sets a ₱500 minimum and says foreign PayPal accounts are not supported, so the PayPal account must be the recipient's own Philippine one (<a href="https://www.paypal.com/ph/cshelp/article/what-is-the-gcash-withdrawal-service-help1381" target="_blank" rel="noopener noreferrer nofollow">PayPal help</a>).</li>
+</ol>
+<p>On $500, those published charges come to the $4.99 fee, a 4% spread ($20 on $500) and GCash's 1%: the family ends up with about 6% less than the same $500 is worth at PayPal's base exchange rate. Then there is the wait: GCash says a PayPal cash-in can take 24 to 48 hours to appear in the wallet, and PayPal says 2 hours to 3 calendar days.</p>
+<p><strong>The direct route.</strong> TapTap Send, Remitly, Xoom, Western Union, Wise, WorldRemit and Paysend each list GCash among their payouts, so the pesos land in the wallet in one step. In our quotes the top payout on $500 today is {{BEST_RECEIVE:USD:PHP:500}} from {{BEST_PROVIDER:USD:PHP:500}}, against {{MID_RECEIVE:USD:PHP:500}} at the mid-market rate, and <a href="/companies/taptap-send">TapTap Send</a> delivers {{RECEIVE:taptap-send:USD:PHP:500}}. Those are each provider's standard prices for the route; a wallet payout can be priced differently, and wallet caps apply: Western Union says you can send up to ₱5,000 to a mobile wallet, and Wise and WorldRemit cap a wallet transfer at ₱50,000.</p>`,
   },
   {
     heading: "Philippine rules on money from abroad: BSP, AMLA and dollar accounts",
@@ -12224,33 +12297,37 @@ const rawBlogPosts: BlogPost[] = [
     category: "Corridors",
     readTime: "11 min read",
     publishedAt: "2026-04-10",
-    updatedAt: "2026-04-10",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["Colombia", "COP", "USD to COP", "remittance", "Nequi", "corridor guide", "send money to Colombia", "Daviplata"],
     featuredImage: "/images/blog/send-money-to-colombia.jpg",
     sections: [
       {
         heading: "Colombia's Remittance Market: Digital Wallets Leading the Way",
-        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> <a href="/companies/wise">Wise</a> uses the mid-market USD to COP rate with 0% markup and fees of $4–7 on a $1,000 transfer, but the provider that actually delivered the most on USD to COP was {{CORRIDOR_LEADER:USD:COP}}. <a href="/companies/remitly">Remitly</a> is a close competitor with fees as low as $0–4 and direct Nequi delivery. For cash pickup, <a href="/companies/western-union">Western Union</a> has 10,000+ Efecty locations across Colombia. On a typical $1,000 transfer, specialist providers deliver <strong>COP 50,000–200,000 more</strong> than traditional banks. <a href="/send-money/send-money-to-colombia">Compare live COP rates</a> from {{ROUTE_PROVIDERS:USD,EUR,GBP:COP}}.</p></div>
+        content: `<div class="blog-answer-box"><p><strong>Quick answer:</strong> On $1,000 from the US, today's best pesos come from {{BEST_PROVIDER:USD:COP:1000}}; counted by days on top over roughly three months, the dollar route's leader is {{CORRIDOR_LEADER_SHORT:USD:COP}}. From Spain, Germany, France or anywhere else in the euro area, €1,000 delivers the most with {{BEST_PROVIDER:EUR:COP:1000}} today: {{BEST_RECEIVE:EUR:COP:1000}}. <a href="/companies/wise">Wise</a> describes its rate as the mid-market one; across all the routes we quote, its median markup comes to {{AVG_MARKUP_PCT:wise}}. <a href="/companies/remitly">Remitly</a> delivers to Nequi, and <a href="/companies/western-union">Western Union</a> pays out in cash at agents. <a href="/send-money/send-money-to-colombia">Compare live COP rates</a> from {{ROUTE_PROVIDERS:USD,EUR,GBP:COP}}.</p></div>
 <p>Colombia received over <strong>$10.5 billion in remittances</strong> in 2023, according to <a href="https://www.banrep.gov.co/" target="_blank" rel="noopener noreferrer">Banco de la República</a>, with the United States accounting for roughly half. Spain, Chile, and Ecuador are the other major source countries, reflecting Colombia's diverse diaspora of over 5 million abroad.</p>
 <p>What makes Colombia unique among Latin American remittance destinations is the <strong>rapid adoption of digital wallets</strong>. Nequi (owned by Bancolombia) and Daviplata (owned by Davivienda) now have <strong>over 30 million combined users</strong> — in a country of 52 million. Combined with the Transfiya instant interbank network and the PSE online payment system, Colombia's financial infrastructure means transfers can arrive in minutes rather than days.</p>
 <p>The Colombian peso (COP) is a managed-float currency that has shown <strong>5–15% annual fluctuation</strong> against the USD, ranging from COP 3,700 to COP 4,800 per dollar between 2022–2025. This volatility means the difference between providers can be significant — comparing at the time of sending is essential.</p>`,
       },
       {
         heading: "Best Providers for Sending Money to Colombia",
-        content: `<p>We compared {{ROUTE_PROVIDERS:USD:COP}} on the USD to COP corridor. Here's who stands out:</p>
-<div class="table-wrapper"><table>
-<thead><tr><th>Category</th><th>Provider</th><th>Why</th></tr></thead>
-<tbody>
-<tr><td><strong>Mid-market rate</strong></td><td><a href="/companies/wise">Wise</a></td><td>Mid-market rate, 0% markup, $4–7 fee. 1–2 day delivery to Bancolombia, Davivienda, BBVA Colombia</td></tr>
-<tr><td><strong>Best for Nequi</strong></td><td><a href="/companies/remitly">Remitly</a></td><td>Direct Nequi delivery within minutes. Express fee $2–4, economy $0–2. Competitive COP rates</td></tr>
-<tr><td><strong>Best zero-fee option</strong></td><td><a href="/companies/taptap-send">TapTap Send</a></td><td>Zero fee, {{AVG_MARKUP_PCT:taptap-send}} median markup — 95% of transfers under 3 minutes</td></tr>
-<tr><td><strong>Best for cash pickup</strong></td><td><a href="/companies/western-union">Western Union</a></td><td>10,000+ Efecty locations plus Gana and Super Giros networks. Available within minutes</td></tr>
-<tr><td><strong>Best from Spain</strong></td><td><a href="/companies/ria">Ria</a></td><td>Strong EUR→COP rates. Cash pickup at Efecty and Su Red networks. Popular with Colombian community in Spain</td></tr>
-<tr><td><strong>Best for large amounts</strong></td><td><a href="/companies/ofx">OFX</a></td><td>No transfer fees, dedicated FX dealers. Strong for amounts over $5,000 and business payments</td></tr>
-</tbody></table></div>
-<p><strong>From the US</strong> (largest corridor): Wise, Remitly, and TapTap Send all compete strongly. Fund via ACH (free) or debit card. Remitly offers Nequi delivery; Wise deposits to any Colombian bank; TapTap Send offers zero-fee transfers with 95% arriving in under 3 minutes.</p>
-<p><strong>From Spain</strong> (second-largest corridor): Ria and Western Union have the strongest local infrastructure. Wise also supports EUR→COP with competitive rates and SEPA funding.</p>
+        content: `<p>We compared {{ROUTE_PROVIDERS:USD:COP}} on dollars to pesos. This is what $1,000 delivers with each of them in quotes collected {{QUOTE_DATE}}:</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">What $1,000 from the US buys in Colombian pesos</h3>
+{{QUOTE_TABLE:USD:COP:1000}}
+<p class="blog-footnote">What arrives for a $1,000 total outlay, collected every {{REFRESH_HOURS}} hours. <a href="/send-money/send-money-to-colombia">Compare at your own amount →</a></p>
+</div>
+<p><strong>From the US</strong> (the largest source of Colombia's remittances): the top payout on $1,000 today is {{BEST_RECEIVE:USD:COP:1000}} from {{BEST_PROVIDER:USD:COP:1000}}, and the gap to the lowest quote is {{SPREAD:USD:COP:1000}}. Pay from your bank account or debit card: a transfer the sender pays for in cash in the US carries the 1% remittance tax.</p>
+<h3>Sending euros to Colombia from Spain, Germany or France</h3>
+<p>Spain is the second-largest source, and a sender in Germany, France or any other euro-area country uses the same EUR to COP route. This is what €1,000 delivers:</p>
+<div class="blog-table-box">
+<h3 style="margin-top: 0;">What €1,000 from the euro area buys in pesos</h3>
+{{QUOTE_TABLE:EUR:COP:1000}}
+<p class="blog-footnote">What arrives for a €1,000 total outlay, collected every {{REFRESH_HOURS}} hours. <a href="/send-money#from=EUR&to=COP&amount=1000">Compare euros to pesos at your amount →</a></p>
+</div>
+<p>Today's top payout on €1,000 is {{BEST_RECEIVE:EUR:COP:1000}} from {{BEST_PROVIDER:EUR:COP:1000}}, {{SPREAD:EUR:COP:1000}} more than the lowest quote. Ranked by days on top instead of today's quote: {{CORRIDOR_LEADER_SHORT:EUR:COP}}. <a href="/companies/taptap-send">TapTap Send</a> puts {{RECEIVE:taptap-send:EUR:COP:1000}} in a Colombian account for €1,000; across every route we price it heads {{LEADS_SHORT:taptap-send}}, {{LEAD_RANK:taptap-send}}.</p>
+<h3>How the pesos can arrive</h3>
+<p>Every provider in these tables pays into a Colombian bank account; <a href="/companies/remitly">Remitly</a> also delivers to Nequi. For a recipient without an account, <a href="/companies/western-union">Western Union</a>, MoneyGram and Ria hand over pesos in cash at agents across Colombia. Cash collection is priced on its own, not at the bank-deposit figures in these tables, so compare the amount to collect.</p>
 <p><strong>From Chile/Ecuador</strong>: Options are more limited. Western Union and MoneyGram offer cash-to-cash services. Wise supports CLP→COP from Chile.</p>`,
       },
       {
@@ -12361,7 +12438,7 @@ const rawBlogPosts: BlogPost[] = [
       {
         question: "Why is the COP exchange rate different between providers?",
         answer:
-          "Each provider adds their own markup to the mid-market rate. Wise uses 0% markup and charges a separate fee. Others build the margin into the rate — a rate of COP 4,100/USD vs COP 4,200/USD on $1,000 means COP 100,000 less received. The COP also fluctuates 5–15% annually, so rates change throughout the day. Always compare at the time of sending.",
+          "Each provider adds their own markup to the mid-market rate. Wise says it adds none and charges a separate fee; across the routes we quote it on, we measure its median markup at {{AVG_MARKUP_PCT:wise}}. Others build the margin into the rate — a rate of COP 4,100/USD vs COP 4,200/USD on $1,000 means COP 100,000 less received. The COP also fluctuates 5–15% annually, so rates change throughout the day. Always compare at the time of sending.",
       },
     ],
     relatedSlugs: [
@@ -13584,7 +13661,7 @@ const rawBlogPosts: BlogPost[] = [
     category: "Education",
     readTime: "10 min read",
     publishedAt: "2026-04-11",
-    updatedAt: "2026-11-17",
+    updatedAt: "2026-12-18",
     author: "Awais Imran",
     tags: ["transfer limits", "how much can I send", "money transfer", "KYC", "compliance", "sending limits"],
     featuredImage: "/images/blog/transfer-limits.jpg",
@@ -13671,6 +13748,7 @@ const rawBlogPosts: BlogPost[] = [
       { question: "Do I need to report international money transfers?", answer: "Not usually. In the US, a provider files a Currency Transaction Report when it takes more than $10,000 in cash in a day; a transfer paid from your bank account does not trigger one. You file an FBAR yourself only if accounts you hold abroad exceeded $10,000 combined during the year. Splitting a payment to avoid a report is illegal." },
       { question: "Can I send $100,000 internationally?", answer: "Yes. OFX has no maximum, Remitly allows up to $300,000 from the US and Wise up to $1 million per USD transfer, though Wise caps ACH debits at $50,000 per 24 hours. Expect to provide ID and evidence of where the money came from, and compare the exchange rate at that amount before you send." },
       { question: "Why was my transfer declined?", answer: "Common reasons: your identity verification is incomplete, the amount is above your current limit or your card's daily limit, the payment needs a compliance review, or your state or the destination has a lower cap. Contact the provider with the transfer reference; it can tell you which limit applied and how to raise it." },
+      { question: "Is there a limit on Venmo, and can I send money abroad with it?", answer: "Yes. Venmo limits payments to $299.99 a week until you verify your identity (payments to people and to businesses count together) and allows up to $60,000 a week once you are verified, each counted over a rolling seven days. You can sign in to Venmo only from inside the US, and it sends abroad only to PayPal users, in 90+ countries, with separate caps of $2,500 per transaction, $5,000 a day, $10,000 a week and $25,000 a month (Venmo help: <a href=\"https://help.venmo.com/cs/articles/personal-profile-payment-limits-vhel188\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">payment limits</a> and <a href=\"https://help.venmo.com/cs/articles/sending-money-between-venmo-and-paypal-vhel368\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">sending to PayPal</a>, read 18 December 2026). Its <a href=\"https://venmo.com/resources/our-fees\" target=\"_blank\" rel=\"noopener noreferrer nofollow\">fees page</a> lists a 5% international fee (minimum $0.99, maximum $4.99), while a Venmo promotion page says that fee is $0 for a limited time. To pay someone abroad into a bank account or mobile wallet, a money transfer service does it directly, and the provider limits in the table above apply." },
     ],
     relatedSlugs: ["how-to-send-large-amounts-internationally", "how-to-send-money-abroad", "us-remittance-tax-2026", "cheapest-way-to-send-money-internationally"],
   },
