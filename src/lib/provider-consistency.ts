@@ -214,19 +214,42 @@ export function consistencySummary(
 }
 
 /**
- * The same record with "today" taken from the page's own ranking: what a page
- * that lists live quotes renders instead of the stored `summary`, whose "today"
- * is the history's last day.
+ * The same record as a page prints it: "today" taken from the page's own
+ * ranking, and only providers the page lists. The stored `summary` names the
+ * history's last day and every provider in the record.
+ *
+ * `listed` drops a provider the site no longer lists (HIDDEN_PROVIDER_SLUGS)
+ * from the sentence and the bars, the rule build-corridor-leaders.ts applies to
+ * {{CORRIDOR_LEADER}} since 2026-12-13. Without it, 26 corridor pages opened
+ * "Who is usually cheapest here" with "InstaReM delivered the most on 65 of the
+ * last 82 days" (usa-to-india) two weeks after InstaReM suspended its service,
+ * and 48 named it in the sentence or the bars (SBI, also hidden, on 2).
+ * The other providers' counts were measured with every provider present, so
+ * they stay a true record; a route whose listed leader never won a day prints
+ * no sentence (null), as {{CORRIDOR_LEADER}} prints no leader.
+ *
+ * The bars (SendScoreCard, the first CONSISTENCY_BARS) keep the providers that
+ * held those places, less the hidden one: nobody is moved up into them. Moving
+ * the fifth up put a "cheapest on 0 of 91 days" row on the pages InstaReM
+ * left, a row a dozen other pages print word for word (rule 3).
  */
+export const CONSISTENCY_BARS = 4;
+
 export function withTodayTop(
   pc: ProviderConsistency,
   todayBest: string | null,
   name: (slug: string) => string,
-): ProviderConsistency {
+  listed: (slug: string) => boolean = () => true,
+): ProviderConsistency | null {
+  const leaders = pc.leaders.filter((l) => listed(l.providerSlug));
+  if (leaders.length === 0 || leaders[0].wins <= 0) return null;
+  const held = pc.leaders.slice(0, CONSISTENCY_BARS);
+  const bars = leaders.filter((l) => held.includes(l));
   return {
     ...pc,
+    leaders: bars.length > 0 ? bars : leaders.slice(0, 1),
     todayBest,
-    todayBestIsUsualLeader: !!todayBest && pc.leaders[0]?.providerSlug === todayBest,
-    summary: consistencySummary(pc.leaders, todayBest, name),
+    todayBestIsUsualLeader: !!todayBest && leaders[0].providerSlug === todayBest,
+    summary: consistencySummary(leaders, todayBest, name),
   };
 }
