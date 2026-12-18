@@ -4,6 +4,7 @@ import Link from "@/components/EligibleLink";
 import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 import { robotsFor, bingIndexable } from "@/lib/seo-indexing";
 import { corridorComparisonSummary } from "@/lib/corridor-comparison-summary";
+import { withTodayTop } from "@/lib/provider-consistency";
 import { resolveProviderClaimInTitle } from "@/lib/corridor-title-claims";
 import { quoteFreshness } from "@/lib/quote-freshness";
 import Image from "next/image";
@@ -1376,6 +1377,13 @@ export default async function CorridorPage({ params }: Props) {
   const editorialNote = corridorEditorialNotes[slug];
   const countryDetails = !isCurrencyCorridor ? getCountryDetails(corridor.toCountry, toCurrency) : null;
   const rateInsight = getRateInsight(fromCurrency, toCurrency);
+  // "Who is usually cheapest here" takes "today" from this page's ranking, not
+  // from the history's last day: the stored sentence named LemFi as today's
+  // best on /send-money/canada-to-nigeria while the list ranked Remitly first
+  // (2026-12-18).
+  const consistency = rateInsight?.providerConsistency
+    ? withTodayTop(rateInsight.providerConsistency, best?.providerSlug ?? null, getProviderName)
+    : null;
 
   // Build a badge lookup for quick access per provider in the quote table
   const badgeByProvider: Record<string, ProviderBadge> = {};
@@ -1928,7 +1936,7 @@ export default async function CorridorPage({ params }: Props) {
             score={rateInsight.sendScore}
             fromCurrency={fromCurrency}
             toCurrency={toCurrency}
-            consistency={rateInsight.providerConsistency}
+            consistency={consistency}
           />
         </Container>
       )}
@@ -2138,9 +2146,9 @@ export default async function CorridorPage({ params }: Props) {
                 <p className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed mb-4">
                   {editorialNote.warningBody}
                 </p>
-                {!hubMode && rateInsight?.providerConsistency?.summary && (
+                {!hubMode && consistency?.summary && (
                   <p className="text-2sm text-[var(--color-on-surface-variant)] leading-relaxed mb-4">
-                    {rateInsight.providerConsistency.summary}
+                    {consistency.summary}
                   </p>
                 )}
                 {corridorRelatedNews[slug] && isLinkEligible(`/news/${corridorRelatedNews[slug].slug}`) && (
@@ -2805,7 +2813,7 @@ export default async function CorridorPage({ params }: Props) {
                   score={rateInsight.sendScore}
                   fromCurrency={fromCurrency}
                   toCurrency={toCurrency}
-                  consistency={rateInsight.providerConsistency}
+                  consistency={consistency}
                 />
               </div>
             )}
