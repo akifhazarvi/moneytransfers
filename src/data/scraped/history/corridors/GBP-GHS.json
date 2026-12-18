@@ -7173,5 +7173,40 @@
         "receiveAmount": 1502.68
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "providers": {
+      "lemfi": {
+        "rate": 15.2649,
+        "fee": 0,
+        "markup": 0.24,
+        "receiveAmount": 1526.49
+      },
+      "ria": {
+        "rate": 15.1269,
+        "fee": 1.5,
+        "markup": 1.14,
+        "receiveAmount": 1490
+      },
+      "taptap-send": {
+        "rate": 15.27,
+        "fee": 0,
+        "markup": 0.2,
+        "receiveAmount": 1527
+      },
+      "worldremit": {
+        "rate": 15.2673,
+        "fee": 0,
+        "markup": 0.22,
+        "receiveAmount": 1526.73
+      },
+      "western-union": {
+        "rate": 15.2932,
+        "fee": 1.99,
+        "markup": 0.05,
+        "receiveAmount": 1498.89
+      }
+    }
   }
 ]

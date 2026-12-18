@@ -9199,5 +9199,34 @@
         "receiveAmount": 1079.01
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "providers": {
+      "moneygram": {
+        "rate": 11.6601,
+        "fee": 8,
+        "markup": 1.05,
+        "receiveAmount": 1072.73
+      },
+      "western-union": {
+        "rate": 11.7369,
+        "fee": 5,
+        "markup": 0.4,
+        "receiveAmount": 1115.01
+      },
+      "currencyfair": {
+        "rate": 11.702,
+        "fee": 10.25,
+        "markup": 0.7,
+        "receiveAmount": 1050.25
+      },
+      "wise": {
+        "rate": 11.7795,
+        "fee": 8.46,
+        "markup": -0.04,
+        "receiveAmount": 1078.3
+      }
+    }
   }
 ]

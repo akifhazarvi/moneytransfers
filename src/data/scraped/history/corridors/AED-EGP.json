@@ -6103,5 +6103,52 @@
         "receiveAmount": 1470
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "providers": {
+      "western-union": {
+        "rate": 14.4936,
+        "fee": 15,
+        "markup": 1.71,
+        "receiveAmount": 1231.96
+      },
+      "e-and-money": {
+        "rate": 14.7454,
+        "fee": 15.75,
+        "markup": 0,
+        "receiveAmount": 1242.3
+      },
+      "al-ansari-exchange": {
+        "rate": 14.56,
+        "fee": 17.38,
+        "markup": 1.26,
+        "receiveAmount": 1202.95
+      },
+      "paysend": {
+        "rate": 14.55,
+        "fee": 0,
+        "markup": 1.55,
+        "receiveAmount": 1455
+      },
+      "remitly": {
+        "rate": 14.67,
+        "fee": 6,
+        "markup": 0.51,
+        "receiveAmount": 1378.98
+      },
+      "wise": {
+        "rate": 14.7806,
+        "fee": 33.88,
+        "markup": -0.01,
+        "receiveAmount": 977.29
+      },
+      "taptap-send": {
+        "rate": 14.7,
+        "fee": 0,
+        "markup": 0.31,
+        "receiveAmount": 1470
+      }
+    }
   }
 ]

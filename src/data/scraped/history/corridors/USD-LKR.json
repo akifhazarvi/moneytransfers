@@ -17379,5 +17379,76 @@
         "receiveAmount": 32800
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "providers": {
+      "moneygram": {
+        "rate": 332.14,
+        "fee": 1.99,
+        "markup": 0.56,
+        "receiveAmount": 32553.08
+      },
+      "ria": {
+        "rate": 331.157,
+        "fee": 1.9,
+        "markup": 0.5,
+        "receiveAmount": 32486.54
+      },
+      "taptap-send": {
+        "rate": 328,
+        "fee": 0,
+        "markup": 1.45,
+        "receiveAmount": 32800
+      },
+      "western-union": {
+        "rate": 332.616,
+        "fee": 1.99,
+        "markup": 0.07,
+        "receiveAmount": 32599.74
+      },
+      "xoom": {
+        "rate": 324.259,
+        "fee": 4.99,
+        "markup": 2.58,
+        "receiveAmount": 30807.83
+      },
+      "xe": {
+        "rate": 330.127,
+        "fee": 4,
+        "markup": 1.16,
+        "receiveAmount": 31692.17
+      },
+      "paysend": {
+        "rate": 332.639,
+        "fee": 1.99,
+        "markup": 0.41,
+        "receiveAmount": 32601.98
+      },
+      "sendwave": {
+        "rate": 329.911,
+        "fee": 0,
+        "markup": 1.22,
+        "receiveAmount": 32991.09
+      },
+      "remitly": {
+        "rate": 331.92,
+        "fee": 1.99,
+        "markup": 0.28,
+        "receiveAmount": 32531.48
+      },
+      "revolut": {
+        "rate": 332.272,
+        "fee": 0.75,
+        "markup": 0.52,
+        "receiveAmount": 32978.01
+      },
+      "wise": {
+        "rate": 333.05,
+        "fee": 2.32,
+        "markup": -0.06,
+        "receiveAmount": 32532.32
+      }
+    }
   }
 ]

@@ -6322,5 +6322,34 @@
         "receiveAmount": 317.58
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "providers": {
+      "ria": {
+        "rate": 3.41,
+        "fee": 4,
+        "markup": 1.59,
+        "receiveAmount": 327.36
+      },
+      "taptap-send": {
+        "rate": 3.46,
+        "fee": 0,
+        "markup": 0.15,
+        "receiveAmount": 346
+      },
+      "western-union": {
+        "rate": 3.3819,
+        "fee": 1.99,
+        "markup": 2.4,
+        "receiveAmount": 331.46
+      },
+      "wise": {
+        "rate": 3.4704,
+        "fee": 8.49,
+        "markup": -0.15,
+        "receiveAmount": 317.58
+      }
+    }
   }
 ]
