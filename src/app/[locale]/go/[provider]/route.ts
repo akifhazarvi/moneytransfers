@@ -1,6 +1,6 @@
 import { requestAnalyticsAllowed } from "@/lib/consent";
 import { NextResponse } from "next/server";
-import { getAffiliateUrl, isValidProviderSlug } from "@/lib/affiliate";
+import { getAffiliateUrl, isValidProviderSlug, untrackedProviderUrl } from "@/lib/affiliate";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { clientIdFromCookie } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
@@ -98,12 +98,16 @@ export async function GET(
   // itself is the gate (a bare fetch that renders nothing never reaches this);
   // once a visitor has actually clicked Continue, we must let them through.
   const continued = searchParams.get("continue") === "1";
-  const decision = decideRedirect({ provider, tokenStatus, isBot: trafficSource.isBot });
+  // `h=1` is ReviewContinue's mark that a person pressed Continue; without it
+  // or a valid token, a continue forwards to the plain site (redirect-decision.ts).
+  const decision = decideRedirect({ provider, tokenStatus, isBot: trafficSource.isBot, continued, confirmed: searchParams.get("h") === "1" });
   // A continued review becomes a real, forwarded redirect. Everything else
   // follows the decision.
-  const outcome = continued ? "redirect" : decision.outcome;
+  const outcome = decision.outcome;
+  // Reported apart from "redirect", so unconfirmed continues never read as clicks.
+  const reportedOutcome = decision.untracked ? "redirect_untracked" : outcome;
   const genuineClick = decision.genuineClick;
-  const gated = decision.gated && !continued;
+  const gated = decision.gated;
 
   // Server-side counterpart to the client `provider_clicked` event. Distinct
   // event name so the two sinks measure clean, separate things:
@@ -112,7 +116,7 @@ export async function GET(
   // The gap between the two = adblock + JS-failure rate.
   void serverTrack(
     "provider_clicked_server",
-    { provider, corridor, amount: amount ?? 0, source, traffic_source: trafficSource.source, is_bot: trafficSource.isBot, id_source: idSource, click_id: clickId, genuine_click: genuineClick, gated, token_status: tokenStatus, outcome },
+    { provider, corridor, amount: amount ?? 0, source, traffic_source: trafficSource.source, is_bot: trafficSource.isBot, id_source: idSource, click_id: clickId, genuine_click: genuineClick, gated, token_status: tokenStatus, outcome: reportedOutcome },
     clientId,
     geo,
     request,
@@ -133,7 +137,7 @@ export async function GET(
       genuine_click: genuineClick,
       gated,
       token_status: tokenStatus,
-      outcome,
+      outcome: reportedOutcome,
     },
     clientId,
     geo,
@@ -154,7 +158,7 @@ export async function GET(
     return review;
   }
 
-  const url = getAffiliateUrl(provider, {
+  const url = (decision.untracked && untrackedProviderUrl(provider)) || getAffiliateUrl(provider, {
     sourceCurrency: from,
     targetCurrency: to,
     sourceAmount: amount,

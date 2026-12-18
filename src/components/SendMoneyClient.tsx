@@ -12,6 +12,8 @@ import ProviderCard from "@/components/ProviderCard";
 import ProviderListCollapse from "@/components/ProviderListCollapse";
 import { collapsedProviders } from "@/lib/comparison-cap";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorCard from "@/components/SponsorCard";
+import { routeSponsorship } from "@/data/sponsorships";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import CurrencyPicker from "@/components/CurrencyPicker";
 import CryptoRailSectionClient from "@/components/CryptoRailSectionClient";
@@ -489,6 +491,12 @@ function SendMoneyContent() {
     return toUsd / fromUsd;
   }, [rates, fromCurrency, toCurrency]);
   const partnerQuote = quotes.find(q => q.providerSlug === "taptap-send" && q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount);
+  // A running sponsorship's card (src/data/sponsorships.ts), priced from the
+  // sponsor's own row in these results; no priced row, no card.
+  const sponsor = routeSponsorship(fromCurrency, toCurrency);
+  const sponsorQuote = sponsor ? quotes.find(q => q.providerSlug === sponsor.provider && q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount && !q.feeUnknown) : undefined;
+  const sponsorRank = sponsor ? filteredQuotes.findIndex(q => q.providerSlug === sponsor.provider) : -1;
+  const sponsorSlot = sponsorRank === 0 ? -1 : Math.min(sponsorRank === 1 ? 2 : 1, filteredQuotes.length - 1);
 
   const activeFilterCount = [speedFilter, feeFilter, ratingFilter, paymentMethod, referralFilter].filter(Boolean).length + (selectedProviders.length > 0 ? 1 : 0);
 
@@ -775,6 +783,19 @@ function SendMoneyContent() {
                     source="taptap_spotlight:send-money"
                     variant="card"
                     quote={{ fromCurrency, toCurrency, sendAmount: amount, receiveAmount: partnerQuote.receiveAmount, exchangeRate: partnerQuote.exchangeRate, fee: partnerQuote.fee }}
+                  />
+                )}
+                {/* The sponsor's card after the second result, one below TapTap's
+                    card (owner, 2026-12-17: both get a spotlight, neither loses
+                    one). After the third where the sponsor IS the second row,
+                    so the card never sits under its own row; never where the
+                    sponsor is first. */}
+                {sponsor && sponsorQuote && sponsorSlot >= 0 && index === sponsorSlot && (
+                  <SponsorCard
+                    sponsorship={sponsor}
+                    surface="send-money"
+                    route={{ from: fromCurrency, to: toCurrency, amount }}
+                    quote={{ fromCurrency, toCurrency, sendAmount: amount, receiveAmount: sponsorQuote.receiveAmount, exchangeRate: sponsorQuote.exchangeRate, fee: sponsorQuote.fee }}
                   />
                 )}
                 </Fragment>

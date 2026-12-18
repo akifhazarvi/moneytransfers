@@ -652,6 +652,24 @@ Singapore browser-spoofing bots that hit /go directly — 91% of
 reached-the-provider count is `interstitial_continue` (server beacon); the
 client `go_review_continue` is lost when Continue is the first tap.
 
+**Continue forwards a person, not a crawler** (2026-12-17): ReviewContinue
+marks the href `h=1` on press; a `continue=1` hit with neither that mark nor a
+valid click token is sent to the provider's plain site
+(`untrackedProviderUrl`), not its affiliate link, and reported
+`redirect_untracked`. Crawlers following the link had been forwarded 14–43
+times a day per provider.
+
+**Sponsorships** (`src/data/sponsorships.ts`; Western Union, USD routes,
+2027-01-01 → 03-31, owner 2026-12-17): a paid term adds "Sponsored"
+placements (client-only `SponsorCard`: corridor hero strip, a card beside each
+comparison and on home, a `SponsoredTag` on its own row, its own review and
+compare pages) and, with `direct`, token clicks skip this review page. It
+never takes a placement from TapTap Send: TapTap keeps every spotlight,
+including on the sponsor's pages and review page, and its slot stays above the
+sponsor's in one list. Ranking, quotes and sort order are untouched (rules
+5–6). Clicks carry Impact `subId2` = route and `subId3` =
+`sponsor_<slug>:<surface>:<priority|other>`.
+
 ## Consent (asked only where the law requires it, owner decision 2026-10-18)
 
 The banner asks only in the EU/EEA, the UK and Switzerland, or when the

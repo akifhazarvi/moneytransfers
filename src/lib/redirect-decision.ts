@@ -30,8 +30,23 @@
  *                    genuine click.
  *
  * genuineClick is the token alone: "came from a real click on our own page".
+ *
+ * `?continue=1` (the review page's Continue) always forwards, so a person the
+ * UA test wrongly flags is never trapped. Until 2026-12-17 it always forwarded
+ * through the affiliate link, and crawlers that followed the Continue link's
+ * href were forwarded to the partner's network: 14–43 a day for Western Union
+ * alone, against 3 real ones, from Dec 12 to Dec 16. ReviewContinue now adds
+ * `h=1` when a person presses the link (click, middle-click, keyboard, context
+ * menu), and AiSourceInjector adds the click token `t` on pointerdown. A
+ * Continue with neither still forwards, but to the provider's plain site
+ * (`untracked`), so it is never counted as a click at Impact or Partnerize.
+ *
+ * A running sponsorship with `direct` (src/data/sponsorships.ts) forwards a
+ * genuine on-site click on the sponsor straight away. Tokenless hits still get
+ * the review page, which is what keeps crawlers out of the partner's network.
  */
 import type { TokenStatus } from "@/lib/click-token";
+import { activeSponsorship } from "@/data/sponsorships";
 import providerNamesData from "@/data/provider-names.json";
 
 const providerNames = providerNamesData as Record<string, string>;
@@ -59,20 +74,33 @@ export function decideRedirect(input: {
   provider: string;
   tokenStatus: TokenStatus;
   isBot: boolean;
-}): { outcome: RedirectOutcome; genuineClick: boolean; gated: boolean } {
+  /** `?continue=1`: the review page's Continue link. */
+  continued?: boolean;
+  /** `?h=1`: added by ReviewContinue only when a person presses Continue. */
+  confirmed?: boolean;
+  /** UTC day for sponsorship windows (YYYY-MM-DD); defaults to today. */
+  day?: string;
+}): { outcome: RedirectOutcome; genuineClick: boolean; gated: boolean; untracked: boolean } {
   const genuineClick = input.tokenStatus === "valid";
 
+  if (input.continued) {
+    return { outcome: "redirect", genuineClick, gated: false, untracked: !genuineClick && !input.confirmed };
+  }
+
   if (!DIRECT_PROVIDERS.has(input.provider)) {
-    return { outcome: input.isBot && !genuineClick ? "not_forwarded" : "interstitial", genuineClick, gated: true };
+    if (genuineClick && activeSponsorship(input.provider, input.day)?.direct) {
+      return { outcome: "redirect", genuineClick: true, gated: false, untracked: false };
+    }
+    return { outcome: input.isBot && !genuineClick ? "not_forwarded" : "interstitial", genuineClick, gated: true, untracked: false };
   }
   // TapTap: a proven on-site click forwards immediately; so does a tokenless
   // hit that is not a self-identifying crawler (the people who arrive on a /go
   // URL that ChatGPT or Perplexity printed — a stateless GET cannot separate
   // them from scrapers running a real browser UA). genuineClick=false keeps the
   // two populations apart in reporting.
-  if (genuineClick) return { outcome: "redirect", genuineClick: true, gated: false };
-  if (input.isBot) return { outcome: "not_forwarded", genuineClick: false, gated: true };
-  return { outcome: "redirect", genuineClick: false, gated: false };
+  if (genuineClick) return { outcome: "redirect", genuineClick: true, gated: false, untracked: false };
+  if (input.isBot) return { outcome: "not_forwarded", genuineClick: false, gated: true, untracked: false };
+  return { outcome: "redirect", genuineClick: false, gated: false, untracked: false };
 }
 
 /**
@@ -85,6 +113,7 @@ export function decideRedirect(input: {
 export function reviewPath(provider: string, requestUrl: string, via: "go" | "out"): string {
   const params = new URL(requestUrl).searchParams;
   params.delete("continue");
+  params.delete("h");
   if (via === "out") params.set("via", "out");
   const qs = params.toString();
   return `/go/${provider}/review${qs ? `?${qs}` : ""}`;

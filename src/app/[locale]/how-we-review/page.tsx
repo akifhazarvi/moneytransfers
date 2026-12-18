@@ -6,6 +6,12 @@ import { MATERIALITY_BAND_PCT } from "@/lib/rank-quotes";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import { SPONSORSHIPS, sponsorshipDay } from "@/data/sponsorships";
+
+/** "1 January 2027" for a YYYY-MM-DD term day. */
+function termDay(day: string): string {
+  return new Date(`${day}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+}
 
 interface Props {
   params: Promise<{ locale: string }>;
@@ -202,6 +208,14 @@ export default async function HowWeReviewPage({ params }: Props) {
                   choice, with its quote for the same route; continuing to the
                   provider you picked stays the first option.
                 </p>
+                {/* Rendered from src/data/sponsorships.ts, so the page names a
+                    sponsor from the day it is agreed until its term ends and
+                    drops it after, without an edit here. */}
+                {SPONSORSHIPS.filter((sp) => sp.end >= sponsorshipDay()).map((sp) => (
+                  <p key={sp.provider}>
+                    {`${sp.name} pays for placements labelled "Sponsored" from ${termDay(sp.start)} to ${termDay(sp.end)}, on our pages for routes from ${sp.senders.join(", ")} and on its own review and comparison pages: a card beside the comparison, a line under the top-ranked provider, and a "Sponsored" tag on its own row. The same rules apply: each shows ${sp.name}'s own quote from the comparison on that page, none is a row in the comparison, and ${sp.name}'s rows stay where their payout puts them. TapTap Send's cards stay where they were. While the placements run, a click on ${sp.name} from our pages goes straight to its site, without the page that offers TapTap Send.`}
+                  </p>
+                ))}
               </div>
             </div>
 

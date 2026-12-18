@@ -38,6 +38,8 @@ import { companyContentDate } from "@/lib/content-dates";
 import { getCompanyEditorial } from "@/data/company-editorial";
 import { renderDataTokens } from "@/lib/ratings-tokens";
 import PropertyTransferIllustration from "@/components/PropertyTransferIllustration";
+import SponsorCard from "@/components/SponsorCard";
+import { activeSponsorship } from "@/data/sponsorships";
 
 interface Props {
   params: Promise<{ slug: string; locale: string }>;
@@ -620,6 +622,13 @@ function DefaultReview({
           paid card beside our editorial verdict on the same provider would
           read as the review being bought. No corridor is in scope here, so the
           no-quote variant renders: site-wide measured facts, no numbers. */}
+      {/* A provider sponsoring us (src/data/sponsorships.ts, `ownPages`)
+          carries its own card here for the term it paid for, labelled
+          Sponsored and saying what we earn. TapTap's spotlight stays below it
+          (owner, 2026-12-17: a sponsor adds a placement, never takes TapTap's). */}
+      {activeSponsorship(slug)?.ownPages && (
+        <SponsorCard sponsorship={activeSponsorship(slug)!} surface="company-review" variant="section" showReviewLink={false} />
+      )}
       {slug !== "taptap-send" && (
         <PartnerFeatureBlock source="taptap_spotlight:company-review" variant="section" />
       )}

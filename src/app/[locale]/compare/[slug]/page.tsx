@@ -30,6 +30,8 @@ import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
 import { getCompareEditorial } from "@/data/compare-editorial";
 import { renderDataTokens } from "@/lib/ratings-tokens";
 import { isLinkEligible, setLinkSource, trackedProviderLinkProps } from "@/lib/link-eligibility";
+import SponsorCard from "@/components/SponsorCard";
+import { activeSponsorship } from "@/data/sponsorships";
 
 
 interface Props {
@@ -883,6 +885,12 @@ function DefaultComparison({
           a paid card beside an editorial head-to-head on the same name would
           read as the comparison being bought. No corridor is in scope, so the
           no-quote variant renders. */}
+      {/* A sponsor under comparison (src/data/sponsorships.ts, `ownPages`)
+          carries its own card here for its term, above TapTap's, which stays. */}
+      {(() => {
+        const sponsor = [a.slug, b.slug].map((s) => activeSponsorship(s)).find((s) => s?.ownPages);
+        return sponsor ? <SponsorCard sponsorship={sponsor} surface="compare" /> : null;
+      })()}
       {a.slug !== "taptap-send" && b.slug !== "taptap-send" && (
         <PartnerFeatureBlock source="taptap_spotlight:compare-slug" variant="card" />
       )}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, type ReactNode, type SyntheticEvent } from "react";
 import { trackGoReviewContinue, trackGoReviewShown } from "@/lib/analytics";
 
 /**
@@ -24,6 +24,23 @@ import { trackGoReviewContinue, trackGoReviewShown } from "@/lib/analytics";
  * same rule to loading GA on this page.
  */
 export const HUMAN_SIGNALS = ["pointerdown", "pointermove", "keydown", "touchstart", "wheel"] as const;
+
+/**
+ * Marks the link as pressed by a person (`h=1`) before the browser follows it.
+ * The server forwards a Continue through the partner's tracking link only with
+ * this mark or a valid click token; a crawler that reads the href and fetches
+ * it gets the provider's plain site (redirect-decision.ts, 2026-12-17). Run on
+ * every way a person opens a link (press, middle-click, keyboard, the context
+ * menu's "open in new tab"), synchronously, so a fast phone tap is not lost to
+ * a network race the way an async token can be.
+ */
+function markPressed(event: SyntheticEvent<HTMLAnchorElement>) {
+  const a = event.currentTarget;
+  const url = new URL(a.getAttribute("href") || a.href, window.location.origin);
+  if (url.searchParams.get("h") === "1") return;
+  url.searchParams.set("h", "1");
+  a.setAttribute("href", `${url.pathname}${url.search}${url.hash}`);
+}
 export default function ReviewContinue({
   href,
   provider,
@@ -72,7 +89,12 @@ export default function ReviewContinue({
       rel="nofollow sponsored"
       data-pc="1"
       className={className}
-      onClick={() => {
+      onPointerDown={markPressed}
+      onKeyDown={markPressed}
+      onAuxClick={markPressed}
+      onContextMenu={markPressed}
+      onClick={(event) => {
+        markPressed(event);
         // A click with no signal before it (a scripted one) still counts the
         // view first, so continues can never outnumber views.
         countView();

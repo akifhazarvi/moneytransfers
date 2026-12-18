@@ -13,6 +13,7 @@ import { providerLogo } from "@/lib/provider-logo";
 import { companyPageRenders } from "@/lib/company-route";
 import ProviderLink from "@/components/ProviderLink";
 import TiedNote from "@/components/TiedNote";
+import SponsoredTag from "@/components/SponsoredTag";
 import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 
 interface Props {
@@ -72,7 +73,7 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
         <div className="conversion-row-brand">
           <Image src={providerLogo(quote.providerSlug, provider?.logo)} alt="" width={32} height={32} className="conversion-logo" />
           <div>
-            <p className="conversion-row-name">{name}</p>
+            <p className="conversion-row-name">{name}<SponsoredTag provider={quote.providerSlug} from={quote.sendCurrency} to={quote.receiveCurrency} /></p>
             <p className="conversion-row-meta">
               {quote.ratingIsTrustpilot && quote.rating > 0 && <span className="conversion-row-tp" title="Trustpilot rating"><Star size={11} aria-hidden="true" />{quote.rating.toFixed(1)}<span className="sr-only"> on Trustpilot</span></span>}{" "}
               {/* Its own box: ellipsis applies to a block's text, not to a
@@ -106,7 +107,7 @@ export default function ProviderCard({ quote, sendCurrencySymbol, receiveCurrenc
       <div className="conversion-result-brand">
         <Image src={providerLogo(quote.providerSlug, provider?.logo)} alt="" width={48} height={48} className="conversion-logo" />
         <div>
-          <div className="conversion-result-name"><p>{name}</p>{isBestValue && <span className="conversion-tag">Best value</span>}</div>
+          <div className="conversion-result-name"><p>{name}</p>{isBestValue && <span className="conversion-tag">Best value</span>}<SponsoredTag provider={quote.providerSlug} from={quote.sendCurrency} to={quote.receiveCurrency} className="conversion-sponsored" /></div>
           <p className="conversion-result-rating">{quote.ratingIsTrustpilot && quote.rating > 0 && <><Star size={12} aria-hidden="true" />{quote.rating.toFixed(1)} <span>on Trustpilot</span></>}{quote.isIndicative && <span>Indicative quote</span>}</p>
         </div>
       </div>

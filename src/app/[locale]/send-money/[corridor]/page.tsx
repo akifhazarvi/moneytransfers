@@ -66,6 +66,9 @@ import SendScoreCard, { SendScoreStrip } from "@/components/SendScoreCard";
 import StickyBestCTA from "@/components/StickyBestCTA";
 import RememberCorridor from "@/components/welcome-back/RememberCorridor";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorCard from "@/components/SponsorCard";
+import SponsoredTag from "@/components/SponsoredTag";
+import { routeSponsorship } from "@/data/sponsorships";
 import { providerLogo } from "@/lib/provider-logo";
 import { getPartnerQuote } from "@/lib/partner-quote";
 import CryptoRailSection from "@/components/CryptoRailSection";
@@ -1714,6 +1717,7 @@ export default async function CorridorPage({ params }: Props) {
                             {companyPageRenders(q.providerSlug)
                               ? <Link href={`/companies/${q.providerSlug}`} className="hover:text-[var(--color-primary)]">{name}</Link>
                               : name}
+                            <SponsoredTag provider={q.providerSlug} from={fromCurrency} to={toCurrency} />
                           </p>
                           <p className="text-2xs text-[var(--color-on-surface-variant)] mt-0.5 truncate">{q.transferSpeed}</p>
                           {q.isIndicative && <IndicativeRowNote quote={q} />}
@@ -1792,6 +1796,7 @@ export default async function CorridorPage({ params }: Props) {
                             {companyPageRenders(q.providerSlug)
                               ? <Link href={`/companies/${q.providerSlug}`} className="hover:text-[var(--color-primary)] hover:underline">{name}</Link>
                               : name}
+                            <SponsoredTag provider={q.providerSlug} from={fromCurrency} to={toCurrency} />
                             {isBest && (
                               <span className="ml-1.5 text-2xs text-[var(--color-success-dark)] bg-[var(--color-success-surface)] px-1.5 py-0.5 rounded font-medium">
                                 Best value
@@ -1890,6 +1895,25 @@ export default async function CorridorPage({ params }: Props) {
               </p>
             </div>
           )}
+
+          {/* A running sponsorship's card (src/data/sponsorships.ts), straight
+              after the ranked list it never joins. It quotes the sponsor's own
+              row from `quotes`, the array the list above renders, and is left
+              out where the sponsor already tops that list (a second copy of
+              the #1 row), on currency-twin hubs, and where we hold no quote. */}
+          {(() => {
+            const sponsor = hubMode ? undefined : routeSponsorship(fromCurrency, toCurrency);
+            const row = sponsor ? quotes.find((q) => q.providerSlug === sponsor.provider) : undefined;
+            if (!sponsor || !row || quotes[0]?.providerSlug === sponsor.provider) return null;
+            return (
+              <SponsorCard
+                sponsorship={sponsor}
+                surface="corridor"
+                route={{ from: fromCurrency, to: toCurrency, amount: row.sendAmount }}
+                quote={{ fromCurrency, toCurrency, sendAmount: row.sendAmount, receiveAmount: row.receiveAmount, exchangeRate: row.exchangeRate, fee: row.fee, feeUnknown: row.feeUnknown }}
+              />
+            );
+          })()}
         </Container>
       </section>
       )}

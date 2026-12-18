@@ -1,0 +1,145 @@
+"use client";
+
+import { useSyncExternalStore } from "react";
+import Image from "next/image";
+import { Star } from "lucide-react";
+import Link from "@/components/EligibleLink";
+import Container from "@/components/Container";
+import ProviderLink from "@/components/ProviderLink";
+import ConversionImpression from "@/components/ConversionImpression";
+import { getGoUrl } from "@/lib/affiliate";
+import { providerLogo } from "@/lib/provider-logo";
+import { routeTier, type Sponsorship } from "@/data/sponsorships";
+import appRatings from "@/data/scraped/app-store-ratings.json";
+import trustpilotRatings from "@/data/scraped/trustpilot-ratings.json";
+
+/**
+ * A sponsor's card (src/data/sponsorships.ts): labelled "Sponsored", beside
+ * the comparison, never a row in it.
+ *
+ * Rendered in the browser only, after mount: the server HTML holds nothing.
+ * Its sentences would otherwise repeat on ~60 prerendered pages, and measured
+ * with scripts/check-duplication.ts on 2026-12-18 the server-rendered card
+ * raised 54 pages' duplicate share by more than 0.5 points (US route pages up
+ * to +1.9, Western Union's compare pages up to +8): rule 3's limit. The live
+ * activity toast is rendered in the browser for the same reason.
+ *
+ * What it may say is what TapTap's spotlight may say:
+ * - The quote is the sponsor's own row from the comparison the page renders
+ *   (`quote`), so the card can never show a better number than the table.
+ *   No quote, no figures: the card names the sponsor and links to it.
+ * - Ratings are measured (Trustpilot and app-store scrapes), never typed.
+ * - No "best", "cheapest" or rank (rule 5), no heading (rule 4: a widget
+ *   titles itself with a <p>; its landmark is the <aside aria-label>).
+ *
+ * Clicks carry `src=sponsor_<slug>:<surface>:<priority|other>`, which reaches
+ * the partner as Impact subId3, with the route in subId2.
+ *
+ * Variants: "card" in a list, "section" as a page block, "strip" (one line and
+ * a button) under the corridor hero's top-ranked card.
+ *
+ * It adds to TapTap's placements, never replaces one (owner, 2026-12-17: "give
+ * as much highlight to both"): TapTap keeps its spotlight on every page that
+ * had it, the sponsor's own pages and review page included.
+ */
+
+export interface SponsorQuote {
+  fromCurrency: string;
+  toCurrency: string;
+  sendAmount: number;
+  receiveAmount: number;
+  exchangeRate: number;
+  fee: number;
+  feeUnknown?: boolean;
+}
+
+const subscribeNever = () => () => {};
+
+function ratingsLine(slug: string): string {
+  const k = (n: number) => `${Math.round(n / 1000).toLocaleString("en-US")}K`;
+  const tp = (trustpilotRatings as { slug: string; score: number | null; totalReviews: number | null }[]).find((x) => x.slug === slug);
+  const r = (appRatings as { slug: string; apple?: { score: number } | null; googlePlay?: { score: number } | null }[]).find((x) => x.slug === slug);
+  return [
+    tp?.score != null && `${tp.score.toFixed(1)} Trustpilot${tp.totalReviews ? ` (${k(tp.totalReviews)} reviews)` : ""}`,
+    r?.apple && `${r.apple.score.toFixed(1)} App Store`,
+    r?.googlePlay && `${r.googlePlay.score.toFixed(1)} Google Play`,
+  ].filter(Boolean).join(" · ");
+}
+
+export default function SponsorCard({ sponsorship, surface, route, quote, variant = "card", showReviewLink = true }: {
+  sponsorship: Sponsorship;
+  /** Where the card sits: corridor, send-money, company-review, compare, alternatives, go-review. */
+  surface: string;
+  /** The route the page prices; absent on the sponsor's own pages. */
+  route?: { from: string; to: string; amount: number };
+  /** The sponsor's row from the comparison this page renders, when it has one. */
+  quote?: SponsorQuote;
+  variant?: "section" | "card" | "strip";
+  /** False on the sponsor's own review page. */
+  showReviewLink?: boolean;
+}) {
+  // false during SSR and hydration, true once mounted: no setState in an effect.
+  const mounted = useSyncExternalStore(subscribeNever, () => true, () => false);
+  if (!mounted) return null;
+
+  const { provider, name } = sponsorship;
+  const tier = route ? routeTier(sponsorship, route.from, route.to) : "own";
+  const source = `sponsor_${provider}:${surface}:${tier}`;
+  const corridor = route ? `${route.from}-${route.to}` : "";
+  const href = getGoUrl(provider, route ? { sourceCurrency: route.from, targetCurrency: route.to, sourceAmount: route.amount, clickref: source } : { clickref: source });
+  const money = (n: number) => n.toLocaleString("en-US", { maximumFractionDigits: 2 });
+  const proof = ratingsLine(provider);
+  const priced = quote && !quote.feeUnknown && quote.receiveAmount > 0;
+  const receiveText = priced ? `${quote.receiveAmount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} ${quote.toCurrency}` : "";
+  const feeText = priced ? (quote.fee === 0 ? "no transfer fee" : `${money(quote.fee)} ${quote.fromCurrency} fee`) : "";
+  const terms = priced ? `for ${money(quote.sendAmount)} ${quote.fromCurrency} · ${feeText} · rate ${quote.exchangeRate.toFixed(4)}` : "";
+  const cta = route ? `Send ${money(route.amount)} ${route.from} with ${name}` : `Visit ${name}`;
+
+  if (variant === "strip") {
+    return (
+      <aside className="sponsor-strip" aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+        <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
+        <div className="sponsor-strip-head">
+          <Image src={providerLogo(provider)} alt="" width={36} height={36} className="conversion-logo" />
+          <div className="min-w-0">
+            <p className="sponsor-strip-name"><span>{name}</span><span className="conversion-sponsored">Sponsored</span></p>
+            {priced
+              ? <p className="sponsor-strip-meta">{"Recipient gets "}<strong>{receiveText}</strong>{` for ${money(quote.sendAmount)} ${quote.fromCurrency}`}</p>
+              : proof && <p className="sponsor-strip-meta">{proof}</p>}
+          </div>
+        </div>
+        <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button sponsor-strip-button">{`Send with ${name}`}</ProviderLink>
+        <p className="sponsor-strip-note">{`Paid placement by ${name}. The ranking below stays ordered by what your recipient gets.`}</p>
+      </aside>
+    );
+  }
+
+  const card = (
+    <aside className="conversion-spotlight sponsor-card" aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+      <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
+      <div className="conversion-spotlight-heading">
+        <Image src={providerLogo(provider)} alt="" width={48} height={48} className="conversion-logo" />
+        <div>
+          <div className="conversion-spotlight-namerow">
+            <p className="conversion-spotlight-title">{name}</p>
+            <span className="conversion-sponsored">Sponsored</span>
+          </div>
+          {proof && <p className="conversion-spotlight-proof"><Star size={12} aria-hidden="true" /><span>{proof}</span></p>}
+        </div>
+      </div>
+      {priced && (
+        <div className="conversion-spotlight-payout">
+          <span>Recipient gets</span>
+          <strong>{receiveText}</strong>
+          <small>{terms}</small>
+        </div>
+      )}
+      <div className="conversion-spotlight-actions">
+        <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button">{cta}</ProviderLink>
+        {showReviewLink && <Link href={`/companies/${provider}`} unlinked="hide" className="conversion-text-link">{`Read our ${name} review`}</Link>}
+      </div>
+      <p className="conversion-disclosure">{`Paid placement: ${name} pays us to show this card. Check the final rate, fees and delivery time with ${name} before you send. Our comparison stays ordered by what your recipient gets, whoever pays us.`}</p>
+    </aside>
+  );
+  return variant === "section" ? <section className="py-8"><Container>{card}</Container></section> : card;
+}

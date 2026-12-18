@@ -9,6 +9,8 @@ import { getGoUrl } from "@/lib/affiliate";
 import { getProviderName, providers, type TransferQuote } from "@/data/providers";
 import { trackProviderClicked } from "@/lib/analytics";
 import { providerLogo } from "@/lib/provider-logo";
+import SponsorCard from "@/components/SponsorCard";
+import { routeSponsorship } from "@/data/sponsorships";
 
 interface Props {
   headingFrom: string;
@@ -77,6 +79,11 @@ export default function CorridorHero({
   corridorSlug,
 }: Props) {
   const bestName = best ? getProviderName(best.providerSlug) : null;
+  // A running sponsorship's strip under the top-ranked card (src/data/
+  // sponsorships.ts), priced from the sponsor's own row in `quotes`. Not where
+  // the sponsor is that card, nor on hubs (they pass no quotes).
+  const sponsor = routeSponsorship(fromCurrency, toCurrency);
+  const sponsorRow = sponsor && best?.providerSlug !== sponsor.provider ? quotes.find((q) => q.providerSlug === sponsor.provider) : undefined;
   const bestProvider = best ? providers.find((p) => p.slug === best.providerSlug) : null;
   const bestLogo = best ? providerLogo(best.providerSlug, bestProvider?.logo) : null;
   const savings = best && worst ? best.receiveAmount - worst.receiveAmount : 0;
@@ -253,6 +260,15 @@ export default function CorridorHero({
                   Affiliate link · No extra cost to you
                 </p>
               </div>
+              {sponsor && sponsorRow && (
+                <SponsorCard
+                  sponsorship={sponsor}
+                  surface="corridor-hero"
+                  variant="strip"
+                  route={{ from: fromCurrency, to: toCurrency, amount: sponsorRow.sendAmount }}
+                  quote={{ fromCurrency, toCurrency, sendAmount: sponsorRow.sendAmount, receiveAmount: sponsorRow.receiveAmount, exchangeRate: sponsorRow.exchangeRate, fee: sponsorRow.fee, feeUnknown: sponsorRow.feeUnknown }}
+                />
+              )}
             </div>
           )}
           </div>

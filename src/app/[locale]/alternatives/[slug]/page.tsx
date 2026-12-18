@@ -33,6 +33,8 @@ import {
 } from "@/lib/provider-alternatives";
 import { INDEX_AMOUNT } from "@/lib/remittance-cost-index";
 import { setLinkSource } from "@/lib/link-eligibility";
+import SponsorCard from "@/components/SponsorCard";
+import { activeSponsorship } from "@/data/sponsorships";
 
 const SITE_URL = "https://sendmoneycompare.com";
 
@@ -272,6 +274,13 @@ export default async function AlternativesPage({
             </div>
           </Container>
         </section>
+      )}
+
+      {/* The provider this page is about, when it sponsors us
+          (src/data/sponsorships.ts, `ownPages`): its card after the list of
+          providers measured cheaper, never above it. */}
+      {activeSponsorship(slug)?.ownPages && (
+        <SponsorCard sponsorship={activeSponsorship(slug)!} surface="alternatives" variant="section" />
       )}
 
       {beaten.length > 0 && (

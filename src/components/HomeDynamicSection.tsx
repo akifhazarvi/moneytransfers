@@ -10,6 +10,8 @@ import { getGoUrl } from "@/lib/affiliate";
 import { tiedAboveLargerPayout } from "@/lib/rank-quotes";
 import TiedNote from "@/components/TiedNote";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorCard from "@/components/SponsorCard";
+import { routeSponsorship } from "@/data/sponsorships";
 import { trackProviderClicked } from "@/lib/analytics";
 import { providerLogo } from "@/lib/provider-logo";
 import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
@@ -73,6 +75,11 @@ export default function HomeDynamicSection() {
   // TapTap IS that best row, so one provider is not shown twice in a row.
   const partner = allQuotes.find((q) => q.providerSlug === "taptap-send");
   const showPartner = !!partner && best?.providerSlug !== "taptap-send";
+  // A running sponsorship's card (src/data/sponsorships.ts) under the live
+  // table: TapTap's card keeps the slot above it. Priced from the sponsor's own
+  // row; skipped where the sponsor already opens the table.
+  const sponsor = routeSponsorship(fromCurrency, toCurrency);
+  const sponsorRow = sponsor && best?.providerSlug !== sponsor.provider ? allQuotes.find((q) => q.providerSlug === sponsor.provider && !q.feeUnknown) : undefined;
   // Rows the materiality band placed above a visibly larger payout. The order
   // is measured and disclosed; on large-denomination corridors it just needs to
   // say so in the row rather than read as a sort bug.
@@ -283,6 +290,17 @@ export default function HomeDynamicSection() {
               <p className="text-2xs text-[var(--color-on-surface-muted)] mt-2">Free · No signup required</p>
             </div>
             </div>{/* end p-5 inner */}
+          </div>
+        )}
+
+        {sponsor && sponsorRow && (
+          <div className="max-w-3xl mx-auto">
+            <SponsorCard
+              sponsorship={sponsor}
+              surface="home"
+              route={{ from: fromCurrency, to: toCurrency, amount }}
+              quote={{ fromCurrency, toCurrency, sendAmount: amount, receiveAmount: sponsorRow.receiveAmount, exchangeRate: sponsorRow.exchangeRate, fee: sponsorRow.fee }}
+            />
           </div>
         )}
       </div>

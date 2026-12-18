@@ -62,7 +62,8 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
   const forward = new URLSearchParams();
   for (const key of Object.keys(query)) {
     const value = one(key);
-    if (value && key !== "via" && key !== "continue") forward.set(key, value);
+    // `h` is ReviewContinue's pressed-by-a-person mark: never in a rendered href.
+    if (value && key !== "via" && key !== "continue" && key !== "h") forward.set(key, value);
   }
   forward.set("continue", "1");
   const continueHref = `/${via}/${provider}?${forward}`;
@@ -94,6 +95,9 @@ export default async function GoReviewPage({ params, searchParams }: Props) {
   // TapTap is the offer, so it is not offered to itself (a TapTap hit only
   // lands here when the route held back a self-identifying crawler), nor where
   // TapTap cannot send from the visitor's currency.
+  // A sponsor's clicks from our pages skip this page while its term runs
+  // (src/data/sponsorships.ts, `direct`); one that still lands here (no valid
+  // click token) sees TapTap offered like any other provider's.
   const partnerShown = !DIRECT_PROVIDERS.has(provider) && (!route || tapTapSendsFrom(route.from));
   const partnerQuote = partnerShown && route ? partnerQuoteFrom(quotes, route.from, route.to) : undefined;
   const partner = !partnerShown ? "none" : partnerQuote ? "quote" : "card";

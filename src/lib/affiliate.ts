@@ -48,6 +48,10 @@ export const PROVIDER_SITES: Record<string, string> = {
   "business.taptapsend.com": "taptap-send",
   "help.taptapsend.com": "taptap-send",
   "support.taptapsend.com": "taptap-send",
+  // Western Union (Impact, from 2026-12-17): its legal, fee and country pages
+  // are cited in guides and reviews; `u=` lands the reader on the cited page.
+  "westernunion.com": "western-union",
+  "www.westernunion.com": "western-union",
 };
 
 // Where a provider's pages may land: its sites (by /go?site= label; "" is the
@@ -62,6 +66,8 @@ const PROVIDER_PAGES: Record<string, { sites: Record<string, string>; path: RegE
     sites: { "": "www.taptapsend.com", business: "business.taptapsend.com", help: "help.taptapsend.com", support: "support.taptapsend.com" },
     path: /^(?:\/[a-z0-9-]+)+\/?$/,
   },
+  // "/us/en/legal/terms-conditions.html", "/web/global-service/track-transfer".
+  "western-union": { sites: { "": "www.westernunion.com" }, path: /^(?:\/[a-z0-9-]+)+(?:\.html)?\/?$/ },
 };
 
 /** The /go?site= label for a hostname in PROVIDER_SITES ("" = the main site, apex or www). */
@@ -128,7 +134,16 @@ function isImpactLink(u: URL): boolean {
 // against. `subid`/`aff_sub` are the near-universal sub-id param names most
 // affiliate systems read; we set both plus our own `smc_*` namespace so nothing
 // is lost regardless of how the provider's tracking is wired.
-function appendTrackingAttrs(u: URL, clickId?: string): void {
+function appendTrackingAttrs(u: URL, clickId?: string, extra?: { corridor?: string; source?: string }): void {
+  // Impact reports up to three publisher sub-ids. subId2 carries the route and
+  // subId3 the surface, so a partner reads results per route and per placement
+  // in its own Impact reports (Western Union's Q1 2027 test reports its four
+  // priority routes apart). Independent of clickId: a click without one still
+  // says where it came from.
+  if (isImpactLink(u)) {
+    if (extra?.corridor && !u.searchParams.has("subId2")) u.searchParams.set("subId2", extra.corridor.toUpperCase().slice(0, 40));
+    if (extra?.source && !u.searchParams.has("subId3")) u.searchParams.set("subId3", extra.source.slice(0, 60));
+  }
   if (clickId) {
     if (!u.searchParams.has("smc_click_id")) u.searchParams.set("smc_click_id", clickId);
     // Common sub-id param names — harmless if the provider ignores them, and it
@@ -165,6 +180,7 @@ export const MONETISED_SLUGS = new Set<string>([
   "wise",
   "instarem",
   "remitly",
+  "western-union",
   "torfx",
   "currencies-direct",
   "regencyfx",
@@ -206,7 +222,10 @@ const affiliateLinks: Record<string, string> = {
   remitly: "https://remitly.tod8mp.net/c/7718824/663350/10408",
   ofx: "https://ofx.com/?ref=sendmoneycompare",
   xe: "https://xe.com/?ref=sendmoneycompare",
-  "western-union": "https://westernunion.com/?ref=sendmoneycompare",
+  // Impact.com tracking link (media partner 8475418, ad 3869907, campaign
+  // 51756), approved 2026-12-17. With no `u=` it lands on the US home page;
+  // buildWesternUnionDeepLink sends each reader to their own country's page.
+  "western-union": "https://westernunionfinancial.sjv.io/c/8475418/3869907/51756",
   // Gulf operators (scripts/scrape-gulf.ts): no affiliate deal, plain links.
   "e-and-money": "https://www.eandmoney.com/en/send-abroad.html",
   "al-ansari-exchange": "https://alansariexchange.com/service/remittances/",
@@ -389,7 +408,7 @@ function appendUtms(url: string, clickId?: string, extra?: { corridor?: string; 
   if (extra?.amount && !u.searchParams.has("smc_amount")) {
     u.searchParams.set("smc_amount", String(extra.amount));
   }
-  appendTrackingAttrs(u, clickId);
+  appendTrackingAttrs(u, clickId, extra);
   return u.toString();
 }
 
@@ -569,6 +588,89 @@ function buildRemitlyDeepLink(params: AffiliateParams): string {
   return u.toString();
 }
 
+// Western Union's sending sites by sender currency. Home pages verified (HTTP
+// 200) on 2026-12-17; a sender currency with no site here keeps the root,
+// which Western Union geo-redirects to the reader's own country.
+const WU_SEND_MARKETS: Record<string, string> = { USD: "us", CAD: "ca", GBP: "gb", AUD: "au" };
+
+// Western Union's own send page per destination currency:
+// /{us|ca}/en/send-money-to-<slug>.html. Each one answered HTTP 200 on both the
+// US and Canadian sites on 2026-12-17, except where WU_PAGE_MISSING says. The
+// list is the destinations we held a Western Union USD quote for that day; a
+// currency shared by several countries (EUR, XOF) has no single page and lands
+// on the market's home page. Add a slug only after the page answers 200.
+const WU_DESTINATIONS: Record<string, string> = {
+  INR: "india", PHP: "philippines", MXN: "mexico", GTQ: "guatemala", NGN: "nigeria",
+  PKR: "pakistan", BDT: "bangladesh", JPY: "japan", CNY: "china", BRL: "brazil",
+  KES: "kenya", GHS: "ghana", ZAR: "south-africa", SGD: "singapore", COP: "colombia",
+  VND: "vietnam", TRY: "turkey", IDR: "indonesia", MAD: "morocco", MYR: "malaysia",
+  KRW: "south-korea", HKD: "hong-kong", NPR: "nepal", LKR: "sri-lanka", EGP: "egypt",
+  ETB: "ethiopia", THB: "thailand", PEN: "peru", UGX: "uganda", TZS: "tanzania",
+  JMD: "jamaica", DOP: "dominican-republic", PLN: "poland", RON: "romania",
+  CZK: "czech-republic", HUF: "hungary", ARS: "argentina", CLP: "chile",
+  HNL: "honduras", HTG: "haiti", UAH: "ukraine", GBP: "united-kingdom",
+};
+// 404 or redirected away on that site, 2026-12-17.
+const WU_PAGE_MISSING: Record<string, ReadonlySet<string>> = {
+  us: new Set(["GBP"]),
+  ca: new Set(["DOP", "HUF"]),
+};
+
+function buildWesternUnionDeepLink(params: AffiliateParams): string {
+  const tracked = appendClickref(
+    appendUtms(affiliateLinks["western-union"], params.clickId, {
+      corridor: params.corridor,
+      amount: params.sourceAmount,
+      source: params.source,
+      from: params.sourceCurrency,
+      to: params.targetCurrency,
+    }),
+    params.clickref,
+  );
+  const u = new URL(tracked);
+
+  // A cited Western Union page (terms, fees, a country page) is the landing.
+  const page = providerPageUrl("western-union", params.page);
+  if (page) {
+    u.searchParams.set("u", page);
+    return u.toString();
+  }
+
+  const from = params.sourceCurrency?.toUpperCase();
+  const to = params.targetCurrency?.toUpperCase();
+  const market = from ? WU_SEND_MARKETS[from] : undefined;
+  if (!market) {
+    // No sender currency, or one without a Western Union site we verified:
+    // the root, which Western Union sends on to the reader's own country.
+    if (from) u.searchParams.set("u", "https://www.westernunion.com/");
+    return u.toString();
+  }
+  const dest = to ? WU_DESTINATIONS[to] : undefined;
+  const hasPage = (market === "us" || market === "ca") && dest && !WU_PAGE_MISSING[market]?.has(to!);
+  u.searchParams.set("u", hasPage
+    ? `https://www.westernunion.com/${market}/en/send-money-to-${dest}.html`
+    : `https://www.westernunion.com/${market}/en/home.html`);
+  return u.toString();
+}
+
+// A provider's own site with no network tracking, for a hit we will forward
+// but must not count as a click at the partner's network: a `?continue=1` that
+// no person pressed (a crawler that followed the review page's Continue link;
+// see redirect-decision.ts). Only network links need it — a ref-parameter link
+// counts nothing at a network, so those forward as usual.
+const UNTRACKED_SITES: Record<string, string> = {
+  remitly: "https://www.remitly.com/",
+  "western-union": "https://www.westernunion.com/",
+  wise: "https://wise.com/",
+  instarem: "https://www.instarem.com/",
+};
+
+/** The plain site to forward an unconfirmed Continue to, or null to forward the usual link. */
+export function untrackedProviderUrl(providerSlug: string): string | null {
+  const slug = SLUG_ALIASES[providerSlug] ?? providerSlug;
+  return UNTRACKED_SITES[slug] ?? null;
+}
+
 function buildWiseDeepLink(params: AffiliateParams): string {
   const base = affiliateLinks.wise;
 
@@ -625,6 +727,10 @@ export function getAffiliateUrl(
 
   if (providerSlug === "remitly") {
     return buildRemitlyDeepLink(params ?? {});
+  }
+
+  if (providerSlug === "western-union") {
+    return buildWesternUnionDeepLink(params ?? {});
   }
 
   if (providerSlug === "instarem") {
