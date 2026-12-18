@@ -6113,22 +6113,22 @@
     "date": "2026-12-18",
     "providers": {
       "uob": {
-        "rate": 3.1687,
+        "rate": 3.16995,
         "fee": 30,
-        "markup": 1.32,
-        "receiveAmount": 221.81
+        "markup": 1.28,
+        "receiveAmount": 221.9
       },
       "hsbc-sg": {
-        "rate": 3.20004,
+        "rate": 3.21406,
         "fee": 0,
-        "markup": 0.35,
-        "receiveAmount": 320
+        "markup": -0.09,
+        "receiveAmount": 321.41
       },
       "paypal": {
-        "rate": 3.06973,
+        "rate": 3.06962,
         "fee": 6.49,
-        "markup": 4.4,
-        "receiveAmount": 287.05
+        "markup": 4.41,
+        "receiveAmount": 287.04
       }
     }
   }

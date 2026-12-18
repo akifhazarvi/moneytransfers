@@ -2823,10 +2823,10 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 3.663,
+        "rate": 3.672,
         "fee": 0,
-        "markup": 0,
-        "receiveAmount": 366.3
+        "markup": 0.03,
+        "receiveAmount": 367.2
       },
       "taptap-send": {
         "rate": 3.65,

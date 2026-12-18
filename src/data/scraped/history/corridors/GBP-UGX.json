@@ -2946,16 +2946,16 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 5534.97,
+        "rate": 5464.31,
         "fee": 0,
-        "markup": -0.07,
-        "receiveAmount": 553497
+        "markup": 1.3,
+        "receiveAmount": 546431
       },
       "taptap-send": {
-        "rate": 5283,
+        "rate": 5530,
         "fee": 0,
-        "markup": 4.49,
-        "receiveAmount": 528300
+        "markup": 0.02,
+        "receiveAmount": 553000
       }
     }
   }

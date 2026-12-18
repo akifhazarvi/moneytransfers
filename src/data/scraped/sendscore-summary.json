@@ -1,57 +1,57 @@
 {
   "dataAsOf": "2026-12-18",
-  "corridorsScored": 202,
+  "corridorsScored": 208,
   "corridorsWithAnyScore": 1068,
-  "singleProviderReadings": 866,
+  "singleProviderReadings": 860,
   "bands": {
-    "exceptional": 21,
-    "great": 40,
+    "exceptional": 22,
+    "great": 43,
     "good": 42,
-    "typical": 24,
+    "typical": 26,
     "poor": 75
   },
   "goodOrBetterPct": 51,
   "confidence": {
-    "high": 202,
+    "high": 208,
     "medium": 0,
     "low": 0
   },
-  "medianDaysObserved": 227,
+  "medianDaysObserved": 226,
   "example": {
     "pair": "USD-INR",
     "score": {
-      "score": 38,
-      "band": "poor",
-      "headline": "Poor time to send",
-      "explanation": "Best rate -0.39% vs the 30-day average, near the 90-day low. Rates are falling — -0.52% week on week. Today's best beats the median provider by +1.91%.",
+      "score": 40,
+      "band": "typical",
+      "headline": "Typical time to send",
+      "explanation": "Best rate -0.24% vs the 30-day average, near the 90-day low. Rates are falling — -0.50% week on week. Today's best beats the median provider by +1.93%.",
       "components": [
         {
           "key": "range",
           "label": "Position in the 90-day range",
           "weight": 40,
-          "score": 5.7924257759782725,
+          "score": 8.845732118758592,
           "detail": "near the 90-day low"
         },
         {
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 43.55911506097639,
-          "detail": "-0.39% vs the 30-day average"
+          "score": 46.08321330886435,
+          "detail": "-0.24% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 96.99253365824173,
-          "detail": "today's best beats the median provider by +1.91%"
+          "score": 97.66128230890688,
+          "detail": "today's best beats the median provider by +1.93%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 36.95767736020813,
-          "detail": "falling — -0.52% week on week"
+          "score": 37.44605316797464,
+          "detail": "falling — -0.50% week on week"
         }
       ],
       "daysObserved": 272,

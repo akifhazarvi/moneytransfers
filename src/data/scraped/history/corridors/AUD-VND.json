@@ -7308,28 +7308,28 @@
     "date": "2026-12-18",
     "providers": {
       "taptap-send": {
-        "rate": 16600,
+        "rate": 16750,
         "fee": 0,
-        "markup": 1.62,
-        "receiveAmount": 1660000
+        "markup": 0.73,
+        "receiveAmount": 1675000
       },
       "western-union": {
-        "rate": 16531.3,
+        "rate": 16558.4,
         "fee": 0.99,
-        "markup": 2.03,
-        "receiveAmount": 1636760.94
+        "markup": 1.87,
+        "receiveAmount": 1639451.44
       },
       "commonwealth-bank": {
-        "rate": 15882.4,
+        "rate": 15846.6,
         "fee": 0,
-        "markup": 5.87,
-        "receiveAmount": 1588241.7
+        "markup": 6.09,
+        "receiveAmount": 1584662.3
       },
       "remitly": {
-        "rate": 16754.5,
+        "rate": 16753.9,
         "fee": 1.99,
-        "markup": 0.7,
-        "receiveAmount": 1642109.92
+        "markup": 0.71,
+        "receiveAmount": 1642050.52
       }
     }
   }

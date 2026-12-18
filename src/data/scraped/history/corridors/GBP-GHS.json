@@ -7178,10 +7178,10 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 15.2649,
+        "rate": 15.27,
         "fee": 0,
-        "markup": 0.24,
-        "receiveAmount": 1526.49
+        "markup": 0.33,
+        "receiveAmount": 1527
       },
       "ria": {
         "rate": 15.2649,
@@ -7196,16 +7196,16 @@
         "receiveAmount": 1527
       },
       "worldremit": {
-        "rate": 15.2673,
+        "rate": 15.2727,
         "fee": 0,
-        "markup": 0.22,
-        "receiveAmount": 1526.73
+        "markup": 0.19,
+        "receiveAmount": 1527.27
       },
       "western-union": {
-        "rate": 15.2932,
+        "rate": 15.3355,
         "fee": 1.99,
-        "markup": 0.05,
-        "receiveAmount": 1498.89
+        "markup": -0.22,
+        "receiveAmount": 1503.03
       }
     }
   }

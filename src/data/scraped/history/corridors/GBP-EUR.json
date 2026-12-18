@@ -41450,22 +41450,22 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 1.19,
+        "rate": 1.177,
         "fee": 0,
-        "markup": 0.18,
-        "receiveAmount": 119
+        "markup": 1.46,
+        "receiveAmount": 117.7
       },
       "moneygram": {
-        "rate": 1.18324,
+        "rate": 1.18494,
         "fee": 0,
-        "markup": 0.75,
-        "receiveAmount": 118.32
+        "markup": 0.61,
+        "receiveAmount": 118.49
       },
       "hsbc": {
-        "rate": 1.14739,
+        "rate": 1.14903,
         "fee": 0,
-        "markup": 3.76,
-        "receiveAmount": 114.74
+        "markup": 3.62,
+        "receiveAmount": 114.9
       },
       "taptap-send": {
         "rate": 1.192,
@@ -41480,10 +41480,10 @@
         "receiveAmount": 119.2
       },
       "western-union": {
-        "rate": 1.1726,
+        "rate": 1.17428,
         "fee": 2.99,
-        "markup": 1.64,
-        "receiveAmount": 113.75
+        "markup": 1.5,
+        "receiveAmount": 113.92
       },
       "currencies-direct": {
         "rate": 1.17571,
@@ -41492,10 +41492,10 @@
         "receiveAmount": 117.57
       },
       "rbs": {
-        "rate": 1.16467,
+        "rate": 1.16659,
         "fee": 0,
-        "markup": 2.31,
-        "receiveAmount": 116.47
+        "markup": 2.15,
+        "receiveAmount": 116.66
       },
       "currencyfair": {
         "rate": 1.1857,
@@ -41522,10 +41522,10 @@
         "receiveAmount": 116.96
       },
       "remitly": {
-        "rate": 1.1798,
+        "rate": 1.1829,
         "fee": 1.99,
-        "markup": 1.04,
-        "receiveAmount": 115.63
+        "markup": 0.78,
+        "receiveAmount": 115.94
       },
       "revolut": {
         "rate": 1.1897,
@@ -41534,10 +41534,10 @@
         "receiveAmount": 95.02
       },
       "wise": {
-        "rate": 1.19225,
+        "rate": 1.1946,
         "fee": 0.85,
-        "markup": -0.01,
-        "receiveAmount": 118.21
+        "markup": -0.2,
+        "receiveAmount": 118.44
       },
       "ria": {
         "rate": 1.1705,
@@ -41546,58 +41546,58 @@
         "receiveAmount": 111.78
       },
       "nationwide": {
-        "rate": 1.16087,
+        "rate": 1.16971,
         "fee": 0,
-        "markup": 2.63,
-        "receiveAmount": 116.09
+        "markup": 1.88,
+        "receiveAmount": 116.97
       },
       "santander": {
-        "rate": 1.15813,
+        "rate": 1.1598,
         "fee": 0,
-        "markup": 2.86,
-        "receiveAmount": 115.81
+        "markup": 2.72,
+        "receiveAmount": 115.98
       },
       "xoom": {
-        "rate": 1.1191,
+        "rate": 1.12071,
         "fee": 0.99,
-        "markup": 6.13,
-        "receiveAmount": 110.8
+        "markup": 5.99,
+        "receiveAmount": 110.96
       },
       "skrill": {
-        "rate": 1.16896,
+        "rate": 1.17057,
         "fee": 0,
-        "markup": 1.95,
-        "receiveAmount": 116.9
+        "markup": 1.81,
+        "receiveAmount": 117.06
       },
       "lloyds": {
-        "rate": 1.14835,
+        "rate": 1.15,
         "fee": 0,
-        "markup": 3.68,
-        "receiveAmount": 114.84
+        "markup": 3.54,
+        "receiveAmount": 115
       },
       "monese": {
-        "rate": 1.19183,
+        "rate": 1.19344,
         "fee": 3,
-        "markup": 0.03,
-        "receiveAmount": 115.61
+        "markup": -0.11,
+        "receiveAmount": 115.76
       },
       "paypal": {
-        "rate": 1.14029,
+        "rate": 1.14016,
         "fee": 2.99,
-        "markup": 4.35,
-        "receiveAmount": 110.62
+        "markup": 4.36,
+        "receiveAmount": 110.61
       },
       "barclays": {
-        "rate": 1.15936,
+        "rate": 1.16108,
         "fee": 0,
-        "markup": 2.75,
-        "receiveAmount": 115.94
+        "markup": 2.61,
+        "receiveAmount": 116.11
       },
       "natwest": {
-        "rate": 1.16467,
+        "rate": 1.16659,
         "fee": 0,
-        "markup": 2.31,
-        "receiveAmount": 116.47
+        "markup": 2.15,
+        "receiveAmount": 116.66
       }
     }
   }

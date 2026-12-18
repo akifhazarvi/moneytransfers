@@ -25286,10 +25286,10 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 19.93,
+        "rate": 19.96,
         "fee": 1.99,
-        "markup": 0.09,
-        "receiveAmount": 1953.34
+        "markup": 0,
+        "receiveAmount": 1956.28
       },
       "moneygram": {
         "rate": 19.6022,
@@ -25316,10 +25316,10 @@
         "receiveAmount": 1927.98
       },
       "western-union": {
-        "rate": 19.4686,
+        "rate": 19.4791,
         "fee": 1.99,
-        "markup": 2.4,
-        "receiveAmount": 1908.12
+        "markup": 2.35,
+        "receiveAmount": 1909.14
       },
       "currencyfair": {
         "rate": 19.7052,
@@ -25328,10 +25328,10 @@
         "receiveAmount": 1891.7
       },
       "worldremit": {
-        "rate": 19.4765,
+        "rate": 19.5137,
         "fee": 1.99,
-        "markup": 2.36,
-        "receiveAmount": 1908.89
+        "markup": 2.18,
+        "receiveAmount": 1912.54
       },
       "paysend": {
         "rate": 19.9102,
@@ -25358,10 +25358,10 @@
         "receiveAmount": 1968.23
       },
       "wise": {
-        "rate": 19.947,
+        "rate": 19.9604,
         "fee": 1.69,
-        "markup": 0,
-        "receiveAmount": 1960.99
+        "markup": -0.06,
+        "receiveAmount": 1962.31
       },
       "taptap-send": {
         "rate": 20,
@@ -25370,22 +25370,22 @@
         "receiveAmount": 2000
       },
       "chase": {
-        "rate": 19.312,
+        "rate": 19.3541,
         "fee": 5,
-        "markup": 3.19,
-        "receiveAmount": 1834.64
+        "markup": 2.98,
+        "receiveAmount": 1838.64
       },
       "wells-fargo": {
-        "rate": 19.3131,
+        "rate": 19.328,
         "fee": 0,
-        "markup": 3.18,
-        "receiveAmount": 1931.31
+        "markup": 3.11,
+        "receiveAmount": 1932.8
       },
       "paypal": {
-        "rate": 19.0326,
+        "rate": 19.0649,
         "fee": 4.99,
-        "markup": 4.59,
-        "receiveAmount": 1808.29
+        "markup": 4.43,
+        "receiveAmount": 1811.35
       }
     }
   }

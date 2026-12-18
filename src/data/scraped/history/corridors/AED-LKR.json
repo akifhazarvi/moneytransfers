@@ -6438,16 +6438,16 @@
     "date": "2026-12-18",
     "providers": {
       "western-union": {
-        "rate": 90.7511,
+        "rate": 90.7919,
         "fee": 15,
-        "markup": -0.13,
-        "receiveAmount": 7713.84
+        "markup": -0.18,
+        "receiveAmount": 7717.31
       },
       "e-and-money": {
-        "rate": 90.6376,
+        "rate": 90.6512,
         "fee": 15.75,
-        "markup": -0.01,
-        "receiveAmount": 7636.22
+        "markup": -0.02,
+        "receiveAmount": 7637.36
       },
       "paysend": {
         "rate": 89.0491,
@@ -6456,10 +6456,10 @@
         "receiveAmount": 8103.47
       },
       "remitly": {
-        "rate": 90.47,
+        "rate": 90.52,
         "fee": 0,
-        "markup": 0.18,
-        "receiveAmount": 9047
+        "markup": 0.12,
+        "receiveAmount": 9052
       },
       "wise": {
         "rate": 90.6888,

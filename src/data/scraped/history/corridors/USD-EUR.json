@@ -24902,10 +24902,10 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 0.9252,
+        "rate": 0.9222,
         "fee": 0,
-        "markup": 0.73,
-        "receiveAmount": 92.52
+        "markup": 1.22,
+        "receiveAmount": 92.22
       },
       "boss-money": {
         "rate": 0.9158,
@@ -24932,10 +24932,10 @@
         "receiveAmount": 91.31
       },
       "remitly": {
-        "rate": 0.9253,
+        "rate": 0.927,
         "fee": 2.99,
-        "markup": 0.72,
-        "receiveAmount": 89.76
+        "markup": 0.54,
+        "receiveAmount": 89.93
       },
       "revolut": {
         "rate": 0.930345,
@@ -24950,16 +24950,16 @@
         "receiveAmount": 92.5
       },
       "western-union": {
-        "rate": 0.925658,
+        "rate": 0.924447,
         "fee": 0.99,
-        "markup": 0.69,
-        "receiveAmount": 91.65
+        "markup": 0.82,
+        "receiveAmount": 91.53
       },
       "wise": {
-        "rate": 0.932097,
+        "rate": 0.933576,
         "fee": 1.35,
-        "markup": -0.01,
-        "receiveAmount": 91.95
+        "markup": -0.16,
+        "receiveAmount": 92.1
       },
       "xe": {
         "rate": 0.9187,
@@ -24980,22 +24980,22 @@
         "receiveAmount": 86.79
       },
       "chase": {
-        "rate": 0.905195,
+        "rate": 0.906438,
         "fee": 5,
-        "markup": 2.88,
-        "receiveAmount": 85.99
+        "markup": 2.75,
+        "receiveAmount": 86.11
       },
       "wells-fargo": {
-        "rate": 0.903405,
+        "rate": 0.904881,
         "fee": 0,
-        "markup": 3.07,
-        "receiveAmount": 90.34
+        "markup": 2.91,
+        "receiveAmount": 90.49
       },
       "paypal": {
-        "rate": 0.894488,
+        "rate": 0.894823,
         "fee": 4.99,
-        "markup": 4.03,
-        "receiveAmount": 84.99
+        "markup": 3.99,
+        "receiveAmount": 85.02
       }
     }
   }

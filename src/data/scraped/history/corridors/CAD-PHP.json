@@ -24746,10 +24746,10 @@
     "date": "2026-12-18",
     "providers": {
       "lemfi": {
-        "rate": 43.92,
+        "rate": 44.01,
         "fee": 0,
-        "markup": 1.21,
-        "receiveAmount": 4392
+        "markup": 0.95,
+        "receiveAmount": 4401
       },
       "moneygram": {
         "rate": 43.9729,
@@ -24758,16 +24758,16 @@
         "receiveAmount": 4243.82
       },
       "western-union": {
-        "rate": 43.7981,
+        "rate": 43.8028,
         "fee": 0,
-        "markup": 1.49,
-        "receiveAmount": 4379.81
+        "markup": 1.48,
+        "receiveAmount": 4380.28
       },
       "worldremit": {
-        "rate": 43.9717,
+        "rate": 43.8947,
         "fee": 0,
-        "markup": 1.1,
-        "receiveAmount": 4397.17
+        "markup": 1.27,
+        "receiveAmount": 4389.47
       },
       "xe": {
         "rate": 44.0036,
@@ -24794,16 +24794,16 @@
         "receiveAmount": 4362.65
       },
       "remitly": {
-        "rate": 43.27,
+        "rate": 43.25,
         "fee": 0,
-        "markup": 2.68,
-        "receiveAmount": 4327
+        "markup": 2.72,
+        "receiveAmount": 4325
       },
       "wise": {
-        "rate": 44.4708,
+        "rate": 44.4221,
         "fee": 2.51,
-        "markup": -0.03,
-        "receiveAmount": 4335.46
+        "markup": 0.08,
+        "receiveAmount": 4330.71
       },
       "ria": {
         "rate": 43.6929,
@@ -24818,22 +24818,22 @@
         "receiveAmount": 4400
       },
       "rbc": {
-        "rate": 42.619,
+        "rate": 42.6331,
         "fee": 0,
-        "markup": 4.14,
-        "receiveAmount": 4261.9
+        "markup": 4.11,
+        "receiveAmount": 4263.31
       },
       "xoom": {
-        "rate": 43.4535,
+        "rate": 43.4441,
         "fee": 0,
-        "markup": 2.26,
-        "receiveAmount": 4345.35
+        "markup": 2.28,
+        "receiveAmount": 4344.41
       },
       "paypal": {
-        "rate": 42.4267,
+        "rate": 42.3886,
         "fee": 4.99,
-        "markup": 4.57,
-        "receiveAmount": 4030.96
+        "markup": 4.66,
+        "receiveAmount": 4027.34
       }
     }
   }
