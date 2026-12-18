@@ -51,7 +51,7 @@ export const countryPageContents: Record<string, CountryPageContent> = {
       {
         question: "How long does a money transfer to India take?",
         answer:
-          "Transfers funded by bank debit or ACH typically arrive within 1–2 business days. Providers that support IMPS or UPI delivery can settle in minutes — Remitly, Wise, and Instarem all offer sub-24-hour delivery on most corridors. Express debit card or credit card funded transfers can arrive in under an hour but usually carry higher fees.",
+          "Transfers funded by bank debit or ACH typically arrive within 1–2 business days. Providers that pay out over IMPS or UPI can settle in minutes once the transfer is funded. Express debit card or credit card funded transfers can arrive in under an hour but usually carry higher fees.",
       },
       {
         question: "What details do I need to send money to an Indian bank account?",
@@ -66,12 +66,12 @@ export const countryPageContents: Record<string, CountryPageContent> = {
       {
         question: "Is there a limit on how much money I can send to India?",
         answer:
-          "India has no regulatory cap on inbound personal remittances. However, individual providers impose their own daily and annual limits — typically $25,000–$50,000 per transaction with Wise, Remitly, and Instarem. For amounts above $10,000, US providers are required to file a CTR (Currency Transaction Report). Gifts over ₹50,000 received in a year may be taxable for the recipient under Indian income tax rules.",
+          "India has no regulatory cap on inbound personal remittances. However, individual providers impose their own daily and annual limits — typically $25,000–$50,000 per transaction with Wise and Remitly. For amounts above $10,000, US providers are required to file a CTR (Currency Transaction Report). Gifts over ₹50,000 received in a year may be taxable for the recipient under Indian income tax rules.",
       },
       {
         question: "What is the best way to send money to an NRE account in India?",
         answer:
-          "NRE (Non-Resident External) accounts are fully repatriable — you can bring the money back out of India freely. Most major providers including Wise, Remitly, and Instarem support transfers to NRE accounts. Simply enter the NRE account number and IFSC code as you would a regular account. Interest earned in NRE accounts is tax-free in India.",
+          "NRE (Non-Resident External) accounts are fully repatriable — you can bring the money back out of India freely. Most major providers, Wise and Remitly among them, support transfers to NRE accounts. Simply enter the NRE account number and IFSC code as you would a regular account. Interest earned in NRE accounts is tax-free in India.",
       },
       {
         question: "Which banks in India are best for receiving international transfers?",
