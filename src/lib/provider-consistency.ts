@@ -159,28 +159,45 @@ export function computeProviderConsistency(
     leaders,
     todayBest,
     todayBestIsUsualLeader,
-    summary: buildSummary(top, leaders, todayBest, todayBestIsUsualLeader, displayName),
+    summary: consistencySummary(leaders, todayBest, displayName),
   };
 }
 
 /**
- * Built from the same records as the ranking, so the sentence cannot claim a
- * leader the table disagrees with. Names the runner-up when the lead is narrow,
- * because "usually cheapest" reads very differently at 62% than at 34%.
+ * The "who is usually cheapest here" sentence, built from the same records as
+ * the ranking so it cannot claim a leader the table disagrees with. Names the
+ * runner-up when the lead is narrow, because "usually cheapest" reads very
+ * differently at 62% than at 34%.
+ *
+ * Each share is printed against its own days (wins of the days that provider
+ * quoted): "66% … close behind on 44%" put two denominators side by side.
+ *
+ * `todayBest` must come from the ranking the reader is looking at. The corridor
+ * page ranks live quotes at its own amount; this history keeps the 100-unit
+ * send (aggregate-history.ts). Fed the history's last day, the sentence on
+ * /send-money/canada-to-nigeria said "today's best is LemFi" (a LemFi/TapTap
+ * tie at C$100) while the list ranked Remitly first at C$500 (2026-12-18).
+ *
+ * The today clause stays as short as the one it replaced. Longer versions
+ * ("… ranks first in today's comparison for 1,000 USD and delivered the most on
+ * 0 of the 91 days it quoted", "(90%, on 100 USD sends). TapTap Send also ranks
+ * first today at 1,000 USD") repeated 10–27-word runs across corridors and
+ * raised up to 34 pages' shared text by more than 0.5 points (rule 3).
  */
-function buildSummary(
-  top: ProviderRecord,
+export function consistencySummary(
   leaders: ProviderRecord[],
   todayBest: string | null,
-  todayBestIsUsualLeader: boolean,
   name: (slug: string) => string,
 ): string {
-  const pct = Math.round(top.winRate);
-  const head = `${name(top.providerSlug)} delivered the most on ${top.wins} of the last ${top.quotedDays} days it quoted here (${pct}%)`;
+  const top = leaders[0];
+  if (!top) return "";
+  const head = `${name(top.providerSlug)} delivered the most on ${top.wins} of the last ${top.quotedDays} days it quoted here (${Math.round(top.winRate)}%)`;
 
   const second = leaders[1];
-  const close = second && top.wins - second.wins <= Math.max(2, top.wins * 0.2);
-  const rival = close ? `, with ${name(second.providerSlug)} close behind on ${Math.round(second.winRate)}%` : "";
+  const close = !!second && top.wins - second.wins <= Math.max(2, top.wins * 0.2);
+  const rival = close
+    ? `; ${name(second.providerSlug)} did on ${second.wins} of the ${second.quotedDays} days it quoted (${Math.round(second.winRate)}%)`
+    : "";
 
   // A provider that quotes rarely but wins most times it does is a real
   // finding, and ranking by absolute wins buries it. Name it explicitly.
@@ -192,12 +209,24 @@ function buildSummary(
     : "";
 
   if (!todayBest) return `${head}${rival}.${intermittentNote}`;
-  if (todayBestIsUsualLeader) {
-    return `${head}${rival}; ${name(todayBest)} is today's best too.${intermittentNote}`;
-  }
-  const todayRecord = leaders.find((l) => l.providerSlug === todayBest);
-  const todayNote = todayRecord
-    ? `today's best is ${name(todayBest)}, which leads on ${Math.round(todayRecord.winRate)}% of days`
-    : `today's best is ${name(todayBest)}, which rarely leads here`;
-  return `${head}${rival}. But ${todayNote} — worth comparing rather than assuming.${intermittentNote}`;
+  if (todayBest === top.providerSlug) return `${head}${rival}; ${name(todayBest)} is today's best too.${intermittentNote}`;
+  return `${head}${rival}. Today's best is ${name(todayBest)}.${intermittentNote}`;
+}
+
+/**
+ * The same record with "today" taken from the page's own ranking: what a page
+ * that lists live quotes renders instead of the stored `summary`, whose "today"
+ * is the history's last day.
+ */
+export function withTodayTop(
+  pc: ProviderConsistency,
+  todayBest: string | null,
+  name: (slug: string) => string,
+): ProviderConsistency {
+  return {
+    ...pc,
+    todayBest,
+    todayBestIsUsualLeader: !!todayBest && pc.leaders[0]?.providerSlug === todayBest,
+    summary: consistencySummary(pc.leaders, todayBest, name),
+  };
 }
