@@ -172,8 +172,12 @@ export function ledgerRedirect(input: {
   }
   if (input.forwarded) {
     if (input.untracked) fields.push(`fwd:plain:${p}`);
-    else if (input.continued ? !input.externalReview : input.onSiteClick) fields.push(`fwd:site:${p}`);
-    else if (input.continued && input.pressed) fields.push(`fwd:pressed:${p}`);
+    else if (input.continued && !input.pressed) {
+      // A Continue link opened without the press mark that still forwards (a
+      // direct sponsor's): no sign a person pressed it on a review page.
+      fields.push(`fwd:direct:${p}:continue_link`);
+    } else if (input.continued ? !input.externalReview : input.onSiteClick) fields.push(`fwd:site:${p}`);
+    else if (input.continued) fields.push(`fwd:pressed:${p}`);
     else fields.push(`fwd:direct:${p}:${sourceLabel(input.origin, "none")}`);
     if (!input.untracked) steps.push("reached");
   }

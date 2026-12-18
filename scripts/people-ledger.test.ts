@@ -51,6 +51,10 @@ test("a /go link opened outside our pages that goes to the review page first is 
   assert.deepEqual(await run({}), { fields: ["US:held:wise:none"], steps: ["outside"] });
 });
 
+test("a direct sponsor's Continue without the pressed mark forwards, counted as a Continue link, not our pages", async () => {
+  assert.deepEqual(await run({ provider: "western-union", continued: true, forwarded: true }), { fields: ["US:fwd:direct:western-union:continue_link"], steps: ["reached"] });
+});
+
 test("a Continue without the pressed mark goes to the plain site", async () => {
   assert.deepEqual(await run({ continued: true, forwarded: true, untracked: true }), { fields: ["US:fwd:plain:wise"], steps: [] });
 });
