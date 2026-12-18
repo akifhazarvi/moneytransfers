@@ -342,7 +342,7 @@ export default async function ResearchPage({ params }: { params: Promise<{ local
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             name: "SendMoneyCompare original research",
-            description: `${STUDIES.length} datasets on international money transfer cost, provider selection and timing, computed from ${weekend.observations} recorded provider quotes.`,
+            description: `${STUDIES.length} datasets on international money transfer cost, provider selection and timing, computed from ${nf(weekend.observations)} recorded provider quotes.`,
             url: "https://sendmoneycompare.com/research",
             license: "https://creativecommons.org/licenses/by/4.0/",
             mainEntity: {

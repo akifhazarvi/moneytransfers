@@ -32,7 +32,7 @@ import { formatLocalDate } from "@/lib/format-date";
 import { SUSPENDED_PROVIDERS } from "@/data/suspended-providers";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
-import { fitTitle } from "@/lib/seo-title";
+import { fitTitle, seoDescription } from "@/lib/seo-title";
 import { comparePageHref, alternativesPageRenders, companyPageRenders, corridorPageRenders } from "@/lib/route-map";
 import { getCorridor } from "@/data/corridors";
 import { PageByline } from "@/components/PageByline";
@@ -96,7 +96,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `${provider.name} Review ${year}${tp?.score ? `: ★${tp.score.toFixed(1)}` : ""} — Fees & Rates`,
     `${provider.name} Review ${year}`,
   ]);
-  const description = review?.publishSections ? review.metaDescription : `${provider.name}${tp?.score ? ` rated ★${tp.score.toFixed(1)}/5` : " reviewed"}: real fees and FX markup on a $1,000 transfer — plus the apps that beat it right now for your corridor. Free, no signup.`;
+  // Capped like every other description (Regency FX's ran to 172 characters).
+  const description = seoDescription(review?.publishSections ? review.metaDescription : `${provider.name}${tp?.score ? ` rated ★${tp.score.toFixed(1)}/5` : " reviewed"}: real fees and FX markup on a $1,000 transfer — plus the apps that beat it right now for your corridor. Free, no signup.`);
   return {
     title,
     description,

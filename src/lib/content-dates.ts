@@ -62,6 +62,7 @@ const FAMILY_PAGE_UPDATED: Record<string, string> = {
   "/banks/barclays": "2026-10-18",          // Barclays' published charges, four FAQs
   "/banks/lloyds": "2026-10-18",            // Lloyds' published charges, four FAQs
   "/compare/wise-vs-revolut": "2026-10-18", // rewritten from each company's own pages
+  "/compare/wise-vs-remitly": "2026-12-18", // Wise's no-markup claim attributed beside our median; garbled Trustpilot sentence
   "/compare/remitly-vs-paypal": "2026-10-18",     // pair note: where the money goes, refunds, licences
   "/compare/remitly-vs-moneygram": "2026-10-18",  // pair note: collecting and cancelling
   "/compare/remitly-vs-taptap-send": "2026-10-18", // pair note: UK safeguarding; TapTap cash pickup corrected
