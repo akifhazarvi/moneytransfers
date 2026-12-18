@@ -12,6 +12,9 @@ import HeroConverterCard from "@/components/HeroConverterCard";
 import MobileScrollNav from "@/components/MobileScrollNav";
 import YouTubeEmbed from "@/components/YouTubeEmbed";
 import LazyHomeDynamicSection from "@/components/LazyHomeDynamicSection";
+import SponsorFeature from "@/components/SponsorFeature";
+import { featuredSponsorship } from "@/data/sponsorships";
+import { sponsorFeatureRoutes } from "@/lib/sponsor-feature";
 import { HomeSelectionProvider } from "@/components/HomeSelectionContext";
 import MobileDetailsRail from "@/components/MobileDetailsRail";
 import { HIDDEN_PROVIDER_SLUGS, providers } from "@/data/providers";
@@ -160,6 +163,13 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
   // Default to USD — geo personalization handled client-side via ComparisonWidget
   const geoConfig = DEFAULT_GEO_CONFIG;
+  // The featured sponsor unit in the hero, for every visitor (sponsorships.ts
+  // `featured`): the page's one sponsored unit, so the comparison below then
+  // carries no sponsor card, TapTap's included. Skipped if no priority route
+  // clears the quality bar.
+  const feature = featuredSponsorship();
+  const featureRoutes = feature ? sponsorFeatureRoutes(feature) : [];
+  const featured = feature && featureRoutes.some((r) => r.quote) ? feature : undefined;
 
   const [tHero, tTrust, tHow, tBest, tFaq, tWhy] = await Promise.all([
     getTranslations({ locale, namespace: "hero" }),
@@ -291,11 +301,15 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               <HeroConverterCard defaultFrom="USD" defaultTo={geoConfig.defaultTo} defaultAmount={geoConfig.defaultAmount} />
             </div>
           </div>
-
+          {featured && (
+            <div className="home-hero-sponsor">
+              <SponsorFeature sponsorship={featured} surface="home" routes={featureRoutes} />
+            </div>
+          )}
         </section>
 
       {/* ─── BEST ROUTES + LIVE EXAMPLE — reactive to widget selection ─── */}
-        <LazyHomeDynamicSection />
+        <LazyHomeDynamicSection featuredSponsor={featured?.provider} />
       </HomeSelectionProvider>
       <Container><InstallSlot placement="home-after-comparison" /><HomeTransferPaths /></Container>
       {/* The year in review, one strip under the comparison (owner 2026-12-13). */}

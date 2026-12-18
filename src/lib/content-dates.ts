@@ -180,7 +180,7 @@ const PAGE_UPDATED = {
   "/alternatives": "2026-09-20",             // published
   "/currency-converter": "2026-10-18",       // popular-pair rates shown instead of an sr-only block
   "/methodology": "2026-12-14",              // "a rate without a fee": rate-only rows (NALA feed) shown, unranked
-  "/how-we-review": "2026-12-18",            // 2026-12-18: Western Union's Q1 2027 sponsored card named (from sponsorships.ts), its video and its $0 first-transfer offer; 2026-10-18: referral fees and sponsored placement; quotes shown but not ranked
+  "/how-we-review": "2026-12-18",            // 2026-12-18: Western Union's featured block (home, company reviews; every country); Western Union's Q1 2027 sponsored card named (from sponsorships.ts), its video and its $0 first-transfer offer; 2026-10-18: referral fees and sponsored placement; quotes shown but not ranked
   "/editorial-policy": "2026-10-29",         // quotes "collected", not "refreshed", every 6 hours
   "/privacy-policy": "2026-12-18",           // 2026-12-18: sponsored placements' view pixel (Impact); 2026-12-13: key counts apply a daily limit, a deleted key stops working; 2026-12-07: Data API keys: what is kept, usage counts (120 days), key email; 2026-11-15: waitlist section; 2026-10-20: consent where required, Clarity, browser extension
   "/developers": "2026-12-13",               // 2026-12-13: key required, emailed only, 100 a day per free key; 2026-12-07: free API keys (form, FAQ, access field); 2026-11-15 published: docs, live demo, planned pricing, waitlist

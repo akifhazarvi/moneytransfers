@@ -17,7 +17,7 @@ import { trackProviderClicked } from "@/lib/analytics";
 import { providerLogo } from "@/lib/provider-logo";
 import { FEE_NOT_PUBLISHED, unrankedLabel } from "@/lib/unranked-quotes";
 
-export default function HomeDynamicSection() {
+export default function HomeDynamicSection({ featuredSponsor }: { featuredSponsor?: string }) {
   const { fromCurrency, toCurrency, amount } = useHomeSelection();
 
   const geoConfig = GEO_CORRIDORS[fromCurrency] ?? DEFAULT_GEO_CONFIG;
@@ -78,9 +78,11 @@ export default function HomeDynamicSection() {
   // One sponsor per page (src/data/sponsorships.ts): on a route a running
   // sponsorship covers, its card takes this slot, priced from its own row;
   // TapTap's returns where the sponsor has no row or opens the table.
-  const sponsor = routeSponsorship(fromCurrency, toCurrency);
+  // A featured unit in the hero (sponsorships.ts `featured`) is the page's one
+  // sponsored unit for every visitor: then neither card runs here.
+  const sponsor = featuredSponsor ? undefined : routeSponsorship(fromCurrency, toCurrency);
   const sponsorRow = sponsor ? qualifyingSponsorRow(allQuotes, sponsor.provider) : undefined;
-  const showPartner = !!partner && best?.providerSlug !== "taptap-send" && !sponsorRow;
+  const showPartner = !!partner && best?.providerSlug !== "taptap-send" && !sponsorRow && !featuredSponsor;
   // Rows the materiality band placed above a visibly larger payout. The order
   // is measured and disclosed; on large-denomination corridors it just needs to
   // say so in the row rather than read as a sort bug.

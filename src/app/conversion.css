@@ -273,3 +273,54 @@ html[data-geo="CA"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="CA"]
    kept invisible from the first frame, holding its space, until the sponsor's card mounts. */
 html[data-geo="US"] .sponsor-geo-swap[data-countries~="US"]:not(.is-swapped) > *,
 html[data-geo="CA"] .sponsor-geo-swap[data-countries~="CA"]:not(.is-swapped) > * { visibility: hidden; }
+
+/* SponsorFeature: the featured unit (sponsorships.ts `featured`), for every visitor: home hero,
+   the top of /companies, the sponsor's own review. The head is server-rendered; the body mounts
+   into the height .sponsor-feature-body holds, so nothing below it moves. Lines inside a route
+   tile never wrap, so a tile's height is fixed; the heights below were measured per container
+   width with Western Union's data (offer and cash pickup lines present) on 2026-12-18. */
+.sponsor-feature { container-type: inline-size; display: grid; gap: 14px; padding: 18px 20px 16px; border-radius: 24px; text-align: left; }
+.sponsor-feature-head { display: flex; align-items: center; gap: 10px; min-width: 0; flex-wrap: wrap; }
+.sponsor-feature-name { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -.01em; line-height: 1.2; }
+.sponsor-feature .sponsor-feature-cta { margin-left: auto; min-height: 44px; padding: 10px 22px; border-radius: 999px; font-size: 14px; }
+.sponsor-feature-body { display: grid; gap: 10px; align-content: start; min-height: 344px; }
+@container (max-width: 924px) { .sponsor-feature-body { min-height: 360px; } }
+@container (max-width: 689px) { .sponsor-feature-body { min-height: 396px; } }
+@container (max-width: 639px) { .sponsor-feature-body { min-height: 582px; } }
+@container (max-width: 474px) { .sponsor-feature-body { min-height: 615px; } }
+@container (max-width: 364px) { .sponsor-feature-body { min-height: 651px; } }
+@container (max-width: 314px) { .sponsor-feature-body { min-height: 704px; } }
+.sponsor-feature-lede { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.sponsor-feature-proof { margin: -4px 0 0; display: flex; align-items: center; gap: 6px; font-size: 12px; line-height: 1.4; white-space: nowrap; overflow: hidden; color: color-mix(in srgb, var(--sp-fg) 74%, transparent); }
+.sponsor-feature-proof span { overflow: hidden; text-overflow: ellipsis; }
+.sponsor-feature-routes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.sponsor-feature-route { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 12px 14px; border-radius: 16px; background: rgba(255, 255, 255, .62); }
+.sponsor-feature-route > * { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sponsor-feature-dest { margin: 0 0 2px; display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; line-height: 20px; }
+.sponsor-feature-route strong { font-size: 22px; font-weight: 800; line-height: 1.15; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.sponsor-feature-route small { font-size: 12px; line-height: 1.4; font-variant-numeric: tabular-nums; color: color-mix(in srgb, var(--sp-fg) 74%, transparent); }
+.sponsor-feature-send { display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 8px 12px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; }
+.sponsor-feature-route .sponsor-feature-send { margin-top: auto; }
+.sponsor-feature-route small + .sponsor-feature-send { margin-top: 8px; }
+.sponsor-feature-compare { color: inherit; font-size: 12px; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.sponsor-feature-route .sponsor-feature-compare { align-self: center; margin-top: 4px; }
+.sponsor-feature-note { margin: 0; font-size: 11px; line-height: 1.5; color: color-mix(in srgb, var(--sp-fg) 74%, transparent); }
+.sponsor-feature .sponsor-offer { font-size: 14px; }
+@container (max-width: 639px) {
+  .sponsor-feature-routes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sponsor-feature-route { padding: 10px 12px; }
+  .sponsor-feature-route strong { font-size: 19px; }
+}
+@container (max-width: 420px) {
+  .sponsor-feature-head .sponsor-feature-cta { margin-left: 0; width: 100%; }
+  .sponsor-feature-route { padding: 10px; }
+}
+@media (max-width: 480px) { .sponsor-feature { padding: 16px 14px 14px; } }
+/* Home: the unit sits in the hero, under the converter and the headline. */
+.home-hero-sponsor { max-width: 1200px; margin: 0 auto; padding: 0 24px 40px; }
+.home-hero:has(.home-hero-sponsor) .home-hero-grid { padding-bottom: 28px; }
+@media (max-width: 900px) { .home-hero-sponsor { padding: 0 20px 28px; } }
+@media (max-width: 600px) { .home-hero-sponsor { padding: 0 16px 24px; } }
+/* The featured sponsor's own card in the /companies list: same place, tagged and accented. */
+.sponsor-listing { box-shadow: inset 4px 0 0 #FFDD00; background: color-mix(in srgb, #FFDD00 9%, var(--color-surface)); }
+.sponsor-listing-tag { margin: 0 6px 0 0; }

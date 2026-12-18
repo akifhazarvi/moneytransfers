@@ -99,6 +99,14 @@ export interface Sponsorship {
   };
   /** While active, the sponsor's own review/compare/alternatives pages carry its card, in place of TapTap's. */
   ownPages: boolean;
+  /**
+   * While active, the featured unit (SponsorFeature): the sponsor's own quotes
+   * on its `priorityRoutes` at this amount, each with its Send button, in the
+   * home hero, at the top of the /companies hub and high on its own review
+   * page, for every visitor in every country. The page's one sponsored unit:
+   * those pages then carry no other sponsor card, TapTap's included.
+   */
+  featured?: { amount: number };
 }
 
 export const SPONSORSHIPS: readonly Sponsorship[] = [
@@ -116,6 +124,11 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
     priorityRoutes: ["USD-INR", "USD-MXN", "USD-GTQ", "USD-PHP"],
     direct: true,
     ownPages: true,
+    // Owner 2026-12-18, Western Union's three deliverables: a featured home
+    // placement in its branding with a direct call to action, an enhanced
+    // profile in our company reviews, and exposure on its priority routes;
+    // "all of these need to be global visible for all regions and countries".
+    featured: { amount: 1000 },
     // Impact's snippet calls imp.pxf.io, which only redirects here, and
     // EasyPrivacy blocks pxf.io images (uBlock's default lists): the program's
     // own domain is not blocked. Its browser-sync hop (ojrq.net) is in
@@ -174,6 +187,11 @@ export function activeSponsorship(provider: string, day: string = sponsorshipDay
   return SPONSORSHIPS.find((s) => s.provider === provider && isActive(s, day));
 }
 
+/** The sponsorship running the featured unit on `day` (`featured`), for every visitor. */
+export function featuredSponsorship(day: string = sponsorshipDay()): Sponsorship | undefined {
+  return SPONSORSHIPS.find((s) => s.featured && isActive(s, day));
+}
+
 /** The sponsorship whose card belongs on a route on `day` (from → to). */
 export function routeSponsorship(from: string | undefined, to: string | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
   if (!from || !to) return undefined;
@@ -203,6 +221,18 @@ interface RankedRow { providerSlug: string; receiveAmount: number; isIndicative?
 export function qualifyingSponsorRow<T extends RankedRow>(rows: readonly T[], provider: string): T | undefined {
   const ranked = rows.filter((r) => !r.isIndicative && !r.unranked);
   if (ranked.length === 0 || ranked[0].providerSlug === provider) return undefined;
+  return sponsorRowWithinGap(ranked, provider);
+}
+
+/**
+ * The sponsor's priced, ranked row when it pays within MAX_SPONSOR_GAP_PCT of
+ * the list's highest ranked payout, first place included: the featured unit
+ * shows the sponsor's quote on several routes, beside no list, so leading one
+ * is no repeat. Client-safe.
+ */
+export function sponsorRowWithinGap<T extends RankedRow>(rows: readonly T[], provider: string): T | undefined {
+  const ranked = rows.filter((r) => !r.isIndicative && !r.unranked);
+  if (ranked.length === 0) return undefined;
   const row = ranked.find((r) => r.providerSlug === provider && !r.feeUnknown);
   const top = Math.max(...ranked.map((r) => r.receiveAmount));
   if (!row || !(top > 0)) return undefined;

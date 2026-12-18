@@ -13,9 +13,11 @@ import { useEffect, useRef, useState, type ComponentType } from "react";
 // Matches the IntersectionObserver pattern in LazyNewsTicker. The wrapper stays
 // inside HomeSelectionProvider so the real component still reads the widget's
 // currency/amount selection via useHomeSelection().
-export default function LazyHomeDynamicSection() {
+// `featuredSponsor`: the sponsor whose featured unit runs in the hero (the
+// page's one sponsored unit), so the section shows no sponsor card of its own.
+export default function LazyHomeDynamicSection({ featuredSponsor }: { featuredSponsor?: string }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [Section, setSection] = useState<ComponentType | null>(null);
+  const [Section, setSection] = useState<ComponentType<{ featuredSponsor?: string }> | null>(null);
 
   useEffect(() => {
     if (Section || !ref.current) return;
@@ -42,7 +44,7 @@ export default function LazyHomeDynamicSection() {
   // section's chunk loads in.
   return (
     <div ref={ref} style={Section ? undefined : { minHeight: 360 }}>
-      {Section ? <Section /> : null}
+      {Section ? <Section featuredSponsor={featuredSponsor} /> : null}
     </div>
   );
 }

@@ -7,6 +7,9 @@ import Container from "@/components/Container";
 import Card from "@/components/Card";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
 import SponsorGeoSwap from "@/components/SponsorGeoSwap";
+import SponsorFeature from "@/components/SponsorFeature";
+import { featuredSponsorship } from "@/data/sponsorships";
+import { sponsorFeatureRoutes } from "@/lib/sponsor-feature";
 import RatingBadge from "@/components/RatingBadge";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
@@ -77,6 +80,13 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
     if (aIsBank !== bIsBank) return aIsBank ? 1 : -1;
     return b.rating - a.rating;
   });
+  // The featured sponsor (sponsorships.ts `featured`), for every visitor: its
+  // unit above the list, a "Sponsored" tag on its own card in the list (which
+  // keeps its place: paid placement never moves a listing), and no other
+  // sponsor card on the page, TapTap's included.
+  const feature = featuredSponsorship();
+  const featureRoutes = feature ? sponsorFeatureRoutes(feature) : [];
+  const featured = feature && featureRoutes.some((r) => r.quote) ? feature : undefined;
 
   const itemListSchema = {
     "@context": "https://schema.org",
@@ -114,15 +124,22 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
         <PageByline authorSlug={EDITORIAL_AUTHOR_SLUG} updated={pageUpdated("/companies")} cadence={null} />
       </div>
 
+      {featured && (
+        <div className="mb-6">
+          <SponsorFeature sponsorship={featured} surface="companies" routes={featureRoutes} />
+        </div>
+      )}
+
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {sorted.map((provider) => (
-          <Card key={provider.slug} href={`/companies/${provider.slug}`} hub="/companies" className="group">
+          <Card key={provider.slug} href={`/companies/${provider.slug}`} hub="/companies" className={featured?.provider === provider.slug ? "group sponsor-listing" : "group"}>
             <div className="flex items-center gap-3 mb-4">
               <div className="w-14 h-14 rounded-full overflow-hidden shrink-0">
                 <Image src={provider.logo} alt={provider.name} width={56} height={56} className="w-full h-full object-contain p-1" />
               </div>
               <div>
                 <h2 className="text-base font-medium text-[var(--color-on-surface)]">{provider.name}</h2>
+                {featured?.provider === provider.slug && <span className="conversion-sponsored conversion-sponsored--row sponsor-listing-tag">Sponsored</span>}
                 <RatingBadge rating={provider.rating} label={provider.ratingLabel} />
               </div>
             </div>
@@ -234,9 +251,11 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
           editorial score and was missed by the Sep 18 rollout, which covered
           guides and corridors only. No corridor is in scope, so the no-quote
           variant renders: site-wide measured facts, no per-route numbers. */}
-      <SponsorGeoSwap surface="companies-hub">
-        <PartnerFeatureBlock source="taptap_spotlight:companies" variant="card" />
-      </SponsorGeoSwap>
+      {!featured && (
+        <SponsorGeoSwap surface="companies-hub">
+          <PartnerFeatureBlock source="taptap_spotlight:companies" variant="card" />
+        </SponsorGeoSwap>
+      )}
       <PolicyLinks current="/companies" />
     </Container>
   );

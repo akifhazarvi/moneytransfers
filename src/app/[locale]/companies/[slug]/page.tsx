@@ -41,7 +41,9 @@ import { getCompanyEditorial } from "@/data/company-editorial";
 import { renderDataTokens } from "@/lib/ratings-tokens";
 import PropertyTransferIllustration from "@/components/PropertyTransferIllustration";
 import SponsorCard from "@/components/SponsorCard";
-import { activeSponsorship } from "@/data/sponsorships";
+import { activeSponsorship, featuredSponsorship } from "@/data/sponsorships";
+import SponsorFeature from "@/components/SponsorFeature";
+import { sponsorFeatureRoutes } from "@/lib/sponsor-feature";
 
 interface Props {
   params: Promise<{ slug: string; locale: string }>;
@@ -207,6 +209,14 @@ export default async function CompanyPage({ params }: Props) {
   return <DefaultReview slug={slug} provider={provider} otherProviders={otherProviders} crossLinks={crossLinks} providerNews={providerNews} />;
 }
 
+/** The featured sponsorship and its routes when `slug` is that sponsor and at least one route clears the quality bar. */
+function featuredFor(slug: string) {
+  const sponsorship = featuredSponsorship();
+  if (!sponsorship || sponsorship.provider !== slug) return undefined;
+  const routes = sponsorFeatureRoutes(sponsorship);
+  return routes.some((r) => r.quote) ? { sponsorship, routes } : undefined;
+}
+
 /* ─── Compact profile template (all providers) ─── */
 function DefaultReview({
   slug,
@@ -224,6 +234,7 @@ function DefaultReview({
   const tp = trustpilotIndex[slug];
   const editorial = getCompanyEditorial(provider.slug);
   const suspension = SUSPENDED_PROVIDERS.find((p) => p.slug === provider.slug && !p.until);
+  const feature = featuredFor(slug);
   // The hand-written review (verdict, how we tested, who it suits,
   // alternatives) retired from the page in June for length and left on disk.
   // Restored in part 2026-09-25 for the round-2 SEO brief: it is the one text
@@ -334,6 +345,15 @@ function DefaultReview({
                 </Link>
               </div>
             </Card>
+
+            {/* The featured sponsor's own review carries its featured unit
+                here, high on the page, for every visitor (sponsorships.ts
+                `featured`, owner 2026-12-18: an enhanced profile in our
+                company reviews). It is the page's one sponsored unit, so the
+                card at the foot of the page gives way to it. */}
+            {feature && (
+              <SponsorFeature sponsorship={feature.sponsorship} surface="company-review" routes={feature.routes} showReviewLink={false} />
+            )}
 
             {/* Key Stats */}
             <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
@@ -670,7 +690,7 @@ function DefaultReview({
           competing paid cards stacked on one provider's page read as clutter
           (owner, 2026-12-17). TapTap's company-review spotlight drew 18 views
           and 3 clicks in 90 days across all 16 reviews. */}
-      {activeSponsorship(slug)?.ownPages ? (
+      {feature ? null : activeSponsorship(slug)?.ownPages ? (
         <SponsorCard sponsorship={activeSponsorship(slug)!} surface="company-review" variant="section" showReviewLink={false} />
       ) : slug !== "taptap-send" && (
         <SponsorGeoSwap surface={`company-review:${slug}`} variant="section">

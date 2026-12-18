@@ -57,7 +57,8 @@ export interface SponsorQuote {
 
 const subscribeNever = () => () => {};
 
-function ratingsLine(slug: string): string {
+/** Measured ratings for a sponsor's card: Trustpilot and app-store scrapes, never typed. */
+export function ratingsLine(slug: string): string {
   const k = (n: number) => `${Math.round(n / 1000).toLocaleString("en-US")}K`;
   const tp = (trustpilotRatings as { slug: string; score: number | null; totalReviews: number | null }[]).find((x) => x.slug === slug);
   const r = (appRatings as { slug: string; apple?: { score: number } | null; googlePlay?: { score: number } | null }[]).find((x) => x.slug === slug);

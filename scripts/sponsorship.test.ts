@@ -211,3 +211,19 @@ test("TapTap keeps what it earns: the sponsor only takes paid slots on its own r
   // An unranked or fee-unknown sponsor row never qualifies.
   assert.equal(qualifyingSponsorRow([{ providerSlug: "taptap-send", receiveAmount: 100 }, { providerSlug: "western-union", receiveAmount: 99, feeUnknown: true }], "western-union"), undefined);
 });
+
+test("the featured unit runs for every visitor during the term, on Western Union's own quotes within the quality bar", async () => {
+  const { featuredSponsorship, sponsorRowWithinGap } = await import("../src/data/sponsorships");
+  // No country in the call: the featured unit is the same for every visitor.
+  assert.equal(featuredSponsorship(IN_TERM)?.provider, "western-union");
+  assert.equal(featuredSponsorship(BEFORE), undefined);
+  assert.equal(featuredSponsorship(AFTER), undefined);
+  const wu = "western-union";
+  // Leading a route is fine here (the unit sits beside no list); far below the top is not.
+  assert.equal(sponsorRowWithinGap([{ providerSlug: wu, receiveAmount: 100 }, { providerSlug: "wise", receiveAmount: 99 }], wu)?.providerSlug, wu);
+  assert.equal(sponsorRowWithinGap([{ providerSlug: "xe", receiveAmount: 100 }, { providerSlug: wu, receiveAmount: 95.5 }], wu)?.providerSlug, wu);
+  assert.equal(sponsorRowWithinGap([{ providerSlug: "xe", receiveAmount: 100 }, { providerSlug: wu, receiveAmount: 94 }], wu), undefined);
+  assert.equal(sponsorRowWithinGap([{ providerSlug: wu, receiveAmount: 100, isIndicative: true }, { providerSlug: "xe", receiveAmount: 90 }], wu), undefined);
+  const { priorityRoutesText } = await import("../src/lib/sponsor-feature");
+  assert.equal(priorityRoutesText(featuredSponsorship(IN_TERM)!), "from the US to India, Mexico, Guatemala and the Philippines");
+});
