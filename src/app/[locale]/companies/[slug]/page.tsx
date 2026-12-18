@@ -29,6 +29,7 @@ import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import { generateProviderProfile } from "@/lib/provider-profile";
 import { newsItems } from "@/data/news";
 import { formatLocalDate } from "@/lib/format-date";
+import { SUSPENDED_PROVIDERS } from "@/data/suspended-providers";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { fitTitle } from "@/lib/seo-title";
@@ -221,6 +222,7 @@ function DefaultReview({
 }) {
   const tp = trustpilotIndex[slug];
   const editorial = getCompanyEditorial(provider.slug);
+  const suspension = SUSPENDED_PROVIDERS.find((p) => p.slug === provider.slug && !p.until);
   // The hand-written review (verdict, how we tested, who it suits,
   // alternatives) retired from the page in June for length and left on disk.
   // Restored in part 2026-09-25 for the round-2 SEO brief: it is the one text
@@ -299,6 +301,17 @@ function DefaultReview({
             <Card>
               <p className="text-md text-[var(--color-on-surface)] leading-relaxed mb-5">{review?.publishSections ? provider.description : profile.summary}</p>
               {slug === "regencyfx" && <p className="text-sm text-[var(--color-on-surface-variant)] mb-5">Partner disclosure: we earn a commission if you transfer through our links. Placement does not establish the cheapest price.</p>}
+              {/* A suspended provider's review says so first and offers no Send
+                  button: its service is not sending money, so the button led to
+                  a maintenance page (Instarem from 2026-12-03, the reason it is
+                  hidden everywhere else; SEO audit 2026-12-18). Back when its
+                  SUSPENDED_PROVIDERS entry gets an `until`. */}
+              {suspension && (
+                <p className="text-sm font-medium text-[var(--color-on-surface)] mb-5" role="note">
+                  {suspension.name} suspended its service on {formatLocalDate(suspension.since)}.{" "}
+                  <Link href={suspension.report} className="underline underline-offset-2">What happened</Link>
+                </p>
+              )}
               {/* This page is the highest-intent surface on the site — someone
                   searching a provider by name — and until now it carried ONE
                   36px near-black button labelled "Visit", a third of the way
@@ -307,16 +320,16 @@ function DefaultReview({
                   mobile so it is not competing for a narrow row with the
                   secondary link. */}
               <div className="flex flex-col sm:flex-row gap-3">
-                <ProviderLink
+                {!suspension && <ProviderLink
                   href={getGoUrl(provider.slug)}
                   provider={provider.slug}
                   source="company_review_hero"
                   className="inline-flex items-center justify-center font-semibold rounded-full transition-colors bg-[var(--color-success-fill)] text-white hover:opacity-90 h-12 sm:h-11 px-6 text-sm sm:text-2sm w-full sm:w-auto"
                 >
                   {slug === "regencyfx" ? "Get a Regency FX quote" : `Send with ${provider.name}`}
-                </ProviderLink>
+                </ProviderLink>}
                 <Link href="/send-money" className="inline-flex items-center justify-center h-12 sm:h-11 px-6 border border-[var(--color-outline)] rounded-full text-sm sm:text-2sm font-medium text-[var(--color-on-surface)] hover:bg-[var(--color-surface-dim)] transition-colors w-full sm:w-auto">
-                  Compare rates first
+                  {suspension ? "Compare providers sending now" : "Compare rates first"}
                 </Link>
               </div>
             </Card>
@@ -616,7 +629,7 @@ function DefaultReview({
           currencies) and a provider page has none — inventing a corridor to
           satisfy it would put a number on screen we did not measure for this
           reader. */}
-      <Container className="pb-4">
+      {!suspension && <Container className="pb-4">
         <div className="rounded-2xl border border-[var(--color-success-dark)] bg-[var(--color-success-surface)] px-5 py-6 sm:px-8 sm:py-7 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6">
           <div className="flex-1 min-w-0">
             <p className="text-md sm:text-lg font-semibold text-[var(--color-on-surface)]">
@@ -643,7 +656,7 @@ function DefaultReview({
             </Link>
           </div>
         </div>
-      </Container>
+      </Container>}
 
       {/* Paid partner spotlight. Missed by the Sep 18 rollout, which covered
           guides and corridors only. Suppressed on TapTap's own review, where a
