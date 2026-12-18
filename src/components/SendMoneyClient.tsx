@@ -203,10 +203,14 @@ function SendMoneyContent() {
   // fall back to 1, re-pricing the whole list at $1 without saying so (UI
   // audit 2026-12-13).
   const lastValidAmount = useRef("1000");
-  // Out of focus the field reads like the payouts beside it ("1,000", not
-  // "1000"); in focus it holds the digits the reader types.
-  const [amountFocused, setAmountFocused] = useState(false);
-  const amountDisplay = amountFocused || !/^\d+(?:\.\d+)?$/.test(amountStr)
+  // Out of edit the field reads like the payouts beside it ("1,000", not
+  // "1000"); once the reader types it holds the digits they typed. It switches
+  // on the first keystroke, not on focus: swapping "1,000" for "1000" on focus
+  // made React rewrite the value under a selection, so whoever had the amount
+  // selected (Tab, a browser agent's fill(), which selects after focusing)
+  // typed after it and "500" priced 1,000,500 (SEO audit 2026-12-18, AG-01).
+  const [amountEditing, setAmountEditing] = useState(false);
+  const amountDisplay = amountEditing || !/^\d+(?:\.\d+)?$/.test(amountStr)
     ? amountStr
     : amountStr.replace(/^\d+/, (whole) => Number(whole).toLocaleString("en-US"));
   useEffect(() => {
@@ -490,7 +494,10 @@ function SendMoneyContent() {
     if (!fromUsd || !toUsd) return null;
     return toUsd / fromUsd;
   }, [rates, fromCurrency, toCurrency]);
-  const partnerQuote = quotes.find(q => q.providerSlug === "taptap-send" && q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount);
+  // The ranked row only: an indicative estimate (pinned at mid-market, "not
+  // ranked") put a payout no real quote reached in the Sponsored card,
+  // 178,004 vs the best row's 177,258 on GBP→PKR (SEO audit 2026-12-18).
+  const partnerQuote = quotes.find(q => q.providerSlug === "taptap-send" && !q.isIndicative && q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount);
   // A running sponsorship's card (src/data/sponsorships.ts), priced from the
   // sponsor's own row in these results; no priced row, no card.
   const sponsor = routeSponsorship(fromCurrency, toCurrency);
@@ -537,7 +544,7 @@ function SendMoneyContent() {
       }}>
         <div className="conversion-search-field">
           <label htmlFor="transfer-amount">You send</label>
-          <div className="conversion-amount"><span aria-hidden="true">{sendCurrency?.symbol}</span><input id="transfer-amount" type="text" inputMode="decimal" value={amountDisplay} required pattern="[0-9,]*[.]?[0-9]+" onFocus={() => setAmountFocused(true)} onChange={event => { const typed = event.target.value.replace(/,/g, ""); if (/^\d*\.?\d*$/.test(typed)) { chosen.current = true; setAmountStr(typed); } }} onBlur={() => { setAmountFocused(false); if (!amountStr || Number(amountStr) <= 0) setAmountStr(lastValidAmount.current); }} /></div>
+          <div className="conversion-amount"><span aria-hidden="true">{sendCurrency?.symbol}</span><input id="transfer-amount" type="text" inputMode="decimal" value={amountDisplay} required pattern="[0-9,]*[.]?[0-9]+" onChange={event => { const typed = event.target.value.replace(/,/g, ""); if (/^\d*\.?\d*$/.test(typed)) { chosen.current = true; setAmountEditing(true); setAmountStr(typed); } }} onBlur={() => { setAmountEditing(false); if (!amountStr || Number(amountStr) <= 0) setAmountStr(lastValidAmount.current); }} /></div>
         </div>
         <div className="conversion-search-field"><span className="conversion-field-label">From currency</span><CurrencyPicker label="From currency" value={fromCurrency} onChange={(code) => { chosen.current = true; setFromCurrency(code); }} currencyList={sendCurrencies} size="large" /></div>
         <button type="button" className="conversion-swap" onClick={swap} aria-label="Swap currencies">⇄</button>

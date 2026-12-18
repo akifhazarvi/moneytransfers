@@ -18,6 +18,15 @@ export default function robots(): MetadataRoute.Robots {
   //             more-specific path).
   //   /go/, /out/ — affiliate redirect routes (302s, not content).
   //
+  // No `Allow: /`. Everything not disallowed is allowed already, and the line
+  // broke the file for parsers that take the FIRST matching rule instead of
+  // the longest (RFC 9309): Python's urllib.robotparser before 3.14 and many
+  // simple bots read `Allow: /` before `Disallow: /go/` and crawled /go/,
+  // /out/ and /api/ (SEO audit 2026-12-18: its crawler fetched 37 /go/ review
+  // pages). Next prints every Allow before every Disallow, so the file reads
+  // `Allow: /api/ai`, `Disallow: /api/`, `/go/`, `/out/`: the same answer
+  // under both rules. Google and Bing use longest match and see no change.
+  //
   // No `Host` directive: non-standard Yandex-only extension that Google never
   // supported and Bing ignores; validators flag it as an error. Canonical
   // domain is enforced via the www→non-www 301 in middleware + rel=canonical.
@@ -25,7 +34,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: "*",
-        allow: ["/", "/api/ai"],
+        allow: ["/api/ai"],
         disallow: ["/api/", "/go/", "/out/"],
       },
       // No AdSense (Mediapartners-Google) group, owner decision 2026-12-13:

@@ -9,6 +9,7 @@ import { companyPageRenders } from "@/lib/route-map";
 import { providerLogo, hasProviderLogo } from "@/lib/provider-logo";
 import { formatLocalDate } from "@/lib/format-date";
 import DataProvenance from "@/components/DataProvenance";
+import { SUSPENDED_PROVIDERS } from "@/data/suspended-providers";
 import {
   CONSISTENCY_INDEX,
   CONSISTENCY_ROWS,
@@ -61,6 +62,7 @@ const RANKED = CONSISTENCY_ROWS.slice(0, TABLE_LIMIT);
 const nf = (n: number) => n.toLocaleString("en-US");
 
 function ProviderCell({ slug, name }: { slug: string; name: string }) {
+  const suspension = SUSPENDED_PROVIDERS.find((p) => p.slug === slug && !p.until);
   return (
     <div className="flex items-center gap-3 min-w-0">
       {hasProviderLogo(slug) && (
@@ -82,6 +84,14 @@ function ProviderCell({ slug, name }: { slug: string; name: string }) {
           </Link>
         ) : (
           <span className="text-sm font-semibold text-[var(--color-on-surface)]">{name}</span>
+        )}
+        {suspension && (
+          // Its rank is history from before it stopped (quotedWhileSuspended
+          // keeps later rows out); say so beside the name, not in a footnote.
+          <span className="block text-2xs text-[var(--color-on-surface-variant)]">
+            Suspended its service on {formatLocalDate(suspension.since)}.{" "}
+            <Link href={suspension.report} className="underline">What happened</Link>
+          </span>
         )}
       </div>
     </div>

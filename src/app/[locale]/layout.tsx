@@ -71,13 +71,15 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       "citation_journal_title": "SendMoneyCompare",
       "ai-content-declaration": "human-written, data-verified",
     },
+    // Only what is true of every page. A page without its own openGraph
+    // inherits this whole object, and with the homepage's url, title and
+    // description here /corrections, /banks and /travel shared as "Best Money
+    // Transfer Apps (2026)" at https://sendmoneycompare.com (SEO audit
+    // 2026-12-18). The homepage sets those three itself.
     openGraph: {
       type: "website",
       locale: ogLocale,
-      url: SITE_URL,
       siteName: "SendMoneyCompare",
-      title: t("title"),
-      description: t("description"),
       images: [{ url: `${SITE_URL}/opengraph-image`, width: 1200, height: 630, alt: "SendMoneyCompare — Compare International Money Transfers" }],
     },
     twitter: {

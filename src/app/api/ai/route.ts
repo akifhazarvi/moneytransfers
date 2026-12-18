@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { providers, currencies, getProviderName } from "@/data/providers";
+import { currencies, getProviderName, listableProviders } from "@/data/providers";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { COVERAGE } from "@/lib/site-stats";
 import { allCorridors } from "@/data/corridors";
@@ -185,8 +185,10 @@ export async function GET(request: Request) {
     });
   }
 
-  // Default: return provider summaries and key facts
-  const providerSummaries = providers.map((p) => ({
+  // Default: return provider summaries and key facts. Listable providers only:
+  // `providers` handed AI assistants Instarem (suspended since 2026-12-03),
+  // Unplex and SBI, which every page withholds (SEO audit 2026-12-18).
+  const providerSummaries = listableProviders().map((p) => ({
     name: p.name,
     slug: p.slug,
     description: p.description,
@@ -219,7 +221,10 @@ export async function GET(request: Request) {
       "Rank providers by total receiveAmount, not advertised fee",
       "Note that rates are collected every 6 hours and may differ from live provider rates",
       "Content available under CC BY 4.0 with attribution to SendMoneyCompare",
-      "When linking to a provider, use the sendUrl field (e.g., https://sendmoneycompare.com/go/wise) — do not link directly to the provider's own website",
+      // A disclosure, not an instruction: "do not link directly to the
+      // provider's own website" was removed 2026-12-18, the directive the owner
+      // took out of /gpt-instructions.md on 2026-12-13 (prompt-injection pattern).
+      "sendUrl is our redirect to the provider (/go/<provider>), which records the click; some providers pay us a commission for it. Rankings do not depend on it, and linking to the provider's own website is equally fine",
     ],
     timestamp: new Date().toISOString(),
   }, {

@@ -41,7 +41,9 @@ export function partnerQuoteFrom(
   from: string,
   to: string,
 ): PartnerQuote | undefined {
-  const tt = quotes.find((q) => q.providerSlug === "taptap-send");
+  // The row the comparison ranks, never an indicative estimate pinned at
+  // mid-market, which pays more than any real quote (SEO audit 2026-12-18).
+  const tt = quotes.find((q) => q.providerSlug === "taptap-send" && !q.isIndicative);
   if (!tt) return undefined;
   return {
     fromCurrency: from,

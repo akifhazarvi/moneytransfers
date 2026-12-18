@@ -94,7 +94,11 @@ export function retiredAnswer(pathname: string): string | typeof GONE | null {
   const compare = pathname.match(/^\/compare\/([a-z0-9-]+)$/);
   if (compare) {
     const canonical = getCompareCanonicalSlug(compare[1]);
-    return canonical !== compare[1] ? `/compare/${canonical}` : null;
+    // Only to a page that renders: /compare/zzz-vs-qqq was 301'd to
+    // /compare/qqq-vs-zzz, a 404 (SEO audit 2026-12-18; rule 15). An unknown
+    // pair in either order is the route's own 404.
+    const renders = EDITORIAL_COMPARE_SLUGS.has(canonical) || SITEMAP_COMPARISON_SLUGS.has(canonical);
+    return canonical !== compare[1] && renders ? `/compare/${canonical}` : null;
   }
   return null;
 }
