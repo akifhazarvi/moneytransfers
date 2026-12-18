@@ -7,6 +7,7 @@ import Link from "@/components/EligibleLink";
 import Container from "@/components/Container";
 import ProviderLink from "@/components/ProviderLink";
 import ConversionImpression from "@/components/ConversionImpression";
+import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { routeTier, type Sponsorship } from "@/data/sponsorships";
@@ -101,6 +102,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
     return (
       <aside className="sponsor-strip sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
         <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
+        <SponsorImpression sponsorship={sponsorship} />
         <div className="sponsor-strip-head">
           {logo}
           <p className="sponsor-strip-name">{name}</p>
@@ -122,6 +124,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
   const card = (
     <aside className="conversion-spotlight sponsor-card sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
       <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
+        <SponsorImpression sponsorship={sponsorship} />
       <div className="conversion-spotlight-heading">
         {logo}
         <div>

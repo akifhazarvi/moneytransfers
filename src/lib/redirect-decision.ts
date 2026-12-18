@@ -41,9 +41,13 @@
  * Continue with neither still forwards, but to the provider's plain site
  * (`untracked`), so it is never counted as a click at Impact or Partnerize.
  *
- * A running sponsorship with `direct` (src/data/sponsorships.ts) forwards a
- * genuine on-site click on the sponsor straight away. Tokenless hits still get
- * the review page, which is what keeps crawlers out of the partner's network.
+ * A running sponsorship with `direct` (src/data/sponsorships.ts) is forwarded
+ * the way TapTap is (owner, 2026-12-18: "make sure it's on every click or
+ * redirect"): every hit but a self-declared crawler goes straight to the
+ * sponsor's affiliate link, and so does every Continue, so each click on the
+ * sponsor is counted in its network (Impact for Western Union). The click
+ * token only told a fast tap from a crawler, and a tap faster than the token
+ * fetch, most taps on a phone, used to land on the review page instead.
  */
 import type { TokenStatus } from "@/lib/click-token";
 import { activeSponsorship } from "@/data/sponsorships";
@@ -82,18 +86,19 @@ export function decideRedirect(input: {
   day?: string;
 }): { outcome: RedirectOutcome; genuineClick: boolean; gated: boolean; untracked: boolean } {
   const genuineClick = input.tokenStatus === "valid";
+  const directSponsor = !!activeSponsorship(input.provider, input.day)?.direct;
 
   if (input.continued) {
-    return { outcome: "redirect", genuineClick, gated: false, untracked: !genuineClick && !input.confirmed };
+    // A running direct sponsor's Continue always goes through its network
+    // link, unless a self-declared crawler followed it.
+    const untracked = directSponsor ? input.isBot && !genuineClick && !input.confirmed : !genuineClick && !input.confirmed;
+    return { outcome: "redirect", genuineClick, gated: false, untracked };
   }
 
-  if (!DIRECT_PROVIDERS.has(input.provider)) {
-    if (genuineClick && activeSponsorship(input.provider, input.day)?.direct) {
-      return { outcome: "redirect", genuineClick: true, gated: false, untracked: false };
-    }
+  if (!DIRECT_PROVIDERS.has(input.provider) && !directSponsor) {
     return { outcome: input.isBot && !genuineClick ? "not_forwarded" : "interstitial", genuineClick, gated: true, untracked: false };
   }
-  // TapTap: a proven on-site click forwards immediately; so does a tokenless
+  // TapTap and a running direct sponsor: a proven on-site click forwards immediately; so does a tokenless
   // hit that is not a self-identifying crawler (the people who arrive on a /go
   // URL that ChatGPT or Perplexity printed — a stateless GET cannot separate
   // them from scrapers running a real browser UA). genuineClick=false keeps the

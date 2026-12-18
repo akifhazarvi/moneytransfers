@@ -58,8 +58,28 @@ export interface Sponsorship {
   bar: boolean;
   /** Routes the sponsor asked to see reported on their own ("USD-INR"). */
   priorityRoutes: readonly string[];
-  /** While active, a click from our own pages (valid click token) skips the review page. */
+  /**
+   * While active, every hit on its /go link but a self-declared crawler, and
+   * every Continue, goes straight to its affiliate link (redirect-decision.ts):
+   * each click is counted in its network.
+   */
   direct: boolean;
+  /**
+   * The network's view pixel, `{ad}` standing for the creative id (the
+   * creative a placement is counted under). Fired once
+   * per placement per page view when half of it is on screen
+   * (SponsorImpression), only where no consent banner is asked and analytics
+   * is not switched off: the banner promises "nothing is used for ads".
+   */
+  impressionPixel?: string;
+  /** The creative id the cards and the bar are counted under (the text link). */
+  linkAd?: string;
+  /**
+   * A video creative, run by SponsorVideo at the end of every third content
+   * page a visitor in `countries` views. Poster and video are served from our
+   * own domain, resized (15 KB, 0.96 MB); the video loads only on play.
+   */
+  video?: { ad: string; src: string; poster: string; alt: string; headline: string };
   /** While active, the sponsor's own review/compare/alternatives pages carry its card, in place of TapTap's. */
   ownPages: boolean;
 }
@@ -79,6 +99,23 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
     priorityRoutes: ["USD-INR", "USD-MXN", "USD-GTQ", "USD-PHP"],
     direct: true,
     ownPages: true,
+    // Impact's snippet calls imp.pxf.io, which only redirects here, and
+    // EasyPrivacy blocks pxf.io images (uBlock's default lists): the program's
+    // own domain is not blocked. Its browser-sync hop (ojrq.net) is in
+    // EasyList, for this pixel and every Impact click alike; nothing on our
+    // side can or should route around that.
+    impressionPixel: "https://westernunionfinancial.sjv.io/i/8475418/{ad}/51756",
+    linkAd: "3869907",
+    video: {
+      ad: "4095564",
+      // Ours, transcoded 540x960 (0.96 MB) from Impact's 25 MB file: EasyList
+      // blocks impactradius-go.com, so the network's copy never plays behind
+      // an ad blocker.
+      src: "/sponsors/western-union-skip-the-extra-steps.mp4",
+      poster: "/sponsors/western-union-skip-the-extra-steps.webp",
+      alt: "Western Union video: Skip the extra steps.",
+      headline: "Skip the extra steps.",
+    },
   },
 ];
 

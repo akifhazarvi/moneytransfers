@@ -1,0 +1,101 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
+import Image from "next/image";
+import { X } from "lucide-react";
+import ProviderLink from "@/components/ProviderLink";
+import ConversionImpression from "@/components/ConversionImpression";
+import SponsorImpression from "@/components/SponsorImpression";
+import { getGoUrl } from "@/lib/affiliate";
+import { providerLogo } from "@/lib/provider-logo";
+import { cookieCountry } from "@/lib/consent";
+import { COUNTRY_SEND_CURRENCY, geoSponsorship, type Sponsorship } from "@/data/sponsorships";
+
+// Pages that already carry the sponsor's cards, money paths and legal pages.
+const EXCLUDED = /^(?:\/[a-z]{2})?(?:\/?$|\/(?:send-money|go|out|privacy|terms|cookies)(?:\/|$))/;
+const EVERY = 3; // the 1st, 4th, 7th… eligible page a visitor views
+const COUNT_KEY = "smc_svid_n";
+const OFF_KEY = "smc_svid";
+
+/**
+ * The sponsor's video creative (owner, 2026-12-18: "run this sometimes on
+ * different pages as a Western Union ad"): at the end of a content page, for
+ * visitors in the sponsor's countries, on every third eligible page they view.
+ * × hides it for the visit.
+ *
+ * Never inserted while its place is on screen, so it cannot move what the
+ * reader sees (CLS), and never beside another sponsor's card (one sponsor per
+ * page). The poster and video are ours and the video loads only on play. A
+ * click goes through /go with `ad=` set to the video's Impact creative, and
+ * its view is counted for us (ConversionImpression) and for the sponsor
+ * (SponsorImpression), each under that creative.
+ */
+export default function SponsorVideo() {
+  const pathname = usePathname();
+  const anchor = useRef<HTMLDivElement>(null);
+  const [shown, setShown] = useState<{ path: string; sponsorship: Sponsorship; country: string } | null>(null);
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      const country = cookieCountry(document.cookie);
+      const sponsorship = geoSponsorship(country);
+      if (!country || !sponsorship?.video || EXCLUDED.test(pathname)) return setShown(null);
+      let due = false;
+      try {
+        if (sessionStorage.getItem(OFF_KEY) === "0") return setShown(null);
+        const n = Number(sessionStorage.getItem(COUNT_KEY) || "0") + 1;
+        sessionStorage.setItem(COUNT_KEY, String(n));
+        due = n % EVERY === 1;
+      } catch { /* private mode: no rotation, no video */ }
+      const top = anchor.current?.getBoundingClientRect().top ?? 0;
+      const offscreen = top > window.innerHeight + 120;
+      const otherSponsor = [...document.querySelectorAll<HTMLElement>("aside[aria-label^='Sponsored: ']")]
+        .some((el) => el.getAttribute("data-sponsor") !== sponsorship.provider && el.getClientRects().length > 0 && getComputedStyle(el).visibility !== "hidden");
+      setShown(due && offscreen && !otherSponsor ? { path: pathname, sponsorship, country } : null);
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [pathname]);
+
+  const close = () => {
+    try { sessionStorage.setItem(OFF_KEY, "0"); } catch { /* private mode */ }
+    setShown(null);
+  };
+
+  const live = shown && shown.path === pathname ? shown : null;
+  const video = live?.sponsorship.video;
+  return (
+    <div ref={anchor} className="max-w-[1200px] mx-auto px-4 sm:px-6">
+      {live && video && (() => {
+        const { provider, name, brand } = live.sponsorship;
+        const from = COUNTRY_SEND_CURRENCY[live.country];
+        const source = `sponsor_${provider}:video:${live.country.toLowerCase()}`;
+        const href = getGoUrl(provider, { ...(from ? { sourceCurrency: from } : {}), clickref: source, ad: video.ad });
+        return (
+          <aside
+            className="sponsor-video sponsor-branded"
+            aria-label={`Sponsored: ${name}`}
+            data-sponsor={provider}
+            data-nosnippet
+            style={{ ["--sp-bg" as string]: brand.bg, ["--sp-fg" as string]: brand.fg, ["--sp-btn" as string]: brand.button, ["--sp-btn-fg" as string]: brand.buttonText }}
+          >
+            <ConversionImpression source={source} corridor="" provider={provider} placement="sponsor_video" />
+            <SponsorImpression sponsorship={live.sponsorship} ad={video.ad} />
+            <video className="sponsor-video-media" src={video.src} poster={video.poster} preload="none" playsInline controls width={540} height={960} aria-label={video.alt} />
+            <div className="sponsor-video-body">
+              <div className="sponsor-strip-head">
+                <span className="sponsor-logo-tile"><Image src={providerLogo(provider)} alt="" width={30} height={30} /></span>
+                <p className="sponsor-strip-name">{name}</p>
+                <span className="sponsor-chip">Sponsored</span>
+              </div>
+              <p className="sponsor-video-headline">{video.headline}</p>
+              <ProviderLink href={href} provider={provider} source={source} corridor="" className="conversion-button sponsor-button sponsor-video-button">{`Send with ${name}`}</ProviderLink>
+              <p className="sponsor-video-note">{`Paid placement by ${name}. Our comparisons stay ordered by what your recipient gets.`}</p>
+              <button type="button" className="sponsor-video-close" aria-label={`Hide the ${name} video`} onClick={close}><X size={16} aria-hidden="true" /></button>
+            </div>
+          </aside>
+        );
+      })()}
+    </div>
+  );
+}

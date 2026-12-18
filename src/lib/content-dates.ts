@@ -177,12 +177,12 @@ const PAGE_UPDATED = {
   "/methodology": "2026-12-14",              // "a rate without a fee": rate-only rows (NALA feed) shown, unranked
   "/how-we-review": "2026-12-18",            // 2026-12-18: Western Union's Q1 2027 sponsored card named (from sponsorships.ts); 2026-10-18: referral fees and sponsored placement; quotes shown but not ranked
   "/editorial-policy": "2026-10-29",         // quotes "collected", not "refreshed", every 6 hours
-  "/privacy-policy": "2026-12-13",           // 2026-12-13: key counts apply a daily limit, a deleted key stops working; 2026-12-07: Data API keys: what is kept, usage counts (120 days), key email; 2026-11-15: waitlist section; 2026-10-20: consent where required, Clarity, browser extension
+  "/privacy-policy": "2026-12-18",           // 2026-12-18: sponsored placements' view pixel (Impact); 2026-12-13: key counts apply a daily limit, a deleted key stops working; 2026-12-07: Data API keys: what is kept, usage counts (120 days), key email; 2026-11-15: waitlist section; 2026-10-20: consent where required, Clarity, browser extension
   "/developers": "2026-12-13",               // 2026-12-13: key required, emailed only, 100 a day per free key; 2026-12-07: free API keys (form, FAQ, access field); 2026-11-15 published: docs, live demo, planned pricing, waitlist
   "/terms": "2026-09-20",
   "/corrections": "2026-10-18",              // log brought up to date: September–October corrections
   "/disclaimer": "2026-10-17",               // what we are and are not; regulator check; data caveats as prose
-  "/cookies": "2026-10-20",                  // consent asked where required, GPC honoured, page-view tally; Clarity cookies listed; smc_ext_* storage
+  "/cookies": "2026-12-18",                  // 2026-12-18: sponsor view pixel (Impact); consent asked where required, GPC honoured, page-view tally; Clarity cookies listed; smc_ext_* storage
   "/guides/best-apps-to-send-money-from-us-2026": "2026-10-28",
   "/guides/best-day-to-send-money-abroad": "2026-10-28", // editorial dates (round-4 §2.1); its data range is printed beside it
   "/guides/fx-cost-vs-purchasing-power": "2026-10-28", // editorial dates (round-4 §2.1); its figures carry their own "as of" date

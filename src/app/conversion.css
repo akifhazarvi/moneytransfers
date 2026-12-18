@@ -178,7 +178,7 @@
 .conversion-hero--compare > p { margin-top: 10px; max-width: 42rem; }
 
 /* Sponsor placements: src/data/sponsorships.ts, SponsorCard, SponsorBar, SponsoredTag,
-   SponsorGeoSwap. Branded in the sponsor's own colours (--sp-* set from `brand`), always
+   SponsorGeoSwap, SponsorVideo. Branded in the sponsor's own colours (--sp-* set from `brand`), always
    labelled "Sponsored". Owner 2026-12-18: "more highlight everywhere". */
 .conversion-spotlight.sponsor-branded, .sponsor-branded { background: var(--sp-bg); color: var(--sp-fg); border-color: transparent; box-shadow: 0 10px 30px -12px rgba(0, 0, 0, .35); }
 .sponsor-branded .conversion-spotlight-title, .sponsor-branded .conversion-spotlight-payout strong { color: var(--sp-fg); }
@@ -225,6 +225,16 @@ html[data-geo="CA"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="CA"]
 .sponsor-bar-button { margin-left: auto; display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
 .sponsor-bar-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; color: var(--sp-fg); flex-shrink: 0; }
 .sponsor-bar-close:hover { background: rgba(0, 0, 0, .08); }
+/* SponsorVideo: the sponsor's video creative at the end of a content page (every third page). */
+.sponsor-video { position: relative; display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px; align-items: center; max-width: 640px; margin: 8px auto 24px; padding: 14px; border-radius: 22px; }
+.sponsor-video-media { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 14px; background: #000; object-fit: cover; }
+.sponsor-video-body { display: grid; gap: 10px; min-width: 0; padding-right: 28px; }
+.sponsor-video-headline { margin: 0; font-size: 22px; font-weight: 800; line-height: 1.15; letter-spacing: -.01em; }
+.sponsor-video-button { justify-self: start; }
+.sponsor-video-note { margin: 0; font-size: 11px; line-height: 1.5; color: color-mix(in srgb, var(--sp-fg) 74%, transparent); }
+.sponsor-video-close { position: absolute; top: 10px; right: 10px; display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; color: var(--sp-fg); }
+.sponsor-video-close:hover { background: rgba(0, 0, 0, .08); }
+@media (min-width: 640px) { .sponsor-video { grid-template-columns: 180px minmax(0, 1fr); gap: 22px; padding: 18px; } .sponsor-video-headline { font-size: 28px; } }
 @media (max-width: 640px) { .sponsor-bar-text { display: none; } }
 
 /* A route-less paid slot (SponsorGeoSwap): for the sponsor's countries TapTap's card is

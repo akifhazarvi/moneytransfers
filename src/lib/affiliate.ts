@@ -15,6 +15,22 @@ export interface AffiliateParams {
   source?: string;   // originating surface — stamped as utm_content
   page?: string;     // a path on the provider's own site to land on (/go?page=); see PROVIDER_SITES
   site?: string;     // which of the provider's sites that path is on (/go?site=), e.g. "help"; "" = its main site
+  ad?: string;       // a network creative id (/go?ad=), one the provider's NETWORK_ADS lists; credits the click to that ad
+}
+
+// Creatives a network serves for one program: a click names its ad (/go?ad=)
+// so the network reports each creative apart. Western Union on Impact
+// (2026-12-18): 3869907 = the text link every card and the bar use,
+// 4095564 = its "Skip the extra steps" video (SponsorVideo). An id not listed
+// keeps the default link.
+export const NETWORK_ADS: Record<string, { default: string; ads: ReadonlySet<string> }> = {
+  "western-union": { default: "3869907", ads: new Set(["3869907", "4095564"]) },
+};
+
+function networkLink(providerSlug: string, base: string, ad?: string): string {
+  const network = NETWORK_ADS[providerSlug];
+  if (!network || !ad || !network.ads.has(ad) || ad === network.default) return base;
+  return base.replace(`/${network.default}/`, `/${ad}/`);
 }
 
 // ── Links to a provider's own pages ─────────────────────────────────────────
@@ -618,7 +634,7 @@ const WU_PAGE_MISSING: Record<string, ReadonlySet<string>> = {
 
 function buildWesternUnionDeepLink(params: AffiliateParams): string {
   const tracked = appendClickref(
-    appendUtms(affiliateLinks["western-union"], params.clickId, {
+    appendUtms(networkLink("western-union", affiliateLinks["western-union"], params.ad), params.clickId, {
       corridor: params.corridor,
       amount: params.sourceAmount,
       source: params.source,
@@ -779,6 +795,7 @@ export function getGoUrl(providerSlug: string, params?: AffiliateParams): string
   if (params?.targetCurrency) searchParams.set("to", params.targetCurrency);
   if (params?.sourceAmount) searchParams.set("amount", String(params.sourceAmount));
   if (params?.clickref) searchParams.set("src", params.clickref);
+  if (params?.ad) searchParams.set("ad", params.ad);
   const qs = searchParams.toString();
   return qs ? `${base}?${qs}` : base;
 }

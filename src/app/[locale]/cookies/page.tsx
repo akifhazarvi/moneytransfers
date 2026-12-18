@@ -184,6 +184,9 @@ export default async function CookiePolicyPage({ params }: Props) {
                       </tbody>
                     </table>
                   </div>
+                  <p className="mt-3">
+                    A placement labelled &ldquo;Sponsored&rdquo; can load its sponsor&apos;s affiliate network&apos;s view pixel when it is on screen (Western Union: Impact, which may set its own cookies on its domains). It follows the analytics choice, and it is never loaded where we ask for consent.
+                  </p>
                 </div>
               </div>
             </div>

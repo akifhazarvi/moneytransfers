@@ -229,6 +229,15 @@ export default async function PrivacyPolicyPage({ params }: { params: Promise<{ 
                     referrals; the provider and affiliate network process requests under
                     their own privacy policies.
                   </li>
+                  <li>
+                    <strong className="text-[var(--color-on-surface)]">Sponsored placements:</strong>{" "}
+                    When a placement labelled &ldquo;Sponsored&rdquo; is on your screen, your
+                    browser may load its sponsor&apos;s affiliate network&apos;s view pixel
+                    (for Western Union, Impact), which counts the view and may set that
+                    network&apos;s own cookies. We load it only where we do not ask for
+                    cookie consent, and never when you have turned analytics off in Cookie
+                    settings or send a Global Privacy Control signal.
+                  </li>
                 </ul>
               </div>
             </div>

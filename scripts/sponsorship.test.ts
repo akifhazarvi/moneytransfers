@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { getAffiliateUrl, trackedProviderHref, untrackedProviderUrl } from "../src/lib/affiliate";
+import { getGoUrl, getAffiliateUrl, trackedProviderHref, untrackedProviderUrl } from "../src/lib/affiliate";
 import { decideRedirect, reviewPath } from "../src/lib/redirect-decision";
 import { activeSponsorship, routeSponsorship, routeTier } from "../src/data/sponsorships";
 
@@ -49,8 +49,8 @@ test("a cited Western Union page is tracked through /go and lands on that page",
   assert.equal(trackedProviderHref("https://www.westernunion.com/us/en/x.html?next=evil"), "/go/western-union?page=%2Fus%2Fen%2Fx.html&src=content_link");
 });
 
-test("a Continue nobody pressed forwards to the plain site, never through the network link", () => {
-  const base = { provider: "western-union", isBot: false, continued: true } as const;
+test("outside a sponsor's term, a Continue nobody pressed forwards to the plain site, never through the network link", () => {
+  const base = { provider: "western-union", isBot: false, continued: true, day: AFTER } as const;
   assert.deepEqual(decideRedirect({ ...base, tokenStatus: "absent" }), { outcome: "redirect", genuineClick: false, gated: false, untracked: true });
   assert.equal(decideRedirect({ ...base, tokenStatus: "absent", confirmed: true }).untracked, false);
   assert.equal(decideRedirect({ ...base, tokenStatus: "valid" }).untracked, false);
@@ -63,16 +63,28 @@ test("a Continue nobody pressed forwards to the plain site, never through the ne
   assert.ok(!reviewPath("western-union", "https://sendmoneycompare.com/go/western-union?from=USD&h=1&continue=1", "go").includes("h=1"));
 });
 
-test("during its term a sponsor's on-site click skips the review page; nothing else changes", () => {
-  const click = (provider: string, tokenStatus: "valid" | "absent", day: string, isBot = false) =>
-    decideRedirect({ provider, tokenStatus, isBot, day }).outcome;
-  assert.equal(click("western-union", "valid", IN_TERM), "redirect");
-  assert.equal(click("western-union", "valid", BEFORE), "interstitial");
-  assert.equal(click("western-union", "valid", AFTER), "interstitial");
-  // Tokenless hits keep the review page: that is what keeps crawlers out of Impact.
-  assert.equal(click("western-union", "absent", IN_TERM), "interstitial");
-  assert.equal(click("western-union", "absent", IN_TERM, true), "not_forwarded");
-  assert.equal(click("remitly", "valid", IN_TERM), "interstitial");
+test("during its term every hit on the sponsor but a declared crawler goes straight to its network link", () => {
+  const go = (provider: string, tokenStatus: "valid" | "absent" | "expired", day: string, isBot = false) =>
+    decideRedirect({ provider, tokenStatus, isBot, day });
+  // Owner, 2026-12-18: "make sure it's on every click or redirect". A tap
+  // faster than the token fetch (most phone taps) used to land on the review page.
+  for (const t of ["valid", "absent", "expired"] as const) {
+    assert.deepEqual(go("western-union", t, IN_TERM), { outcome: "redirect", genuineClick: t === "valid", gated: false, untracked: false });
+  }
+  assert.equal(go("western-union", "absent", IN_TERM, true).outcome, "not_forwarded");
+  assert.equal(go("western-union", "valid", IN_TERM, true).outcome, "redirect");
+  // Every Continue on its review page uses the network link too.
+  const cont = (tokenStatus: "valid" | "absent", isBot = false) =>
+    decideRedirect({ provider: "western-union", tokenStatus, isBot, continued: true, day: IN_TERM });
+  assert.equal(cont("absent").untracked, false);
+  assert.equal(cont("valid").untracked, false);
+  assert.equal(cont("absent", true).untracked, true);
+  // Outside the term, and for every other provider, nothing changes.
+  assert.equal(go("western-union", "valid", BEFORE).outcome, "interstitial");
+  assert.equal(go("western-union", "absent", AFTER).outcome, "interstitial");
+  assert.equal(go("remitly", "valid", IN_TERM).outcome, "interstitial");
+  assert.equal(go("remitly", "absent", IN_TERM).outcome, "interstitial");
+  assert.equal(go("taptap-send", "absent", IN_TERM).outcome, "redirect");
 });
 
 test("the card runs on USD routes during the term, with the four priority routes labelled", () => {
@@ -114,4 +126,15 @@ test("the bar and route-less cards follow the visitor's country, only during a t
   assert.equal(geoSponsorship("US", AFTER), undefined);
   assert.equal(sponsoredCountries(IN_TERM, true), "US CA");
   assert.equal(sponsoredCountries(AFTER, true), "");
+});
+
+test("a click names its Impact creative: the video counts under 4095564, everything else under the text link", () => {
+  assert.equal(getGoUrl("western-union", { sourceCurrency: "USD", clickref: "sponsor_western-union:video:us", ad: "4095564" }), "/go/western-union?from=USD&src=sponsor_western-union%3Avideo%3Aus&ad=4095564");
+  assert.ok(getAffiliateUrl("western-union", { sourceCurrency: "USD", ad: "4095564" }).startsWith("https://westernunionfinancial.sjv.io/c/8475418/4095564/51756?"));
+  assert.ok(getAffiliateUrl("western-union", { sourceCurrency: "USD" }).startsWith("https://westernunionfinancial.sjv.io/c/8475418/3869907/51756?"));
+  // An id Impact did not give us keeps the default link.
+  assert.ok(getAffiliateUrl("western-union", { ad: "999" }).startsWith("https://westernunionfinancial.sjv.io/c/8475418/3869907/51756"));
+  const wu = activeSponsorship("western-union", IN_TERM)!;
+  assert.equal(wu.impressionPixel?.replace("{ad}", wu.linkAd!), "https://westernunionfinancial.sjv.io/i/8475418/3869907/51756");
+  assert.ok(wu.video?.src.startsWith("/sponsors/"), "the video is served from our own domain");
 });

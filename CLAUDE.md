@@ -667,7 +667,20 @@ top-ranked card, a card beside each comparison, on home and in guides whose
 table prices a covered route, a `SponsoredTag` and accent on its own row, its
 own review, compare and /go review pages; for visitors in its `countries`, a
 `SponsorBar` under the header on every page and `SponsorGeoSwap` in route-less
-paid slots) and, with `direct`, token clicks skip this review page. A card
+paid slots; `SponsorVideo`, its Impact video ad, at the end of every third
+content page for those visitors) and, with `direct`, every hit on its /go link
+but a self-declared crawler, and every Continue, goes straight to its Impact
+link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
+redirect"; a tap faster than the click-token fetch, most phone taps, had
+stopped on this review page: 14 of 24 WU hits in the first 3 hours). Each
+click names its Impact creative (`/go?ad=`, `NETWORK_ADS` in affiliate.ts);
+each placement fires Impact's view pixel once on screen (`SponsorImpression`),
+from westernunionfinancial.sjv.io, not imp.pxf.io (EasyPrivacy blocks
+pxf.io), and only where no consent banner is asked and analytics is on. The
+video and its poster are served from /sponsors/ (EasyList blocks
+impactradius-go.com). Impact's own sync hop, ojrq.net, is in EasyList for
+clicks and views alike: an ad-blocker user's click reaches Impact only if
+they press Proceed on the blocker's warning; never route around it. A card
 runs only where the sponsor pays within `MAX_SPONSOR_GAP_PCT` (5%) of the top
 payout. Above-the-fold placements hold their space in the server HTML
 (`.sponsor-strip-slot`; the bar via THEME_INLINE's `html[data-geo]`), so

@@ -21,6 +21,7 @@ import WelcomeBackManager from "@/components/welcome-back/WelcomeBackManager";
 import LiveActivity from "@/components/live-activity/LiveActivity";
 import OfflineNotice from "@/components/pwa/OfflineNotice";
 import SponsorBar from "@/components/SponsorBar";
+import SponsorVideo from "@/components/SponsorVideo";
 import { sponsoredCountries } from "@/data/sponsorships";
 import SiteProviderCrossSell from "@/components/SiteProviderCrossSell";
 import { COVERAGE } from "@/lib/site-stats";
@@ -350,6 +351,7 @@ export default async function LocaleLayout({ children, params }: Props) {
           <main id="main-content" className="min-h-screen pb-10">
             <ErrorBoundary>{children}</ErrorBoundary>
             <SiteProviderCrossSell />
+            {sponsoredCountries() && <SponsorVideo />}
           </main>
           <div data-pwa-install-slot="article-end" className="min-h-px max-w-[1200px] mx-auto px-4 sm:px-6" />
           <Footer />

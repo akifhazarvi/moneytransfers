@@ -5,6 +5,7 @@ import Image from "next/image";
 import { X } from "lucide-react";
 import ProviderLink from "@/components/ProviderLink";
 import ConversionImpression from "@/components/ConversionImpression";
+import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
 import { providerLogo } from "@/lib/provider-logo";
 import { cookieCountry } from "@/lib/consent";
@@ -56,6 +57,7 @@ export default function SponsorBar() {
       style={{ ["--sp-bg" as string]: brand.bg, ["--sp-fg" as string]: brand.fg, ["--sp-btn" as string]: brand.button, ["--sp-btn-fg" as string]: brand.buttonText }}
     >
       <ConversionImpression source={source} corridor="" provider={provider} placement="sponsor" />
+      <SponsorImpression sponsorship={sponsorship} />
       <div className="sponsor-bar-inner">
         <span className="sponsor-bar-logo"><Image src={providerLogo(provider)} alt="" width={22} height={22} /></span>
         <p className="sponsor-bar-name">{name}</p>

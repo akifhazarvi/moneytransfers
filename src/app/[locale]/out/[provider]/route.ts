@@ -38,6 +38,7 @@ export async function GET(
   const src = searchParams.get("src") || undefined;
   const page = searchParams.get("page") || undefined; // provider page to land on (validated in affiliate.ts)
   const site = searchParams.get("site") || undefined; // which of the provider's sites that page is on (validated in affiliate.ts)
+  const ad = searchParams.get("ad") || undefined; // a network creative id (validated against NETWORK_ADS in affiliate.ts)
   const aiSrc = searchParams.get("ai_src") || undefined;
   const referer = request.headers.get("referer") || "";
   const userAgent = request.headers.get("user-agent") || "";
@@ -138,6 +139,7 @@ export async function GET(
     source,
     page,
     site,
+    ad,
   });
 
   const redirect = NextResponse.redirect(url, {
