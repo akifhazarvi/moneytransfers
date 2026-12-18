@@ -82,7 +82,7 @@ export default function ForexTicker() {
       data-forex-ticker=""
       role="region"
       aria-label="Exchange rate ticker"
-      className="fixed left-0 right-0 z-50 border-t border-[var(--color-ticker-border)]"
+      className="fixed left-0 right-0 z-50 overflow-hidden border-t border-[var(--color-ticker-border)]"
       style={{
         bottom: 0,
         /* 100px overshoot below viewport covers iOS address bar resize gap */

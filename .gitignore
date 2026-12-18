@@ -66,3 +66,6 @@ reports/**/browser/*.png
 /extension/build/
 /extension/*.zip
 .next-audit/
+
+# Isolated local visual-review builds
+.next-ui-check/

@@ -6,7 +6,6 @@ import LiveRatesBoard from "./LiveRatesBoard";
 import { KEPT_RATE_PAIR_SLUGS } from "@/lib/gone-rate-pairs";
 import TodayRates from "./TodayRates";
 import MajorPairsTable from "./MajorPairsTable";
-import LazyHistoricalRateWidget from "@/components/LazyHistoricalRateWidget";
 import LiveTimestamp from "@/components/LiveTimestamp";
 import SendVerdictHero, { type VerdictData } from "@/components/SendVerdictHero";
 import { fetchExchangeRates } from "@/lib/exchange-rates";
@@ -490,7 +489,7 @@ const webPageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Exchange Rates Today — Is Now a Good Time to Send?",
-  description: "Check whether today is a good time to send money abroad: today's mid-market rate vs the last 3 months, the best provider, and live trend charts for 60+ currencies.",
+  description: "Check whether today is a good time to send money abroad: today's mid-market rate vs the last 3 months, the best provider, and mid-market rates for 60+ currencies.",
   url: "https://sendmoneycompare.com/exchange-rates",
   // The page's content date (what the byline shows and the sitemap submits);
   // the rates' date belongs to the Dataset node below.
@@ -602,24 +601,10 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
             </div>
           </header>
 
-          {/* ── Merged: verdict + trend chart, side by side (stack on mobile) ── */}
+          {/* ── Send verdict ── */}
           {initialVerdict ? (
-            <div className="rounded-3xl border border-[var(--color-outline)] bg-[var(--color-surface)] shadow-[var(--shadow-md)] overflow-hidden grid grid-cols-1 lg:grid-cols-2">
-              {/* Left: the verdict (its own border removed so the wrapper owns it) */}
-              <div className="lg:border-r border-[var(--color-outline)]">
-                <SendVerdictHero initial={initialVerdict} corridors={HERO_CORRIDORS} embedded />
-              </div>
-              {/* Right: the trend chart */}
-              <div className="p-5 sm:p-6 border-t lg:border-t-0 border-[var(--color-outline)] flex flex-col">
-                {/* Not "12-month": the series covers what our rate history holds,
-                    which was 266 days on 2026-12-13. */}
-                <h2 id="trends-heading" className="text-sm font-semibold text-[var(--color-on-surface)] mb-3">
-                  Exchange rate trend
-                </h2>
-                <div className="flex-1">
-                  <LazyHistoricalRateWidget defaultCorridor="USD-INR" />
-                </div>
-              </div>
+            <div className="max-w-[760px]">
+              <SendVerdictHero initial={initialVerdict} corridors={HERO_CORRIDORS} />
             </div>
           ) : (
             <div className="rounded-2xl border border-[var(--color-outline)] p-6 text-center text-[var(--color-on-surface-variant)]">
@@ -724,7 +709,7 @@ export default async function ExchangeRatesPage({ params }: { params: Promise<{ 
                   markup is their profit and varies widely. Always compare a provider&apos;s rate against mid-market.
                 </p>
                 <p>
-                  <strong className="text-[var(--color-on-surface)]">How we calculate this.</strong> Headline rates and charts use a
+                  <strong className="text-[var(--color-on-surface)]">How we calculate this.</strong> Headline rates use a
                   daily mid-market history for 60+ currencies. The &ldquo;good time to send&rdquo; score compares today&apos;s best
                   provider rate against every day we&apos;ve tracked for that corridor. Today&apos;s rates are our XE
                   mid-market snapshot; the live board below then takes the median of{" "}{FEED_NAMES.length}{" "}independent

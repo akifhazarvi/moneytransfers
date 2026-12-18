@@ -172,7 +172,7 @@ export default function SwiftChecker({
         />
         <button
           type="submit"
-          className="rounded-full bg-[var(--color-primary)] px-5 py-2.5 text-sm font-medium text-white hover:opacity-90"
+          className="min-h-12 rounded-full bg-[var(--color-cta)] px-5 py-2.5 text-sm font-medium text-[var(--color-cta-text)] hover:bg-[var(--color-cta-hover)]"
         >
           Check code
         </button>

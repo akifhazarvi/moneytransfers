@@ -404,14 +404,14 @@ export default function CompareShowdown({
           )}
 
           {/* Two receive amounts side by side */}
-          <div className="grid grid-cols-2 gap-3 mt-4">
+          <div className="grid grid-cols-2 gap-x-3 mt-4">
             {([
               { p: provA, r: headline?.ra, win: headline?.winner?.slug === a, src: "showdown_card_a" },
               { p: provB, r: headline?.rb, win: headline?.winner?.slug === b, src: "showdown_card_b" },
             ] as const).map(({ p, r, win, src }) => (
               <div
                 key={p.slug}
-                className={`rounded-2xl border p-4 transition-colors ${
+                className={`row-span-4 grid grid-rows-subgrid rounded-2xl border p-3 sm:p-4 transition-colors ${
                   win ? "border-[var(--color-success)]/50 bg-[var(--color-success-surface)]/40" : "border-[var(--color-outline)] bg-[var(--color-surface-dim)]/40"
                 }`}
               >
@@ -441,7 +441,7 @@ export default function CompareShowdown({
                   )}
                 </div>
                 <p className="text-2xs text-[var(--color-on-surface-variant)] uppercase tracking-wide">Recipient gets</p>
-                <p className="text-h4 font-semibold text-[var(--color-on-surface)] tabular-nums leading-tight">
+                <p className="text-[clamp(1rem,4vw,1.375rem)] font-semibold text-[var(--color-on-surface)] tabular-nums leading-tight whitespace-nowrap">
                   {r != null ? `${toSym}${fmt(r)}` : quotesPending ? "…" : "—"}
                 </p>
                 <ProviderLink

@@ -65,7 +65,7 @@ export default function CryptoRailSectionView({
                   <p className="text-sm font-semibold text-[var(--color-on-surface)] flex items-center gap-2 flex-wrap">
                     {r.provider}
                     {btc && (
-                      <span className="text-2xs font-bold uppercase tracking-wide bg-[#f7931a]/15 text-[#b7791f] px-1.5 py-0.5 rounded">
+                      <span className="text-xs font-bold uppercase tracking-wide bg-[var(--color-warning-surface)] text-[var(--color-warning-dark)] px-1.5 py-0.5 rounded">
                         Bitcoin · Lightning
                       </span>
                     )}

@@ -94,7 +94,7 @@ export default function CorridorHero({
   const markupPct = Math.max(0, markup);
 
   return (
-    <section className="bg-[var(--color-surface-dim)]">
+    <section data-corridor-hero="" className="bg-[var(--color-surface-dim)]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 pt-4 sm:pt-6 pb-10 sm:pb-14">
         {/* Breadcrumb */}
         <nav className="flex items-center gap-2 text-xs text-[var(--color-on-surface-muted)] mb-4">

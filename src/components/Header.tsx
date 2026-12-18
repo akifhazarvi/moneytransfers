@@ -6,7 +6,6 @@ import { ChevronDown, Code2, Menu, Moon, Sun, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { useTheme } from "@/components/ThemeProvider";
 import InstallAppButton from "@/components/pwa/InstallAppButton";
-import ExtensionDetailsButton from "@/components/ExtensionDetailsButton";
 import styles from "./Header.module.css";
 
 const resources = [
@@ -102,7 +101,6 @@ export default function Header() {
             </div>
             <Link href="/wrapped/2026" aria-current={active("/wrapped") ? "page" : undefined} onClick={close} className={styles.wrapped}><span className={styles.wrappedDot} aria-hidden="true" />2026 Wrapped</Link>
             <Link href="/developers" aria-current={active("/developers") ? "page" : undefined} onClick={close}><Code2 size={16} aria-hidden="true" /> Developers</Link>
-            <ExtensionDetailsButton placement="header_details" className={styles.extensionLink} />
           </nav>
           <div className={styles.actions}>
             <InstallAppButton variant="header" />
@@ -124,9 +122,6 @@ export default function Header() {
               ))}
             </div>
             <div className={styles.mobileProducts}>
-              {/* Phones and tablets cannot install a browser extension; a narrow
-                  desktop window, which gets this menu too, can. */}
-              <ExtensionDetailsButton placement="mobile_details" className="pointer-coarse:hidden" />
               <InstallAppButton variant="menu" onClick={close} />
             </div>
           </nav>

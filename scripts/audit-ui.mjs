@@ -4,7 +4,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 // Read-only browser audit. Never follows affiliate links or sends analytics.
 const base = process.env.E2E_BASE_URL || "http://localhost:3213";
 const output = process.env.UI_AUDIT_OUTPUT || "reports/ui-2026-12-13/browser";
-const routes = ["/", "/send-money", "/send-money/usa-to-pakistan", "/companies", "/companies/taptap-send", "/companies/wise", "/compare", "/guides", "/guides/cheapest-way-to-send-money-internationally", "/guides/best-day-to-send-money-abroad", "/exchange-rates", "/currency-converter", "/business", "/business/compare", "/tools", "/banks", "/travel", "/research", "/news", "/developers", "/about", "/contact", "/iban", "/swift-codes"];
+const routes = process.env.UI_AUDIT_ROUTES?.split(",") || ["/", "/send-money", "/send-money/usa-to-pakistan", "/companies", "/companies/taptap-send", "/companies/wise", "/compare", "/guides", "/guides/cheapest-way-to-send-money-internationally", "/guides/best-day-to-send-money-abroad", "/exchange-rates", "/currency-converter", "/business", "/business/compare", "/tools", "/banks", "/travel", "/research", "/news", "/developers", "/about", "/contact", "/iban", "/swift-codes", "/methodology", "/exchange-rates/history", "/wrapped/2026", "/tools/fx-markup-checker", "/tools/us-remittance-tax", "/cash-out"];
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch();
 const context = await browser.newContext({ reducedMotion: "reduce", serviceWorkers: "block" });
@@ -21,6 +21,8 @@ try {
     const errors = [];
     page.on("pageerror", error => errors.push(error.message));
     const response = await page.goto(base + path, { waitUntil: "networkidle", timeout: 120000 });
+    // Local dev controls are not part of the shipped interface.
+    await page.addStyleTag({ content: "nextjs-portal { display: none !important; }" });
     const layouts = [];
     for (const width of [320, 390, 768, 1024, 1440]) {
       await page.setViewportSize({ width, height: 900 });
@@ -36,8 +38,8 @@ try {
           }).slice(0, 8).map(el => `${el.tagName}.${el.className}`),
         }));
         layouts.push({ width, theme, ...layout });
-        if ([390, 1440].includes(width) && ["/", "/send-money", "/guides", "/guides/cheapest-way-to-send-money-internationally", "/companies/taptap-send", "/business"].includes(path)) {
-          await page.screenshot({ path: `${output}/${path.replaceAll("/", "_") || "home"}-${width}-${theme}.png` });
+        if ([390, 1440].includes(width)) {
+          await page.screenshot({ fullPage: true, path: `${output}/${path.replaceAll("/", "_") || "home"}-${width}-${theme}.png` });
         }
       }
     }

@@ -123,7 +123,7 @@ export default async function BanksHubPage() {
                           <span className="text-[var(--color-on-surface-variant)]">
                             Largest loss vs cheapest provider:
                           </span>{" "}
-                          <span className="font-medium text-red-700">
+                          <span className="font-medium text-[var(--color-danger)]">
                             {getCurrencySymbol(stats.largestLossExample.receiveCurrency)}
                             {stats.largestLossExample.lossInReceiveCurrency.toLocaleString(
                               undefined,

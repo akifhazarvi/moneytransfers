@@ -303,7 +303,7 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
             <span className="w-1 h-1 rounded-full bg-[var(--color-outline)]" />
             <span>Ranked by amount received, not advertised fee</span>
             <span className="w-1 h-1 rounded-full bg-[var(--color-outline)]" />
-            <Link href="/methodology" className="text-[var(--color-primary)] hover:underline">How we calculate this</Link>
+            <Link href="/methodology" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">How we calculate this</Link>
           </div>
         </Container>
       </section>
@@ -381,14 +381,14 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
                         href="https://www.consumerfinance.gov/rules-policy/regulations/1005/31/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-[var(--color-primary)] hover:underline"
+                        className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                       >
                         CFPB Regulation E &sect;&nbsp;1005.31
                       </a>
                       ) &mdash; we compute it across{" "}
                       {atLeast(SITE_STATS.liveProviders)} providers at once, which
                       no disclosure rule requires anyone to do. Full detail in our{" "}
-                      <Link href="/methodology" className="text-[var(--color-primary)] hover:underline">
+                      <Link href="/methodology" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                         methodology
                       </Link>
                       .
@@ -461,7 +461,7 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
                   {measuredHeadToHeads().map((row) => (
                     <tr key={row.href} className="border-t border-[var(--color-outline)]">
                       <td className="px-4 py-2.5">
-                        <Link href={row.href} hub="/compare" className="text-[var(--color-primary)] hover:underline">{`${row.a} vs ${row.b}`}</Link>
+                        <Link href={row.href} hub="/compare" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">{`${row.a} vs ${row.b}`}</Link>
                       </td>
                       <td className="px-4 py-2.5 text-right tabular-nums">{`${row.priced} of ${COMPARISON_CORRIDORS.length}`}</td>
                       <td className="px-4 py-2.5">

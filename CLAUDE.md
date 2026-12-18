@@ -480,8 +480,12 @@ package against production.
 **The site offers it before the app on desktop Chromium** (owner decision
 2026-10-20; live in the Chrome Web Store since 2026-10-19). Every install
 surface asks `prefersExtension()` in `src/lib/browser-extension.ts`: the header
-pill and footer ("Add to Chrome"), the in-flow `<InstallSlot>` offer (same rules
-and shared snooze as the app's) and the /go review card. Phones, Safari, Firefox
+pill ("Add to Chrome"; the narrow-window menu's row below 640px), the in-flow
+`<InstallSlot>` offer (same rules and shared snooze as the app's) and the /go
+review card. One extension action per page (2026-12-18): the header's
+"Chrome extension" overview dialog and the footer's extension card are gone, and
+the footer's install link offers only the app, so it is absent where the
+extension is preferred (`ExtensionDetailsButton` is unused). Phones, Safari, Firefox
 and the installed app keep the app path. Extension 1.0.1+ answers the site
 (`externally_connectable`), so readers who have it are offered the app instead;
 e2e contexts answer yes by default (`hasExtension` fixture option,

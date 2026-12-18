@@ -65,7 +65,7 @@ export default function CryptoVsBankIndexSection() {
                         label
                       )}
                       {isBitcoinRail(r) && (
-                        <span className="ml-1.5 text-2xs font-bold uppercase tracking-wide bg-[#f7931a]/15 text-[#b7791f] px-1.5 py-0.5 rounded">BTC</span>
+                        <span className="ml-1.5 text-xs font-bold uppercase tracking-wide bg-[var(--color-warning-surface)] text-[var(--color-warning-dark)] px-1.5 py-0.5 rounded">BTC</span>
                       )}
                     </td>
                     <td className="px-4 py-3 text-[var(--color-on-surface-muted)] text-xs">

@@ -302,7 +302,7 @@ export default function SendVerdictHero({ initial, corridors, embedded = false }
               Send with {getProviderName(data.bestProviderSlug)}
             </a>
             <p className="text-center text-xs text-[var(--color-on-surface-variant)] mt-2.5">
-              <Link href={corridorSlug(from, to) ? `/send-money/${corridorSlug(from, to)}` : "/send-money"} className="text-[var(--color-primary)] hover:underline">Compare all providers</Link>
+              <Link href={corridorSlug(from, to) ? `/send-money/${corridorSlug(from, to)}` : "/send-money"} className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">Compare all providers</Link>
               {" · "}
               <span>Indicative — confirm the live quote before sending</span>
             </p>

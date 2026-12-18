@@ -242,13 +242,13 @@ html:not([data-sbar-off]) .sponsor-bar-slot[data-everywhere] { height: 48px; }
 .sponsor-bar-inner { max-width: 1200px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 10px; min-width: 0; }
 .sponsor-bar-logo { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--sp-btn); flex-shrink: 0; }
 .sponsor-bar-name { margin: 0; font-size: 14px; font-weight: 700; white-space: nowrap; }
-.sponsor-bar-chip { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 30px; border: 1.5px solid currentColor; white-space: nowrap; }
+.sponsor-bar-chip { font-size: 12px; font-weight: 700; padding: 2px 7px; border-radius: 30px; border: 1.5px solid currentColor; white-space: nowrap; }
 .sponsor-bar-id { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .sponsor-bar-offer-mobile { display: none; }
 .sponsor-bar-terms { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .sponsor-bar-text { margin: 0; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
-.sponsor-bar-button { margin-left: auto; display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
-.sponsor-bar-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; color: var(--sp-fg); flex-shrink: 0; }
+.sponsor-bar-button { margin-left: auto; display: inline-flex; align-items: center; height: 40px; padding: 0 14px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.sponsor-bar-close { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 999px; color: var(--sp-fg); flex-shrink: 0; }
 .sponsor-bar-close:hover { background: rgba(0, 0, 0, .08); }
 /* SponsorVideo: the sponsor's video creative at the end of a content page (every third page). */
 .sponsor-video { position: relative; display: grid; grid-template-columns: 132px minmax(0, 1fr); gap: 16px; align-items: center; max-width: 640px; margin: 8px auto 24px; padding: 14px; border-radius: 22px; }
@@ -264,10 +264,13 @@ html:not([data-sbar-off]) .sponsor-bar-slot[data-everywhere] { height: 48px; }
 @media (min-width: 640px) { .sponsor-video { grid-template-columns: 180px minmax(0, 1fr); gap: 22px; padding: 18px; } .sponsor-video-headline { font-size: 28px; } .sponsor-video .sponsor-strip-name { font-size: 18px; } }
 @media (max-width: 640px) {
   .sponsor-bar-text { display: none; }
-  .sponsor-bar-id.has-offer { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .sponsor-bar-inner { gap: 6px; }
+  .sponsor-bar-id { flex: 1; flex-direction: column; align-items: flex-start; gap: 0; }
+  .sponsor-bar-name { font-size: 12px; }
+  .sponsor-bar-chip { font-size: 11px; line-height: 1.3; padding: 0 6px; }
+  .sponsor-bar-button { padding: 0 10px; font-size: 12px; }
   .sponsor-bar-id.has-offer .sponsor-bar-name { display: none; }
-  .sponsor-bar-id.has-offer .sponsor-bar-chip { font-size: 9px; padding: 0 6px; }
-  .sponsor-bar-offer-mobile { display: block; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; color: inherit; text-decoration: none; }
+  .sponsor-bar-offer-mobile { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; color: inherit; text-decoration: none; }
 }
 
 /* A route-less paid slot (SponsorGeoSwap): for the sponsor's countries TapTap's card is

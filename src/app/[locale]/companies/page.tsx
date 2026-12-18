@@ -114,8 +114,8 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
         <span className="text-[var(--color-on-surface)]">Companies</span>
       </nav>
 
-      <h1 className="text-h3 md:text-4xl font-normal text-[var(--color-on-surface)] mb-2">{t("heading")}</h1>
-      <p className="text-sm text-[var(--color-on-surface-variant)] mb-3 max-w-[60ch]">
+      <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[var(--color-on-surface)] mb-2">{t("heading")}</h1>
+      <p className="text-base leading-relaxed text-[var(--color-on-surface-variant)] mb-3 max-w-[60ch]">
         {t("subheading")}
       </p>
       {/* Round-3 QA item 7: a named editor and the hub's content date (its
@@ -130,7 +130,7 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
         </div>
       )}
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
         {sorted.map((provider) => (
           <Card key={provider.slug} href={`/companies/${provider.slug}`} hub="/companies" className={featured?.provider === provider.slug ? "group sponsor-listing" : "group"}>
             <div className="flex items-center gap-3 mb-4">

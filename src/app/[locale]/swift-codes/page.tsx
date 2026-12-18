@@ -198,7 +198,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
                 <p className="text-h3 font-mono text-[var(--color-on-surface)] tracking-widest">
                   <span className="text-[var(--color-primary)]">AAAA</span>
                   <span className="text-[var(--color-success)]">BB</span>
-                  <span className="text-[var(--color-warning)]">CC</span>
+                  <span className="text-[var(--color-warning-dark)]">CC</span>
                   <span className="text-[var(--color-on-surface-variant)]">123</span>
                 </p>
               </div>
@@ -206,7 +206,7 @@ export default async function SwiftCodesPage({ params }: { params: Promise<{ loc
                 {[
                   { code: "AAAA", label: "Bank code", desc: "4 letters identifying the bank", color: "var(--color-primary)" },
                   { code: "BB", label: "Country code", desc: "2-letter ISO country code", color: "var(--color-success)" },
-                  { code: "CC", label: "Location code", desc: "2 characters for the city", color: "var(--color-warning)" },
+                  { code: "CC", label: "Location code", desc: "2 characters for the city", color: "var(--color-warning-dark)" },
                   { code: "123", label: "Branch code", desc: "3 letters or digits for the branch (optional; XXX is the head office)", color: "var(--color-on-surface-variant)" },
                 ].map((part) => (
                   <div key={part.code} className="flex items-start gap-3 p-3 bg-[var(--color-surface-dim)] rounded-lg">

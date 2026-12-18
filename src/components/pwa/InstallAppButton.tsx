@@ -85,7 +85,8 @@ export default function InstallAppButton({ variant, onClick }: { variant: "heade
     );
   }
 
-  if (!available) return null;
+  // Keep the extension offer in the header; the footer only offers the app.
+  if (!available || (variant === "footer" && ext)) return null;
   if (variant === "footer") return (
     <button type="button" onClick={handle} data-pwa-install-button="footer"
       className="pwa-hide-standalone inline-flex min-h-11 items-center text-sm text-white/80 underline underline-offset-4 hover:text-white">

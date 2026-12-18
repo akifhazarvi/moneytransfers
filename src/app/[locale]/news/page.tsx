@@ -56,7 +56,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
       <Container className="py-8">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-h3 md:text-4xl font-normal text-[var(--color-on-surface)] mb-2">
+          <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-[var(--color-on-surface)] mb-2">
             {t("heading")}
           </h1>
           <p className="text-sm text-[var(--color-on-surface-variant)] max-w-2xl">
@@ -67,31 +67,6 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
           <div className="mt-3">
             <PageByline authorSlug={EDITORIAL_AUTHOR_SLUG} updated={pageUpdated("/news")} cadence={null} sourcesHref="/editorial-policy" sourcesLabel="Editorial policy" />
           </div>
-        </div>
-
-        <div className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed space-y-3 max-w-3xl mb-8">
-          <p>
-            The international money transfer industry is evolving rapidly — new regulations, provider launches, and technology shifts can directly affect how much you pay to send money abroad. We track the developments that matter most to consumers and businesses making cross-border payments.
-          </p>
-          <p>
-            From central bank policy changes that move exchange rates, to new instant payment mandates that speed up delivery times, to provider-specific updates on fees and coverage — our news coverage focuses on the practical impact for people who send money internationally.
-          </p>
-          {/* Section policy — round-4 brief worksheet 04 ("what is published, sources"). */}
-          <p>
-            <strong className="text-[var(--color-on-surface)]">What we publish and where it comes from.</strong> An item runs
-            when something changes what sending money abroad costs, how long it takes or which rules apply: a law or
-            regulation, a central bank decision, a change to a payment system, or a provider changing its fees, limits or
-            coverage. Each item links the primary source, meaning the regulator&rsquo;s notice, the central bank&rsquo;s statement
-            or the company&rsquo;s own announcement, and where our quote data shows the effect, it says what the data shows. We
-            do not publish paid or sponsored news.
-          </p>
-          <p>
-            When the facts behind an item change, the item gets an update note; an item we can no longer stand behind is
-            withdrawn rather than left up. Corrections are listed on our{" "}
-            <Link href="/corrections" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">corrections page</Link>, and the
-            standards are in our{" "}
-            <Link href="/editorial-policy" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">editorial policy</Link>.
-          </p>
         </div>
 
         {/* Featured article */}
@@ -174,6 +149,32 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
           ))}
         </div>
 
+        <section aria-labelledby="news-coverage" className="mt-12 text-sm text-[var(--color-on-surface-variant)] leading-relaxed space-y-3 max-w-3xl">
+          <h2 id="news-coverage" className="text-xl font-semibold text-[var(--color-on-surface)]">How we cover money transfer news</h2>
+          <p>
+            The international money transfer industry is evolving rapidly — new regulations, provider launches, and technology shifts can directly affect how much you pay to send money abroad. We track the developments that matter most to consumers and businesses making cross-border payments.
+          </p>
+          <p>
+            From central bank policy changes that move exchange rates, to new instant payment mandates that speed up delivery times, to provider-specific updates on fees and coverage — our news coverage focuses on the practical impact for people who send money internationally.
+          </p>
+          {/* Section policy — round-4 brief worksheet 04 ("what is published, sources"). */}
+          <p>
+            <strong className="text-[var(--color-on-surface)]">What we publish and where it comes from.</strong> An item runs
+            when something changes what sending money abroad costs, how long it takes or which rules apply: a law or
+            regulation, a central bank decision, a change to a payment system, or a provider changing its fees, limits or
+            coverage. Each item links the primary source, meaning the regulator&rsquo;s notice, the central bank&rsquo;s statement
+            or the company&rsquo;s own announcement, and where our quote data shows the effect, it says what the data shows. We
+            do not publish paid or sponsored news.
+          </p>
+          <p>
+            When the facts behind an item change, the item gets an update note; an item we can no longer stand behind is
+            withdrawn rather than left up. Corrections are listed on our{" "}
+            <Link href="/corrections" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">corrections page</Link>, and the
+            standards are in our{" "}
+            <Link href="/editorial-policy" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">editorial policy</Link>.
+          </p>
+        </section>
+
         {/* Guides link */}
         <div className="mt-12 pt-8 border-t border-[var(--color-outline)]">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
@@ -187,7 +188,7 @@ export default async function NewsPage({ params }: { params: Promise<{ locale: s
             </div>
             <Link
               href="/guides"
-              className="inline-flex items-center gap-2 h-10 px-6 text-2sm font-medium text-[var(--color-primary)] border border-[var(--color-primary)] rounded-full hover:bg-[var(--color-primary-surface)] transition-colors shrink-0"
+              className="inline-flex items-center gap-2 min-h-12 px-6 text-2sm font-medium text-[var(--color-primary)] border border-[var(--color-primary)] rounded-full hover:bg-[var(--color-primary-surface)] transition-colors shrink-0"
             >
               {t("browseGuides")}{" "}→
             </Link>

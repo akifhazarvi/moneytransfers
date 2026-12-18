@@ -1,4 +1,3 @@
-import ExtensionDetailsButton from "@/components/ExtensionDetailsButton";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
 import Link from "next/link";
 import Container from "@/components/Container";
@@ -140,23 +139,16 @@ export default function Footer() {
     // data-site-footer: what docked widgets watch to step aside (live activity).
     <footer data-site-footer="" className="text-white bg-[var(--color-footer)]">
       <Container className="py-14 sm:py-20">
-        {/* One column per card shown: phones and tablets cannot install the
-            extension, so its card is hidden there by CSS (no shift after
-            hydration) and the Data API card takes the row. */}
-        <div className="mb-12 grid gap-4 md:grid-flow-col md:auto-cols-fr">
-          <div className="rounded-2xl border border-white/15 bg-white/5 p-6 sm:p-8 pointer-coarse:hidden">
-            <p className="text-xs font-semibold uppercase tracking-widest text-white/65">Browser extension</p>
-            <p className="mt-3 text-2xl font-semibold">Compare before you send.</p>
-            <p className="mt-3 text-sm leading-relaxed text-white/75">Keep comparisons and rate alerts in your toolbar. Enable optional price checks on supported provider sites.</p>
-            <ExtensionDetailsButton placement="footer_details" className="mt-5 inline-flex min-h-11 items-center rounded-full bg-white px-5 text-sm font-semibold text-[#14171C] hover:bg-white/90">Explore the Chrome extension →</ExtensionDetailsButton>
+        {isLinkEligible("/developers") && (
+          <div className="mb-10 flex flex-col items-start gap-6 rounded-2xl border border-white/15 p-6 sm:p-8 md:flex-row md:items-center md:justify-between">
+            <div className="max-w-[60ch]">
+              <p className="text-xs font-semibold uppercase tracking-widest text-white/65">For developers</p>
+              <p className="mt-2 text-2xl font-semibold">Build with transfer data.</p>
+              <p className="mt-2 text-sm leading-relaxed text-white/75">Explore money transfer quotes, rate history and research datasets. Free with an API key sent to your inbox.</p>
+            </div>
+            <Link href="/developers" className="inline-flex min-h-12 shrink-0 items-center rounded-full border border-white/30 px-5 text-sm font-semibold hover:bg-white/10">Explore the Data API →</Link>
           </div>
-          {isLinkEligible("/developers") && <div className="rounded-2xl border border-white/15 p-6 sm:p-8">
-            <p className="text-xs font-semibold uppercase tracking-widest text-white/65">For developers</p>
-            <p className="mt-3 text-2xl font-semibold">Build with transfer data.</p>
-            <p className="mt-3 text-sm leading-relaxed text-white/75">Explore money transfer quotes, rate history and research datasets. Free with an API key sent to your inbox.</p>
-            <Link href="/developers" className="mt-5 inline-flex min-h-11 items-center rounded-full border border-white/30 px-5 text-sm font-semibold hover:bg-white/10">Explore the Data API →</Link>
-          </div>}
-        </div>
+        )}
         <div className="mb-6"><CookieSettingsButton className="min-h-11 text-sm text-white/80 hover:text-white" /></div>
         {/* ── Layer 1 — 4 lean columns ─────────────────────────────────── */}
         {/* Every link is a row of one shared grid (subgrid), so a label that

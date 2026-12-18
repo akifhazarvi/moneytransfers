@@ -34,15 +34,13 @@
   /* Below the header, over the page: dims it and takes the taps that would reach it. */
   .backdrop { display: block; position: absolute; top: 100%; left: 0; right: 0; height: 100dvh; background: rgb(0 0 0 / .4); }
 }
-/* Touch-first devices cannot install the browser extension (CLAUDE.md: phones,
-   Safari, Firefox and the installed app keep the app path), so the menu's
-   extension row is `pointer-coarse:hidden` and the desktop nav's link (a large
-   tablet gets that nav) is hidden here: decided in CSS, nothing moves after
-   hydration. With no app offer to show either, the menu section goes too. */
+/* Hide an empty install section when this device has nothing to install. */
 @media (pointer: coarse) {
-  .desktop > .extensionLink { display: none; }
   .mobileProducts:not(:has(> [data-pwa-install-button])) { display: none; }
   html[data-app-mode="true"] .mobileProducts { display: none; }
 }
 @media (pointer: coarse) and (display-mode: standalone), (pointer: coarse) and (display-mode: minimal-ui) { .mobileProducts { display: none; } }
 @media (max-width: 639px) { .inner { padding: 0 16px; } .bar { gap: 8px; } .mobile { padding: 12px 16px 20px; } }
+
+/* The header already shows the install action at these widths. */
+@media (min-width: 640px) { .mobileProducts { display: none; } }

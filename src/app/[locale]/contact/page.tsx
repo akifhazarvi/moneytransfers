@@ -81,7 +81,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
               {/* Round-2 SEO brief §2.5: no registered legal entity, so name the operator. */}
               <p className="text-sm text-[var(--color-on-surface-variant)] leading-relaxed mb-3">
                 Operated by{" "}
-                <Link href="/about/ahsan-mukhtar" className="text-[var(--color-primary)] hover:underline">Ahsan Mukhtar</Link>,
+                <Link href="/about/ahsan-mukhtar" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">Ahsan Mukhtar</Link>,
                 Founder &amp; CEO. SendMoneyCompare is not a registered company.
               </p>
               <address className="not-italic text-sm text-[var(--color-on-surface-variant)] leading-relaxed">
@@ -93,12 +93,12 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                 href="https://www.google.com/maps/search/?api=1&query=370+W+12th+Ave+Denver+CO+80204"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block mt-2 text-sm text-[var(--color-primary)] hover:underline"
+                className="inline-block mt-2 text-sm text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
               >
                 View address on Google Maps
               </a>
               <p className="mt-3 text-sm text-[var(--color-on-surface-variant)]">
-                <a href="tel:+447393367304" className="text-[var(--color-primary)] hover:underline">
+                <a href="tel:+447393367304" className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2">
                   +44 7393 367304
                 </a>
               </p>
@@ -131,7 +131,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                   can find contact details on each{" "}
                   <Link
                     href="/companies"
-                    className="text-[var(--color-primary)] hover:underline"
+                    className="text-[var(--color-primary)] underline underline-offset-2 hover:decoration-2"
                   >
                     provider&apos;s review page
                   </Link>

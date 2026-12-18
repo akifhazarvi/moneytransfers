@@ -60,9 +60,9 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
   return (
     <div className="mt-6 rounded-2xl overflow-hidden border border-[var(--color-outline)] bg-[var(--color-surface)]">
       {/* Header — savings hook */}
-      <div className="px-5 sm:px-6 py-4 bg-[var(--color-primary)] flex items-center justify-between gap-4 flex-wrap">
+      <div className="px-5 sm:px-6 py-4 bg-[var(--color-ticker-bg)] flex items-center justify-between gap-4 flex-wrap">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-widest text-white/60 mb-0.5">
+          <p className="text-xs font-semibold uppercase tracking-widest text-white/80 mb-0.5">
             Live rates · {from} → {to}
           </p>
           {savings > 0 ? (
@@ -82,7 +82,7 @@ export default function ConverterProviderQuotes({ from, to, amount }: Props) {
         <a
           href={seeAllHref}
           onClick={() => trackConverterCTAClicked(corridor, amount)}
-          className="shrink-0 inline-flex items-center gap-1.5 h-9 px-4 bg-white/15 hover:bg-white/25 text-white text-2sm font-semibold rounded-full transition-colors border border-white/20"
+          className="shrink-0 inline-flex items-center gap-1.5 min-h-11 px-4 bg-white/15 hover:bg-white/25 text-white text-2sm font-semibold rounded-full transition-colors border border-white/20"
         >
           All {COVERAGE.providers}
           <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

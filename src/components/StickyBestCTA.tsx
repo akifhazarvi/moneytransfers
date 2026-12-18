@@ -51,11 +51,14 @@ export default function StickyBestCTA({
       return;
     }
 
+    const hero = document.querySelector("[data-corridor-hero]");
     const handler = () => {
-      // Show after user scrolls 500px past the hero
-      setScrolledPast(window.scrollY > 500);
+      // A phone hero can be taller than a screen. Wait until its original
+      // provider action has left view before offering the floating duplicate.
+      setScrolledPast(hero ? hero.getBoundingClientRect().bottom <= 64 : window.scrollY > 500);
     };
     window.addEventListener("scroll", handler, { passive: true });
+    window.addEventListener("resize", handler);
     handler();
     // The site footer, not the <footer> inside an inline quotes block.
     const footer = document.querySelector("footer[data-site-footer]");
@@ -65,6 +68,7 @@ export default function StickyBestCTA({
     if (footer && io) io.observe(footer);
     return () => {
       window.removeEventListener("scroll", handler);
+      window.removeEventListener("resize", handler);
       io?.disconnect();
     };
   }, []);
