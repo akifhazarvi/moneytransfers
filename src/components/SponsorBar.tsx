@@ -85,8 +85,11 @@ export default function SponsorBar() {
         <span className="sponsor-bar-logo"><Image src={providerLogo(provider)} alt="" width={22} height={22} /></span>
         <div className={offer ? "sponsor-bar-id has-offer" : "sponsor-bar-id"}>
           <p className="sponsor-bar-name">{name}</p>
-          <span className="sponsor-bar-chip">Sponsored</span>
-          {offer && <ProviderLink href={termsHref} provider={provider} source={`${source}:terms`} corridor="" className="sponsor-bar-offer-mobile" ariaLabel={`${name}: ${offer.short}. ${offer.conditions}`}>{`${offer.short}*`}</ProviderLink>}
+          <span className="sponsor-bar-tags">
+            <span className="sponsor-bar-chip">Sponsored</span>
+            {offer?.audience && <span className="sponsor-bar-audience">{offer.audience}</span>}
+          </span>
+          {offer && <ProviderLink href={termsHref} provider={provider} source={`${source}:terms`} corridor="" className="sponsor-bar-offer-mobile" ariaLabel={`${name}: ${offer.audience ? `${offer.audience}: ` : ""}${offer.short}. ${offer.conditions}`}>{`${offer.short}*`}</ProviderLink>}
         </div>
         {offer ? (
           <p className="sponsor-bar-text" title={offer.conditions}>

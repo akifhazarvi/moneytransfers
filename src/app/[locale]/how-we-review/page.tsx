@@ -35,6 +35,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+type Sponsorship = (typeof SPONSORSHIPS)[number];
+
+const PLACE: Record<string, string> = { US: "the US", CA: "Canada" };
+const places = (codes: readonly string[]) => codes.map((c) => PLACE[c] ?? c).join(" and ");
+
+/** What a running sponsorship pays for, said from its config (src/data/sponsorships.ts). */
+function sponsorSentence(sp: Sponsorship): string {
+  const everywhere = new Set<string>(sp.everywhere ?? []);
+  const placements: [string, string][] = [
+    ["bar", "in a bar under the menu"],
+    ["card", "in the sponsored card on pages that compare no route"],
+    ["video", `in a video from ${sp.name} at the end of some pages`],
+  ];
+  const list = (xs: string[]) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs[xs.length - 1]}`);
+  const forAll = list(placements.filter(([k]) => everywhere.has(k)).map(([, t]) => t));
+  const forCountries = list(placements.filter(([k]) => !everywhere.has(k)).map(([, t]) => t));
+  const featured = sp.featured
+    ? ` for every reader in every country a featured block on our home page, at the top of our company reviews and on its own review, with ${sp.name}'s own quotes from the comparison for ${sp.featured.amount.toLocaleString("en-US")} ${sp.priorityRoutes[0]?.split("-")[0] ?? ""} sent on the routes it named (${priorityRoutesText(sp)}),`
+    : "";
+  const where = [forAll && ` ${featured ? "and " : ""}for every reader ${forAll}`, forCountries && ` for readers in ${places(sp.countries)}, ${forCountries}`].filter(Boolean).join(", and");
+  const o = sp.offer;
+  const offer = !o
+    ? ""
+    : everywhere.has("offer") && o.elsewhere
+      ? ` The placements also quote ${sp.name}'s own offer for senders in ${places(o.countries)} ("${o.text}") with its conditions and a link to its terms: on routes from ${o.senders.join(" and ")}, and for every reader on placements that price no route, where readers outside ${places(o.countries)} see it named as an offer for senders there. The comparison still prices ${sp.name}'s standard fee.`
+      : ` For readers sending from ${o.senders.join(" and ")}, the placements also quote ${sp.name}'s own offer ("${o.text}") with its conditions and a link to its terms; the comparison still prices ${sp.name}'s standard fee.`;
+  return `${sp.name} pays for placements labelled "Sponsored" from ${termDay(sp.start)} to ${termDay(sp.end)}, on our pages for routes from ${sp.senders.join(" and ")} and on its own review and comparison pages (a card beside the comparison, a card under the top-ranked provider, and a "Sponsored" tag on its own row),${featured}${where}. The same rules apply: each card shows ${sp.name}'s own quote from the comparison on that page, none is a row in the comparison, and ${sp.name}'s rows stay where their payout puts them. Where ${sp.name} pays more than ${MAX_SPONSOR_GAP_PCT}% less than the top provider on a route, its card does not run there. Where its card runs it is the only sponsor: its card takes the place of TapTap Send's, and TapTap Send keeps its card ${everywhere.has("card") ? "on routes from other currencies" : "everywhere else"}. While the placements run, a click on ${sp.name} goes straight to its site through its affiliate network, without the page that offers TapTap Send, and where we do not ask for cookie consent the network also counts each view of a sponsored placement.${offer}`;
+}
+
 export default async function HowWeReviewPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
@@ -214,7 +243,7 @@ export default async function HowWeReviewPage({ params }: Props) {
                     drops it after, without an edit here. */}
                 {SPONSORSHIPS.filter((sp) => sp.end >= sponsorshipDay()).map((sp) => (
                   <p key={sp.provider}>
-                    {`${sp.name} pays for placements labelled "Sponsored" from ${termDay(sp.start)} to ${termDay(sp.end)}, on our pages for routes from ${sp.senders.join(" and ")} and on its own review and comparison pages (a card beside the comparison, a card under the top-ranked provider, and a "Sponsored" tag on its own row),${sp.featured ? ` for every reader in every country a featured block on our home page, at the top of our company reviews and on its own review, with ${sp.name}'s own quotes from the comparison for ${sp.featured.amount.toLocaleString("en-US")} ${sp.priorityRoutes[0]?.split("-")[0] ?? ""} sent on the routes it named (${priorityRoutesText(sp)}),` : ""}${sp.everywhere?.length ? ` for every reader, ${[sp.everywhere.includes("bar") && "in a bar under the menu", sp.everywhere.includes("video") && `in a video from ${sp.name} at the end of some pages`].filter(Boolean).join(" and ")},` : ""} and, for readers in ${sp.countries.join(" and ")},${sp.everywhere?.includes("bar") ? "" : " in a bar under the menu,"} in the sponsored card on pages that compare no route${sp.everywhere?.includes("video") ? "" : `, and in a video from ${sp.name} at the end of some pages`}. The same rules apply: each card shows ${sp.name}'s own quote from the comparison on that page, none is a row in the comparison, and ${sp.name}'s rows stay where their payout puts them. Where ${sp.name} pays more than ${MAX_SPONSOR_GAP_PCT}% less than the top provider on a route, its card does not run there. On those pages it is the only sponsor: its card takes the place of TapTap Send's, and TapTap Send keeps its card everywhere else. While the placements run, a click on ${sp.name} goes straight to its site through its affiliate network, without the page that offers TapTap Send, and where we do not ask for cookie consent the network also counts each view of a sponsored placement.${sp.offer ? ` For readers sending from ${sp.offer.senders.join(" and ")}, the placements also quote ${sp.name}'s own offer ("${sp.offer.text}") with its conditions and a link to its terms; the comparison still prices ${sp.name}'s standard fee.` : ""}`}
+                    {sponsorSentence(sp)}
                   </p>
                 ))}
               </div>

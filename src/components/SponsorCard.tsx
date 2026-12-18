@@ -12,7 +12,8 @@ import SponsorImpression from "@/components/SponsorImpression";
 import { getGoUrl } from "@/lib/affiliate";
 import { cookieCountry } from "@/lib/consent";
 import { providerLogo } from "@/lib/provider-logo";
-import { routeTier, type Sponsorship, sponsorOffer } from "@/data/sponsorships";
+import { COUNTRY_SEND_CURRENCY, routeTier, type Sponsorship, sponsorOffer } from "@/data/sponsorships";
+import { COUNTRY_TO_CURRENCY } from "@/data/geo-corridors";
 import appRatings from "@/data/scraped/app-store-ratings.json";
 import trustpilotRatings from "@/data/scraped/trustpilot-ratings.json";
 
@@ -92,9 +93,14 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
   // The sponsor's own offer where it covers this transfer (sponsorships.ts
   // `offer`): printed as its claim, with its conditions and terms, and the
   // card is then counted under the offer's creative at the network.
-  const offer = sponsorOffer(sponsorship, route?.from, route ? null : cookieCountry(document.cookie), quote && !quote.feeUnknown ? quote.fee : undefined);
+  const country = route ? null : cookieCountry(document.cookie);
+  const offer = sponsorOffer(sponsorship, route?.from, country, quote && !quote.feeUnknown ? quote.fee : undefined);
   const ad = offer?.ad;
-  const href = getGoUrl(provider, route ? { sourceCurrency: route.from, targetCurrency: route.to, sourceAmount: route.amount, clickref: source, ad } : { clickref: source, ad });
+  // With no route, the visitor's own sending currency picks the sponsor's
+  // site for their country, as in SponsorBar (Western Union: US, Canada, UK,
+  // Australia; anywhere else its root, which forwards to the reader's own).
+  const from = country ? COUNTRY_SEND_CURRENCY[country] ?? COUNTRY_TO_CURRENCY[country] : undefined;
+  const href = getGoUrl(provider, route ? { sourceCurrency: route.from, targetCurrency: route.to, sourceAmount: route.amount, clickref: source, ad } : { ...(from ? { sourceCurrency: from } : {}), clickref: source, ad });
   const offerLine = offer && <p className="sponsor-offer"><strong>{`${offer.text}*`}</strong></p>;
   const offerTerms = offer && (
     <p className="sponsor-offer-terms">

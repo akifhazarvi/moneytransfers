@@ -245,6 +245,11 @@ html:not([data-sbar-off]) .sponsor-bar-slot[data-everywhere] { height: 48px; }
 .sponsor-bar-chip { font-size: 12px; font-weight: 700; padding: 2px 7px; border-radius: 30px; border: 1.5px solid currentColor; white-space: nowrap; }
 .sponsor-bar-id { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .sponsor-bar-offer-mobile { display: none; }
+.sponsor-bar-tags { display: inline-flex; align-items: center; gap: 6px; min-width: 0; max-width: 100%; }
+.sponsor-bar-tags .sponsor-bar-chip { flex-shrink: 0; }
+/* Who an offer is for (sponsorships.ts `elsewhere.audience`): beside the chip on phones,
+   so the offer line under it stays as short as the US one. */
+.sponsor-bar-audience { display: none; }
 .sponsor-bar-terms { color: inherit; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
 .sponsor-bar-text { margin: 0; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
 .sponsor-bar-button { margin-left: auto; display: inline-flex; align-items: center; height: 40px; padding: 0 14px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
@@ -271,12 +276,15 @@ html:not([data-sbar-off]) .sponsor-bar-slot[data-everywhere] { height: 48px; }
   .sponsor-bar-button { padding: 0 10px; font-size: 12px; }
   .sponsor-bar-id.has-offer .sponsor-bar-name { display: none; }
   .sponsor-bar-offer-mobile { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; font-size: 12px; font-weight: 700; line-height: 1.2; white-space: nowrap; color: inherit; text-decoration: none; }
+  .sponsor-bar-audience { display: inline; min-width: 0; font-size: 11px; font-weight: 700; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 }
 
-/* A route-less paid slot (SponsorGeoSwap): for the sponsor's countries TapTap's card is
-   kept invisible from the first frame, holding its space, until the sponsor's card mounts. */
+/* A route-less paid slot (SponsorGeoSwap): for the sponsor's countries (or every visitor,
+   data-everywhere) TapTap's card is kept invisible from the first frame, holding its space,
+   until the sponsor's card mounts. */
 html[data-geo="US"] .sponsor-geo-swap[data-countries~="US"]:not(.is-swapped) > *,
 html[data-geo="CA"] .sponsor-geo-swap[data-countries~="CA"]:not(.is-swapped) > * { visibility: hidden; }
+.sponsor-geo-swap[data-everywhere]:not(.is-swapped) > * { visibility: hidden; }
 
 /* SponsorFeature: the featured unit (sponsorships.ts `featured`), for every visitor: home hero,
    the top of /companies, the sponsor's own review. The head is server-rendered; the body mounts

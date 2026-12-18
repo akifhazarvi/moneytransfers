@@ -92,6 +92,14 @@ export interface Sponsorship {
     countries: readonly string[];
     text: string;
     short: string;
+    /**
+     * The wording for a route-less placement shown to a reader outside
+     * `countries` (with `everywhere` "offer"): it names who the offer is for
+     * first, so a line cut short on a phone still says it.
+     */
+    elsewhere?: { text: string; short: string; audience: string };
+    /** Who the offer is for, set only on the `elsewhere` wording: the phone bar prints it beside the Sponsored chip. */
+    audience?: string;
     conditions: string;
     page: string;
     ad: string;
@@ -109,11 +117,12 @@ export interface Sponsorship {
   featured?: { amount: number };
   /**
    * Placements shown to every visitor in every country, not only to those in
-   * `countries`: the bar under the header, the video. The route-less card that
-   * replaces TapTap's on hubs (SponsorGeoSwap) still follows `countries`, and
-   * the offer still follows its own `offer.countries`.
+   * `countries`: the bar under the header, the video, the route-less card that
+   * replaces TapTap's on hubs and other providers' pages (SponsorGeoSwap), and
+   * the offer on route-less placements, where a reader outside
+   * `offer.countries` gets its `elsewhere` wording, which names who it is for.
    */
-  everywhere?: readonly ("bar" | "video")[];
+  everywhere?: readonly ("bar" | "video" | "card" | "offer")[];
 }
 
 export const SPONSORSHIPS: readonly Sponsorship[] = [
@@ -139,7 +148,8 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
     // Owner 2026-12-18, the evening it launched: "make the bar and video
     // global too". Its Impact program still pays only on new customers in the
     // US and Canada; elsewhere these placements are exposure, not commission.
-    everywhere: ["bar", "video"],
+    // Then: "make the route-less card and offer global too".
+    everywhere: ["bar", "video", "card", "offer"],
     // Impact's snippet calls imp.pxf.io, which only redirects here, and
     // EasyPrivacy blocks pxf.io images (uBlock's default lists): the program's
     // own domain is not blocked. Its browser-sync hop (ojrq.net) is in
@@ -168,6 +178,10 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
       countries: ["US"],
       text: "$0 transfer fee on your first online transfer",
       short: "$0 fee on your first transfer",
+      // The phone bar prints `audience` beside its Sponsored chip and `short` under
+      // it: "US senders: $0 fee on your first transfer" on one line was cut to
+      // "US senders: $0 fee o…" on a 360px phone.
+      elsewhere: { text: "US senders: $0 transfer fee on your first online transfer", short: "$0 fee on your first transfer", audience: "US senders" },
       conditions: "Western Union's offer, for online transfers from the US only. Not for Quick Collect, transfers within the US, credit cards or Google Play. Exchange rate margins still apply.",
       page: "/us/en/home.html",
       ad: "3957404",
@@ -262,16 +276,15 @@ export function videoSponsorship(country: string | null | undefined, day: string
   return SPONSORSHIPS.find((s) => isActive(s, day) && !!s.video && (s.everywhere?.includes("video") || (!!c && s.countries.includes(c))));
 }
 
-/** True while a running sponsorship shows `placement` to every visitor: the layout holds the bar's space for everyone. */
-export function runsEverywhere(placement: "bar" | "video", day: string = sponsorshipDay()): boolean {
-  return SPONSORSHIPS.some((s) => isActive(s, day) && !!s.everywhere?.includes(placement) && (placement === "bar" ? s.bar : !!s.video));
+/** The sponsorship whose card takes a route-less paid slot (SponsorGeoSwap) for a visitor from `country` (any country, with `everywhere` "card"). */
+export function cardSponsorship(country: string | null | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
+  const c = country?.toUpperCase();
+  return SPONSORSHIPS.find((s) => isActive(s, day) && (s.everywhere?.includes("card") || (!!c && s.countries.includes(c))));
 }
 
-/** The sponsorship shown to a visitor from `country` on pages that price no route. The bar: barSponsorship(). */
-export function geoSponsorship(country: string | null | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
-  if (!country) return undefined;
-  const c = country.toUpperCase();
-  return SPONSORSHIPS.find((s) => isActive(s, day) && s.countries.includes(c));
+/** True while a running sponsorship shows `placement` to every visitor: the layout holds the bar's space for everyone. */
+export function runsEverywhere(placement: "bar" | "video" | "card", day: string = sponsorshipDay()): boolean {
+  return SPONSORSHIPS.some((s) => isActive(s, day) && !!s.everywhere?.includes(placement) && (placement === "bar" ? s.bar : placement === "video" ? !!s.video : true));
 }
 
 /**
@@ -293,15 +306,18 @@ export function routeTier(s: Sponsorship, from: string, to: string): "priority" 
 
 /**
  * The sponsor's offer where it applies: for a priced route, when the route's
- * sending currency is one the offer covers; on a route-less placement, when
- * the visitor's country is. A placement whose quote already shows no fee
- * (`quotedFee` 0: Western Union USD→INR) leaves a fee offer out, since it
- * would add nothing the quote does not say.
+ * sending currency is one the offer covers (a CAD route never gets a US
+ * offer); on a route-less placement, when the visitor's country is, or for
+ * every visitor with `everywhere` "offer", in its `elsewhere` wording outside
+ * those countries. A placement whose quote already shows no fee (`quotedFee`
+ * 0: Western Union USD→INR) leaves a fee offer out, since it would add
+ * nothing the quote does not say.
  */
 export function sponsorOffer(s: Sponsorship, from?: string | null, country?: string | null, quotedFee?: number | null): Sponsorship["offer"] {
   const o = s.offer;
   if (!o) return undefined;
   if (quotedFee != null && quotedFee <= 0) return undefined;
   if (from) return o.senders.includes(from.toUpperCase()) ? o : undefined;
-  return country && o.countries.includes(country.toUpperCase()) ? o : undefined;
+  if (country && o.countries.includes(country.toUpperCase())) return o;
+  return s.everywhere?.includes("offer") && o.elsewhere ? { ...o, ...o.elsewhere } : undefined;
 }

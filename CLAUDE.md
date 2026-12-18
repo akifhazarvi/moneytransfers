@@ -680,10 +680,14 @@ own review, compare and /go review pages; `SponsorFeature` (`featured`, owner
 2026-12-18: WU's three deliverables) with its quotes on its priority routes in
 the home hero, atop /companies and on its own review, for every visitor; for
 every visitor too (`everywhere`, same evening: "make the bar and video global
-too") a `SponsorBar` under the header on every page and `SponsorVideo`, its
-Impact video ad, at the end of every third content page that carries no
-sponsored card; for visitors in its `countries` only, `SponsorGeoSwap` in
-route-less paid slots and the US offer) and, with `direct`, every hit on its /go link
+too", then "make the route-less card and offer global too") a `SponsorBar`
+under the header on every page, `SponsorVideo`, its Impact video ad, at the
+end of every third content page that carries no sponsored card, and
+`SponsorGeoSwap` in route-less paid slots (/compare, the converter, the
+/guides hub), so TapTap's paid card stays only on routes from other
+currencies; the US offer prints route-less for everyone, outside the US in
+its `elsewhere` wording, "US senders: …", and on routes only from USD) and,
+with `direct`, every hit on its /go link
 but a self-declared crawler, and every Continue, goes straight to its Impact
 link, like TapTap's (owner 2026-12-18: "make sure it's on every click or
 redirect"; a tap faster than the click-token fetch, most phone taps, had

@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { getGoUrl, getAffiliateUrl, trackedProviderHref, untrackedProviderUrl } from "../src/lib/affiliate";
 import { decideRedirect, isOwnReferer, reviewPath } from "../src/lib/redirect-decision";
-import { activeSponsorship, geoSponsorship, qualifyingSponsorRow, routeSponsorship, routeTier, sponsorOffer } from "../src/data/sponsorships";
+import { activeSponsorship, cardSponsorship, qualifyingSponsorRow, routeSponsorship, routeTier, sponsorOffer } from "../src/data/sponsorships";
 
 // Run: npx tsx --test scripts/sponsorship.test.ts
 
@@ -118,13 +118,14 @@ test("the card clears a quality bar: within 5% of the top payout, never row 1, n
   assert.equal(qualifyingSponsorRow([row("wise", 100), row(wu, 99, { isIndicative: true })], wu), undefined);
 });
 
-test("the bar and route-less cards follow the visitor's country, only during a term", async () => {
-  const { geoSponsorship, sponsoredCountries } = await import("../src/data/sponsorships");
-  assert.equal(geoSponsorship("US", IN_TERM)?.provider, "western-union");
-  assert.equal(geoSponsorship("ca", IN_TERM)?.provider, "western-union");
-  assert.equal(geoSponsorship("GB", IN_TERM), undefined);
-  assert.equal(geoSponsorship(null, IN_TERM), undefined);
-  assert.equal(geoSponsorship("US", AFTER), undefined);
+test("the route-less card runs only during a term, for every visitor", async () => {
+  const { sponsoredCountries } = await import("../src/data/sponsorships");
+  assert.equal(cardSponsorship("US", IN_TERM)?.provider, "western-union");
+  assert.equal(cardSponsorship("ca", IN_TERM)?.provider, "western-union");
+  assert.equal(cardSponsorship("GB", IN_TERM)?.provider, "western-union");
+  assert.equal(cardSponsorship(null, IN_TERM)?.provider, "western-union");
+  assert.equal(cardSponsorship("US", AFTER), undefined);
+  assert.equal(cardSponsorship("GB", BEFORE), undefined);
   assert.equal(sponsoredCountries(IN_TERM, true), "US CA");
   assert.equal(sponsoredCountries(AFTER, true), "");
 });
@@ -140,15 +141,16 @@ test("a click names its Impact creative: the video counts under 4095564, everyth
   assert.ok(wu.video?.src.startsWith("/sponsors/"), "the video is served from our own domain");
 });
 
-test("Western Union's $0 first-transfer offer prints only for US senders, counted under its own creative", () => {
+test("Western Union's $0 first-transfer offer is for US senders, counted under its own creative", () => {
   const wu = activeSponsorship("western-union", IN_TERM)!;
   assert.equal(sponsorOffer(wu, "USD")?.ad, "3957404");
   assert.equal(sponsorOffer(wu, "usd")?.ad, "3957404");
   // Its Canadian pages showed no such offer on 2026-12-18.
   assert.equal(sponsorOffer(wu, "CAD"), undefined);
   assert.equal(sponsorOffer(wu, null, "US")?.ad, "3957404");
-  assert.equal(sponsorOffer(wu, null, "CA"), undefined);
-  assert.equal(sponsorOffer(wu, null, null), undefined);
+  // Route-less, everyone sees it (everywhere "offer"), outside the US worded for US senders.
+  assert.equal(sponsorOffer(wu, null, "CA")?.text, "US senders: $0 transfer fee on your first online transfer");
+  assert.equal(sponsorOffer(wu, null, null)?.audience, "US senders");
   // A quote that already shows no fee (USD→INR) gets no fee offer; a fee, or an unknown one, does.
   assert.equal(sponsorOffer(wu, "USD", null, 0), undefined);
   assert.equal(sponsorOffer(wu, "USD", null, 1.99)?.ad, "3957404");
@@ -192,14 +194,11 @@ test("no one is held: every Western Union hit, from any country and any link, go
   assert.equal(isOwnReferer("not a url"), false);
 });
 
-test("TapTap keeps what it earns: the sponsor only takes paid slots on its own routes and countries", () => {
-  // Off the sponsor's currencies and countries, TapTap's paid card and bar stay.
+test("TapTap keeps what it earns: the sponsor's card takes route slots only on its own currencies", () => {
+  // Off the sponsor's currencies, TapTap's paid card on a priced route stays.
   assert.equal(routeSponsorship("GBP", "INR", IN_TERM), undefined);
   assert.equal(routeSponsorship("EUR", "NGN", IN_TERM), undefined);
-  assert.equal(geoSponsorship("GB", IN_TERM), undefined);
-  assert.equal(geoSponsorship("PK", IN_TERM), undefined);
   assert.equal(routeSponsorship("USD", "INR", IN_TERM)?.provider, "western-union");
-  assert.equal(geoSponsorship("US", IN_TERM)?.provider, "western-union");
   // When TapTap tops the list, it keeps row 1; WU's card sits beside it and reorders nothing.
   const rows = [
     { providerSlug: "taptap-send", receiveAmount: 92128 },
@@ -232,7 +231,7 @@ test("the featured unit runs for every visitor during the term, on Western Union
   assert.equal(priorityRoutesText(featuredSponsorship(IN_TERM)!), "from the US to India, Mexico, Guatemala and the Philippines");
 });
 
-test("the bar and the video run for every visitor; the route-less card swap and the offer keep their countries", async () => {
+test("the bar, the video, the route-less card and the offer run for every visitor", async () => {
   const { barSponsorship, videoSponsorship, runsEverywhere } = await import("../src/data/sponsorships");
   for (const country of ["US", "CA", "GB", "PK", "IN", "DE", null]) {
     assert.equal(barSponsorship(country, IN_TERM)?.provider, "western-union", `bar for ${country}`);
@@ -242,12 +241,26 @@ test("the bar and the video run for every visitor; the route-less card swap and 
   assert.equal(videoSponsorship("GB", BEFORE), undefined);
   assert.equal(runsEverywhere("bar", IN_TERM), true);
   assert.equal(runsEverywhere("video", AFTER), false);
-  // SponsorGeoSwap (TapTap's route-less card replaced) stays with the sponsor's countries.
-  assert.equal(geoSponsorship("GB", IN_TERM), undefined);
-  assert.equal(geoSponsorship("US", IN_TERM)?.provider, "western-union");
-  // The US offer stays with US visitors, whoever else sees the bar.
+  assert.equal(runsEverywhere("card", IN_TERM), true);
+  assert.equal(runsEverywhere("card", AFTER), false);
+  // SponsorGeoSwap replaces TapTap's route-less card for every visitor.
+  for (const country of ["US", "GB", "PK", null]) assert.equal(cardSponsorship(country, IN_TERM)?.provider, "western-union", `card for ${country}`);
+  // The offer is Western Union's, for US senders: US visitors read it as WU
+  // words it; everyone else reads first who it is for.
   const wu = barSponsorship("GB", IN_TERM)!;
-  assert.equal(sponsorOffer(wu, null, "GB"), undefined);
-  assert.equal(sponsorOffer(wu, null, "PK"), undefined);
-  assert.ok(sponsorOffer(wu, null, "US"));
+  assert.equal(sponsorOffer(wu, null, "US")?.short, "$0 fee on your first transfer");
+  assert.equal(sponsorOffer(wu, null, "US")?.audience, undefined);
+  for (const country of ["GB", "PK", "CA", null]) {
+    const o = sponsorOffer(wu, null, country);
+    assert.ok(o?.text.startsWith("US senders: "), `offer for ${country}`);
+    assert.equal(o?.audience, "US senders");
+    assert.equal(o?.short, "$0 fee on your first transfer");
+    assert.equal(o?.ad, "3957404");
+    assert.match(o!.conditions, /from the US only/);
+  }
+  // On a priced route the sending currency decides, as before: a CAD route gets none.
+  assert.equal(sponsorOffer(wu, "CAD", null), undefined);
+  assert.equal(sponsorOffer(wu, "USD", null)?.short, "$0 fee on your first transfer");
+  // A placement that already shows no fee leaves the offer out, everywhere.
+  assert.equal(sponsorOffer(wu, null, "GB", 0), undefined);
 });
