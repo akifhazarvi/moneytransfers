@@ -13,7 +13,7 @@ import ProviderListCollapse from "@/components/ProviderListCollapse";
 import { collapsedProviders } from "@/lib/comparison-cap";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
 import SponsorCard from "@/components/SponsorCard";
-import { routeSponsorship } from "@/data/sponsorships";
+import { qualifyingSponsorRow, routeSponsorship } from "@/data/sponsorships";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import CurrencyPicker from "@/components/CurrencyPicker";
 import CryptoRailSectionClient from "@/components/CryptoRailSectionClient";
@@ -494,7 +494,7 @@ function SendMoneyContent() {
   // A running sponsorship's card (src/data/sponsorships.ts), priced from the
   // sponsor's own row in these results; no priced row, no card.
   const sponsor = routeSponsorship(fromCurrency, toCurrency);
-  const sponsorQuote = sponsor ? quotes.find(q => q.providerSlug === sponsor.provider && q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount && !q.feeUnknown) : undefined;
+  const sponsorQuote = sponsor ? qualifyingSponsorRow(quotes.filter(q => q.sendCurrency === fromCurrency && q.receiveCurrency === toCurrency && q.sendAmount === amount), sponsor.provider) : undefined;
   const sponsorRank = sponsor ? filteredQuotes.findIndex(q => q.providerSlug === sponsor.provider) : -1;
   // One sponsor per page: the sponsor's card takes TapTap's slot after row 1
   // (after row 3 where the sponsor IS row 2, so the card never touches its own

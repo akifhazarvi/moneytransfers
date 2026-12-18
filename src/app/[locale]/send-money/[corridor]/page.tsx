@@ -68,7 +68,7 @@ import RememberCorridor from "@/components/welcome-back/RememberCorridor";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
 import SponsorCard from "@/components/SponsorCard";
 import SponsoredTag from "@/components/SponsoredTag";
-import { routeSponsorship } from "@/data/sponsorships";
+import { qualifyingSponsorRow, routeSponsorship } from "@/data/sponsorships";
 import { providerLogo } from "@/lib/provider-logo";
 import { getPartnerQuote } from "@/lib/partner-quote";
 import CryptoRailSection from "@/components/CryptoRailSection";
@@ -1324,7 +1324,8 @@ export default async function CorridorPage({ params }: Props) {
   // for the hero strip, the card after the list and TapTap's spotlight alike,
   // so the three always agree on which sponsor the page carries.
   const pageSponsor = hubMode ? undefined : routeSponsorship(fromCurrency, toCurrency);
-  const sponsorShown = !!pageSponsor && quotes[0]?.providerSlug !== pageSponsor.provider && quotes.some((q) => q.providerSlug === pageSponsor.provider);
+  const sponsorRow = pageSponsor ? qualifyingSponsorRow(quotes, pageSponsor.provider) : undefined;
+  const sponsorShown = !!pageSponsor && !!sponsorRow;
   const originRows = (() => {
     if (!hubMode) return [];
     const groups = new Map<string, { from: string; amount: number; routes: { slug: string; country: string }[] }>();
@@ -1908,7 +1909,7 @@ export default async function CorridorPage({ params }: Props) {
               out where the sponsor already tops that list (a second copy of
               the #1 row), on currency-twin hubs, and where we hold no quote. */}
           {(() => {
-            const row = pageSponsor ? quotes.find((q) => q.providerSlug === pageSponsor.provider) : undefined;
+            const row = sponsorRow;
             if (!sponsorShown || !pageSponsor || !row) return null;
             return (
               <SponsorCard

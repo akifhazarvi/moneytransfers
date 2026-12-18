@@ -262,7 +262,10 @@ export default function CorridorHero({
                   Affiliate link · No extra cost to you
                 </p>
               </div>
+              {/* Its space is held in the server HTML (.sponsor-strip-slot), so the
+                  strip mounting after hydration does not push the page down. */}
               {sponsor && sponsorRow && (
+                <div className="sponsor-strip-slot">
                 <SponsorCard
                   sponsorship={sponsor}
                   surface="corridor-hero"
@@ -270,6 +273,7 @@ export default function CorridorHero({
                   route={{ from: fromCurrency, to: toCurrency, amount: sponsorRow.sendAmount }}
                   quote={{ fromCurrency, toCurrency, sendAmount: sponsorRow.sendAmount, receiveAmount: sponsorRow.receiveAmount, exchangeRate: sponsorRow.exchangeRate, fee: sponsorRow.fee, feeUnknown: sponsorRow.feeUnknown }}
                 />
+                </div>
               )}
             </div>
           )}

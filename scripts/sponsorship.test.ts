@@ -87,3 +87,18 @@ test("the card runs on USD routes during the term, with the four priority routes
   for (const to of ["INR", "MXN", "GTQ", "PHP"]) assert.equal(routeTier(wu, "USD", to), "priority");
   assert.equal(routeTier(wu, "USD", "COP"), "other");
 });
+
+test("the card clears a quality bar: within 5% of the top payout, never row 1, never unpriced", async () => {
+  const { qualifyingSponsorRow } = await import("../src/data/sponsorships");
+  const row = (providerSlug: string, receiveAmount: number, extra: Record<string, unknown> = {}) => ({ providerSlug, receiveAmount, ...extra });
+  const wu = "western-union";
+  // 0.3% behind (USD→INR on 2026-12-18): runs.
+  assert.equal(qualifyingSponsorRow([row("taptap-send", 92128), row("wise", 92000), row(wu, 91822)], wu)?.providerSlug, wu);
+  // 14.7% behind (USD→UGX): does not run.
+  assert.equal(qualifyingSponsorRow([row("xe", 3_700_000), row(wu, 3_156_000)], wu), undefined);
+  // First in the list: the card would repeat row 1.
+  assert.equal(qualifyingSponsorRow([row(wu, 100), row("wise", 99)], wu), undefined);
+  // No fee published, or an indicative row: not a priced quote.
+  assert.equal(qualifyingSponsorRow([row("wise", 100), row(wu, 99, { feeUnknown: true })], wu), undefined);
+  assert.equal(qualifyingSponsorRow([row("wise", 100), row(wu, 99, { isIndicative: true })], wu), undefined);
+});

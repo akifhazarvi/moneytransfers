@@ -96,6 +96,34 @@ export function routeSponsorship(from: string | undefined, to: string | undefine
   return SPONSORSHIPS.find((s) => isActive(s, day) && s.senders.includes(f) && f !== to.toUpperCase());
 }
 
+/**
+ * The quality bar an ad must clear, whatever it pays (as a search engine's ad
+ * quality threshold): a sponsor's card runs only where the sponsor pays the
+ * recipient within this share of the top payout on the same list. Set
+ * 2026-12-18 on measured gaps at USD 1,000: Western Union's four priority
+ * routes sit 0.3–3.2% behind the top, and the six routes past 5% sit 6–15%
+ * behind (Uganda, XOF, Ghana, Ethiopia, Chile, Haiti), where a "Send with"
+ * card would steer readers to $64–$147 less per $1,000.
+ */
+export const MAX_SPONSOR_GAP_PCT = 5;
+
+interface RankedRow { providerSlug: string; receiveAmount: number; isIndicative?: boolean; unranked?: unknown; feeUnknown?: boolean }
+
+/**
+ * The sponsor's row when its card may run beside this list: a priced, ranked
+ * row, not the list's first (the card would repeat row 1), and within
+ * MAX_SPONSOR_GAP_PCT of the list's highest ranked payout. `rows` is the
+ * list the page shows, at one amount. Client-safe: no data imports.
+ */
+export function qualifyingSponsorRow<T extends RankedRow>(rows: readonly T[], provider: string): T | undefined {
+  const ranked = rows.filter((r) => !r.isIndicative && !r.unranked);
+  if (ranked.length === 0 || ranked[0].providerSlug === provider) return undefined;
+  const row = ranked.find((r) => r.providerSlug === provider && !r.feeUnknown);
+  const top = Math.max(...ranked.map((r) => r.receiveAmount));
+  if (!row || !(top > 0)) return undefined;
+  return (1 - row.receiveAmount / top) * 100 <= MAX_SPONSOR_GAP_PCT ? row : undefined;
+}
+
 /** "priority" for a route the sponsor named, else "other": the card's placement label in analytics. */
 export function routeTier(s: Sponsorship, from: string, to: string): "priority" | "other" {
   return s.priorityRoutes.includes(`${from}-${to}`.toUpperCase()) ? "priority" : "other";

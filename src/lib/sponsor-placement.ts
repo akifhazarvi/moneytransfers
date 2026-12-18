@@ -1,5 +1,5 @@
 import { generateQuotes } from "@/lib/quotes-engine";
-import { routeSponsorship, type Sponsorship } from "@/data/sponsorships";
+import { qualifyingSponsorRow, routeSponsorship, type Sponsorship } from "@/data/sponsorships";
 import type { TransferQuote } from "@/data/providers";
 import type { SponsorQuote } from "@/components/SponsorCard";
 
@@ -14,7 +14,8 @@ export interface SponsorPlacement {
  * time"). Where a page's paid slot is priced on a route a running
  * sponsorship covers (src/data/sponsorships.ts), the sponsor's card takes that
  * slot and TapTap's card steps aside on that page. Undefined, and TapTap keeps
- * the slot, when the sponsor has no priced row on the route or already tops it.
+ * the slot, when the sponsor has no priced row on the route, already tops it,
+ * or pays more than MAX_SPONSOR_GAP_PCT below the top (qualifyingSponsorRow).
  *
  * `quotes` is the array the page's own table ranks, when it has one, so the
  * card reads off the same rows; otherwise the route is priced here. Server
@@ -23,9 +24,7 @@ export interface SponsorPlacement {
 export function routeSponsorPlacement(from: string, to: string, amount: number, quotes?: readonly TransferQuote[]): SponsorPlacement | undefined {
   const sponsorship = routeSponsorship(from, to);
   if (!sponsorship) return undefined;
-  const rows = quotes ?? generateQuotes(amount, from, to);
-  if (rows[0]?.providerSlug === sponsorship.provider) return undefined;
-  const row = rows.find((q) => q.providerSlug === sponsorship.provider && !q.feeUnknown && !q.isIndicative);
+  const row = qualifyingSponsorRow(quotes ?? generateQuotes(amount, from, to), sponsorship.provider);
   if (!row) return undefined;
   return {
     sponsorship,

@@ -185,5 +185,13 @@
 .sponsor-strip-meta strong { color: var(--color-on-surface); font-weight: 600; }
 .sponsor-strip .sponsor-strip-button { width: 100%; min-height: 42px; padding: 8px 16px; border-radius: 999px; font-size: 13px; }
 .sponsor-strip-note { margin: 0; text-align: center; font-size: 11px; line-height: 1.5; color: var(--color-on-surface-muted, var(--color-on-surface-variant)); }
+/* The strip's space, held in the server HTML. Its 12px gap is padding here, not the
+   strip's margin (a margin collapses through this box and moved the page 12px), and
+   inline-size containment keeps the strip from re-wrapping the hero's left column.
+   Desktop CLS on US route pages: 0.20 without the slot, 0.002 with it (2026-12-18). */
+.sponsor-strip-slot { min-height: 182px; padding-top: 12px; min-width: 0; contain: inline-size; }
+.sponsor-strip-slot > .sponsor-strip { margin-top: 0; }
+@media (max-width: 1023px) { .sponsor-strip-slot { min-height: 165px; } }
+@media (max-width: 480px) { .sponsor-strip-slot { min-height: 201px; } }
 .conversion-sponsored--row { display: inline-block; margin-left: 6px; padding: 1px 7px; font-size: 10px; line-height: 1.5; vertical-align: middle; }
 @media (max-width: 480px) { .sponsor-strip .sponsor-strip-button { min-height: 44px; } }
