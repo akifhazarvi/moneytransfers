@@ -24014,10 +24014,10 @@
         "receiveAmount": 5935
       },
       "moneygram": {
-        "rate": 58.7948,
+        "rate": 59.3047,
         "fee": 1.49,
-        "markup": 0.62,
-        "receiveAmount": 5791.88
+        "markup": 0.85,
+        "receiveAmount": 5842.11
       },
       "western-union": {
         "rate": 59.0106,
@@ -24026,16 +24026,16 @@
         "receiveAmount": 5783.63
       },
       "currencyfair": {
-        "rate": 58.733,
-        "fee": 2.04,
+        "rate": 59.3855,
+        "fee": 2.02,
         "markup": 0.72,
-        "receiveAmount": 5753.48
+        "receiveAmount": 5818.59
       },
       "paysend": {
-        "rate": 59.0156,
+        "rate": 59.6669,
         "fee": 0,
         "markup": 0.25,
-        "receiveAmount": 5901.56
+        "receiveAmount": 5966.69
       },
       "remitly": {
         "rate": 59.39,
@@ -24044,16 +24044,16 @@
         "receiveAmount": 5880.2
       },
       "revolut": {
-        "rate": 58.9334,
+        "rate": 59.561,
         "fee": 0.41,
-        "markup": 0.39,
-        "receiveAmount": 5869.17
+        "markup": 0.42,
+        "receiveAmount": 5931.68
       },
       "ria": {
-        "rate": 58.666,
+        "rate": 59.2449,
         "fee": 2.89,
-        "markup": 1.62,
-        "receiveAmount": 5697.06
+        "markup": 0.65,
+        "receiveAmount": 5753.27
       },
       "taptap-send": {
         "rate": 59.54,
@@ -24114,6 +24114,12 @@
         "fee": 1.43,
         "markup": -0.04,
         "receiveAmount": 5880.35
+      },
+      "skrill": {
+        "rate": 58.079,
+        "fee": 0,
+        "markup": 2.9,
+        "receiveAmount": 5807.9
       }
     }
   }

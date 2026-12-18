@@ -6762,10 +6762,10 @@
         "receiveAmount": 2756.41
       },
       "paysend": {
-        "rate": 33.3979,
+        "rate": 33.4273,
         "fee": 9,
-        "markup": 1.96,
-        "receiveAmount": 3039.21
+        "markup": 1.26,
+        "receiveAmount": 3041.88
       },
       "remitly": {
         "rate": 33.97,
@@ -6774,16 +6774,22 @@
         "receiveAmount": 3091.27
       },
       "wise": {
-        "rate": 33.8954,
+        "rate": 33.896,
         "fee": 9.9,
-        "markup": 0.5,
-        "receiveAmount": 3053.98
+        "markup": -0.12,
+        "receiveAmount": 3054.03
       },
       "taptap-send": {
         "rate": 34.1,
         "fee": 0,
         "markup": -0.76,
         "receiveAmount": 3410
+      },
+      "skrill": {
+        "rate": 32.3293,
+        "fee": 0,
+        "markup": 4.51,
+        "receiveAmount": 3232.93
       }
     }
   }

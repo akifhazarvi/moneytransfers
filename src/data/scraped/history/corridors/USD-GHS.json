@@ -21416,21 +21416,21 @@
         "receiveAmount": 1195
       },
       "moneygram": {
-        "rate": 11.97,
+        "rate": 11.98,
         "fee": 8.49,
-        "markup": -0.01,
-        "receiveAmount": 1095.37
+        "markup": -0.2,
+        "receiveAmount": 1096.29
       },
       "ria": {
-        "rate": 11.8084,
+        "rate": 11.8183,
         "fee": 3,
-        "markup": 1.29,
-        "receiveAmount": 1145.42
+        "markup": 1.21,
+        "receiveAmount": 1146.37
       },
       "boss-money": {
         "rate": 12,
         "fee": 0,
-        "markup": -0.26,
+        "markup": -0.36,
         "receiveAmount": 1200
       },
       "western-union": {
@@ -21442,25 +21442,25 @@
       "worldremit": {
         "rate": 11.98,
         "fee": 0,
-        "markup": -0.09,
+        "markup": -0.2,
         "receiveAmount": 1198
       },
       "xe": {
-        "rate": 11.8802,
+        "rate": 11.8901,
         "fee": 4,
-        "markup": 0.74,
-        "receiveAmount": 1140.5
+        "markup": 0.56,
+        "receiveAmount": 1141.45
       },
       "paysend": {
-        "rate": 12.3239,
+        "rate": 11.8999,
         "fee": 1.99,
-        "markup": -2.97,
-        "receiveAmount": 1207.87
+        "markup": 0.47,
+        "receiveAmount": 1166.31
       },
       "sendwave": {
         "rate": 11.98,
         "fee": 0,
-        "markup": -0.09,
+        "markup": -0.2,
         "receiveAmount": 1198
       },
       "remitly": {
@@ -21470,10 +21470,10 @@
         "receiveAmount": 1158.47
       },
       "revolut": {
-        "rate": 11.8444,
+        "rate": 11.8246,
         "fee": 0.75,
-        "markup": 1.04,
-        "receiveAmount": 1175.56
+        "markup": 1.1,
+        "receiveAmount": 1173.59
       },
       "wise": {
         "rate": 11.9334,
@@ -21488,10 +21488,10 @@
         "receiveAmount": 1198
       },
       "xoom": {
-        "rate": 11.8018,
+        "rate": 11.8019,
         "fee": 0,
         "markup": 1.34,
-        "receiveAmount": 1180.18
+        "receiveAmount": 1180.19
       }
     }
   }
