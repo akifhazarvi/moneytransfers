@@ -19,7 +19,7 @@ import {
   getBankAggregateStats,
 } from "@/lib/bank-comparisons";
 import { currencies } from "@/data/providers";
-import { getAlternates } from "@/lib/i18n-metadata";
+import { DEFAULT_OG_IMAGES, getAlternates } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
 import { providerLogo } from "@/lib/provider-logo";
 import { setLinkSource } from "@/lib/link-eligibility";
@@ -52,6 +52,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `International Transfer Fees at Major Banks: Wire Costs Compared (${year})`,
     description: seoDescription(`How much do major banks really charge for international transfers? Live data showing what HSBC, Wells Fargo, Chase, Lloyds and Barclays customers pay vs Wise, Remitly and specialist providers on the same corridor and amount.`),
     alternates: getAlternates("banks", locale),
+    // Its own og tags: without them the page inherited the homepage's
+    // (SEO audit 2026-12-18). Same title and description as above.
+    openGraph: {
+      type: "website",
+      title: `International Transfer Fees at Major Banks: Wire Costs Compared (${year})`,
+      description: seoDescription(`How much do major banks really charge for international transfers? Live data showing what HSBC, Wells Fargo, Chase, Lloyds and Barclays customers pay vs Wise, Remitly and specialist providers on the same corridor and amount.`),
+      url: getAlternates("banks", locale).canonical,
+      images: DEFAULT_OG_IMAGES,
+    },
     // 2026-09-20: indexability is measured — robotsFor() consults the
     // duplication-derived allowlist. See scripts/build-indexable-routes.ts.
     robots: robotsFor("/banks"),

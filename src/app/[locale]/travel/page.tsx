@@ -8,7 +8,7 @@ import CircleFlag from "@/components/CircleFlag";
 import { travelGuides } from "@/data/travel-guides";
 import { PageByline } from "@/components/PageByline";
 import { EDITORIAL_AUTHOR_SLUG, pageUpdated } from "@/lib/content-dates";
-import { getAlternates } from "@/lib/i18n-metadata";
+import { DEFAULT_OG_IMAGES, getAlternates } from "@/lib/i18n-metadata";
 import { robotsFor } from "@/lib/seo-indexing";
 import { setLinkSource } from "@/lib/link-eligibility";
 
@@ -20,11 +20,15 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
+  const title = "Travel Guides: Money, eSIM & Culture by Country (2026)";
+  const description = seoDescription("Country travel guides from SendMoneyCompare — currency basics, the best way to exchange money, eSIM picks, cash vs card norms, culture dos and don'ts, and practical travel info. Built for travelers who care about not overpaying.");
+  const alternates = getAlternates("travel", locale);
   return {
-    title: "Travel Guides: Money, eSIM & Culture by Country (2026)",
-    description:
-      seoDescription("Country travel guides from SendMoneyCompare — currency basics, the best way to exchange money, eSIM picks, cash vs card norms, culture dos and don'ts, and practical travel info. Built for travelers who care about not overpaying."),
-    alternates: getAlternates("travel", locale),
+    title,
+    description,
+    alternates,
+    // Its own og tags: without them the page inherited the homepage's (SEO audit 2026-12-18).
+    openGraph: { type: "website", title, description, url: alternates.canonical, images: DEFAULT_OG_IMAGES },
     // 2026-09-24: opened by the round-2 freelance brief (owner decision) —
     // robots now comes from routeIsIndexable(), the same predicate that drives
     // the X-Robots-Tag header and sitemap membership.

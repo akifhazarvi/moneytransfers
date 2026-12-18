@@ -1,18 +1,22 @@
 import Container from "@/components/Container";
 import PolicyLinks from "@/components/PolicyLinks";
 import Link from "@/components/EligibleLink";
-import { getAlternates } from "@/lib/i18n-metadata";
+import { DEFAULT_OG_IMAGES, getAlternates } from "@/lib/i18n-metadata";
 import { SITE_STATS } from "@/lib/site-stats";
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
+  const title = "Corrections & Updates — SendMoneyCompare";
+  const description =
+    "A transparent log of corrections, data updates, and editorial changes made to SendMoneyCompare content. We believe in accountability and accuracy.";
+  const alternates = getAlternates("corrections", locale);
   return {
-    title: "Corrections & Updates — SendMoneyCompare",
-    description:
-      "A transparent log of corrections, data updates, and editorial changes made to SendMoneyCompare content. We believe in accountability and accuracy.",
-    alternates: getAlternates("corrections", locale),
+    title,
+    description,
+    alternates,
+    openGraph: { type: "website", title, description, url: alternates.canonical, images: DEFAULT_OG_IMAGES },
   };
 }
 
