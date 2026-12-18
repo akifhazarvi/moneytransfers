@@ -38,8 +38,9 @@ import { SITE_STATS, COVERAGE } from "../src/lib/site-stats";
 import { REMITTANCE_INDEX, MEASURED_MARKUPS } from "../src/lib/remittance-cost-index";
 import { CONSISTENCY_INDEX, CONSISTENCY_ROWS, TOP_LEADER_SHARE } from "../src/lib/consistency-index";
 import { generateQuotes } from "../src/lib/quotes-engine";
+import { MATERIALITY_BAND_PCT, tiedAboveLargerPayout } from "../src/lib/rank-quotes";
 import { corridorPageRenders, companyPageRenders } from "../src/lib/route-map";
-import { providers } from "../src/data/providers";
+import { HIDDEN_PROVIDER_SLUGS, providers } from "../src/data/providers";
 import trustpilot from "../src/data/scraped/trustpilot-ratings.json";
 
 const SITE = "https://sendmoneycompare.com";
@@ -109,18 +110,27 @@ function corridorLine(c: (typeof CORRIDORS)[number], verbose: boolean): string |
   const worst = quotes[quotes.length - 1];
   const name = providerName.get(best.providerSlug) ?? best.providerSlug;
   const url = `${SITE}/send-money/${c.slug}`;
-  const spread = best.receiveAmount - worst.receiveAmount;
+  const spread = Math.max(...quotes.map((q) => q.receiveAmount)) - worst.receiveAmount;
+  // The ranking breaks ties inside the materiality band on rating, so the top
+  // row can pay a little less than the next one (USA→India 2026-12-18: TapTap
+  // first, Paysend ₹36 more). Then it is the top-ranked, not the cheapest, and
+  // the line says who paid more, as the corridor page's row does (TiedNote).
+  const runnerUp = tiedAboveLargerPayout(quotes).has(best.providerSlug) ? quotes[1] : undefined;
+  const lead = runnerUp ? "top-ranked" : "cheapest";
+  const tieNote = runnerUp
+    ? ` ${providerName.get(runnerUp.providerSlug) ?? runnerUp.providerSlug} delivered ${money(runnerUp.receiveAmount - best.receiveAmount, c.to)} more, within our ${MATERIALITY_BAND_PCT.toFixed(1)}% tie band, where the higher rating ranks first.`
+    : "";
 
   if (!verbose) {
-    return `- [${c.label}](${url}): cheapest on ${SITE_STATS.quotesUpdated} was ${name}, delivering ${money(
+    return `- [${c.label}](${url}): ${lead} on ${SITE_STATS.quotesUpdated} was ${name}, delivering ${money(
       best.receiveAmount,
       c.to,
-    )} on 1,000 ${c.from} (fee ${best.fee > 0 ? `${best.fee.toFixed(2)} ${c.from}` : "zero"}). ${quotes.length} providers compared; ${money(spread, c.to)} between best and worst.`;
+    )} on 1,000 ${c.from} (fee ${best.fee > 0 ? `${best.fee.toFixed(2)} ${c.from}` : "zero"}).${tieNote} ${quotes.length} providers compared; ${money(spread, c.to)} between best and worst.`;
   }
 
   return [
     `### ${c.label} (${c.from} → ${c.to})`,
-    `- **Cheapest on ${SITE_STATS.quotesUpdated}**: ${name} — ${money(best.receiveAmount, c.to)} on 1,000 ${c.from}, fee ${best.fee > 0 ? `${best.fee.toFixed(2)} ${c.from}` : "zero"}`,
+    `- **${runnerUp ? "Top-ranked" : "Cheapest"} on ${SITE_STATS.quotesUpdated}**: ${name} — ${money(best.receiveAmount, c.to)} on 1,000 ${c.from}, fee ${best.fee > 0 ? `${best.fee.toFixed(2)} ${c.from}` : "zero"}.${tieNote}`,
     `- **Providers compared**: ${quotes.length}. Gap between best and worst: ${money(spread, c.to)}`,
     `- **Delivery**: ${c.rails}`,
     `- **Caveat**: this is a $1,000 quote at one moment. The cheapest provider changes with amount, payment method and day — on ${Math.round((CONSISTENCY_INDEX.rotatingCorridors / Math.max(1, CONSISTENCY_INDEX.rotatingCorridors + CONSISTENCY_INDEX.stableCorridors)) * 100)}% of corridors the provider that is cheapest today is not the one that usually wins.`,
@@ -173,7 +183,11 @@ const PROVIDER_NOTES: Record<string, { best: string; extra: string[] }> = {
  */
 function providerBlock(slug: string): string | undefined {
   const notes = PROVIDER_NOTES[slug];
-  if (!notes || !companyPageRenders(slug)) return undefined;
+  // A hidden provider is out of every listing, this one included: its review
+  // page still renders, so companyPageRenders() alone kept Instarem here,
+  // "Cheapest on 42 of the 79 corridors" with a Send link, for two weeks after
+  // it suspended service on 2026-12-03 (SEO audit 2026-12-18).
+  if (!notes || HIDDEN_PROVIDER_SLUGS.has(slug) || !companyPageRenders(slug)) return undefined;
   const name = providerName.get(slug) ?? slug;
   const measured = MEASURED_MARKUPS.get(slug);
   const cost = REMITTANCE_INDEX.providers.find((p) => p.slug === slug);
