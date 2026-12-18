@@ -34,6 +34,15 @@ export interface CashoutCountry {
   topSourceCurrencies: string[];
   faqs?: { question: string; answer: string }[];
   sources?: { label: string; url: string }[];
+  /**
+   * Where this country's exchanges price crypto above the mid-market rate for a
+   * reason that is not a better rate (a local market premium, taxed on sale),
+   * every surface prints this instead of calling the gap a premium or rebate
+   * the recipient earns: the cash-out page, the corridor pages' crypto section
+   * and the remittance cost index. India, 2026-12-18: every INR rail was
+   * CoinDCX via Bitcoin at 8.7-8.9% above mid-market, shown as a "rebate".
+   */
+  premiumNote?: string;
 }
 
 // Ordered by remittance-market importance. Each has distinct editorial.
@@ -50,6 +59,7 @@ export const CASHOUT_COUNTRIES: CashoutCountry[] = [
     whoAndWhy: "Someone who already holds a stablecoin and needs INR must compare a sale-and-withdrawal route with other available ways to fund the expense. A sender starting with ordinary bank money faces extra acquisition and network steps. Those two starting positions should not be presented as the same remittance cost.",
     watchOut: "Reconcile the token sale, INR ledger balance and bank credit separately. A displayed exchange price can exclude withdrawal charges or tax withholding. A deducted tax amount should be matched to the corresponding tax record rather than automatically treated as a permanent transfer fee.",
     topSourceCurrencies: ["USD", "GBP", "AED", "SGD", "CAD"],
+    premiumNote: "Crypto sells for more rupees on Indian exchanges than the mid-market rate gives, so routes into India show a price above it. That premium is a local market price, not a better exchange rate, and the figures here are before tax: India deducts 1% tax at source when crypto is sold, and taxes any gain at 30%.",
     faqs: [{"question": "Does a completed token deposit mean INR is ready to spend?", "answer": "No. Check the exchange account credit, the executed INR sale and the bank withdrawal individually. Keep each transaction identifier so support can locate the step that is still pending."}, {"question": "Why can the INR bank credit be smaller than the sale proceeds?", "answer": "Look for withdrawal fees, withheld tax and any balance retained on the platform. Compare those entries against the sale confirmation instead of attributing the whole difference to the exchange rate."}, {"question": "Which records should I keep for an Indian cash-out?", "answer": "Preserve the original acquisition record, network transaction, sale execution, INR withdrawal and any withholding certificate. They answer different reconciliation and reporting questions."}],
     sources: [{"label": "Income Tax Department: virtual digital asset taxation", "url": "https://www.incometax.gov.in/iec/foportal/help/FileITR-2Online-FAQ?mobile-app=1"}, {"label": "Income Tax Department: TDS compliance", "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tds-compliance?mobile-app=1"}],
   },

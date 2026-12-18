@@ -171,10 +171,15 @@ export function getBeatsMidMarket(
  * the single cheapest crypto rail per corridor where cost is negative,
  * best-first. Powers the cost-index crypto section. One row per corridor.
  */
-export function getGlobalBeatsMidMarket(amount = 1000, limit = 15): CryptoRail[] {
+export function getGlobalBeatsMidMarket(
+  amount = 1000,
+  limit = 15,
+  /** Receive currencies whose above-mid price is a taxed local premium, not a gain (India). */
+  excludeReceive: ReadonlySet<string> = new Set(),
+): CryptoRail[] {
   const byCorridor = new Map<string, CryptoRail>();
   for (const r of rails) {
-    if (r.feePercent >= 0) continue;
+    if (r.feePercent >= 0 || excludeReceive.has(r.receiveCurrency)) continue;
     const corridor = `${r.sendCurrency}_${r.receiveCurrency}`;
     if (r.sendAmount !== nearestAmount(corridor, amount)) continue;
     const existing = byCorridor.get(corridor);

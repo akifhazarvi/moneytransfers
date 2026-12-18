@@ -12,7 +12,7 @@ import { CASHOUT_COUNTRIES, getCashoutCountry } from "@/data/cashout-countries";
 import { getCountryOfframps, getBeatsMidMarket, isBitcoinRail } from "@/lib/crypto-rails";
 import { robotsFor } from "@/lib/seo-indexing";
 import { PageByline } from "@/components/PageByline";
-import { CASH_OUT_CONTENT_DATE, EDITORIAL_AUTHOR_SLUG, longDay } from "@/lib/content-dates";
+import { CASH_OUT_CONTENT_DATE, EDITORIAL_AUTHOR_SLUG, familyPageDate, longDay } from "@/lib/content-dates";
 import { getCorridorSlug } from "@/data/corridors";
 import { corridorPageRenders } from "@/lib/route-map";
 
@@ -75,8 +75,13 @@ export default async function CashOutCountryPage({
   if (offramps.length === 0) notFound();
 
   const best = offramps[0].rail;
+  // A price above mid-market is a rebate only where it is not a taxed local
+  // premium (India's premiumNote, cashout-countries.ts).
+  const premium = c.premiumNote ?? null;
+  const aboveMid = (r: { feePercent: number }) =>
+    `${Math.abs(r.feePercent).toFixed(2)}% above mid-market${premium ? ", before tax" : ""}`;
   const bestFmt = best.feePercent <= 0
-    ? `${Math.abs(best.feePercent).toFixed(2)}% above mid-market (a rebate)`
+    ? premium ? aboveMid(best) : `${aboveMid(best)} (a rebate)`
     : `${best.feePercent.toFixed(2)}% all-in`;
 
   const faqs = c.faqs ?? [
@@ -95,7 +100,9 @@ export default async function CashOutCountryPage({
     {
       question: `Is crypto actually cheaper than a bank transfer to ${c.country}?`,
       answer:
-        beats.length > 0
+        premium
+          ? `${premium} ${c.watchOut}`
+          : beats.length > 0
           ? `On ${beats.length} of our source currencies, yes: the ${c.country} rail pays above mid-market, so more ${c.currency} than even a perfect bank rate. ${c.watchOut}`
           : `Sometimes: rails into ${c.country} compete but don't always beat the best app. ${c.watchOut}`,
     },
@@ -137,7 +144,7 @@ export default async function CashOutCountryPage({
             <div className="mt-3">
               <PageByline
                 authorSlug={EDITORIAL_AUTHOR_SLUG}
-                updated={CASH_OUT_CONTENT_DATE}
+                updated={familyPageDate(`/cash-out/${slug}`, CASH_OUT_CONTENT_DATE)}
                 cadence={collectedDay ? `${c.currency} off-ramp quotes collected ${longDay(collectedDay)}` : null}
                 sourcesLabel={`How we price ${c.currency} off-ramps`}
               />
@@ -150,8 +157,28 @@ export default async function CashOutCountryPage({
         </Container>
       </section>
 
+      {/* ABOVE MID-MARKET, BEFORE TAX — a taxed local premium is explained, not sold as a gain */}
+      {premium && beats.length > 0 && (
+        <section className="py-6 bg-[var(--color-surface-dim)] border-b border-[var(--color-outline)]">
+          <Container>
+            <div className="max-w-3xl">
+              <p className="text-sm font-bold uppercase tracking-widest text-[var(--color-on-surface-variant)]">
+                Above mid-market, before tax
+              </p>
+              <p className="mt-1 text-[var(--color-on-surface)]">
+                Best route now:{" "}
+                <strong>
+                  {beats[0].sendCurrency} → {c.currency} via {beats[0].offRamp}, {aboveMid(beats[0])}
+                </strong>
+                . {premium}
+              </p>
+            </div>
+          </Container>
+        </section>
+      )}
+
       {/* "BEATS MID-MARKET" HOOK — only when true, and only with real data */}
-      {beats.length > 0 && (
+      {!premium && beats.length > 0 && (
         <section className="py-6 bg-[var(--color-success-surface)]/30 border-b border-[var(--color-outline)]">
           <Container>
             <div className="max-w-3xl">
@@ -179,8 +206,8 @@ export default async function CashOutCountryPage({
               {c.currency} off-ramps, cheapest first
             </h2>
             <p className="mt-1 text-sm text-[var(--color-on-surface-variant)]">
-              Per $1,000 equivalent into {c.currency}, on-ramp fee, network fee and sell spread combined; below
-              zero beats mid-market.
+              Per $1,000 equivalent into {c.currency}, on-ramp fee, network fee and sell spread combined;{" "}
+              {premium ? "a price above mid-market is the local premium explained above, before tax." : "below zero beats mid-market."}
             </p>
             <div className="mt-4 overflow-x-auto rounded-2xl ring-1 ring-[var(--color-outline)]/60">
               <table className="w-full text-sm min-w-[520px]">
@@ -211,8 +238,10 @@ export default async function CashOutCountryPage({
                       <td className="px-4 py-3 text-[var(--color-on-surface-muted)] text-xs">
                         {rail.sendCurrency} → {rail.chainName} ({rail.token}) → {c.currency}
                       </td>
-                      <td className={`px-4 py-3 text-right font-bold tabular-nums ${rail.feePercent <= 0 ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
-                        {rail.feePercent <= 0 ? `+${Math.abs(rail.feePercent).toFixed(2)}%` : `${rail.feePercent.toFixed(2)}%`}
+                      <td className={`px-4 py-3 text-right font-bold tabular-nums ${rail.feePercent <= 0 && !premium ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface)]"}`}>
+                        {rail.feePercent <= 0
+                          ? premium ? `${Math.abs(rail.feePercent).toFixed(2)}% above mid` : `+${Math.abs(rail.feePercent).toFixed(2)}%`
+                          : `${rail.feePercent.toFixed(2)}%`}
                       </td>
                       <td className="px-4 py-3 text-[var(--color-on-surface-muted)] text-xs">{rail.deliveryTime || "—"}</td>
                     </tr>

@@ -1,6 +1,6 @@
 import Link from "@/components/EligibleLink";
 import { getGlobalBeatsMidMarket, cryptoRailCorridors, isBitcoinRail } from "@/lib/crypto-rails";
-import { cashoutSlugForCurrency } from "@/data/cashout-countries";
+import { CASHOUT_COUNTRIES, cashoutSlugForCurrency } from "@/data/cashout-countries";
 
 /**
  * "Crypto rails vs banks" section for the remittance cost index.
@@ -11,7 +11,11 @@ import { cashoutSlugForCurrency } from "@/data/cashout-countries";
  * Google/AI can read it, unlike RemitRoutes' client-only version).
  */
 export default function CryptoVsBankIndexSection() {
-  const beats = getGlobalBeatsMidMarket(1000, 12);
+  // A taxed local premium (India: Bitcoin sells 8-9% above mid-market on its
+  // exchanges, with 1% tax at source and 30% on gains) is not a gain over a
+  // bank rate, so those routes stay out of a "recipient gains" table.
+  const premiumCountries = CASHOUT_COUNTRIES.filter((c) => c.premiumNote);
+  const beats = getGlobalBeatsMidMarket(1000, 12, new Set(premiumCountries.map((c) => c.currency)));
   if (beats.length === 0) return null;
 
   const totalCorridors = cryptoRailCorridors().length;
@@ -83,6 +87,13 @@ export default function CryptoVsBankIndexSection() {
           rails require exchange accounts and carry price/liquidity risk — see each{" "}
           <Link className="underline" href="/cash-out">cash-out guide</Link> for how it works. Not financial advice.
         </p>
+        {premiumCountries.map((c) => (
+          <p key={c.slug} className="mt-2 text-xs text-[var(--color-on-surface-muted)] max-w-[60ch]">
+            Routes into {c.country} are left out: crypto sells above the mid-market rate there too, but as a local
+            market price that is taxed when the crypto is sold, not a better exchange rate. The{" "}
+            <Link className="underline" href={`/cash-out/${c.slug}`}>{c.country} cash-out guide</Link> explains it.
+          </p>
+        ))}
       </div>
     </section>
   );

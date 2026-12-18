@@ -14,14 +14,16 @@ import type { CryptoRailSectionData } from "@/lib/crypto-rail-section";
  * Presentation only: receives the selected rails without importing the dataset.
  */
 
-function fmtFee(pct: number): { label: string; tone: "rebate" | "low" | "mid" } {
-  if (pct <= 0) return { label: `${Math.abs(pct).toFixed(2)}% rebate`, tone: "rebate" };
-  if (pct <= 1) return { label: `${pct.toFixed(2)}%`, tone: "low" };
-  return { label: `${pct.toFixed(2)}%`, tone: "mid" };
+function fmtFee(pct: number, taxedPremium: boolean): { label: string; tone: "rebate" | "low" | "mid" } {
+  // Above mid-market where that is a taxed local price (India) is not a rebate.
+  if (pct <= 0 && taxedPremium) return { label: `${Math.abs(pct).toFixed(2)}% above mid-market, before tax`, tone: "mid" };
+  if (pct <= 0) return { label: `${Math.abs(pct).toFixed(2)}% rebate all-in`, tone: "rebate" };
+  if (pct <= 1) return { label: `${pct.toFixed(2)}% all-in`, tone: "low" };
+  return { label: `${pct.toFixed(2)}% all-in`, tone: "mid" };
 }
 
 export default function CryptoRailSectionView({
-  from, to, rails, cashout,
+  from, to, rails, cashout, premiumNote,
 }: CryptoRailSectionData) {
   if (rails.length === 0) return null;
 
@@ -45,11 +47,14 @@ export default function CryptoRailSectionView({
         <p className="mt-0.5 text-sm text-[var(--color-on-surface-variant)]">
           Each is a fiat on-ramp → blockchain → local cash-out, not a one-tap transfer. All-in cost below.
         </p>
+        {premiumNote && (
+          <p className="mt-2 text-sm text-[var(--color-on-surface-variant)]">{premiumNote}</p>
+        )}
       </header>
 
       <div className="divide-y divide-[var(--color-outline)]/60">
         {rails.map((r) => {
-          const fee = fmtFee(r.feePercent);
+          const fee = fmtFee(r.feePercent, !!premiumNote);
           const btc = r.chains.some((c) => c.token === "BTC" || /lightning/i.test(c.name));
           return (
             <details key={r.providerSlug} className="group">
@@ -62,7 +67,7 @@ export default function CryptoRailSectionView({
                         Bitcoin · Lightning
                       </span>
                     )}
-                    {r.feePercent <= 0 && (
+                    {r.feePercent <= 0 && !premiumNote && (
                       <span className="text-2xs font-bold uppercase tracking-wide bg-[var(--color-success-surface)] text-[var(--color-success-dark)] px-1.5 py-0.5 rounded">
                         Beats mid-market
                       </span>
@@ -79,7 +84,7 @@ export default function CryptoRailSectionView({
                   </p>
                   <p className={`text-xs font-semibold tabular-nums ${
                     fee.tone === "rebate" ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface-muted)]"}`}>
-                    {fee.label} all-in
+                    {fee.label}
                   </p>
                 </div>
                 <span className="text-[var(--color-on-surface-muted)] transition-transform group-open:rotate-45 text-lg leading-none shrink-0">+</span>

@@ -102,8 +102,12 @@ export default async function CashOutHubPage({
                 <p className="mt-2 text-sm text-[var(--color-on-surface-variant)]">
                   Cheapest to {c.currency}:{" "}
                   <strong>{best!.offRamp}</strong> at{" "}
-                  <strong className={best!.feePercent <= 0 ? "text-[var(--color-success-dark)]" : ""}>
-                    {best!.feePercent <= 0 ? `+${Math.abs(best!.feePercent).toFixed(2)}% (rebate)` : `${best!.feePercent.toFixed(2)}%`}
+                  <strong className={best!.feePercent <= 0 && !c.premiumNote ? "text-[var(--color-success-dark)]" : ""}>
+                    {best!.feePercent <= 0
+                      ? c.premiumNote
+                        ? `${Math.abs(best!.feePercent).toFixed(2)}% above mid-market, before tax`
+                        : `+${Math.abs(best!.feePercent).toFixed(2)}% (rebate)`
+                      : `${best!.feePercent.toFixed(2)}%`}
                   </strong>
                 </p>
                 <p className="mt-1 text-xs text-[var(--color-on-surface-muted)]">

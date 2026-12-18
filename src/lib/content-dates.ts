@@ -55,6 +55,7 @@ const FAMILY_PAGE_UPDATED: Record<string, string> = {
   "/iban/finland": "2026-10-29",            // round-4 §1.4: bank identifiers (the FI12/FI50/FI34 claim was wrong), RF reference, sources
   "/iban/spain": "2026-10-29",              // round-4 §1.4: CCC control digits, Bizum, sources
   "/iban/pakistan": "2026-12-18",           // SEO audit: four bank codes corrected from swift-codes.json (HABB is HBL; Bank Al Habib BAHL, Allied ABPA, Meezan MEZN, Habib Metropolitan MPBL)
+  "/cash-out/india": "2026-12-18",          // Bitcoin route 8.7-8.9% above mid-market: a taxed local premium (1% TDS, 30% on gains), not a rebate
   "/swift-codes/united-states": "2026-10-29", // round-4 §1.4: routing vs SWIFT, credit-union correspondents, Fedwire/CHIPS/FedNow
   "/swift-codes/india": "2026-10-29",       // round-4 §1.4: IFSC structure, NRE/NRO, purpose reporting, sources
   "/iban/uk": "2026-10-18",                 // UK in SEPA after Brexit, sources, four FAQs
@@ -165,7 +166,7 @@ const PAGE_UPDATED = {
   "/exchange-rates/history": "2026-10-29",   // round-4: open history pairs linked; twelve-month range table
   "/swift-codes": "2026-10-29",              // round-4 §0.3: country table, directory examples, source and date
   "/iban": "2026-10-29",                     // round-4 §0.3: format table for every country, registry sources
-  "/cash-out": "2026-09-25",                 // round-2 technical SEO brief
+  "/cash-out": "2026-12-18",                 // India card: "above mid-market, before tax", not "(rebate)"; 2026-09-25: round-2 technical SEO brief
   "/tools": "2026-10-29",                    // round-4 §0.3: how each tool calculates, worked examples, sources
   "/tools/us-remittance-tax": "2026-10-09",  // per-page see-also line (brief §5.3)
   "/tools/fx-markup-checker": "2026-10-09",  // per-page see-also line (brief §5.3)
@@ -220,7 +221,7 @@ export function shownContentDate(
     return companyContentDate(companyReview?.(slug), slug);
   }
   if (path.startsWith("/exchange-rates/history/")) return RATE_HISTORY_CONTENT_DATE;
-  if (path.startsWith("/cash-out/")) return CASH_OUT_CONTENT_DATE;
+  if (path.startsWith("/cash-out/")) return familyPageDate(path, CASH_OUT_CONTENT_DATE);
   if (path.startsWith("/travel/")) return travelDate?.(path.slice("/travel/".length));
   return undefined;
 }
