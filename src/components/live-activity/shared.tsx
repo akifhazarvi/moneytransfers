@@ -90,7 +90,11 @@ export function activityBlocked(): boolean {
   return (
     document.visibilityState !== "visible" ||
     typing ||
-    Boolean(document.querySelector("[data-welcome-back], dialog[open], [aria-modal='true']"))
+    // The consent banner is a dialog too (aria-modal="false", so the selector
+    // above misses it). On a phone in the UK/EU it is ~395px tall, and lifting
+    // the 34px banner above it put the banner over the "You send" field
+    // (audit, 2026-12-18): wait until the reader has answered it.
+    Boolean(document.querySelector("[data-welcome-back], dialog[open], [aria-modal='true'], [data-consent-banner]"))
   );
 }
 
