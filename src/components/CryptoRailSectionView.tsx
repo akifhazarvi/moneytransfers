@@ -1,5 +1,6 @@
 import Link from "@/components/EligibleLink";
 import type { CryptoRailSectionData } from "@/lib/crypto-rail-section";
+import { aboveMidLabel } from "@/lib/crypto-rail-label";
 
 /**
  * Crypto / stablecoin rail comparison section.
@@ -14,17 +15,17 @@ import type { CryptoRailSectionData } from "@/lib/crypto-rail-section";
  * Presentation only: receives the selected rails without importing the dataset.
  */
 
-function fmtFee(pct: number, taxedPremium: boolean): { label: string; tone: "rebate" | "low" | "mid" } {
-  // Above mid-market where that is a taxed local price (India) is not a rebate.
-  if (pct <= 0 && taxedPremium) return { label: `${Math.abs(pct).toFixed(2)}% above mid-market, before tax`, tone: "mid" };
-  if (pct <= 0) return { label: `${Math.abs(pct).toFixed(2)}% rebate all-in`, tone: "rebate" };
-  if (pct <= 1) return { label: `${pct.toFixed(2)}% all-in`, tone: "low" };
-  return { label: `${pct.toFixed(2)}% all-in`, tone: "mid" };
+// Below zero is never a "rebate": crypto-rail-label.ts says what it may be called.
+function fmtFee(pct: number, ctx: { parallelMarket: boolean; taxedPremium: boolean }): { label: string; tone: "gain" | "plain" } {
+  const above = aboveMidLabel(pct, ctx);
+  if (above) return { label: above.label, tone: above.tone === "gain" ? "gain" : "plain" };
+  return { label: `${pct.toFixed(2)}% all-in`, tone: "plain" };
 }
 
 export default function CryptoRailSectionView({
-  from, to, rails, cashout, premiumNote,
+  from, to, rails, cashout, premiumNote, parallelMarket,
 }: CryptoRailSectionData) {
+  const ctx = { parallelMarket, taxedPremium: !!premiumNote };
   if (rails.length === 0) return null;
 
   const recvFmt = (n: number) =>
@@ -54,7 +55,8 @@ export default function CryptoRailSectionView({
 
       <div className="divide-y divide-[var(--color-outline)]/60">
         {rails.map((r) => {
-          const fee = fmtFee(r.feePercent, !!premiumNote);
+          const fee = fmtFee(r.feePercent, ctx);
+          const above = aboveMidLabel(r.feePercent, ctx);
           const btc = r.chains.some((c) => c.token === "BTC" || /lightning/i.test(c.name));
           return (
             <details key={r.providerSlug} className="group">
@@ -67,9 +69,12 @@ export default function CryptoRailSectionView({
                         Bitcoin · Lightning
                       </span>
                     )}
-                    {r.feePercent <= 0 && !premiumNote && (
-                      <span className="text-2xs font-bold uppercase tracking-wide bg-[var(--color-success-surface)] text-[var(--color-success-dark)] px-1.5 py-0.5 rounded">
-                        Beats mid-market
+                    {above?.badge && (
+                      <span className={`text-2xs font-bold uppercase tracking-wide px-1.5 py-0.5 rounded ${
+                        above.tone === "gain"
+                          ? "bg-[var(--color-success-surface)] text-[var(--color-success-dark)]"
+                          : "bg-[var(--color-warning-surface)] text-[var(--color-warning-dark)]"}`}>
+                        {above.badge}
                       </span>
                     )}
                   </p>
@@ -83,7 +88,7 @@ export default function CryptoRailSectionView({
                     {recvFmt(r.receiveAmount)} {to}
                   </p>
                   <p className={`text-xs font-semibold tabular-nums ${
-                    fee.tone === "rebate" ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface-muted)]"}`}>
+                    fee.tone === "gain" ? "text-[var(--color-success-dark)]" : "text-[var(--color-on-surface-muted)]"}`}>
                     {fee.label}
                   </p>
                 </div>

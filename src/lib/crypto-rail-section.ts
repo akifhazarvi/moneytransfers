@@ -1,5 +1,6 @@
 import { getCryptoRails, type CryptoRail } from "@/lib/crypto-rails";
 import { cashoutSlugForCurrency, getCashoutCountry } from "@/data/cashout-countries";
+import { PARALLEL_RATE_CURRENCIES } from "@/lib/quote-integrity";
 
 export interface CryptoRailSectionData {
   from: string;
@@ -9,6 +10,8 @@ export interface CryptoRailSectionData {
   cashout: { slug: string; country: string } | null;
   /** Set where a price above mid-market is a taxed local premium (India), not a rebate. */
   premiumNote: string | null;
+  /** Either currency has a parallel market: beating the official mid is real there (crypto-rail-label.ts). */
+  parallelMarket: boolean;
 }
 
 // Import this lookup only on the server. Client views import its type only.
@@ -25,5 +28,6 @@ export function getCryptoRailSectionData(from: string, to: string, amount: numbe
     premiumNote: country?.premiumNote
       ? `Crypto trades at a premium on exchanges in ${country.country}, which is why these routes price above mid-market. The sale is taxed there, so read them as before-tax figures, not a better exchange rate.`
       : null,
+    parallelMarket: PARALLEL_RATE_CURRENCIES.has(from) || PARALLEL_RATE_CURRENCIES.has(to),
   };
 }
