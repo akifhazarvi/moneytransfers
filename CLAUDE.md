@@ -136,8 +136,13 @@ what enforces it. Where a rule is not automated, it says how to check it.
    overtook Wise on 2026-10-03 and two guides said "Wise leads more corridors
    than any other provider" for two weeks — use `{{TOP_LEADER}}`,
    `{{TOP_LEADS}}`, `{{LEAD_RANK:slug}}`, `{{ROTATION_RATE}}`
-   (`leader-typed`). A provider's "0% markup" is its own description of its
-   pricing, not our finding — we measure Wise at a 0.32% median: write "Wise
+   (`leader-typed`). So is who beats whom on one route: "Lemfi now leads Wise
+   for UK-to-Nigeria", typed on July data, was still a guide's description on
+   2026-12-18 with LemFi 9th of 13 on £1,000 and Wise 6th — write
+   `{{CHEAPER:a:b:FROM:TO:AMT}}`/`{{RECEIVE_DIFF:…}}` or
+   `{{CORRIDOR_LEADER_SHORT:FROM:TO}}` (`head-to-head` ratchet). A
+   provider's "0% markup" is its own description of its pricing, not our
+   finding — we measure Wise at a 0.32% median: write "Wise
    says it adds no markup…" beside `{{AVG_MARKUP_PCT:slug}}` (`zero-markup`
    ratchet, ~371 legacy copies). Never say the UK left SEPA: the EPC kept it in
    SEPA's scope after Brexit as a non-EEA member (BIC + payer address

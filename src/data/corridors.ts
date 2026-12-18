@@ -2026,6 +2026,7 @@ export const corridors: Corridor[] = [
     fromFlag: "🇨🇦",
     toFlag: "🇳🇬",
     sampleAmount: 500,
+    editorialUpdatedAt: "2026-12-18", // FAQ: typed "Lemfi … most competitive NGN rates from Canada" removed (LemFi 5th of 8; TapTap Send led 50 of 91 days)
     intro:
       "Canada's Nigerian community has grown rapidly, with over 100,000 Nigerian-born residents making it one of the fastest-growing African diaspora groups. Nigeria received over $20 billion in remittances in 2023, and the CAD to NGN corridor is becoming increasingly important as Nigerian immigration to Canada accelerates.",
     context:
@@ -2038,7 +2039,7 @@ export const corridors: Corridor[] = [
       {
         answerFromComparison: true,
         q: "What is the cheapest way to send money from Canada to Nigeria?",
-        a: "Lemfi specialises in African corridors and often has the most competitive NGN rates from Canada. Wise charges the real mid-market rate with a transparent fee of C$3–6. WorldRemit offers multiple delivery options with fees under C$5. Canadian banks charge C$30–80 per wire plus 3–5% exchange rate markups, costing C$45–100 more than specialists on a C$500 transfer. Fund via Interac e-Transfer for the lowest fees. Always compare total NGN received — naira volatility means even small rate differences translate to thousands of naira.",
+        a: "Wise charges the real mid-market rate with a transparent fee of C$3–6. WorldRemit offers multiple delivery options with fees under C$5. Canadian banks charge C$30–80 per wire plus 3–5% exchange rate markups, costing C$45–100 more than specialists on a C$500 transfer. Fund via Interac e-Transfer for the lowest fees. Always compare total NGN received — naira volatility means even small rate differences translate to thousands of naira.",
       },
       {
         q: "How does the naira exchange rate affect my transfers?",
