@@ -93,35 +93,41 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
   const feeText = priced ? (quote.fee === 0 ? "no transfer fee" : `${money(quote.fee)} ${quote.fromCurrency} fee`) : "";
   const terms = priced ? `for ${money(quote.sendAmount)} ${quote.fromCurrency} · ${feeText} · rate ${quote.exchangeRate.toFixed(4)}` : "";
   const cta = route ? `Send ${money(route.amount)} ${route.from} with ${name}` : `Visit ${name}`;
+  // The sponsor's own colours (src/data/sponsorships.ts `brand`).
+  const brandVars = { ["--sp-bg" as string]: sponsorship.brand.bg, ["--sp-fg" as string]: sponsorship.brand.fg, ["--sp-btn" as string]: sponsorship.brand.button, ["--sp-btn-fg" as string]: sponsorship.brand.buttonText };
+  const logo = <span className="sponsor-logo-tile"><Image src={providerLogo(provider)} alt="" width={30} height={30} /></span>;
 
   if (variant === "strip") {
     return (
-      <aside className="sponsor-strip" aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+      <aside className="sponsor-strip sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
         <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
         <div className="sponsor-strip-head">
-          <Image src={providerLogo(provider)} alt="" width={36} height={36} className="conversion-logo" />
-          <div className="min-w-0">
-            <p className="sponsor-strip-name"><span>{name}</span><span className="conversion-sponsored">Sponsored</span></p>
-            {priced
-              ? <p className="sponsor-strip-meta">{"Recipient gets "}<strong>{receiveText}</strong>{` for ${money(quote.sendAmount)} ${quote.fromCurrency}`}</p>
-              : proof && <p className="sponsor-strip-meta">{proof}</p>}
-          </div>
+          {logo}
+          <p className="sponsor-strip-name">{name}</p>
+          <span className="sponsor-chip">Sponsored</span>
         </div>
-        <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button sponsor-strip-button">{`Send with ${name}`}</ProviderLink>
+        {priced ? (
+          <div className="sponsor-strip-pay">
+            <span>Recipient gets</span>
+            <strong>{receiveText}</strong>
+            <small>{`for ${money(quote.sendAmount)} ${quote.fromCurrency} · ${feeText}`}</small>
+          </div>
+        ) : proof && <p className="sponsor-strip-meta">{proof}</p>}
+        <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button sponsor-button sponsor-strip-button">{`Send with ${name}`}</ProviderLink>
         <p className="sponsor-strip-note">{`Paid placement by ${name}. The ranking below stays ordered by what your recipient gets.`}</p>
       </aside>
     );
   }
 
   const card = (
-    <aside className="conversion-spotlight sponsor-card" aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
+    <aside className="conversion-spotlight sponsor-card sponsor-branded" style={brandVars} aria-label={`Sponsored: ${name}`} data-sponsor={provider} data-nosnippet>
       <ConversionImpression source={source} corridor={corridor} provider={provider} placement="sponsor" />
       <div className="conversion-spotlight-heading">
-        <Image src={providerLogo(provider)} alt="" width={48} height={48} className="conversion-logo" />
+        {logo}
         <div>
           <div className="conversion-spotlight-namerow">
             <p className="conversion-spotlight-title">{name}</p>
-            <span className="conversion-sponsored">Sponsored</span>
+            <span className="sponsor-chip">Sponsored</span>
           </div>
           {proof && <p className="conversion-spotlight-proof"><Star size={12} aria-hidden="true" /><span>{proof}</span></p>}
         </div>
@@ -134,7 +140,7 @@ export default function SponsorCard({ sponsorship, surface, route, quote, varian
         </div>
       )}
       <div className="conversion-spotlight-actions">
-        <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button">{cta}</ProviderLink>
+        <ProviderLink href={href} provider={provider} source={source} corridor={corridor} className="conversion-button sponsor-button">{cta}</ProviderLink>
         {showReviewLink && <Link href={`/companies/${provider}`} unlinked="hide" className="conversion-text-link">{`Read our ${name} review`}</Link>}
       </div>
       <p className="conversion-disclosure">{`Paid placement: ${name} pays us to show this card. Check the final rate, fees and delivery time with ${name} before you send. Our comparison stays ordered by what your recipient gets, whoever pays us.`}</p>

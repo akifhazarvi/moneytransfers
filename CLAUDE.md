@@ -659,12 +659,19 @@ valid click token is sent to the provider's plain site
 `redirect_untracked`. Crawlers following the link had been forwarded 14–43
 times a day per provider.
 
-**Sponsorships** (`src/data/sponsorships.ts`; Western Union, USD routes,
-2026-12-18 → 2027-03-31, owner 2026-12-17): a paid term adds "Sponsored"
-placements (client-only `SponsorCard`: corridor hero strip, a card beside each
-comparison, on home and in guides whose table prices a covered route, a
-`SponsoredTag` on its own row, its own review, compare and /go review pages)
-and, with `direct`, token clicks skip this review page. **One sponsor per
+**Sponsorships** (`src/data/sponsorships.ts`; Western Union, USD and CAD
+routes, visitors in the US and Canada, 2026-12-18 → 2027-03-31, owner
+2026-12-17/18): a paid term adds "Sponsored" placements in the sponsor's own
+colours (client-only `SponsorCard`: a card under the corridor hero's
+top-ranked card, a card beside each comparison, on home and in guides whose
+table prices a covered route, a `SponsoredTag` and accent on its own row, its
+own review, compare and /go review pages; for visitors in its `countries`, a
+`SponsorBar` under the header on every page and `SponsorGeoSwap` in route-less
+paid slots) and, with `direct`, token clicks skip this review page. A card
+runs only where the sponsor pays within `MAX_SPONSOR_GAP_PCT` (5%) of the top
+payout. Above-the-fold placements hold their space in the server HTML
+(`.sponsor-strip-slot`; the bar via THEME_INLINE's `html[data-geo]`), so
+nothing shifts: the first hero strip without it measured desktop CLS 0.20. **One sponsor per
 page** (owner: "weird how do 2 sponsors same time"): where the sponsor's card
 runs, TapTap's Sponsored card does not (`routeSponsorPlacement()` in
 `src/lib/sponsor-placement.ts`). TapTap keeps what it earns there (row, rank,

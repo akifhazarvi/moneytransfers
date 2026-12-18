@@ -86,7 +86,13 @@ export const GTAG_INLINE = `(function(){
   if(!review)setTimeout(load,4000);
 })();`;
 
-export const THEME_INLINE = `(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){document.documentElement.classList.add('dark')}}catch(e){}})()`;
+// Also, before first paint: the visitor's country on <html data-geo> (the
+// middleware's geo-country cookie) and data-sbar-off where the sponsor bar may
+// not show (/go, /out, legal pages) or was closed this visit. CSS holds the
+// bar's height from the first frame for the sponsor's countries
+// (.sponsor-bar-slot in conversion.css, src/components/SponsorBar.tsx), so the
+// bar arriving after hydration moves nothing.
+export const THEME_INLINE = `(function(){var d=document.documentElement;try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme:dark)').matches)){d.classList.add('dark')}}catch(e){}try{var g=(document.cookie.match(/(?:^|;\\s*)geo-country=([A-Z]{2})(?:;|$)/)||[])[1];if(g)d.setAttribute('data-geo',g);if(/^\\/(?:[a-z]{2}\\/)?(?:go|out|privacy|terms|cookies)(?:\\/|$)/.test(location.pathname)||sessionStorage.getItem('smc_sbar')==='0')d.setAttribute('data-sbar-off','')}catch(e){}})()`;
 
 // Replay is its own choice where one is required; advertising consent always remains denied.
 export const CLARITY_INLINE = `(function(w,d){
@@ -108,7 +114,7 @@ export const CLARITY_INLINE = `(function(w,d){
 // SHA-256 hashes of the strings above, base64-encoded. Used by middleware
 // CSP. Verified by scripts/check-inline-script-hashes.ts at build time.
 export const GTAG_INLINE_SHA256 = "GgoRMcabRb3w11LWwxmNdqz9fFfVHCowFx6kTCaDNYo=";
-export const THEME_INLINE_SHA256 = "O2lh+6ke8O9D5iLJMhLaeqDtYz9aD/Bxt91b6GnUyRI=";
+export const THEME_INLINE_SHA256 = "G3DJF40UrHypWkQ7HlQsI1HRyKF7RFm+hKrCUCUcnS8=";
 export const CLARITY_INLINE_SHA256 = "u6D084q/ijzJ61+0ufLCGLT3+PsSJjEAB2+Iwd2WFAM=";
 
 // PWA install capture. Chrome/Edge/Samsung fire `beforeinstallprompt` once the

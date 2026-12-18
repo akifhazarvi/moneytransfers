@@ -27,6 +27,7 @@ import { setRequestLocale } from "next-intl/server";
 import { ScrollTracker } from "@/components/ScrollTracker";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorGeoSwap from "@/components/SponsorGeoSwap";
 import { getCompareEditorial } from "@/data/compare-editorial";
 import { renderDataTokens } from "@/lib/ratings-tokens";
 import { isLinkEligible, setLinkSource, trackedProviderLinkProps } from "@/lib/link-eligibility";
@@ -891,7 +892,11 @@ function DefaultComparison({
       {(() => {
         const sponsor = [a.slug, b.slug].map((s) => activeSponsorship(s)).find((s) => s?.ownPages);
         if (sponsor) return <SponsorCard sponsorship={sponsor} surface="compare" />;
-        return a.slug !== "taptap-send" && b.slug !== "taptap-send" ? <PartnerFeatureBlock source="taptap_spotlight:compare-slug" variant="card" /> : null;
+        return a.slug !== "taptap-send" && b.slug !== "taptap-send" ? (
+          <SponsorGeoSwap surface={`compare:${a.slug}-vs-${b.slug}`}>
+            <PartnerFeatureBlock source="taptap_spotlight:compare-slug" variant="card" />
+          </SponsorGeoSwap>
+        ) : null;
       })()}
     </Container>
     </>

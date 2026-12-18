@@ -6,7 +6,7 @@ import { MATERIALITY_BAND_PCT } from "@/lib/rank-quotes";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { SPONSORSHIPS, sponsorshipDay } from "@/data/sponsorships";
+import { MAX_SPONSOR_GAP_PCT, SPONSORSHIPS, sponsorshipDay } from "@/data/sponsorships";
 
 /** "1 January 2027" for a YYYY-MM-DD term day. */
 function termDay(day: string): string {
@@ -213,7 +213,7 @@ export default async function HowWeReviewPage({ params }: Props) {
                     drops it after, without an edit here. */}
                 {SPONSORSHIPS.filter((sp) => sp.end >= sponsorshipDay()).map((sp) => (
                   <p key={sp.provider}>
-                    {`${sp.name} pays for placements labelled "Sponsored" from ${termDay(sp.start)} to ${termDay(sp.end)}, on our pages for routes from ${sp.senders.join(", ")} and on its own review and comparison pages: a card beside the comparison, a line under the top-ranked provider, and a "Sponsored" tag on its own row. The same rules apply: each shows ${sp.name}'s own quote from the comparison on that page, none is a row in the comparison, and ${sp.name}'s rows stay where their payout puts them. On those pages it is the only sponsor: its card takes the place of TapTap Send's, and TapTap Send keeps its card everywhere else. While the placements run, a click on ${sp.name} from our pages goes straight to its site, without the page that offers TapTap Send.`}
+                    {`${sp.name} pays for placements labelled "Sponsored" from ${termDay(sp.start)} to ${termDay(sp.end)}, on our pages for routes from ${sp.senders.join(" and ")} and on its own review and comparison pages (a card beside the comparison, a card under the top-ranked provider, and a "Sponsored" tag on its own row), and, for readers in ${sp.countries.join(" and ")}, in a bar under the menu and in the sponsored card on pages that compare no route. The same rules apply: each card shows ${sp.name}'s own quote from the comparison on that page, none is a row in the comparison, and ${sp.name}'s rows stay where their payout puts them. Where ${sp.name} pays more than ${MAX_SPONSOR_GAP_PCT}% less than the top provider on a route, its card does not run there. On those pages it is the only sponsor: its card takes the place of TapTap Send's, and TapTap Send keeps its card everywhere else. While the placements run, a click on ${sp.name} from our pages goes straight to its site, without the page that offers TapTap Send.`}
                   </p>
                 ))}
               </div>

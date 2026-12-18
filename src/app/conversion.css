@@ -177,21 +177,57 @@
 .conversion-hero--compare h1 { font-size: clamp(28px, 4vw, 42px); }
 .conversion-hero--compare > p { margin-top: 10px; max-width: 42rem; }
 
-/* Sponsor placements (SponsorCard "strip", SponsoredTag): src/data/sponsorships.ts */
-.sponsor-strip { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; padding: 14px 16px; border-radius: 18px; border: 1px solid var(--color-outline); background: var(--color-surface); color: var(--color-on-surface); text-align: left; }
+/* Sponsor placements: src/data/sponsorships.ts, SponsorCard, SponsorBar, SponsoredTag,
+   SponsorGeoSwap. Branded in the sponsor's own colours (--sp-* set from `brand`), always
+   labelled "Sponsored". Owner 2026-12-18: "more highlight everywhere". */
+.conversion-spotlight.sponsor-branded, .sponsor-branded { background: var(--sp-bg); color: var(--sp-fg); border-color: transparent; box-shadow: 0 10px 30px -12px rgba(0, 0, 0, .35); }
+.sponsor-branded .conversion-spotlight-title, .sponsor-branded .conversion-spotlight-payout strong { color: var(--sp-fg); }
+.sponsor-branded .conversion-spotlight-proof, .sponsor-branded .conversion-disclosure, .sponsor-branded .conversion-spotlight-payout span, .sponsor-branded .conversion-spotlight-payout small, .sponsor-branded .sponsor-strip-note, .sponsor-branded .sponsor-strip-meta, .sponsor-branded .sponsor-strip-pay span, .sponsor-branded .sponsor-strip-pay small { color: color-mix(in srgb, var(--sp-fg) 74%, transparent); }
+.sponsor-branded .conversion-text-link { color: var(--sp-fg); text-decoration: underline; text-underline-offset: 3px; }
+.sponsor-chip { display: inline-block; font-size: 11px; line-height: 1.4; font-weight: 700; letter-spacing: .02em; padding: 3px 9px; border-radius: 30px; border: 1.5px solid currentColor; }
+.conversion-button.sponsor-button { background: var(--sp-btn); color: var(--sp-btn-fg); }
+.sponsor-logo-tile { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 44px; height: 44px; border-radius: 12px; background: var(--sp-btn); }
+
+/* Hero card under the corridor hero's top-ranked card. */
+.sponsor-strip { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; padding: 18px 20px; border-radius: 22px; text-align: left; }
 .sponsor-strip-head { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.sponsor-strip-name { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0; font-size: 15px; font-weight: 600; letter-spacing: -.01em; line-height: 1.3; }
-.sponsor-strip-meta { margin: 2px 0 0; font-size: 12px; line-height: 1.45; color: var(--color-on-surface-variant); font-variant-numeric: tabular-nums; }
-.sponsor-strip-meta strong { color: var(--color-on-surface); font-weight: 600; }
-.sponsor-strip .sponsor-strip-button { width: 100%; min-height: 42px; padding: 8px 16px; border-radius: 999px; font-size: 13px; }
-.sponsor-strip-note { margin: 0; text-align: center; font-size: 11px; line-height: 1.5; color: var(--color-on-surface-muted, var(--color-on-surface-variant)); }
-/* The strip's space, held in the server HTML. Its 12px gap is padding here, not the
-   strip's margin (a margin collapses through this box and moved the page 12px), and
-   inline-size containment keeps the strip from re-wrapping the hero's left column.
+.sponsor-strip-name { margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -.01em; line-height: 1.25; }
+.sponsor-strip-pay { display: grid; gap: 2px; }
+.sponsor-strip-pay span { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; }
+.sponsor-strip-pay strong { font-size: 28px; font-weight: 800; line-height: 1.1; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.sponsor-strip-pay small { font-size: 12px; line-height: 1.4; font-variant-numeric: tabular-nums; }
+.sponsor-strip-meta { margin: 0; font-size: 12px; line-height: 1.45; }
+.sponsor-strip .sponsor-strip-button { width: 100%; min-height: 46px; padding: 10px 16px; border-radius: 999px; font-size: 14px; }
+.sponsor-strip-note { margin: 0; text-align: center; font-size: 11px; line-height: 1.5; }
+/* The hero card's space, held in the server HTML. Its 12px gap is padding here, not the
+   card's margin (a margin collapses through this box and moved the page 12px), and
+   inline-size containment keeps the card from re-wrapping the hero's left column.
    Desktop CLS on US route pages: 0.20 without the slot, 0.002 with it (2026-12-18). */
-.sponsor-strip-slot { min-height: 182px; padding-top: 12px; min-width: 0; contain: inline-size; }
+.sponsor-strip-slot { min-height: 278px; padding-top: 12px; min-width: 0; contain: inline-size; }
 .sponsor-strip-slot > .sponsor-strip { margin-top: 0; }
-@media (max-width: 1023px) { .sponsor-strip-slot { min-height: 165px; } }
-@media (max-width: 480px) { .sponsor-strip-slot { min-height: 201px; } }
-.conversion-sponsored--row { display: inline-block; margin-left: 6px; padding: 1px 7px; font-size: 10px; line-height: 1.5; vertical-align: middle; }
-@media (max-width: 480px) { .sponsor-strip .sponsor-strip-button { min-height: 44px; } }
+
+/* The sponsor's row in a comparison: same rank, marked and accented. */
+.conversion-sponsored--row { display: inline-block; margin-left: 6px; padding: 1px 7px; font-size: 10px; line-height: 1.5; font-weight: 700; vertical-align: middle; background: #FFDD00; color: #000; border-color: #000; }
+:is(.conversion-row, .conversion-result, [data-ranked-row]):has(.conversion-sponsored--row) { box-shadow: inset 4px 0 0 #FFDD00; background: color-mix(in srgb, #FFDD00 9%, var(--color-surface)); }
+
+/* The bar under the header (SponsorBar). Its height is held from the first frame for
+   the sponsor's countries: THEME_INLINE sets html[data-geo] before paint, the layout
+   renders the slot (with data-countries) only during a term. */
+.sponsor-bar-slot { height: 0; overflow: hidden; }
+html[data-geo="US"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="US"],
+html[data-geo="CA"]:not([data-sbar-off]) .sponsor-bar-slot[data-countries~="CA"] { height: 48px; }
+.sponsor-bar { height: 48px; background: var(--sp-bg); color: var(--sp-fg); border-bottom: 1px solid rgba(0, 0, 0, .12); }
+.sponsor-bar-inner { max-width: 1200px; height: 100%; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 10px; min-width: 0; }
+.sponsor-bar-logo { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: var(--sp-btn); flex-shrink: 0; }
+.sponsor-bar-name { margin: 0; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.sponsor-bar-chip { font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 30px; border: 1.5px solid currentColor; white-space: nowrap; }
+.sponsor-bar-text { margin: 0; font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1 1 auto; }
+.sponsor-bar-button { margin-left: auto; display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px; background: var(--sp-btn); color: var(--sp-btn-fg); font-size: 13px; font-weight: 700; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+.sponsor-bar-close { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 999px; color: var(--sp-fg); flex-shrink: 0; }
+.sponsor-bar-close:hover { background: rgba(0, 0, 0, .08); }
+@media (max-width: 640px) { .sponsor-bar-text { display: none; } }
+
+/* A route-less paid slot (SponsorGeoSwap): for the sponsor's countries TapTap's card is
+   kept invisible from the first frame, holding its space, until the sponsor's card mounts. */
+html[data-geo="US"] .sponsor-geo-swap[data-countries~="US"]:not(.is-swapped) > *,
+html[data-geo="CA"] .sponsor-geo-swap[data-countries~="CA"]:not(.is-swapped) > * { visibility: hidden; }

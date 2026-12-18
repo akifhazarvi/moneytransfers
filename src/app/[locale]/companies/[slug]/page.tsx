@@ -14,6 +14,7 @@ import { getAuthorByName } from "@/data/authors";
 import Container from "@/components/Container";
 import Card from "@/components/Card";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorGeoSwap from "@/components/SponsorGeoSwap";
 import StatBox from "@/components/StatBox";
 import ProsConsList from "@/components/ProsConsList";
 import ProviderLink from "@/components/ProviderLink";
@@ -631,7 +632,9 @@ function DefaultReview({
       {activeSponsorship(slug)?.ownPages ? (
         <SponsorCard sponsorship={activeSponsorship(slug)!} surface="company-review" variant="section" showReviewLink={false} />
       ) : slug !== "taptap-send" && (
-        <PartnerFeatureBlock source="taptap_spotlight:company-review" variant="section" />
+        <SponsorGeoSwap surface={`company-review:${slug}`} variant="section">
+          <PartnerFeatureBlock source="taptap_spotlight:company-review" variant="section" />
+        </SponsorGeoSwap>
       )}
 
       {crossLinks}

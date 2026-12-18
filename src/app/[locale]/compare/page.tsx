@@ -11,6 +11,7 @@ import { getCompareCanonicalSlug } from "@/lib/compare-canonical";
 import { SITEMAP_COMPARISON_SLUGS } from "@/lib/sitemap-allowlists";
 import type { Metadata } from "next";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorGeoSwap from "@/components/SponsorGeoSwap";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { generateQuotes } from "@/lib/quotes-engine";
 import { MATERIALITY_BAND_PCT } from "@/lib/rank-quotes";
@@ -513,7 +514,9 @@ export default async function ComparisonIndexPage({ params }: { params: Promise<
           §0.3: sponsored blocks under the main content). No single corridor is
           in scope, so this renders the no-quote variant: site-wide measured
           facts, no numbers. */}
-      <PartnerFeatureBlock source="taptap_spotlight:compare" variant="section" />
+      <SponsorGeoSwap surface="compare-hub" variant="section">
+        <PartnerFeatureBlock source="taptap_spotlight:compare" variant="section" />
+      </SponsorGeoSwap>
 
       {/* ─── Cross-links — three columns, plain text ─── */}
       <section className="py-10 sm:py-14 border-t border-[var(--color-outline)]">

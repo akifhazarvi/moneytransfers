@@ -20,6 +20,8 @@ import PwaManager from "@/components/pwa/PwaManager";
 import WelcomeBackManager from "@/components/welcome-back/WelcomeBackManager";
 import LiveActivity from "@/components/live-activity/LiveActivity";
 import OfflineNotice from "@/components/pwa/OfflineNotice";
+import SponsorBar from "@/components/SponsorBar";
+import { sponsoredCountries } from "@/data/sponsorships";
 import SiteProviderCrossSell from "@/components/SiteProviderCrossSell";
 import { COVERAGE } from "@/lib/site-stats";
 import { seoDescription } from "@/lib/seo-title";
@@ -336,6 +338,14 @@ export default async function LocaleLayout({ children, params }: Props) {
             Skip to main content
           </a>
           <Header />
+          {/* A running sponsorship's bar (src/components/SponsorBar.tsx): the slot
+              exists only during a term, and CSS gives it height only for the
+              sponsor's countries, from the first frame. */}
+          {sponsoredCountries(undefined, true) && (
+            <div className="sponsor-bar-slot" data-countries={sponsoredCountries(undefined, true)}>
+              <SponsorBar />
+            </div>
+          )}
           <OfflineNotice />
           <main id="main-content" className="min-h-screen pb-10">
             <ErrorBoundary>{children}</ErrorBoundary>

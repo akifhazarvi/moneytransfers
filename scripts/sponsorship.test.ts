@@ -79,6 +79,8 @@ test("the card runs on USD routes during the term, with the four priority routes
   assert.equal(routeSponsorship("USD", "INR", IN_TERM)?.provider, "western-union");
   assert.equal(routeSponsorship("usd", "cop", IN_TERM)?.provider, "western-union");
   assert.equal(routeSponsorship("GBP", "INR", IN_TERM), undefined);
+  // Canada too (owner, 2026-12-18): Western Union's Impact terms pay for US and CA customers.
+  assert.equal(routeSponsorship("CAD", "INR", IN_TERM)?.provider, "western-union");
   assert.equal(routeSponsorship("USD", "INR", BEFORE), undefined);
   assert.equal(routeSponsorship("USD", "INR", AFTER), undefined);
   assert.equal(routeSponsorship("USD", "USD", IN_TERM), undefined);
@@ -101,4 +103,15 @@ test("the card clears a quality bar: within 5% of the top payout, never row 1, n
   // No fee published, or an indicative row: not a priced quote.
   assert.equal(qualifyingSponsorRow([row("wise", 100), row(wu, 99, { feeUnknown: true })], wu), undefined);
   assert.equal(qualifyingSponsorRow([row("wise", 100), row(wu, 99, { isIndicative: true })], wu), undefined);
+});
+
+test("the bar and route-less cards follow the visitor's country, only during a term", async () => {
+  const { geoSponsorship, sponsoredCountries } = await import("../src/data/sponsorships");
+  assert.equal(geoSponsorship("US", IN_TERM)?.provider, "western-union");
+  assert.equal(geoSponsorship("ca", IN_TERM)?.provider, "western-union");
+  assert.equal(geoSponsorship("GB", IN_TERM), undefined);
+  assert.equal(geoSponsorship(null, IN_TERM), undefined);
+  assert.equal(geoSponsorship("US", AFTER), undefined);
+  assert.equal(sponsoredCountries(IN_TERM, true), "US CA");
+  assert.equal(sponsoredCountries(AFTER, true), "");
 });

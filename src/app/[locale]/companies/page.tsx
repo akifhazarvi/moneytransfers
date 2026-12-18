@@ -6,6 +6,7 @@ import { listableProviders, providers } from "@/data/providers";
 import Container from "@/components/Container";
 import Card from "@/components/Card";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorGeoSwap from "@/components/SponsorGeoSwap";
 import RatingBadge from "@/components/RatingBadge";
 import { getAlternates, DEFAULT_OG_IMAGES } from "@/lib/i18n-metadata";
 import type { Metadata } from "next";
@@ -233,7 +234,9 @@ export default async function CompaniesPage({ params }: { params: Promise<{ loca
           editorial score and was missed by the Sep 18 rollout, which covered
           guides and corridors only. No corridor is in scope, so the no-quote
           variant renders: site-wide measured facts, no per-route numbers. */}
-      <PartnerFeatureBlock source="taptap_spotlight:companies" variant="card" />
+      <SponsorGeoSwap surface="companies-hub">
+        <PartnerFeatureBlock source="taptap_spotlight:companies" variant="card" />
+      </SponsorGeoSwap>
       <PolicyLinks current="/companies" />
     </Container>
   );

@@ -46,6 +46,16 @@ export interface Sponsorship {
   end: string;
   /** Sending currencies whose routes carry the card. */
   senders: readonly string[];
+  /**
+   * Visitor countries (the middleware's geo-country cookie) shown the sponsor
+   * on pages that price no route, and the site-wide bar under the header:
+   * where the sponsor pays us for a new customer.
+   */
+  countries: readonly string[];
+  /** The sponsor's own colours for its cards, bar and row accent. */
+  brand: { bg: string; fg: string; button: string; buttonText: string };
+  /** While active, the bar under the header on every page, for `countries`. */
+  bar: boolean;
   /** Routes the sponsor asked to see reported on their own ("USD-INR"). */
   priorityRoutes: readonly string[];
   /** While active, a click from our own pages (valid click token) skips the review page. */
@@ -60,7 +70,12 @@ export const SPONSORSHIPS: readonly Sponsorship[] = [
     name: "Western Union",
     start: "2026-12-18",
     end: "2027-03-31",
-    senders: ["USD"],
+    // Owner 2026-12-18 ("more highlight everywhere"): Canada too. Western
+    // Union's Impact terms pay $20 per new customer in the US and Canada.
+    senders: ["USD", "CAD"],
+    countries: ["US", "CA"],
+    brand: { bg: "#FFDD00", fg: "#000000", button: "#000000", buttonText: "#FFDD00" },
+    bar: true,
     priorityRoutes: ["USD-INR", "USD-MXN", "USD-GTQ", "USD-PHP"],
     direct: true,
     ownPages: true,
@@ -123,6 +138,25 @@ export function qualifyingSponsorRow<T extends RankedRow>(rows: readonly T[], pr
   if (!row || !(top > 0)) return undefined;
   return (1 - row.receiveAmount / top) * 100 <= MAX_SPONSOR_GAP_PCT ? row : undefined;
 }
+
+/** The sponsorship shown to a visitor from `country` on pages that price no route, and in the bar. */
+export function geoSponsorship(country: string | null | undefined, day: string = sponsorshipDay()): Sponsorship | undefined {
+  if (!country) return undefined;
+  const c = country.toUpperCase();
+  return SPONSORSHIPS.find((s) => isActive(s, day) && s.countries.includes(c));
+}
+
+/**
+ * Countries some running sponsorship targets, as "US CA": rendered into
+ * data-countries on the bar slot and geo-swap wrappers, so the CSS that holds
+ * or hides space for those visitors applies only during a term.
+ */
+export function sponsoredCountries(day: string = sponsorshipDay(), barOnly = false): string {
+  return [...new Set(SPONSORSHIPS.filter((s) => isActive(s, day) && (!barOnly || s.bar)).flatMap((s) => s.countries))].join(" ");
+}
+
+/** The sending currency a visitor country's links are priced from (Western Union deep-links per market). */
+export const COUNTRY_SEND_CURRENCY: Readonly<Record<string, string>> = { US: "USD", CA: "CAD" };
 
 /** "priority" for a route the sponsor named, else "other": the card's placement label in analytics. */
 export function routeTier(s: Sponsorship, from: string, to: string): "priority" | "other" {

@@ -5,6 +5,7 @@ import { ArrowRight, ArrowUpRight, BookOpen, ShieldCheck } from "lucide-react";
 import Container from "@/components/Container";
 import GuidesClientPage from "@/components/GuidesClientPage";
 import PartnerFeatureBlock from "@/components/PartnerFeatureBlock";
+import SponsorGeoSwap from "@/components/SponsorGeoSwap";
 import ProviderCrossSell from "@/components/ProviderCrossSell";
 import { blogPosts, blogCategories } from "@/data/blog-posts";
 import { guideIsIndexable } from "@/lib/guide-status";
@@ -318,7 +319,9 @@ export default async function GuidesPage({ params }: { params: Promise<{ locale:
       {/* Sponsored: below the guide index (round-4 brief §0.3 — it sat above
           the fold). The "how our guides are written" section, second from the
           top, replaced the two-paragraph introduction that closed this page. */}
-      <PartnerFeatureBlock source="taptap_spotlight:guides-hub" variant="card" />
+      <SponsorGeoSwap surface="guides-hub">
+        <PartnerFeatureBlock source="taptap_spotlight:guides-hub" variant="card" />
+      </SponsorGeoSwap>
 
       {/* The "Cross-links" block that closed this page (tools, top provider
           reviews, three popular corridors) was removed 2026-10-08 (round-3
