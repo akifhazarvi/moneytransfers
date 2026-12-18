@@ -2,7 +2,7 @@ import { visitorId } from "@/lib/activity-store";
 
 /**
  * The people ledger: every person who uses the site, by country and UTC day,
- * from the first engaged page to the provider's site. Owner, 2026-12-18:
+ * from the first page they load to the provider's site. Owner, 2026-12-18:
  * "track every single person … data for each country". GA4 cannot do this:
  * in the EU/EEA/UK/CH it sees only visitors who allow analytics (40 Allows for
  * 845 banners in the 28 days to Dec 18), and its server events cannot tell an
@@ -15,8 +15,12 @@ import { visitorId } from "@/lib/activity-store";
  *                             store's), which HyperLogLog keeps only as
  *                             registers and which changes every day, so no
  *                             one is followed across days.
- *                             step: visit | compared | clicked | reached | outside
+ *                             step: loaded | visit | compared | clicked | reached | outside
+ *                             (loaded = loaded a page and ran its script;
+ *                             visit = then scrolled, tapped or typed)
  *   fun:v1:<day>              one hash, "<CC>:<field>" → count:
+ *     load                    page loads (every page whose script ran)
+ *     lsrc:<origin>           landing loads by where they came from (as src: below)
  *     view, land              engaged page views (non-landing / landing)
  *     src:<origin>            landings by where the visit came from: utm_<utm_source>
  *                             when the link carried one, else the referring site's
@@ -40,8 +44,8 @@ import { visitorId } from "@/lib/activity-store";
  *                             hostname, else "none" (the browser or app sent no referrer)
  *     fwd:plain:<p>           a Continue without the pressed mark, sent to the plain site (not a partner click)
  *
- * Partners count fwd:site + fwd:pressed + fwd:direct. People are visit →
- * compared → clicked → reached on our pages, and "outside": people who came
+ * Partners count fwd:site + fwd:pressed + fwd:direct. People are loaded →
+ * visit → compared → clicked → reached on our pages, and "outside": people who came
  * to a /go link from outside our pages. "reached" is everyone forwarded to a
  * provider's partner link. Only self-identifying crawler user agents are left
  * out. Keys expire after 90 days.
@@ -50,7 +54,7 @@ import { visitorId } from "@/lib/activity-store";
  * one HINCRBY per count, one PFADD per person-step, and an EXPIRE only the
  * first time a key or field appears that day. /go hits from outside our pages
  * are the bulk: ~2–3K a day in Dec 2026 at two commands each, ~120–180K a
- * month. Past the cap writes fail quietly (every call here is caught); watch
+ * month. Page loads (from 2026-12-18) add two or three commands each. Past the cap writes fail quietly (every call here is caught); watch
  * the Upstash usage page, and move to pay-as-you-go before it is reached.
  *
  * Read: npm run report:people [-- --days=28]
@@ -60,7 +64,7 @@ const KEEP_SECONDS = 90 * 86400;
 const URL_ = () => process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL || "";
 const TOKEN = () => process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN || "";
 
-export type PersonStep = "visit" | "compared" | "clicked" | "reached" | "outside";
+export type PersonStep = "loaded" | "visit" | "compared" | "clicked" | "reached" | "outside";
 
 const day = () => new Date().toISOString().slice(0, 10);
 const cc = (country: string | null | undefined) => (country && /^[A-Z]{2}$/i.test(country) ? country.toUpperCase() : "XX");
@@ -119,6 +123,17 @@ export function personFrom(request: Request): string | undefined {
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim();
   const ua = request.headers.get("user-agent") || "";
   return ip ? visitorId(ip, ua) : undefined;
+}
+
+/**
+ * A page load (TrafficTally's first beacon, sent when the page's script runs,
+ * before any scroll or tap): counts the people who leave without touching the
+ * page too, which the engaged view below leaves out. Owner, 2026-12-18: "we
+ * need to track all kind of users". It includes automated browsers that run
+ * our script; the engaged view is the comparable line across days.
+ */
+export function ledgerLoaded(country: string | null, landing: boolean, person?: string, origin?: string): Promise<void> {
+  return record(country, landing ? ["load", `lsrc:${sourceLabel(origin, "direct")}`] : ["load"], ["loaded"], person);
 }
 
 /** An engaged page view (TrafficTally's beacon); a landing carries where it came from. */

@@ -154,10 +154,16 @@ test('counter endpoint accepts only bounded same-origin consent actions',async()
   }
 });
 test('page-view tally accepts only bounded same-origin beacons from browsers', async () => {
-  const views = [];
+  const views = [], ledger = [];
   const api = moduleFrom('src/app/api/tally/route.ts', {
     'next/server': { NextResponse: Response },
     '@/lib/traffic-tally': { tallyPageView: async (...a) => views.push(a) },
+    '@/lib/people-ledger': {
+      personFrom: () => 'p',
+      ledgerPageView: async (c, landing) => ledger.push(['view', c, landing]),
+      ledgerCompared: async (c) => ledger.push(['compared', c]),
+      ledgerLoaded: async (c, landing) => ledger.push(['loaded', c, landing]),
+    },
     '@/lib/rate-limit': { checkRateLimit: () => ({ allowed: true }) },
     '@/lib/traffic-source': { classifyTrafficSource: ua => ({ isBot: /bot/i.test(ua || '') }) },
   });
@@ -166,10 +172,14 @@ test('page-view tally accepts only bounded same-origin beacons from browsers', a
   await api.POST(request('{"landing":true}', { origin: 'https://other.example' }));
   await api.POST(request('{"landing":true}', { 'sec-fetch-site': 'cross-site' }));
   await api.POST(request('{"landing":true}', { 'user-agent': 'Googlebot' }));
-  await api.POST(request(JSON.stringify({ landing: true, pad: 'x'.repeat(80) })));
+  await api.POST(request(JSON.stringify({ landing: true, pad: 'x'.repeat(160) })));
   await api.POST(request('not json'));
   assert.equal(views.length, 0);
   await api.POST(request('{"landing":true}'));
   await api.POST(request('{}'));
+  // A page load and a comparison reach the people ledger only: the tally stays engaged views.
+  await api.POST(request('{"step":"loaded","landing":true}'));
+  await api.POST(request('{"step":"compared"}'));
   assert.deepEqual(views, [['US', true], ['US', false]]);
+  assert.deepEqual(ledger, [['view', 'US', true], ['view', 'US', false], ['loaded', 'US', true], ['compared', 'US']]);
 });

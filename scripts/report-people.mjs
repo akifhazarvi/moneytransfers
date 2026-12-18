@@ -26,7 +26,7 @@ if (!url || !token) throw new Error("Configure the Upstash/KV REST env (KV_REST_
 const arg = (name) => process.argv.find((a) => a.startsWith(`--${name}=`))?.split("=")[1];
 const days = Math.max(1, Math.min(90, Number(arg("days")) || 28));
 const only = arg("country")?.toUpperCase();
-const STEPS = ["visit", "compared", "clicked", "reached", "outside"];
+const STEPS = ["loaded", "visit", "compared", "clicked", "reached", "outside"];
 const dates = Array.from({ length: days }, (_, i) => new Date(Date.now() - (days - 1 - i) * 86400000).toISOString().slice(0, 10));
 
 async function pipeline(commands) {
@@ -54,10 +54,11 @@ const pfKeys = byDay.flatMap(({ date }, i) => countriesOn[i].flatMap((c) => STEP
 const pfCounts = pfKeys.length ? await pipeline(pfKeys.map((k) => ["PFCOUNT", k])) : [];
 const people = Object.fromEntries(pfKeys.map((k, i) => [k, Number(pfCounts[i]) || 0]));
 
-const blank = () => ({ people: 0, views: 0, landings: 0, compared: 0, comparers: 0, clicks: 0, clickers: 0, reached: 0, outside: 0, held: 0, fwd_site: 0, fwd_pressed: 0, fwd_direct: 0, fwd_plain: 0, review_on: 0, review_ext: 0 });
+const blank = () => ({ loaders: 0, loads: 0, people: 0, views: 0, landings: 0, compared: 0, comparers: 0, clicks: 0, clickers: 0, reached: 0, outside: 0, held: 0, fwd_site: 0, fwd_pressed: 0, fwd_direct: 0, fwd_plain: 0, review_on: 0, review_ext: 0 });
 const add = (row, field, n) => {
   const [kind, a] = field;
-  if (kind === "view") row.views += n;
+  if (kind === "load") row.loads += n;
+  else if (kind === "view") row.views += n;
   else if (kind === "land") { row.landings += n; row.views += n; }
   else if (kind === "compared") row.compared += n;
   else if (kind === "click") row.clicks += n;
@@ -69,7 +70,7 @@ const add = (row, field, n) => {
 const daily = [];
 const country = {};
 const provider = {};
-const landingFrom = {}; // where visits began: utm_<source>, a referring site, or direct
+const landingFrom = {}; // where visits began: utm_<source>, a referring site, or direct → { loaded, engaged }
 const goFrom = {}; // where /go links opened outside our pages came from
 // src tags on links we publish outside our pages: llms.txt (build-llms-txt.ts),
 // the AI quotes API (api/ai), the browser extension. Every other src tag is
@@ -86,7 +87,10 @@ for (const [i, { date, fields }] of byDay.entries()) {
   for (const [key, n] of Object.entries(fields)) {
     const [cc, ...rest] = key.split(":");
     if (only && cc !== only) continue;
-    if (rest[0] === "src") landingFrom[rest[1]] = (landingFrom[rest[1]] || 0) + n;
+    if (rest[0] === "src" || rest[0] === "lsrc") {
+      landingFrom[rest[1]] ??= { from: rest[1], loaded: 0, engaged: 0 };
+      landingFrom[rest[1]][rest[0] === "lsrc" ? "loaded" : "engaged"] += n;
+    }
     const outsideFrom = rest[0] === "held" ? rest[2] : rest[0] === "fwd" && rest[1] === "direct" ? rest[3] : null;
     if (outsideFrom) {
       goFrom[outsideFrom] ??= { from: outsideFrom, kind: originKind(outsideFrom), forwarded: 0, held_on_review: 0 };
@@ -105,6 +109,7 @@ for (const [i, { date, fields }] of byDay.entries()) {
     const p = (s) => people[`ppl:v1:${date}:${cc}:${s}`] || 0;
     country[cc] ??= { country: cc, ...blank() };
     for (const row of [day, country[cc]]) {
+      row.loaders += p("loaded");
       row.people += p("visit");
       row.comparers += p("compared");
       row.clickers += p("clicked");
@@ -116,7 +121,7 @@ for (const [i, { date, fields }] of byDay.entries()) {
 }
 
 const pct = (a, b) => (b ? `${((100 * a) / b).toFixed(1)}%` : "–");
-const funnelCols = (r) => ({ people_on_pages: r.people, page_views: r.views, compared: r.comparers, clicked: r.clickers, click_rate: pct(r.clickers, r.people), came_via_go_link: r.outside, reached_provider: r.reached });
+const funnelCols = (r) => ({ people_loaded: r.loaders, pages_loaded: r.loads, people_on_pages: r.people, page_views: r.views, compared: r.comparers, clicked: r.clickers, click_rate: pct(r.clickers, r.people), came_via_go_link: r.outside, reached_provider: r.reached });
 const partnerCols = (r) => ({ our_clicks: r.clicks, go_links_from_outside: r.fwd_direct + r.held, fwd_from_our_pages: r.fwd_site, fwd_after_continue: r.fwd_pressed, fwd_direct_from_outside: r.fwd_direct, held_on_review: r.held, partner_sees: r.fwd_site + r.fwd_pressed + r.fwd_direct, plain_site_not_counted: r.fwd_plain });
 
 const active = daily.filter((r) => Object.entries(r).some(([k, v]) => k !== "date" && v));
@@ -124,18 +129,18 @@ if (!active.length) {
   console.log(`No ledger data in the last ${days} days${only ? ` for ${only}` : ""}. It starts with the deploy of src/lib/people-ledger.ts (2026-12-18).`);
   process.exit(0);
 }
-console.log(`\nPEOPLE BY DAY${only ? ` — ${only}` : ""} (distinct people per day; came_via_go_link = opened a /go link outside our pages; reached = forwarded to a provider)`);
+console.log(`\nPEOPLE BY DAY${only ? ` — ${only}` : ""} (distinct people per day; people_loaded = loaded a page and ran its script, from 2026-12-18 evening; people_on_pages = then scrolled, tapped or typed; came_via_go_link = opened a /go link outside our pages; reached = forwarded to a provider)`);
 console.table(active.map((r) => ({ date: r.date, ...funnelCols(r) })));
 console.log("\nCLICKS AND WHAT PARTNERS SEE, BY DAY");
 console.table(active.map((r) => ({ date: r.date, ...partnerCols(r) })));
 
 const sum = daily.reduce((t, r) => { for (const k of Object.keys(t)) t[k] += r[k]; return t; }, blank());
 console.log(`\nBY COUNTRY, last ${days} days (people = person-days)`);
-console.table(Object.values(country).sort((a, b) => b.people + b.outside - (a.people + a.outside)).map((r) => ({ country: r.country, ...funnelCols(r), our_clicks: r.clicks, partner_sees: r.fwd_site + r.fwd_pressed + r.fwd_direct })));
+console.table(Object.values(country).sort((a, b) => Math.max(b.loaders, b.people) + b.outside - (Math.max(a.loaders, a.people) + a.outside)).map((r) => ({ country: r.country, ...funnelCols(r), our_clicks: r.clicks, partner_sees: r.fwd_site + r.fwd_pressed + r.fwd_direct })));
 console.log(`\nBY PROVIDER, last ${days} days`);
 console.table(Object.values(provider).sort((a, b) => b.clicks + b.fwd_direct - (a.clicks + a.fwd_direct)).map((r) => ({ provider: r.provider, review_engaged_on_site: r.review_on, review_engaged_elsewhere: r.review_ext, ...partnerCols(r) })));
-console.log(`\nWHERE VISITS BEGAN, last ${days} days (landings; utm_ = the link's utm_source; direct = no referrer: apps, AI chat apps, bookmarks, typed)`);
-console.table(Object.entries(landingFrom).sort((a, b) => b[1] - a[1]).slice(0, 30).map(([from, landings]) => ({ from, landings })));
+console.log(`\nWHERE VISITS BEGAN, last ${days} days (landing pages loaded, and of those engaged; utm_ = the link's utm_source; direct = no referrer: apps, AI chat apps, bookmarks, typed)`);
+console.table(Object.values(landingFrom).sort((a, b) => Math.max(b.loaded, b.engaged) - Math.max(a.loaded, a.engaged)).slice(0, 30));
 console.log(`\nWHERE /go LINKS FROM OUTSIDE CAME FROM, last ${days} days (the link's src tag, else its utm_source, else the referring site; none = no referrer sent)`);
 console.table(Object.values(goFrom).sort((a, b) => b.forwarded + b.held_on_review - (a.forwarded + a.held_on_review)).slice(0, 30));
 console.log("\nTOTAL", { ...funnelCols(sum), ...partnerCols(sum) });

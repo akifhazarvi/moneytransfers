@@ -11,9 +11,13 @@ import { usePathname } from "next/navigation";
  * referring site's hostname (never its path). No cookie, id or page leaves the
  * browser, so it needs no analytics consent.
  *
- * A page counts on the reader's first pointer, touch, key or scroll (on /go
- * and /out: pointer, touch, key or wheel, never scroll), not on render — the
- * browser-spoofing bots render and leave. Automation never counts.
+ * An engaged page counts on the reader's first pointer, touch, key or scroll
+ * (on /go and /out: pointer, touch, key or wheel, never scroll), not on
+ * render. A load is sent too, as soon as the page's script runs (once the
+ * page is shown, if it was prerendered), to the people ledger only, so people
+ * who leave without touching the page are counted as well (owner,
+ * 2026-12-18: "track all kind of users"). A browser that declares automation
+ * (navigator.webdriver: our own e2e runs) sends neither.
  */
 export default function TrafficTally() {
   const pathname = usePathname();
@@ -32,14 +36,22 @@ export default function TrafficTally() {
         ref = ref.slice(0, 64);
       }
     }
+    const beacon = (body: Record<string, unknown>) => void fetch("/api/tally", { method: "POST", credentials: "omit", referrerPolicy: "no-referrer",
+      headers: { "Content-Type": "application/json" }, body: JSON.stringify(ref ? { ...body, ref } : body), keepalive: true }).catch(() => {});
+    const doc = document as Document & { prerendering?: boolean };
+    const loaded = () => beacon({ step: "loaded", landing });
+    if (doc.prerendering) doc.addEventListener("prerenderingchange", loaded, { once: true });
+    else loaded();
     const review = /\/(?:go|out)\//.test(pathname);
     const events = review ? ["pointerdown", "pointermove", "keydown", "touchstart", "wheel"] : ["pointerdown", "keydown", "scroll", "touchstart"];
     const opts = { passive: true, capture: true } as const;
-    const remove = () => events.forEach(e => window.removeEventListener(e, send, opts));
+    const remove = () => {
+      events.forEach(e => window.removeEventListener(e, send, opts));
+      doc.removeEventListener("prerenderingchange", loaded);
+    };
     function send() {
       remove();
-      void fetch("/api/tally", { method: "POST", credentials: "omit", referrerPolicy: "no-referrer",
-        headers: { "Content-Type": "application/json" }, body: JSON.stringify(ref ? { landing, ref } : { landing }), keepalive: true }).catch(() => {});
+      beacon({ landing });
     }
     events.forEach(e => window.addEventListener(e, send, opts));
     return remove;

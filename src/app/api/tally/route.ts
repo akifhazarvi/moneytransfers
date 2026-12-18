@@ -2,13 +2,15 @@ import { NextResponse } from "next/server";
 import { checkRateLimit } from "@/lib/rate-limit";
 import { EXTENSION_TALLIES, tallyExtension, tallyPageView } from "@/lib/traffic-tally";
 import { classifyTrafficSource } from "@/lib/traffic-source";
-import { ledgerCompared, ledgerPageView, personFrom } from "@/lib/people-ledger";
+import { ledgerCompared, ledgerLoaded, ledgerPageView, personFrom } from "@/lib/people-ledger";
 
 /**
  * TrafficTally's beacon: one engaged page view, kept only as a daily total per
  * country (src/lib/traffic-tally.ts), and the same view in the people ledger
  * (src/lib/people-ledger.ts), which also takes { step: "compared" } from every
- * comparison form. Same-origin only, crawlers dropped, the country is Vercel's
+ * comparison form and { step: "loaded" } when a page's script first runs (the
+ * ledger only: the tally stays engaged views, comparable across consent
+ * changes). Same-origin only, crawlers dropped, the country is Vercel's
  * (never the client's), 20 per IP a minute. Also the browser extension's offer
  * funnel ({ ext, p }), a daily total per surface.
  */
@@ -37,6 +39,10 @@ export async function POST(request: Request) {
   const country = request.headers.get("x-vercel-ip-country");
   if (body.step === "compared") {
     await ledgerCompared(country, personFrom(request));
+    return done();
+  }
+  if (body.step === "loaded") {
+    await ledgerLoaded(country, body.landing === true, personFrom(request), typeof body.ref === "string" ? body.ref : undefined);
     return done();
   }
   await Promise.all([

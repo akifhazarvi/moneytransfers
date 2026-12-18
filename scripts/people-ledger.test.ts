@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 // The ledger reads its env per call, so the stub below is in place in time.
-import { ledgerRedirect, ledgerPageView, ledgerCompared, ledgerReviewEngaged } from "../src/lib/people-ledger";
+import { ledgerRedirect, ledgerPageView, ledgerCompared, ledgerReviewEngaged, ledgerLoaded } from "../src/lib/people-ledger";
 
 process.env.KV_REST_API_URL = "https://ledger.test";
 process.env.KV_REST_API_TOKEN = "t";
@@ -77,6 +77,15 @@ test("page views and comparisons count the person for the day", async () => {
   await ledgerCompared("GB", "p2");
   assert.deepEqual(fields(), ["GB:land", "GB:src:bing.com", "GB:land", "GB:src:direct", "GB:view", "GB:compared"]);
   assert.deepEqual(steps(), ["visit", "visit", "visit", "compared"]);
+});
+
+test("a page load counts the person before any scroll or tap; a landing load keeps its source", async () => {
+  sent = [];
+  await ledgerLoaded("IN", true, "p3", "utm_chatgpt.com");
+  await ledgerLoaded("IN", false, "p3");
+  await ledgerLoaded(null, true, "p4");
+  assert.deepEqual(fields(), ["IN:load", "IN:lsrc:utm_chatgpt.com", "IN:load", "XX:load", "XX:lsrc:direct"]);
+  assert.deepEqual(steps(), ["loaded", "loaded", "loaded"]);
 });
 
 test("a source label never carries a colon or runs long", async () => {

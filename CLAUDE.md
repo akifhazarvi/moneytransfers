@@ -779,7 +779,9 @@ visitors who allow analytics (see *Consent*).
   "track every single person … each country"). `src/lib/people-ledger.ts`
   counts, per country and UTC day, distinct people (HyperLogLog of the live
   activity store's daily IP+UA HMAC: no id kept, no cookie, nothing followed
-  across days, so no consent needed) at each step — visit (engaged page),
+  across days, so no consent needed) at each step — loaded (a page whose
+  script ran, before any touch: people who leave at once count too, and so do
+  automated browsers that run it; from 2026-12-18 evening), visit (engaged page),
   compared (`compare_search` + `compare_edited`), clicked (an on-site Send
   click: the /go hit carries AiSourceInjector's `click_id`), outside (came to a
   /go link opened outside our pages), reached (forwarded to a provider) — and
