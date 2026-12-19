@@ -24098,10 +24098,10 @@
         "receiveAmount": 1100
       },
       "xe": {
-        "rate": 10.895,
+        "rate": 10.9437,
         "fee": 1.99,
-        "markup": 1.75,
-        "receiveAmount": 1067.82
+        "markup": 0.82,
+        "receiveAmount": 1072.59
       },
       "western-union": {
         "rate": 10.7645,
@@ -24110,22 +24110,22 @@
         "receiveAmount": 1065.8
       },
       "worldremit": {
-        "rate": 10.7866,
+        "rate": 10.741,
         "fee": 1.99,
-        "markup": 2.73,
-        "receiveAmount": 1057.2
+        "markup": 2.66,
+        "receiveAmount": 1052.72
       },
       "paysend": {
-        "rate": 10.9574,
+        "rate": 10.907,
         "fee": 0,
-        "markup": 1.19,
-        "receiveAmount": 1095.74
+        "markup": 1.15,
+        "receiveAmount": 1090.7
       },
       "sendwave": {
-        "rate": 10.9939,
+        "rate": 10.9473,
         "fee": 1.99,
-        "markup": 0.86,
-        "receiveAmount": 1077.51
+        "markup": 0.79,
+        "receiveAmount": 1072.95
       },
       "remitly": {
         "rate": 10.77,
@@ -24134,10 +24134,10 @@
         "receiveAmount": 1050.18
       },
       "revolut": {
-        "rate": 10.9453,
-        "fee": 1.75,
-        "markup": 1.3,
-        "receiveAmount": 1075.37
+        "rate": 10.9873,
+        "fee": 2.75,
+        "markup": 0.43,
+        "receiveAmount": 1068.52
       },
       "wise": {
         "rate": 11.0377,
@@ -24146,10 +24146,10 @@
         "receiveAmount": 1037.54
       },
       "ria": {
-        "rate": 10.8839,
+        "rate": 10.9326,
         "fee": 0.49,
-        "markup": 1.36,
-        "receiveAmount": 1083.06
+        "markup": 0.92,
+        "receiveAmount": 1087.9
       },
       "lacaixa": {
         "rate": 10.7369,
@@ -24204,6 +24204,18 @@
         "fee": 16,
         "markup": 1.75,
         "receiveAmount": 910.66
+      },
+      "skrill": {
+        "rate": 10.7154,
+        "fee": 0,
+        "markup": 2.89,
+        "receiveAmount": 1071.54
+      },
+      "dahabshiil": {
+        "rate": 10.6923,
+        "fee": 2.39,
+        "markup": 3.1,
+        "receiveAmount": 1043.68
       }
     }
   }

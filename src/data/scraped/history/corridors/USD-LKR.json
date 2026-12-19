@@ -17413,10 +17413,10 @@
     "date": "2026-12-19",
     "providers": {
       "moneygram": {
-        "rate": 332.07,
+        "rate": 332.17,
         "fee": 1.99,
-        "markup": 0.28,
-        "receiveAmount": 32546.2
+        "markup": 0.36,
+        "receiveAmount": 32555.98
       },
       "ria": {
         "rate": 330.935,
@@ -17445,20 +17445,20 @@
       "xe": {
         "rate": 330.102,
         "fee": 4,
-        "markup": 0.87,
+        "markup": 0.98,
         "receiveAmount": 31689.8
       },
       "paysend": {
-        "rate": 332.689,
+        "rate": 332.589,
         "fee": 1.99,
-        "markup": 0.09,
-        "receiveAmount": 32606.87
+        "markup": 0.23,
+        "receiveAmount": 32597.08
       },
       "sendwave": {
-        "rate": 329.827,
+        "rate": 329.668,
         "fee": 0,
-        "markup": 0.95,
-        "receiveAmount": 32982.7
+        "markup": 1.11,
+        "receiveAmount": 32966.8
       },
       "remitly": {
         "rate": 331.9,
@@ -17467,10 +17467,10 @@
         "receiveAmount": 32529.52
       },
       "revolut": {
-        "rate": 331.911,
-        "fee": 0.75,
-        "markup": 0.33,
-        "receiveAmount": 32942.19
+        "rate": 331.166,
+        "fee": 1.75,
+        "markup": 0.66,
+        "receiveAmount": 32537.09
       },
       "wise": {
         "rate": 333.035,

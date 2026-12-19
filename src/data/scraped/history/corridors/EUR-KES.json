@@ -24601,10 +24601,10 @@
         "receiveAmount": 13840
       },
       "moneygram": {
-        "rate": 137.301,
+        "rate": 137.593,
         "fee": 0.9,
-        "markup": 1.78,
-        "receiveAmount": 13606.51
+        "markup": 1.42,
+        "receiveAmount": 13635.44
       },
       "taptap-send": {
         "rate": 140,
@@ -24619,34 +24619,34 @@
         "receiveAmount": 12956.53
       },
       "profee": {
-        "rate": 139.114,
+        "rate": 138.879,
         "fee": 2.8,
         "markup": 0.49,
-        "receiveAmount": 13521.86
+        "receiveAmount": 13499.02
       },
       "worldremit": {
-        "rate": 138.456,
+        "rate": 137.809,
         "fee": 0.99,
-        "markup": 0.96,
-        "receiveAmount": 13708.48
+        "markup": 1.26,
+        "receiveAmount": 13644.48
       },
       "xe": {
-        "rate": 136.757,
+        "rate": 135.449,
         "fee": 4,
-        "markup": 2.17,
-        "receiveAmount": 13128.71
+        "markup": 2.95,
+        "receiveAmount": 13003.08
       },
       "paysend": {
-        "rate": 138.94,
+        "rate": 138.161,
         "fee": 0,
-        "markup": 0.61,
-        "receiveAmount": 13893.96
+        "markup": 1.01,
+        "receiveAmount": 13816.1
       },
       "sendwave": {
-        "rate": 138.456,
+        "rate": 137.809,
         "fee": 0.49,
-        "markup": 0.96,
-        "receiveAmount": 13777.71
+        "markup": 1.26,
+        "receiveAmount": 13713.38
       },
       "remitly": {
         "rate": 135.9,
@@ -24655,10 +24655,10 @@
         "receiveAmount": 13319.56
       },
       "revolut": {
-        "rate": 138.481,
-        "fee": 2.3,
-        "markup": 0.94,
-        "receiveAmount": 13529.62
+        "rate": 137.739,
+        "fee": 3.3,
+        "markup": 1.31,
+        "receiveAmount": 13319.36
       },
       "wise": {
         "rate": 139.098,
@@ -24667,10 +24667,10 @@
         "receiveAmount": 13416
       },
       "ria": {
-        "rate": 137.235,
+        "rate": 136.786,
         "fee": 1.9,
-        "markup": 1.67,
-        "receiveAmount": 13462.74
+        "markup": 1.99,
+        "receiveAmount": 13418.7
       },
       "abn-amro-bank": {
         "rate": 136.699,
@@ -24707,6 +24707,12 @@
         "fee": 16,
         "markup": 3.33,
         "receiveAmount": 11332.99
+      },
+      "dahabshiil": {
+        "rate": 134.437,
+        "fee": 2.39,
+        "markup": 3.68,
+        "receiveAmount": 13122.39
       }
     }
   }

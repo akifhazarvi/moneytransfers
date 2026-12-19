@@ -41587,10 +41587,10 @@
         "receiveAmount": 119.6
       },
       "xe": {
-        "rate": 1.192,
+        "rate": 1.1653,
         "fee": 0,
-        "markup": 0.04,
-        "receiveAmount": 119.2
+        "markup": 2.68,
+        "receiveAmount": 116.53
       },
       "western-union": {
         "rate": 1.17751,
@@ -41599,10 +41599,10 @@
         "receiveAmount": 114.23
       },
       "currencies-direct": {
-        "rate": 1.17571,
+        "rate": 1.18044,
         "fee": 0,
-        "markup": 1.4,
-        "receiveAmount": 117.57
+        "markup": 1.41,
+        "receiveAmount": 118.04
       },
       "rbs": {
         "rate": 1.1698,
@@ -41611,28 +41611,28 @@
         "receiveAmount": 116.98
       },
       "currencyfair": {
-        "rate": 1.1857,
-        "fee": 2.53,
-        "markup": 0.57,
-        "receiveAmount": 115.57
+        "rate": 1.1898,
+        "fee": 2.52,
+        "markup": 0.63,
+        "receiveAmount": 115.98
       },
       "transfergo": {
-        "rate": 1.18331,
+        "rate": 1.18729,
         "fee": 0,
-        "markup": 0.77,
-        "receiveAmount": 118.33
+        "markup": 0.84,
+        "receiveAmount": 118.73
       },
       "mukuru": {
-        "rate": 1.15307,
+        "rate": 1.15236,
         "fee": 0,
-        "markup": 3.3,
-        "receiveAmount": 115.31
+        "markup": 3.76,
+        "receiveAmount": 115.24
       },
       "paysend": {
-        "rate": 1.18141,
+        "rate": 1.18636,
         "fee": 1,
-        "markup": 0.93,
-        "receiveAmount": 116.96
+        "markup": 0.92,
+        "receiveAmount": 117.45
       },
       "remitly": {
         "rate": 1.1852,
@@ -41641,10 +41641,10 @@
         "receiveAmount": 116.16
       },
       "revolut": {
-        "rate": 1.1897,
-        "fee": 20.13,
-        "markup": 0.23,
-        "receiveAmount": 95.02
+        "rate": 1.19396,
+        "fee": 20.04,
+        "markup": 0.28,
+        "receiveAmount": 95.47
       },
       "wise": {
         "rate": 1.19725,
@@ -41653,10 +41653,10 @@
         "receiveAmount": 118.71
       },
       "ria": {
-        "rate": 1.1705,
+        "rate": 1.1766,
         "fee": 4.5,
-        "markup": 2.23,
-        "receiveAmount": 111.78
+        "markup": 1.72,
+        "receiveAmount": 112.37
       },
       "skrill": {
         "rate": 1.1738,
@@ -41711,6 +41711,12 @@
         "fee": 0,
         "markup": 2.85,
         "receiveAmount": 116.31
+      },
+      "dahabshiil": {
+        "rate": 1.1472,
+        "fee": 1.39,
+        "markup": 4.19,
+        "receiveAmount": 113.13
       }
     }
   }

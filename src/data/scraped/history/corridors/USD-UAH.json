@@ -7000,10 +7000,10 @@
     "date": "2026-12-19",
     "providers": {
       "moneygram": {
-        "rate": 43.7426,
+        "rate": 43.7126,
         "fee": 1.99,
-        "markup": 3.3,
-        "receiveAmount": 4287.21
+        "markup": 3.57,
+        "receiveAmount": 4284.27
       },
       "western-union": {
         "rate": 44.2071,
@@ -7014,13 +7014,13 @@
       "paysend": {
         "rate": 45.2008,
         "fee": 1.99,
-        "markup": 0.08,
+        "markup": 0.28,
         "receiveAmount": 4430.13
       },
       "wise": {
         "rate": 45.05,
         "fee": 7.94,
-        "markup": 0.41,
+        "markup": 0.62,
         "receiveAmount": 4147.3
       },
       "taptap-send": {

@@ -24625,10 +24625,10 @@
         "receiveAmount": 29196.13
       },
       "taptap-send": {
-        "rate": 298,
+        "rate": 297.5,
         "fee": 0.99,
-        "markup": -0.79,
-        "receiveAmount": 29504.98
+        "markup": -0.99,
+        "receiveAmount": 29455.48
       },
       "western-union": {
         "rate": 289.401,
@@ -24637,10 +24637,10 @@
         "receiveAmount": 28653.62
       },
       "profee": {
-        "rate": 294.259,
+        "rate": 293.133,
         "fee": 1.2,
-        "markup": 0.48,
-        "receiveAmount": 29072.74
+        "markup": 0.49,
+        "receiveAmount": 28961.58
       },
       "worldremit": {
         "rate": 291.803,
@@ -24649,22 +24649,22 @@
         "receiveAmount": 28307.85
       },
       "xe": {
-        "rate": 293.531,
+        "rate": 292.518,
         "fee": 1,
-        "markup": 0.72,
-        "receiveAmount": 29059.57
+        "markup": 0.7,
+        "receiveAmount": 28959.29
       },
       "paysend": {
-        "rate": 294.367,
+        "rate": 292.845,
         "fee": 0,
-        "markup": 0.44,
-        "receiveAmount": 29436.69
+        "markup": 0.59,
+        "receiveAmount": 29284.53
       },
       "sendwave": {
-        "rate": 295.341,
+        "rate": 294.162,
         "fee": 1.99,
-        "markup": 0.11,
-        "receiveAmount": 28946.36
+        "markup": 0.14,
+        "receiveAmount": 28830.83
       },
       "remitly": {
         "rate": 294.68,
@@ -24673,16 +24673,16 @@
         "receiveAmount": 28881.59
       },
       "revolut": {
-        "rate": 294.312,
-        "fee": 0.6,
-        "markup": 0.46,
-        "receiveAmount": 29254.58
+        "rate": 292.564,
+        "fee": 1.6,
+        "markup": 0.69,
+        "receiveAmount": 28788.29
       },
       "ria": {
-        "rate": 297.31,
+        "rate": 296.337,
         "fee": 0.9,
-        "markup": -0.92,
-        "receiveAmount": 29463.37
+        "markup": -0.59,
+        "receiveAmount": 29366.98
       },
       "xoom": {
         "rate": 288.253,
@@ -24719,6 +24719,12 @@
         "fee": 1.93,
         "markup": -0.09,
         "receiveAmount": 28917.21
+      },
+      "dahabshiil": {
+        "rate": 289.741,
+        "fee": 2.39,
+        "markup": 1.64,
+        "receiveAmount": 28281.67
       }
     }
   }

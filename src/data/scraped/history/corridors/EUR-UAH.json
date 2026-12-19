@@ -10114,10 +10114,10 @@
     "date": "2026-12-19",
     "providers": {
       "moneygram": {
-        "rate": 47.97,
+        "rate": 47.9589,
         "fee": 0.99,
-        "markup": 1.06,
-        "receiveAmount": 4749.51
+        "markup": 0.81,
+        "receiveAmount": 4748.41
       },
       "skrill": {
         "rate": 47.5492,
@@ -10126,34 +10126,34 @@
         "receiveAmount": 4754.92
       },
       "western-union": {
-        "rate": 48.0363,
+        "rate": 47.7529,
         "fee": 0.99,
-        "markup": 0.92,
-        "receiveAmount": 4756.08
+        "markup": 1.24,
+        "receiveAmount": 4728.01
       },
       "profee": {
-        "rate": 47.8272,
+        "rate": 47.6884,
         "fee": 1.7,
-        "markup": 1.35,
-        "receiveAmount": 4701.41
+        "markup": 1.37,
+        "receiveAmount": 4687.77
       },
       "paysend": {
-        "rate": 48.3288,
+        "rate": 48.0921,
         "fee": 1.5,
-        "markup": 0.32,
-        "receiveAmount": 4760.39
+        "markup": 0.54,
+        "receiveAmount": 4737.07
       },
       "revolut": {
-        "rate": 47.898,
-        "fee": 0,
-        "markup": 1.2,
-        "receiveAmount": 4789.8
+        "rate": 47.629,
+        "fee": 1,
+        "markup": 1.49,
+        "receiveAmount": 4715.28
       },
       "wise": {
-        "rate": 48.2823,
+        "rate": 48.0548,
         "fee": 2.2,
-        "markup": 0.41,
-        "receiveAmount": 4722.01
+        "markup": 0.61,
+        "receiveAmount": 4699.76
       },
       "taptap-send": {
         "rate": 48.484,
