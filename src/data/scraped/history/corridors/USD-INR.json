@@ -22556,5 +22556,94 @@
         "receiveAmount": 9095.15
       }
     }
+  },
+  {
+    "date": "2026-12-19",
+    "providers": {
+      "moneygram": {
+        "rate": 92.0013,
+        "fee": 0.99,
+        "markup": 0.51,
+        "receiveAmount": 9109.05
+      },
+      "ria": {
+        "rate": 91.9438,
+        "fee": 1.99,
+        "markup": 0.53,
+        "receiveAmount": 9011.41
+      },
+      "taptap-send": {
+        "rate": 92.45,
+        "fee": 1.99,
+        "markup": -0.02,
+        "receiveAmount": 9061.02
+      },
+      "xe": {
+        "rate": 91.9732,
+        "fee": 1.99,
+        "markup": 0.54,
+        "receiveAmount": 9014.29
+      },
+      "western-union": {
+        "rate": 91.8867,
+        "fee": 1.99,
+        "markup": 0.59,
+        "receiveAmount": 9005.82
+      },
+      "xoom": {
+        "rate": 92.0718,
+        "fee": 2.99,
+        "markup": 0.39,
+        "receiveAmount": 8931.89
+      },
+      "currencyfair": {
+        "rate": 91.8155,
+        "fee": 1.31,
+        "markup": 0.71,
+        "receiveAmount": 9061.27
+      },
+      "paysend": {
+        "rate": 92.3219,
+        "fee": 0,
+        "markup": 0.16,
+        "receiveAmount": 9232.19
+      },
+      "remitly": {
+        "rate": 91.94,
+        "fee": 3.99,
+        "markup": 0.54,
+        "receiveAmount": 8827.16
+      },
+      "revolut": {
+        "rate": 92.3119,
+        "fee": 0.75,
+        "markup": 0.17,
+        "receiveAmount": 9161.95
+      },
+      "wells-fargo": {
+        "rate": 89.5688,
+        "fee": 0,
+        "markup": 3.1,
+        "receiveAmount": 8956.88
+      },
+      "worldremit": {
+        "rate": 92.1105,
+        "fee": 0.99,
+        "markup": 0.35,
+        "receiveAmount": 9119.86
+      },
+      "chase": {
+        "rate": 89.5455,
+        "fee": 5,
+        "markup": 3.13,
+        "receiveAmount": 8506.82
+      },
+      "wise": {
+        "rate": 92.4132,
+        "fee": 1.59,
+        "markup": 0.02,
+        "receiveAmount": 9094.38
+      }
+    }
   }
 ]

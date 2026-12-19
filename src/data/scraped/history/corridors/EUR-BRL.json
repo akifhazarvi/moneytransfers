@@ -23474,5 +23474,106 @@
         "receiveAmount": 594.34
       }
     }
+  },
+  {
+    "date": "2026-12-19",
+    "providers": {
+      "moneygram": {
+        "rate": 6.00503,
+        "fee": 1.99,
+        "markup": 0.71,
+        "receiveAmount": 588.55
+      },
+      "taptap-send": {
+        "rate": 6.1,
+        "fee": 0.99,
+        "markup": -0.86,
+        "receiveAmount": 603.96
+      },
+      "western-union": {
+        "rate": 5.51507,
+        "fee": 0.99,
+        "markup": 8.81,
+        "receiveAmount": 546.05
+      },
+      "profee": {
+        "rate": 6.09469,
+        "fee": 1.3,
+        "markup": -0.31,
+        "receiveAmount": 601.55
+      },
+      "worldremit": {
+        "rate": 5.98478,
+        "fee": 1.99,
+        "markup": 1.5,
+        "receiveAmount": 586.57
+      },
+      "paysend": {
+        "rate": 6.0628,
+        "fee": 0,
+        "markup": 0.21,
+        "receiveAmount": 606.28
+      },
+      "sendwave": {
+        "rate": 6.01516,
+        "fee": 1.99,
+        "markup": 1,
+        "receiveAmount": 589.55
+      },
+      "remitly": {
+        "rate": 6.0416,
+        "fee": 1.99,
+        "markup": 0.1,
+        "receiveAmount": 592.14
+      },
+      "revolut": {
+        "rate": 6.02919,
+        "fee": 0.3,
+        "markup": 0.77,
+        "receiveAmount": 601.11
+      },
+      "skrill": {
+        "rate": 5.8511,
+        "fee": 0,
+        "markup": 3.25,
+        "receiveAmount": 585.11
+      },
+      "sparkasse": {
+        "rate": 5.8638,
+        "fee": 42.5,
+        "markup": 3.04,
+        "receiveAmount": 337.17
+      },
+      "paypal": {
+        "rate": 5.78539,
+        "fee": 3.99,
+        "markup": 4.34,
+        "receiveAmount": 555.46
+      },
+      "xoom": {
+        "rate": 5.8822,
+        "fee": 2.99,
+        "markup": 2.74,
+        "receiveAmount": 570.63
+      },
+      "la-banque-postale": {
+        "rate": 5.64796,
+        "fee": 37.9,
+        "markup": 6.61,
+        "receiveAmount": 350.74
+      },
+      "bnp": {
+        "rate": 5.811,
+        "fee": 0,
+        "markup": 3.92,
+        "receiveAmount": 581.1
+      },
+      "wise": {
+        "rate": 6.05688,
+        "fee": 1.86,
+        "markup": -0.15,
+        "receiveAmount": 594.42
+      }
+    }
   }
 ]

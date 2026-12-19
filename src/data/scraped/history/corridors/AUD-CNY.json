@@ -8292,5 +8292,40 @@
         "receiveAmount": 422.3
       }
     }
+  },
+  {
+    "date": "2026-12-19",
+    "providers": {
+      "pandaremit": {
+        "rate": 4.2983,
+        "fee": 5.99,
+        "markup": 0.78,
+        "receiveAmount": 404.08
+      },
+      "taptap-send": {
+        "rate": 4.23,
+        "fee": 0,
+        "markup": 2.35,
+        "receiveAmount": 423
+      },
+      "remitly": {
+        "rate": 4.2998,
+        "fee": 2.99,
+        "markup": 0.74,
+        "receiveAmount": 417.12
+      },
+      "western-union": {
+        "rate": 4.25604,
+        "fee": 0.99,
+        "markup": 1.75,
+        "receiveAmount": 421.39
+      },
+      "nab": {
+        "rate": 4.16218,
+        "fee": 0,
+        "markup": 3.92,
+        "receiveAmount": 416.22
+      }
+    }
   }
 ]

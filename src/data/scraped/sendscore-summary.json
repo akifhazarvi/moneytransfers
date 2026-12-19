@@ -1,29 +1,29 @@
 {
-  "dataAsOf": "2026-12-18",
-  "corridorsScored": 230,
+  "dataAsOf": "2026-12-19",
+  "corridorsScored": 227,
   "corridorsWithAnyScore": 1068,
-  "singleProviderReadings": 838,
+  "singleProviderReadings": 841,
   "bands": {
-    "exceptional": 23,
-    "great": 50,
-    "good": 44,
-    "typical": 26,
-    "poor": 87
+    "exceptional": 21,
+    "great": 45,
+    "good": 46,
+    "typical": 29,
+    "poor": 86
   },
-  "goodOrBetterPct": 51,
+  "goodOrBetterPct": 49,
   "confidence": {
-    "high": 227,
+    "high": 224,
     "medium": 1,
     "low": 2
   },
-  "medianDaysObserved": 212,
+  "medianDaysObserved": 215,
   "example": {
     "pair": "USD-INR",
     "score": {
       "score": 40,
       "band": "typical",
       "headline": "Typical time to send",
-      "explanation": "Best rate -0.24% vs the 30-day average, near the 90-day low. Rates are falling — -0.50% week on week. Today's best beats the median provider by +1.96%.",
+      "explanation": "Best rate -0.20% vs the 30-day average, near the 90-day low. Rates are falling — -0.42% week on week. Today's best beats the median provider by +1.89%.",
       "components": [
         {
           "key": "range",
@@ -36,25 +36,25 @@
           "key": "average",
           "label": "Versus the 30-day average",
           "weight": 25,
-          "score": 46.08321330886435,
-          "detail": "-0.24% vs the 30-day average"
+          "score": 46.6502108667792,
+          "detail": "-0.20% vs the 30-day average"
         },
         {
           "key": "competitiveness",
           "label": "Best provider versus the field",
           "weight": 20,
-          "score": 98.43350848247557,
-          "detail": "today's best beats the median provider by +1.96%"
+          "score": 96.1178322087359,
+          "detail": "today's best beats the median provider by +1.89%"
         },
         {
           "key": "trend",
           "label": "This week versus last",
           "weight": 15,
-          "score": 37.44605316797464,
-          "detail": "falling — -0.50% week on week"
+          "score": 39.474109551734,
+          "detail": "falling — -0.42% week on week"
         }
       ],
-      "daysObserved": 272,
+      "daysObserved": 273,
       "rangeWindowDays": 90,
       "confidence": "high"
     }
