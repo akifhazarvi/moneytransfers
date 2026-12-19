@@ -62,7 +62,7 @@ npm run check:rankings   # ranked providers exist in our data; no uncomputed "N/
 npm run check:weight     # heaviest prerendered pages; fails above 2 MB
 npm run check:bundle     # heaviest CLIENT JS per page; catches a dataset bundled into a client chunk
 npm run build:llms       # regenerate llms.txt + llms-full.txt (also runs in prebuild)
-npm run report:sponsors  # Western Union at Impact: counted clicks by day/ad/country, our click ids (IMPACT_* in .env.local)
+npm run report:sponsors  # Western Union at Impact: counted clicks by day/ad/country; our click log matched to Impact click by click (IMPACT_* in .env.local)
 npm run report:people    # every person by country and day: visit → compared → clicked → reached provider, and what /go forwarded (people ledger, no consent needed)
 ```
 
@@ -806,6 +806,17 @@ visitors who allow analytics (see *Consent*).
   ledger: in the 28 days to 2026-12-17 the banner was shown 845 times for 40
   Allows, and each /go hit from outside appeared in GA4 as a separate one-hit
   user with no session (~60K), so GA4 users cannot be read as people.
+- **Every /go and /out hit is logged, one line each** (`src/lib/click-log.ts`,
+  owner 2026-12-19: "make sure its loggin eveythting"): `clk:v1:<day>` in the
+  same Upstash store, 90 days — time, provider, the click id the partner
+  receives (Impact subId1), where it went (partner link + host, plain site,
+  review page, self-declared crawler, 429), where it began, country, src,
+  creative, route, referring host, user agent; no IP or visitor id. Vercel's
+  request log keeps one day, the ledger only counts. `report:sponsors`
+  matches it to Impact by click id: on Dec 18 every Impact click was one of
+  our /go hits, and ~10 forwarded browser hits never reached Impact (the
+  browser did not complete the hop); 218 of 274 /go/western-union hits that
+  day were Meta's crawler (`meta-externalagent`), never forwarded.
 - **Every visit and click keeps its source.** Ledger landings are counted by
   origin (`src:<utm_x | referring host | direct>`), and /go links from
   outside by origin (`held`/`fwd:direct` … `:<src tag | utm_x | referring host

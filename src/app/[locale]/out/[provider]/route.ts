@@ -5,6 +5,7 @@ import { checkRateLimit } from "@/lib/rate-limit";
 import { clientIdFromCookie, sessionFromParam } from "@/lib/ga4-server";
 import { serverTrack } from "@/lib/server-track";
 import { ledgerRedirect, personFrom } from "@/lib/people-ledger";
+import { destinationHost, logClick, type ClickLogEntry } from "@/lib/click-log";
 import { classifyTrafficSource } from "@/lib/traffic-source";
 import { verifyClickToken } from "@/lib/click-token";
 import { decideRedirect, isOwnReferer, reviewPath } from "@/lib/redirect-decision";
@@ -13,14 +14,19 @@ export async function GET(
   request: Request,
   { params }: { params: Promise<{ provider: string }> }
 ) {
+  const hitAt = Date.now();
   const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "unknown";
   const { allowed } = checkRateLimit(ip);
+  const { provider } = await params;
 
   if (!allowed) {
+    // A hit we did not forward is logged too (src/lib/click-log.ts).
+    after(() => logClick({
+      t: hitAt, r: "out", p: provider.slice(0, 60), id: new URL(request.url).searchParams.get("click_id") || "", to: "limited", from: "outside",
+      c: request.headers.get("x-vercel-ip-country") || undefined, ua: request.headers.get("user-agent") || "",
+    }));
     return new NextResponse("Too Many Requests", { status: 429 });
   }
-
-  const { provider } = await params;
 
   // Reject bare/garbage paths before firing GA events — see /go/ route.
   // Only empties/malformed slugs are rejected; unknown-but-valid slugs still
@@ -149,9 +155,19 @@ export async function GET(
     gaSession,
   );
 
+  // The click log (src/lib/click-log.ts): every hit, with the click id the
+  // partner receives as subId1, so its report can be matched click by click.
+  const logHit = (to: ClickLogEntry["to"], host?: string) => after(() => logClick({
+    t: hitAt, r: "out", p: provider, id: clickId, to, host,
+    from: continued ? "continue" : onSiteClick ? "site" : "outside",
+    c: geo.country, src, ad, rt: corridor || undefined, amt: amount,
+    ref: trafficSource.refererHost || undefined, ua: userAgent,
+  }));
+
   // Route by outcome — see /go route. Review-bound hits go to the same page as
   // /go, flagged via=out so its Continue comes back here.
   if (outcome !== "redirect") {
+    logHit(outcome === "not_forwarded" ? "crawler" : "review");
     const review = NextResponse.redirect(new URL(reviewPath(provider, request.url, "out"), request.url), {
       status: 302,
       headers: { "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" },
@@ -172,6 +188,9 @@ export async function GET(
     site,
     ad,
   });
+
+  const host = destinationHost(url);
+  logHit(decision.untracked ? "plain" : host && !host.endsWith("sendmoneycompare.com") ? "partner" : "own", host);
 
   const redirect = NextResponse.redirect(url, {
     status: 302,

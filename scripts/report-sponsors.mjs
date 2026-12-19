@@ -16,10 +16,18 @@
  *    our own test clicks (smc_test*, and any you name with --ignore) can be
  *    taken out, and the US/CA share is read on the rest.
  *
+ *  - our click log against Impact, click by click (src/lib/click-log.ts,
+ *    from 2026-12-19): every /go and /out hit on the sponsor, where it went,
+ *    and for each one forwarded to Impact whether Impact recorded it (its
+ *    subId1 is our click id). "Forwarded, not at Impact" means our 302 went
+ *    out with the tracking link and Impact has no click for it: the browser
+ *    did not complete the hop (a blocker, a link checker, a closed tab), or
+ *    Impact has not reported it yet (its last hour or two lag).
+ *
  * Judge the sponsorship on counted clicks from the US and Canada and on
- * actions (new customers, $20 each), never on raw clicks: on day one most
- * raw clicks were bare hits from countries WU does not pay for, which is why
- * /go now shows them the review page first (redirect-decision.ts).
+ * actions (new customers, $20 each). Every hit is forwarded, from any country
+ * (owner, 2026-12-18: "No one should be held"), so raw clicks include
+ * countries WU does not pay for.
  * GA4's provider_clicked (placement, provider) is the on-page side of the same
  * clicks; read it beside this, same dates (memory: three click counts).
  */
@@ -123,6 +131,38 @@ for (const r of bySubid) {
 timeline.sort((a, b) => a[0].localeCompare(b[0]));
 console.log(`\nBy click id: ${mine} raw from our /go links, ${tests} test, ${foreign} without one of our ids`);
 for (const [t, id, raw, counted] of timeline.slice(-40)) console.log(`  ${t} UTC  ${id.padEnd(26)} raw ${raw}  counted ${counted}`);
+
+// Our click log, matched to Impact by click id (src/lib/click-log.ts).
+const kvUrl = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_URL;
+const kvToken = process.env.UPSTASH_REDIS_REST_TOKEN || process.env.KV_REST_API_TOKEN;
+const PROVIDER = "western-union";
+if (kvUrl && kvToken) {
+  const days = [];
+  for (let d = new Date(`${from}T00:00:00Z`); d <= new Date(`${to}T00:00:00Z`); d = new Date(d.getTime() + 86400000)) days.push(d.toISOString().slice(0, 10));
+  const res = await fetch(`${kvUrl}/pipeline`, { method: "POST", headers: { authorization: `Bearer ${kvToken}`, "content-type": "application/json" }, body: JSON.stringify(days.map((d) => ["LRANGE", `clk:v1:${d}`, 0, -1])) });
+  const lines = res.ok ? (await res.json()).flatMap((r) => (Array.isArray(r.result) ? r.result : [])) : [];
+  const hits = lines.flatMap((l) => { try { return [JSON.parse(l)]; } catch { return []; } }).filter((h) => h.p === PROVIDER);
+  const atImpact = new Map(bySubid.map((r) => [r.pubsubid1_ || r.SubId1 || "", r]));
+  const by = (k) => hits.filter((h) => h.to === k).length;
+  console.log(`\nOur click log (every /go and /out hit on ${PROVIDER}, from 2026-12-19): ${hits.length} hits`);
+  console.log(`  forwarded to the partner link ${by("partner")} · review page ${by("review")} · self-declared crawler ${by("crawler")} · plain site ${by("plain")} · rate-limited ${by("limited")} · our comparison ${by("own")}`);
+  const forwarded = hits.filter((h) => h.to === "partner");
+  const missing = forwarded.filter((h) => !/^smc_test/.test(h.id) && !ignore.has(h.id) && !atImpact.has(h.id));
+  const reached = forwarded.filter((h) => atImpact.has(h.id));
+  console.log(`  of ${forwarded.length} forwarded: ${reached.length} recorded by Impact (${reached.filter((h) => num(atImpact.get(h.id).Clicks) > 0).length} counted), ${missing.length} not at Impact`);
+  if (missing.length) {
+    console.log("  Forwarded with the tracking link, not at Impact (the browser did not complete the hop, or Impact has not reported it yet):");
+    for (const h of missing.slice(-60)) {
+      console.log(`    ${new Date(h.t).toISOString().slice(0, 19).replace("T", " ")}  ${(h.c || "??").padEnd(3)} ${h.from.padEnd(9)} ${h.id.padEnd(26)} ${(h.ua || "").slice(0, 60)}`);
+    }
+  }
+  const logged = new Set(hits.map((h) => h.id));
+  const firstLog = hits.length ? Math.min(...hits.map((h) => h.t)) : Infinity;
+  const unknown = bySubid.filter((r) => { const id = r.pubsubid1_ || r.SubId1 || ""; const ms = /^smc_([0-9a-z]+)_/.exec(id); return ms && Number.parseInt(ms[1], 36) >= firstLog && !logged.has(id); });
+  if (unknown.length) console.log(`  Impact clicks with one of our ids that our log does not have: ${unknown.map((r) => r.pubsubid1_ || r.SubId1).join(", ")}`);
+} else {
+  console.log("\n(No KV_REST_API_URL/TOKEN: our click log is not read.)");
+}
 
 let usca = 0, all = 0;
 for (const [k, a] of countries) {
