@@ -40759,10 +40759,10 @@
         "receiveAmount": 11650.73
       },
       "taptap-send": {
-        "rate": 118.04,
+        "rate": 118,
         "fee": 0.99,
-        "markup": 0,
-        "receiveAmount": 11687.14
+        "markup": 0.04,
+        "receiveAmount": 11683.18
       },
       "sbi": {
         "rate": 114.8,
@@ -40888,7 +40888,7 @@
         "rate": 117.142,
         "fee": 0,
         "markup": 0.76,
-        "receiveAmount": 11714.25
+        "receiveAmount": 11714.24
       },
       "wise": {
         "rate": 118.026,

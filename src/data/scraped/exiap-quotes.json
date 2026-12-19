@@ -12,7 +12,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:05.152Z",
+    "dateCollected": "2026-12-19T11:58:30.014Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -28,7 +28,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:05.152Z",
+    "dateCollected": "2026-12-19T11:58:30.014Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -44,7 +44,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:05.152Z",
+    "dateCollected": "2026-12-19T11:58:30.014Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -60,7 +60,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:05.152Z",
+    "dateCollected": "2026-12-19T11:58:30.014Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -71,28 +71,12 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 24.93,
-    "exchangeRate": 64.1805,
-    "receiveAmount": 319302.48,
+    "exchangeRate": 64.1035,
+    "receiveAmount": 318919.4,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:06.340Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "PHP",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 63.790944,
-    "receiveAmount": 318954.72,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:06.340Z",
+    "dateCollected": "2026-12-19T11:58:31.260Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -103,12 +87,28 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 1.25,
-    "exchangeRate": 63.79,
-    "receiveAmount": 318870.15,
+    "exchangeRate": 63.75,
+    "receiveAmount": 318670.02,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:06.340Z",
+    "dateCollected": "2026-12-19T11:58:31.260Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "PHP",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 63.7154,
+    "receiveAmount": 318577,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:31.260Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -124,7 +124,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:06.340Z",
+    "dateCollected": "2026-12-19T11:58:31.260Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -135,12 +135,12 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 62.7,
-    "receiveAmount": 313500,
+    "exchangeRate": 62.64,
+    "receiveAmount": 313200,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:06.340Z",
+    "dateCollected": "2026-12-19T11:58:31.260Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -150,13 +150,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
-    "fee": 25.97,
-    "exchangeRate": 19.9194,
-    "receiveAmount": 99079.69,
+    "fee": 25.96,
+    "exchangeRate": 20.111,
+    "receiveAmount": 100032.92,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:07.579Z",
+    "dateCollected": "2026-12-19T11:58:32.163Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -167,28 +167,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 19.79879,
-    "receiveAmount": 98993.95,
+    "exchangeRate": 19.990334,
+    "receiveAmount": 99951.67,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:07.579Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "MXN",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 19.7638,
-    "receiveAmount": 98819,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:07.579Z",
+    "dateCollected": "2026-12-19T11:58:32.163Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -199,12 +183,28 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 19.74,
-    "receiveAmount": 98700,
+    "exchangeRate": 19.93,
+    "receiveAmount": 99650,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:07.579Z",
+    "dateCollected": "2026-12-19T11:58:32.163Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "MXN",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 19.7984,
+    "receiveAmount": 98992,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:32.163Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -216,11 +216,11 @@
     "sendAmount": 5000,
     "fee": 4,
     "exchangeRate": 19.7394,
-    "receiveAmount": 98618.12,
+    "receiveAmount": 98617.97,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:07.579Z",
+    "dateCollected": "2026-12-19T11:58:32.163Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -236,7 +236,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:08.650Z",
+    "dateCollected": "2026-12-19T11:58:33.347Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -252,7 +252,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:08.650Z",
+    "dateCollected": "2026-12-19T11:58:33.347Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -268,7 +268,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:08.650Z",
+    "dateCollected": "2026-12-19T11:58:33.347Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -279,12 +279,12 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 268.814,
-    "receiveAmount": 1344070,
+    "exchangeRate": 268.8022,
+    "receiveAmount": 1344011,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:08.650Z",
+    "dateCollected": "2026-12-19T11:58:33.347Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -300,7 +300,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:09.797Z",
+    "dateCollected": "2026-12-19T11:58:34.491Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -316,7 +316,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:09.797Z",
+    "dateCollected": "2026-12-19T11:58:34.491Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -332,7 +332,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:09.797Z",
+    "dateCollected": "2026-12-19T11:58:34.491Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -343,28 +343,12 @@
     "receiveCurrency": "KES",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 129.5679,
-    "receiveAmount": 647839.5,
+    "exchangeRate": 129.6176,
+    "receiveAmount": 648088,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:10.904Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "KES",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 129.13,
-    "receiveAmount": 645650,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:10.904Z",
+    "dateCollected": "2026-12-19T11:58:35.518Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -374,13 +358,29 @@
     "sendCurrency": "USD",
     "receiveCurrency": "KES",
     "sendAmount": 5000,
-    "fee": 48.19,
-    "exchangeRate": 130.35,
-    "receiveAmount": 645468.43,
+    "fee": 48.18,
+    "exchangeRate": 130.4,
+    "receiveAmount": 645717.33,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:10.904Z",
+    "dateCollected": "2026-12-19T11:58:35.518Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "KES",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 129.11,
+    "receiveAmount": 645550,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:35.518Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -391,12 +391,12 @@
     "receiveCurrency": "BRL",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.6775,
-    "receiveAmount": 28387.5,
+    "exchangeRate": 5.6818,
+    "receiveAmount": 28409,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:11.929Z",
+    "dateCollected": "2026-12-19T11:58:36.591Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -407,12 +407,12 @@
     "receiveCurrency": "BRL",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.6440811,
-    "receiveAmount": 28220.41,
+    "exchangeRate": 5.6464667,
+    "receiveAmount": 28232.33,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:11.929Z",
+    "dateCollected": "2026-12-19T11:58:36.591Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -423,12 +423,12 @@
     "receiveCurrency": "BRL",
     "sendAmount": 5000,
     "fee": 43.5,
-    "exchangeRate": 5.67815,
-    "receiveAmount": 28143.75,
+    "exchangeRate": 5.674,
+    "receiveAmount": 28123.18,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:11.929Z",
+    "dateCollected": "2026-12-19T11:58:36.591Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -439,12 +439,12 @@
     "receiveCurrency": "COP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 3426.7057,
-    "receiveAmount": 17133528.3,
+    "exchangeRate": 3409.42,
+    "receiveAmount": 17047100,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:12.925Z",
+    "dateCollected": "2026-12-19T11:58:37.660Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -455,12 +455,12 @@
     "receiveCurrency": "COP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 3415.74,
-    "receiveAmount": 17078700,
+    "exchangeRate": 3402.18,
+    "receiveAmount": 17010900,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:12.925Z",
+    "dateCollected": "2026-12-19T11:58:37.660Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -470,13 +470,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "COP",
     "sendAmount": 5000,
-    "fee": 69.9,
-    "exchangeRate": 3447.39,
-    "receiveAmount": 16995977.44,
+    "fee": 69.91,
+    "exchangeRate": 3430,
+    "receiveAmount": 16910208.7,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:12.925Z",
+    "dateCollected": "2026-12-19T11:58:37.660Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -487,12 +487,12 @@
     "receiveCurrency": "GBP",
     "sendAmount": 10000,
     "fee": 2.99,
-    "exchangeRate": 0.781,
-    "receiveAmount": 7807.66,
+    "exchangeRate": 0.7811,
+    "receiveAmount": 7808.66,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:14.064Z",
+    "dateCollected": "2026-12-19T11:58:38.806Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -508,7 +508,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:14.064Z",
+    "dateCollected": "2026-12-19T11:58:38.806Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -524,7 +524,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:14.064Z",
+    "dateCollected": "2026-12-19T11:58:38.806Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -540,7 +540,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:14.064Z",
+    "dateCollected": "2026-12-19T11:58:38.806Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -556,7 +556,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:14.064Z",
+    "dateCollected": "2026-12-19T11:58:38.806Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -572,103 +572,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:14.064Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Wise",
-    "providerSlug": "wise",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "EUR",
-    "sendAmount": 10000,
-    "fee": 29.42,
-    "exchangeRate": 0.934012,
-    "receiveAmount": 9312.64,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:15.180Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "EUR",
-    "sendAmount": 10000,
-    "fee": 2.99,
-    "exchangeRate": 0.9311,
-    "receiveAmount": 9308.22,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:15.180Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "EUR",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 0.92840793,
-    "receiveAmount": 9284.08,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:15.180Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "CurrencyFair",
-    "providerSlug": "currencyfair",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "EUR",
-    "sendAmount": 10000,
-    "fee": 3.23,
-    "exchangeRate": 0.9285,
-    "receiveAmount": 9282.01,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:15.180Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "EUR",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 0.9272,
-    "receiveAmount": 9272,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:15.180Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Currencies Direct",
-    "providerSlug": "currencies-direct",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "EUR",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 0.92280386,
-    "receiveAmount": 9228.04,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:15.180Z",
+    "dateCollected": "2026-12-19T11:58:38.806Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -684,7 +588,23 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:16.405Z",
+    "dateCollected": "2026-12-19T11:58:40.013Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 2.99,
+    "exchangeRate": 0.9345,
+    "receiveAmount": 9342.21,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:40.013Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -700,7 +620,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:16.405Z",
+    "dateCollected": "2026-12-19T11:58:40.013Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -716,7 +636,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:16.405Z",
+    "dateCollected": "2026-12-19T11:58:40.013Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -732,7 +652,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:16.405Z",
+    "dateCollected": "2026-12-19T11:58:40.013Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -748,7 +668,103 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:16.405Z",
+    "dateCollected": "2026-12-19T11:58:40.013Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Wise",
+    "providerSlug": "wise",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 29.42,
+    "exchangeRate": 0.937647,
+    "receiveAmount": 9348.88,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:41.202Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 0,
+    "exchangeRate": 0.93180244,
+    "receiveAmount": 9318.02,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:41.202Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 0,
+    "exchangeRate": 0.9308,
+    "receiveAmount": 9308,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:41.202Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "CurrencyFair",
+    "providerSlug": "currencyfair",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 3.22,
+    "exchangeRate": 0.9305,
+    "receiveAmount": 9302,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:41.202Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Currencies Direct",
+    "providerSlug": "currencies-direct",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 0,
+    "exchangeRate": 0.92617788,
+    "receiveAmount": 9261.78,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:41.202Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "EUR",
+    "sendAmount": 10000,
+    "fee": 0.99,
+    "exchangeRate": 0.92571644,
+    "receiveAmount": 9256.25,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:41.202Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -759,12 +775,12 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 19.28,
-    "exchangeRate": 161.44,
-    "receiveAmount": 804087.44,
+    "exchangeRate": 161.82,
+    "receiveAmount": 805980.11,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:17.325Z",
+    "dateCollected": "2026-12-19T11:58:42.218Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -775,28 +791,12 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 160.47136,
-    "receiveAmount": 802356.8,
+    "exchangeRate": 160.83914,
+    "receiveAmount": 804195.7,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:17.325Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "JPY",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 159.68,
-    "receiveAmount": 798400,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:17.325Z",
+    "dateCollected": "2026-12-19T11:58:42.218Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -807,12 +807,28 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 159.60319,
-    "receiveAmount": 798015.94,
+    "exchangeRate": 160.6045,
+    "receiveAmount": 803022.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:17.325Z",
+    "dateCollected": "2026-12-19T11:58:42.218Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "JPY",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 159.86,
+    "receiveAmount": 799300,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:42.218Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -823,12 +839,12 @@
     "receiveCurrency": "CNY",
     "sendAmount": 5000,
     "fee": 45.21,
-    "exchangeRate": 6.70465,
-    "receiveAmount": 33220.13,
+    "exchangeRate": 6.70415,
+    "receiveAmount": 33217.66,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:18.594Z",
+    "dateCollected": "2026-12-19T11:58:43.334Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -844,7 +860,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:18.594Z",
+    "dateCollected": "2026-12-19T11:58:43.334Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -855,12 +871,12 @@
     "receiveCurrency": "KRW",
     "sendAmount": 5000,
     "fee": 29.55,
-    "exchangeRate": 1346.2,
-    "receiveAmount": 6691219.79,
+    "exchangeRate": 1344.19,
+    "receiveAmount": 6681229.19,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:19.844Z",
+    "dateCollected": "2026-12-19T11:58:44.586Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -871,12 +887,12 @@
     "receiveCurrency": "KRW",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 1338.1228,
-    "receiveAmount": 6690614,
+    "exchangeRate": 1336.1249,
+    "receiveAmount": 6680624.3,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:19.844Z",
+    "dateCollected": "2026-12-19T11:58:44.586Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -887,28 +903,12 @@
     "receiveCurrency": "KRW",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 1335.06,
-    "receiveAmount": 6675300,
+    "exchangeRate": 1333.33,
+    "receiveAmount": 6666650,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:19.844Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "KRW",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 1330.1525,
-    "receiveAmount": 6650762.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:19.844Z",
+    "dateCollected": "2026-12-19T11:58:44.586Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -919,12 +919,12 @@
     "receiveCurrency": "KRW",
     "sendAmount": 5000,
     "fee": 4,
-    "exchangeRate": 1330.42,
-    "receiveAmount": 6646784.41,
+    "exchangeRate": 1331.11,
+    "receiveAmount": 6650228.13,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:19.844Z",
+    "dateCollected": "2026-12-19T11:58:44.586Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -935,12 +935,12 @@
     "receiveCurrency": "THB",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 33.988339,
-    "receiveAmount": 169941.7,
+    "exchangeRate": 34.021141,
+    "receiveAmount": 170105.71,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:20.759Z",
+    "dateCollected": "2026-12-19T11:58:45.480Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -951,12 +951,28 @@
     "receiveCurrency": "THB",
     "sendAmount": 5000,
     "fee": 31.12,
-    "exchangeRate": 34.1925,
-    "receiveAmount": 169898.43,
+    "exchangeRate": 34.222,
+    "receiveAmount": 170045.01,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:20.759Z",
+    "dateCollected": "2026-12-19T11:58:45.480Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "CurrencyFair",
+    "providerSlug": "currencyfair",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "THB",
+    "sendAmount": 5000,
+    "fee": 3.67,
+    "exchangeRate": 34.0175,
+    "receiveAmount": 169962.59,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:45.480Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -967,28 +983,12 @@
     "receiveCurrency": "THB",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 33.97,
-    "receiveAmount": 169850,
+    "exchangeRate": 33.99,
+    "receiveAmount": 169950,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:20.759Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "CurrencyFair",
-    "providerSlug": "currencyfair",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "THB",
-    "sendAmount": 5000,
-    "fee": 3.68,
-    "exchangeRate": 33.9755,
-    "receiveAmount": 169752.63,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:20.759Z",
+    "dateCollected": "2026-12-19T11:58:45.480Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -999,12 +999,12 @@
     "receiveCurrency": "THB",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 33.9189,
-    "receiveAmount": 169594.5,
+    "exchangeRate": 33.9438,
+    "receiveAmount": 169719,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:20.759Z",
+    "dateCollected": "2026-12-19T11:58:45.480Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1020,7 +1020,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:21.765Z",
+    "dateCollected": "2026-12-19T11:58:46.619Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1036,7 +1036,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:21.765Z",
+    "dateCollected": "2026-12-19T11:58:46.619Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1052,7 +1052,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:21.765Z",
+    "dateCollected": "2026-12-19T11:58:46.619Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1068,7 +1068,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:21.765Z",
+    "dateCollected": "2026-12-19T11:58:46.619Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1079,12 +1079,28 @@
     "receiveCurrency": "IDR",
     "sendAmount": 5000,
     "fee": 18.29,
-    "exchangeRate": 18401,
-    "receiveAmount": 91668445.71,
+    "exchangeRate": 18420.5,
+    "receiveAmount": 91765589.06,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:22.815Z",
+    "dateCollected": "2026-12-19T11:58:47.543Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "IDR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 18309.977,
+    "receiveAmount": 91549885,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:47.543Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1100,23 +1116,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:22.815Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "IDR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 18290.594,
-    "receiveAmount": 91452970,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:22.815Z",
+    "dateCollected": "2026-12-19T11:58:47.543Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1127,28 +1127,12 @@
     "receiveCurrency": "IDR",
     "sendAmount": 5000,
     "fee": 1.09,
-    "exchangeRate": 18275.4,
-    "receiveAmount": 91357137.07,
+    "exchangeRate": 18285.5,
+    "receiveAmount": 91407651,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:22.815Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "IDR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 18197.917,
-    "receiveAmount": 90989584.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:22.815Z",
+    "dateCollected": "2026-12-19T11:58:47.543Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1159,12 +1143,12 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 332.07,
-    "receiveAmount": 1660350,
+    "exchangeRate": 332.12,
+    "receiveAmount": 1660600,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:23.847Z",
+    "dateCollected": "2026-12-19T11:58:48.662Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1174,13 +1158,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
-    "fee": 24.26,
-    "exchangeRate": 333.05,
-    "receiveAmount": 1657170.21,
+    "fee": 24.25,
+    "exchangeRate": 333.3,
+    "receiveAmount": 1658417.48,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:23.847Z",
+    "dateCollected": "2026-12-19T11:58:48.662Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1191,12 +1175,12 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 331.0517,
-    "receiveAmount": 1655258.5,
+    "exchangeRate": 331.3002,
+    "receiveAmount": 1656501,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:23.847Z",
+    "dateCollected": "2026-12-19T11:58:48.662Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1207,12 +1191,12 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 329.3415,
-    "receiveAmount": 1646707.5,
+    "exchangeRate": 329.4606,
+    "receiveAmount": 1647303,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:23.847Z",
+    "dateCollected": "2026-12-19T11:58:48.662Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1223,12 +1207,12 @@
     "receiveCurrency": "ETB",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 160.45943,
-    "receiveAmount": 802297.16,
+    "exchangeRate": 160.60356,
+    "receiveAmount": 803017.81,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:24.759Z",
+    "dateCollected": "2026-12-19T11:58:49.576Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1239,28 +1223,12 @@
     "receiveCurrency": "ETB",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 159.95,
-    "receiveAmount": 799750,
+    "exchangeRate": 159.8,
+    "receiveAmount": 799000,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:24.759Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Wise",
-    "providerSlug": "wise",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "ZAR",
-    "sendAmount": 5000,
-    "fee": 24.75,
-    "exchangeRate": 17.7288,
-    "receiveAmount": 88205.21,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:25.724Z",
+    "dateCollected": "2026-12-19T11:58:49.576Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1276,7 +1244,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:25.724Z",
+    "dateCollected": "2026-12-19T11:58:50.518Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1286,13 +1254,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
-    "fee": 1.42,
+    "fee": 1.18,
     "exchangeRate": 17.596,
-    "receiveAmount": 87954.94,
+    "receiveAmount": 87959.16,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:25.724Z",
+    "dateCollected": "2026-12-19T11:58:50.518Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1308,7 +1276,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:25.724Z",
+    "dateCollected": "2026-12-19T11:58:50.518Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1324,7 +1292,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:25.724Z",
+    "dateCollected": "2026-12-19T11:58:50.518Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1335,12 +1303,12 @@
     "receiveCurrency": "PEN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 3.4529572,
-    "receiveAmount": 17264.79,
+    "exchangeRate": 3.4499752,
+    "receiveAmount": 17249.88,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:26.763Z",
+    "dateCollected": "2026-12-19T11:58:51.648Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1351,12 +1319,12 @@
     "receiveCurrency": "PEN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 3.3871,
-    "receiveAmount": 16935.5,
+    "exchangeRate": 3.3776,
+    "receiveAmount": 16888,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:26.763Z",
+    "dateCollected": "2026-12-19T11:58:51.648Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1367,12 +1335,12 @@
     "receiveCurrency": "PEN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 3.3589,
-    "receiveAmount": 16794.5,
+    "exchangeRate": 3.352,
+    "receiveAmount": 16760,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:26.763Z",
+    "dateCollected": "2026-12-19T11:58:51.648Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1383,12 +1351,12 @@
     "receiveCurrency": "DOP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 59.97,
-    "receiveAmount": 299850,
+    "exchangeRate": 59.73,
+    "receiveAmount": 298650,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:28.012Z",
+    "dateCollected": "2026-12-19T11:58:52.854Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1399,12 +1367,12 @@
     "receiveCurrency": "JMD",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 157.39493,
-    "receiveAmount": 786974.65,
+    "exchangeRate": 157.31442,
+    "receiveAmount": 786572.08,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:29.050Z",
+    "dateCollected": "2026-12-19T11:58:53.926Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1420,7 +1388,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:29.050Z",
+    "dateCollected": "2026-12-19T11:58:53.926Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1431,12 +1399,12 @@
     "receiveCurrency": "UGX",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 4299.0599,
-    "receiveAmount": 21495299.7,
+    "exchangeRate": 4299.219,
+    "receiveAmount": 21496094.9,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:30.197Z",
+    "dateCollected": "2026-12-19T11:58:54.973Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1447,12 +1415,12 @@
     "receiveCurrency": "UGX",
     "sendAmount": 5000,
     "fee": 73.49,
-    "exchangeRate": 4325.01,
-    "receiveAmount": 21307205.02,
+    "exchangeRate": 4325.17,
+    "receiveAmount": 21307993.26,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:30.197Z",
+    "dateCollected": "2026-12-19T11:58:54.973Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1468,7 +1436,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:30.197Z",
+    "dateCollected": "2026-12-19T11:58:54.973Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1479,28 +1447,12 @@
     "receiveCurrency": "TZS",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 2752.2767,
-    "receiveAmount": 13761383.3,
+    "exchangeRate": 2746.5711,
+    "receiveAmount": 13732855.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:31.317Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "Wise",
-    "providerSlug": "wise",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "TZS",
-    "sendAmount": 5000,
-    "fee": 141.07,
-    "exchangeRate": 2768.89,
-    "receiveAmount": 13453842.69,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:31.317Z",
+    "dateCollected": "2026-12-19T11:58:56.216Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1511,12 +1463,28 @@
     "receiveCurrency": "TZS",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 2688.85,
-    "receiveAmount": 13444250,
+    "exchangeRate": 2689.08,
+    "receiveAmount": 13445400,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:31.317Z",
+    "dateCollected": "2026-12-19T11:58:56.216Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "Wise",
+    "providerSlug": "wise",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "TZS",
+    "sendAmount": 5000,
+    "fee": 149.09,
+    "exchangeRate": 2763.15,
+    "receiveAmount": 13403791.97,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:58:56.216Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1527,12 +1495,12 @@
     "receiveCurrency": "TZS",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 2653.448,
-    "receiveAmount": 13267240,
+    "exchangeRate": 2645.608,
+    "receiveAmount": 13228040,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:31.317Z",
+    "dateCollected": "2026-12-19T11:58:56.216Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1543,12 +1511,12 @@
     "receiveCurrency": "NGN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 1483.35,
-    "receiveAmount": 7416750,
+    "exchangeRate": 1483.69,
+    "receiveAmount": 7418450,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:32.334Z",
+    "dateCollected": "2026-12-19T11:58:57.413Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1559,12 +1527,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 42.37,
-    "exchangeRate": 1.54667,
-    "receiveAmount": 23134.52,
+    "exchangeRate": 1.54787,
+    "receiveAmount": 23152.47,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:35.807Z",
+    "dateCollected": "2026-12-19T11:59:00.594Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1575,12 +1543,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.5388,
-    "receiveAmount": 23082,
+    "exchangeRate": 1.5395,
+    "receiveAmount": 23092.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:35.807Z",
+    "dateCollected": "2026-12-19T11:59:00.594Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1591,12 +1559,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.5386407,
-    "receiveAmount": 23079.61,
+    "exchangeRate": 1.5393567,
+    "receiveAmount": 23090.35,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:35.807Z",
+    "dateCollected": "2026-12-19T11:59:00.594Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1607,12 +1575,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.5378671,
-    "receiveAmount": 23068.01,
+    "exchangeRate": 1.5385828,
+    "receiveAmount": 23078.74,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:35.807Z",
+    "dateCollected": "2026-12-19T11:59:00.594Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1622,13 +1590,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
-    "fee": 2.6,
-    "exchangeRate": 1.5358,
-    "receiveAmount": 23033,
+    "fee": 2.61,
+    "exchangeRate": 1.5346,
+    "receiveAmount": 23014.99,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:35.807Z",
+    "dateCollected": "2026-12-19T11:59:00.594Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1639,12 +1607,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.5351,
-    "receiveAmount": 23026.5,
+    "exchangeRate": 1.5282,
+    "receiveAmount": 22923,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:35.807Z",
+    "dateCollected": "2026-12-19T11:59:00.594Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1655,12 +1623,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 10000,
     "fee": 31.65,
-    "exchangeRate": 1.86881,
-    "receiveAmount": 18628.95,
+    "exchangeRate": 1.86794,
+    "receiveAmount": 18620.28,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:36.679Z",
+    "dateCollected": "2026-12-19T11:59:01.670Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1671,28 +1639,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.8569013,
-    "receiveAmount": 18569.01,
+    "exchangeRate": 1.8567324,
+    "receiveAmount": 18567.32,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:36.679Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "NZD",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 1.8544,
-    "receiveAmount": 18544,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:36.679Z",
+    "dateCollected": "2026-12-19T11:59:01.670Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1703,12 +1655,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 10000,
     "fee": 2.7,
-    "exchangeRate": 1.8548,
-    "receiveAmount": 18543,
+    "exchangeRate": 1.8524,
+    "receiveAmount": 18519,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:36.679Z",
+    "dateCollected": "2026-12-19T11:59:01.670Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1719,12 +1671,28 @@
     "receiveCurrency": "NZD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.8456927,
-    "receiveAmount": 18456.93,
+    "exchangeRate": 1.8455247,
+    "receiveAmount": 18455.25,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:36.679Z",
+    "dateCollected": "2026-12-19T11:59:01.670Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "NZD",
+    "sendAmount": 10000,
+    "fee": 0,
+    "exchangeRate": 1.8447,
+    "receiveAmount": 18447,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:01.670Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1735,12 +1703,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.4377,
-    "receiveAmount": 14377,
+    "exchangeRate": 1.4389,
+    "receiveAmount": 14389,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:37.887Z",
+    "dateCollected": "2026-12-19T11:59:02.785Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1751,12 +1719,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 10000,
     "fee": 28.75,
-    "exchangeRate": 1.44145,
-    "receiveAmount": 14373.06,
+    "exchangeRate": 1.44245,
+    "receiveAmount": 14383.03,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:37.887Z",
+    "dateCollected": "2026-12-19T11:59:02.785Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1767,12 +1735,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.4329007,
-    "receiveAmount": 14329.01,
+    "exchangeRate": 1.4337953,
+    "receiveAmount": 14337.95,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:37.887Z",
+    "dateCollected": "2026-12-19T11:59:02.785Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1788,23 +1756,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:37.887Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "CAD",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 1.4308,
-    "receiveAmount": 14308,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:37.887Z",
+    "dateCollected": "2026-12-19T11:59:02.785Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1815,12 +1767,28 @@
     "receiveCurrency": "CAD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.4242514,
-    "receiveAmount": 14242.51,
+    "exchangeRate": 1.4251406,
+    "receiveAmount": 14251.41,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:37.887Z",
+    "dateCollected": "2026-12-19T11:59:02.785Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "CAD",
+    "sendAmount": 10000,
+    "fee": 0,
+    "exchangeRate": 1.4238,
+    "receiveAmount": 14238,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:02.785Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1836,7 +1804,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:38.770Z",
+    "dateCollected": "2026-12-19T11:59:03.752Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1852,7 +1820,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:38.770Z",
+    "dateCollected": "2026-12-19T11:59:03.752Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1868,7 +1836,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:38.770Z",
+    "dateCollected": "2026-12-19T11:59:03.752Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1879,12 +1847,12 @@
     "receiveCurrency": "HKD",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 7.7321,
-    "receiveAmount": 38660.5,
+    "exchangeRate": 7.7767,
+    "receiveAmount": 38883.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:38.770Z",
+    "dateCollected": "2026-12-19T11:59:03.752Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1895,12 +1863,12 @@
     "receiveCurrency": "HKD",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 7.7189,
-    "receiveAmount": 38594.5,
+    "exchangeRate": 7.7188,
+    "receiveAmount": 38594,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:38.770Z",
+    "dateCollected": "2026-12-19T11:59:03.752Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1916,7 +1884,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:38.770Z",
+    "dateCollected": "2026-12-19T11:59:03.752Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1927,12 +1895,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 15000,
     "fee": 46.02,
-    "exchangeRate": 1.30185,
-    "receiveAmount": 19467.84,
+    "exchangeRate": 1.30275,
+    "receiveAmount": 19481.3,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:39.945Z",
+    "dateCollected": "2026-12-19T11:59:05.277Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1943,12 +1911,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.2939395,
-    "receiveAmount": 19409.09,
+    "exchangeRate": 1.2949335,
+    "receiveAmount": 19424,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:39.945Z",
+    "dateCollected": "2026-12-19T11:59:05.277Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1959,28 +1927,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 15000,
     "fee": 3.87,
-    "exchangeRate": 1.2929,
-    "receiveAmount": 19388.49,
+    "exchangeRate": 1.2935,
+    "receiveAmount": 19397.49,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:39.945Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "SGD",
-    "sendAmount": 15000,
-    "fee": 0,
-    "exchangeRate": 1.292,
-    "receiveAmount": 19380,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:39.945Z",
+    "dateCollected": "2026-12-19T11:59:05.277Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -1991,12 +1943,28 @@
     "receiveCurrency": "SGD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.286129,
-    "receiveAmount": 19291.93,
+    "exchangeRate": 1.287117,
+    "receiveAmount": 19306.76,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:39.945Z",
+    "dateCollected": "2026-12-19T11:59:05.277Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "SGD",
+    "sendAmount": 15000,
+    "fee": 0,
+    "exchangeRate": 1.2852,
+    "receiveAmount": 19278,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:05.277Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2007,12 +1975,12 @@
     "receiveCurrency": "MYR",
     "sendAmount": 5000,
     "fee": 17.49,
-    "exchangeRate": 4.18492,
-    "receiveAmount": 20851.41,
+    "exchangeRate": 4.186,
+    "receiveAmount": 20856.79,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:40.917Z",
+    "dateCollected": "2026-12-19T11:59:06.171Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2023,12 +1991,28 @@
     "receiveCurrency": "MYR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 4.1598105,
-    "receiveAmount": 20799.05,
+    "exchangeRate": 4.160884,
+    "receiveAmount": 20804.42,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:40.917Z",
+    "dateCollected": "2026-12-19T11:59:06.171Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "MYR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 4.1392,
+    "receiveAmount": 20696,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:06.171Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2039,12 +2023,12 @@
     "receiveCurrency": "MYR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 4.1205,
-    "receiveAmount": 20602.5,
+    "exchangeRate": 4.1215,
+    "receiveAmount": 20607.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:40.917Z",
+    "dateCollected": "2026-12-19T11:59:06.171Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2055,12 +2039,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 18.27,
-    "exchangeRate": 4.1403,
-    "receiveAmount": 20625.86,
+    "exchangeRate": 4.1541,
+    "receiveAmount": 20694.6,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:42.116Z",
+    "dateCollected": "2026-12-19T11:59:07.093Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2071,28 +2055,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 4.116651,
-    "receiveAmount": 20583.26,
+    "exchangeRate": 4.1291754,
+    "receiveAmount": 20645.88,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:42.116Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "PLN",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 4.1091,
-    "receiveAmount": 20545.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:42.116Z",
+    "dateCollected": "2026-12-19T11:59:07.093Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2103,12 +2071,28 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 2.43,
-    "exchangeRate": 4.1098,
-    "receiveAmount": 20539,
+    "exchangeRate": 4.1192,
+    "receiveAmount": 20586,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:42.116Z",
+    "dateCollected": "2026-12-19T11:59:07.093Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "PLN",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 4.1006,
+    "receiveAmount": 20503,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:07.093Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2119,12 +2103,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 4.0787,
-    "receiveAmount": 20381.32,
+    "exchangeRate": 4.0856,
+    "receiveAmount": 20415.79,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:42.116Z",
+    "dateCollected": "2026-12-19T11:59:07.093Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2135,12 +2119,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 3.9965475,
-    "receiveAmount": 19982.74,
+    "exchangeRate": 4.0087065,
+    "receiveAmount": 20043.53,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:42.116Z",
+    "dateCollected": "2026-12-19T11:59:07.093Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2151,12 +2135,12 @@
     "receiveCurrency": "RON",
     "sendAmount": 10000,
     "fee": 4.99,
-    "exchangeRate": 5.0045,
-    "receiveAmount": 50020.02,
+    "exchangeRate": 4.9963,
+    "receiveAmount": 49938.08,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.003Z",
+    "dateCollected": "2026-12-19T11:59:07.959Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2167,12 +2151,12 @@
     "receiveCurrency": "RON",
     "sendAmount": 10000,
     "fee": 34.77,
-    "exchangeRate": 5.00524,
-    "receiveAmount": 49878.37,
+    "exchangeRate": 4.99743,
+    "receiveAmount": 49800.54,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.003Z",
+    "dateCollected": "2026-12-19T11:59:07.959Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2183,12 +2167,12 @@
     "receiveCurrency": "RON",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 4.9755366,
-    "receiveAmount": 49755.37,
+    "exchangeRate": 4.9667496,
+    "receiveAmount": 49667.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.003Z",
+    "dateCollected": "2026-12-19T11:59:07.959Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2199,12 +2183,12 @@
     "receiveCurrency": "HUF",
     "sendAmount": 5000,
     "fee": 24.83,
-    "exchangeRate": 341.731,
-    "receiveAmount": 1700169.82,
+    "exchangeRate": 342.61,
+    "receiveAmount": 1704542.99,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.988Z",
+    "dateCollected": "2026-12-19T11:59:08.883Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2215,12 +2199,12 @@
     "receiveCurrency": "HUF",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 339.59215,
-    "receiveAmount": 1697960.74,
+    "exchangeRate": 340.48277,
+    "receiveAmount": 1702413.86,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.988Z",
+    "dateCollected": "2026-12-19T11:59:08.883Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2231,12 +2215,28 @@
     "receiveCurrency": "HUF",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 339.0803,
-    "receiveAmount": 1695401.5,
+    "exchangeRate": 339.9042,
+    "receiveAmount": 1699521,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.988Z",
+    "dateCollected": "2026-12-19T11:59:08.883Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "CurrencyFair",
+    "providerSlug": "currencyfair",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "HUF",
+    "sendAmount": 5000,
+    "fee": 2.94,
+    "exchangeRate": 339.9,
+    "receiveAmount": 1698502.28,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:08.883Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2247,28 +2247,12 @@
     "receiveCurrency": "HUF",
     "sendAmount": 5000,
     "fee": 1.99,
-    "exchangeRate": 338.57,
-    "receiveAmount": 1692176.8,
+    "exchangeRate": 339.54,
+    "receiveAmount": 1697023.71,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.988Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "CurrencyFair",
-    "providerSlug": "currencyfair",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "HUF",
-    "sendAmount": 5000,
-    "fee": 2.95,
-    "exchangeRate": 338.65,
-    "receiveAmount": 1692250.79,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:43.988Z",
+    "dateCollected": "2026-12-19T11:59:08.883Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2279,28 +2263,12 @@
     "receiveCurrency": "CZK",
     "sendAmount": 5000,
     "fee": 18.41,
-    "exchangeRate": 22.9588,
-    "receiveAmount": 114371.33,
+    "exchangeRate": 22.8997,
+    "receiveAmount": 114076.92,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:44.903Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "CZK",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 22.821743,
-    "receiveAmount": 114108.72,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:44.903Z",
+    "dateCollected": "2026-12-19T11:59:09.768Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2311,12 +2279,44 @@
     "receiveCurrency": "CZK",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 22.82,
-    "receiveAmount": 114100,
+    "exchangeRate": 22.77,
+    "receiveAmount": 113850,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:44.903Z",
+    "dateCollected": "2026-12-19T11:59:09.768Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "CZK",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 22.756338,
+    "receiveAmount": 113781.69,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:09.768Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "CZK",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 22.7268,
+    "receiveAmount": 113634,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:09.768Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2327,28 +2327,12 @@
     "receiveCurrency": "CZK",
     "sendAmount": 5000,
     "fee": 3.3,
-    "exchangeRate": 22.755,
-    "receiveAmount": 113699.94,
+    "exchangeRate": 22.725,
+    "receiveAmount": 113549.96,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:44.903Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "CZK",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 22.7085,
-    "receiveAmount": 113542.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:44.903Z",
+    "dateCollected": "2026-12-19T11:59:09.768Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2359,12 +2343,12 @@
     "receiveCurrency": "CZK",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 22.155917,
-    "receiveAmount": 110779.59,
+    "exchangeRate": 22.09242,
+    "receiveAmount": 110462.1,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:44.903Z",
+    "dateCollected": "2026-12-19T11:59:09.768Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2375,12 +2359,12 @@
     "receiveCurrency": "ILS",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 3.3225,
-    "receiveAmount": 33225,
+    "exchangeRate": 3.3197,
+    "receiveAmount": 33197,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:45.804Z",
+    "dateCollected": "2026-12-19T11:59:10.708Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2391,12 +2375,12 @@
     "receiveCurrency": "ILS",
     "sendAmount": 10000,
     "fee": 40.51,
-    "exchangeRate": 3.3193,
-    "receiveAmount": 33058.54,
+    "exchangeRate": 3.3209,
+    "receiveAmount": 33074.47,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:45.805Z",
+    "dateCollected": "2026-12-19T11:59:10.708Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2407,28 +2391,12 @@
     "receiveCurrency": "ILS",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 3.2997818,
-    "receiveAmount": 32997.82,
+    "exchangeRate": 3.3009746,
+    "receiveAmount": 33009.75,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:45.805Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "ILS",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 3.294,
-    "receiveAmount": 32940,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:45.805Z",
+    "dateCollected": "2026-12-19T11:59:10.708Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2439,12 +2407,12 @@
     "receiveCurrency": "ILS",
     "sendAmount": 10000,
     "fee": 4.25,
-    "exchangeRate": 3.2934,
-    "receiveAmount": 32920.01,
+    "exchangeRate": 3.2952,
+    "receiveAmount": 32938,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:45.805Z",
+    "dateCollected": "2026-12-19T11:59:10.708Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2455,12 +2423,12 @@
     "receiveCurrency": "ILS",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 3.2035105,
-    "receiveAmount": 32035.11,
+    "exchangeRate": 3.2046685,
+    "receiveAmount": 32046.69,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:45.805Z",
+    "dateCollected": "2026-12-19T11:59:10.708Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2470,13 +2438,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "CRC",
     "sendAmount": 5000,
-    "fee": 73.45,
-    "exchangeRate": 441.08,
-    "receiveAmount": 2173002.67,
+    "fee": 73.44,
+    "exchangeRate": 441.925,
+    "receiveAmount": 2177170.03,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:46.763Z",
+    "dateCollected": "2026-12-19T11:59:11.970Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2487,12 +2455,12 @@
     "receiveCurrency": "CRC",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 427.7,
-    "receiveAmount": 2138500,
+    "exchangeRate": 429.21,
+    "receiveAmount": 2146050,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:46.763Z",
+    "dateCollected": "2026-12-19T11:59:11.970Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2508,7 +2476,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:48.001Z",
+    "dateCollected": "2026-12-19T11:59:12.942Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2524,7 +2492,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:48.001Z",
+    "dateCollected": "2026-12-19T11:59:12.942Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2534,13 +2502,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "CLP",
     "sendAmount": 5000,
-    "fee": 32.17,
-    "exchangeRate": 1013,
-    "receiveAmount": 5032411.79,
+    "fee": 32.18,
+    "exchangeRate": 1010.3,
+    "receiveAmount": 5018988.55,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:49.128Z",
+    "dateCollected": "2026-12-19T11:59:14.041Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2551,12 +2519,12 @@
     "receiveCurrency": "CLP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 998.74,
-    "receiveAmount": 4993700,
+    "exchangeRate": 997.69,
+    "receiveAmount": 4988450,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:49.128Z",
+    "dateCollected": "2026-12-19T11:59:14.041Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2567,12 +2535,12 @@
     "receiveCurrency": "ARS",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 1693.91,
-    "receiveAmount": 8469550,
+    "exchangeRate": 1694.13,
+    "receiveAmount": 8470650,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:50.131Z",
+    "dateCollected": "2026-12-19T11:59:14.955Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2582,13 +2550,13 @@
     "sendCurrency": "USD",
     "receiveCurrency": "ARS",
     "sendAmount": 5000,
-    "fee": 85.52,
-    "exchangeRate": 1618.5,
-    "receiveAmount": 7954085.88,
+    "fee": 85.04,
+    "exchangeRate": 1624.5,
+    "receiveAmount": 7984352.52,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:50.131Z",
+    "dateCollected": "2026-12-19T11:59:14.955Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2604,23 +2572,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:51.357Z",
-    "source": "exiap-www.exiap.com"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "USD",
-    "receiveCurrency": "RWF",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 1469.0624,
-    "receiveAmount": 7345312.1,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:52.425Z",
+    "dateCollected": "2026-12-19T11:59:16.119Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2631,12 +2583,28 @@
     "receiveCurrency": "RWF",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 1461.51,
-    "receiveAmount": 7307550,
+    "exchangeRate": 1460.02,
+    "receiveAmount": 7300100,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:52.425Z",
+    "dateCollected": "2026-12-19T11:59:17.181Z",
+    "source": "exiap-www.exiap.com"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "USD",
+    "receiveCurrency": "RWF",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 1458.3869,
+    "receiveAmount": 7291934.3,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:17.181Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2647,12 +2615,12 @@
     "receiveCurrency": "ZMW",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 22.062029,
-    "receiveAmount": 110310.14,
+    "exchangeRate": 22.09165,
+    "receiveAmount": 110458.25,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:53.442Z",
+    "dateCollected": "2026-12-19T11:59:18.341Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2663,12 +2631,12 @@
     "receiveCurrency": "ZMW",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 21.91,
-    "receiveAmount": 109550,
+    "exchangeRate": 21.94,
+    "receiveAmount": 109700,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:53.442Z",
+    "dateCollected": "2026-12-19T11:59:18.341Z",
     "source": "exiap-www.exiap.com"
   },
   {
@@ -2678,13 +2646,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "INR",
     "sendAmount": 5000,
-    "fee": 8.93,
-    "exchangeRate": 118.14103,
-    "receiveAmount": 589650.14,
+    "fee": 9.65,
+    "exchangeRate": 118.116,
+    "receiveAmount": 589440.18,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2695,44 +2663,12 @@
     "receiveCurrency": "INR",
     "sendAmount": 5000,
     "fee": 23.35,
-    "exchangeRate": 118.034,
-    "receiveAmount": 587413.91,
+    "exchangeRate": 118.026,
+    "receiveAmount": 587374.09,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "INR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 117.28703,
-    "receiveAmount": 586435.15,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "INR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 117.24,
-    "receiveAmount": 586200,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2743,12 +2679,44 @@
     "receiveCurrency": "INR",
     "sendAmount": 5000,
     "fee": 1.02,
-    "exchangeRate": 117.2031,
-    "receiveAmount": 585895.6,
+    "exchangeRate": 117.383,
+    "receiveAmount": 586795.15,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "INR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 117.31784,
+    "receiveAmount": 586589.22,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:19.435Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "INR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 117.21,
+    "receiveAmount": 586050,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2759,12 +2727,12 @@
     "receiveCurrency": "INR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 116.96756,
-    "receiveAmount": 584837.8,
+    "exchangeRate": 116.8172,
+    "receiveAmount": 584086,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2775,12 +2743,12 @@
     "receiveCurrency": "INR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 116.7158,
-    "receiveAmount": 583579,
+    "exchangeRate": 114.92897,
+    "receiveAmount": 574644.83,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2790,13 +2758,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "INR",
     "sendAmount": 5000,
-    "fee": 100,
-    "exchangeRate": 117.31996,
-    "receiveAmount": 574867.96,
+    "fee": 150,
+    "exchangeRate": 117.5226,
+    "receiveAmount": 569984.28,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2807,12 +2775,12 @@
     "receiveCurrency": "INR",
     "sendAmount": 5000,
     "fee": 9.5,
-    "exchangeRate": 114.12836,
-    "receiveAmount": 569557.28,
+    "exchangeRate": 114.19938,
+    "receiveAmount": 569912.14,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2823,28 +2791,12 @@
     "receiveCurrency": "INR",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 112.39863,
-    "receiveAmount": 561656.72,
+    "exchangeRate": 112.50783,
+    "receiveAmount": 562203.31,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:54.629Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "WorldRemit",
-    "providerSlug": "worldremit",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "PKR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 354.23009,
-    "receiveAmount": 1771150.44,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:19.435Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2855,12 +2807,28 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 354.02564,
-    "receiveAmount": 1770128.21,
+    "exchangeRate": 353.74808,
+    "receiveAmount": 1768740.41,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:20.338Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "WorldRemit",
+    "providerSlug": "worldremit",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "PKR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 353.7034,
+    "receiveAmount": 1768517,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:20.338Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2871,12 +2839,12 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 353.22,
-    "receiveAmount": 1766100,
+    "exchangeRate": 352.92,
+    "receiveAmount": 1764600,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:20.338Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2887,12 +2855,12 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 29.99,
-    "exchangeRate": 353.368,
-    "receiveAmount": 1756242.49,
+    "exchangeRate": 353.036,
+    "receiveAmount": 1754592.45,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:20.338Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2903,12 +2871,12 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 351.24779,
-    "receiveAmount": 1756238.96,
+    "exchangeRate": 350.91778,
+    "receiveAmount": 1754588.92,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:20.338Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2919,12 +2887,12 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 345.87505,
-    "receiveAmount": 1729375.24,
+    "exchangeRate": 345.8597,
+    "receiveAmount": 1729298.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:20.338Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2935,12 +2903,12 @@
     "receiveCurrency": "PKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 343.6139,
-    "receiveAmount": 1718069.5,
+    "exchangeRate": 340.55204,
+    "receiveAmount": 1702760.2,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:55.849Z",
+    "dateCollected": "2026-12-19T11:59:20.338Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2951,12 +2919,12 @@
     "receiveCurrency": "NGN",
     "sendAmount": 5000,
     "fee": 27.87,
-    "exchangeRate": 1925.65,
-    "receiveAmount": 9574582.13,
+    "exchangeRate": 1914.21,
+    "receiveAmount": 9517700.97,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.010Z",
+    "dateCollected": "2026-12-19T11:59:21.502Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2967,12 +2935,12 @@
     "receiveCurrency": "NGN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 1900.93,
-    "receiveAmount": 9504650,
+    "exchangeRate": 1897.2,
+    "receiveAmount": 9486000,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.010Z",
+    "dateCollected": "2026-12-19T11:59:21.502Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -2983,76 +2951,12 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 81.966518,
-    "receiveAmount": 409832.59,
+    "exchangeRate": 81.708383,
+    "receiveAmount": 408541.91,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Wise",
-    "providerSlug": "wise",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "PHP",
-    "sendAmount": 5000,
-    "fee": 26.78,
-    "exchangeRate": 82.1253,
-    "receiveAmount": 408427.18,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "CurrencyFair",
-    "providerSlug": "currencyfair",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "PHP",
-    "sendAmount": 5000,
-    "fee": 0.98,
-    "exchangeRate": 81.7,
-    "receiveAmount": 408419.78,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "PHP",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 81.654814,
-    "receiveAmount": 408274.07,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "PHP",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 81.63,
-    "receiveAmount": 408150,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
+    "dateCollected": "2026-12-19T11:59:22.469Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3063,44 +2967,76 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 81.615544,
-    "receiveAmount": 408077.72,
+    "exchangeRate": 81.6219,
+    "receiveAmount": 408109.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
+    "dateCollected": "2026-12-19T11:59:22.469Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
-    "provider": "OFX",
-    "providerSlug": "ofx",
+    "provider": "CurrencyFair",
+    "providerSlug": "currencyfair",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "PHP",
+    "sendAmount": 5000,
+    "fee": 0.98,
+    "exchangeRate": 81.54,
+    "receiveAmount": 407620.1,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:22.469Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Wise",
+    "providerSlug": "wise",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "PHP",
+    "sendAmount": 5000,
+    "fee": 26.79,
+    "exchangeRate": 81.919,
+    "receiveAmount": 407400.39,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:22.469Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
     "providerType": "moneyTransferProvider",
     "sendCurrency": "GBP",
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 81.0347,
-    "receiveAmount": 405173.5,
+    "exchangeRate": 81.427486,
+    "receiveAmount": 407137.43,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
+    "dateCollected": "2026-12-19T11:59:22.469Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
-    "provider": "Monese",
-    "providerSlug": "monese",
+    "provider": "Remitly",
+    "providerSlug": "remitly",
     "providerType": "moneyTransferProvider",
     "sendCurrency": "GBP",
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
-    "fee": 100,
-    "exchangeRate": 81.833797,
-    "receiveAmount": 400985.66,
+    "fee": 0,
+    "exchangeRate": 81.38,
+    "receiveAmount": 406900,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
+    "dateCollected": "2026-12-19T11:59:22.469Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3111,12 +3047,44 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 80.040938,
-    "receiveAmount": 400204.69,
+    "exchangeRate": 79.7854,
+    "receiveAmount": 398927,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
+    "dateCollected": "2026-12-19T11:59:22.469Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "PHP",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 79.244191,
+    "receiveAmount": 396220.95,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:22.469Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Monese",
+    "providerSlug": "monese",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "PHP",
+    "sendAmount": 5000,
+    "fee": 150,
+    "exchangeRate": 81.4664,
+    "receiveAmount": 395111.9,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:22.469Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3127,12 +3095,12 @@
     "receiveCurrency": "PHP",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 78.110922,
-    "receiveAmount": 390320.78,
+    "exchangeRate": 78.124517,
+    "receiveAmount": 390388.87,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:57.986Z",
+    "dateCollected": "2026-12-19T11:59:22.469Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3148,7 +3116,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:59.082Z",
+    "dateCollected": "2026-12-19T11:59:23.402Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3164,7 +3132,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:59.082Z",
+    "dateCollected": "2026-12-19T11:59:23.402Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3180,7 +3148,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:59.082Z",
+    "dateCollected": "2026-12-19T11:59:23.402Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3196,7 +3164,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:53:59.082Z",
+    "dateCollected": "2026-12-19T11:59:23.402Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3207,12 +3175,12 @@
     "receiveCurrency": "KES",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 165.81411,
-    "receiveAmount": 829070.55,
+    "exchangeRate": 165.72266,
+    "receiveAmount": 828613.31,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:00.291Z",
+    "dateCollected": "2026-12-19T11:59:24.675Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3223,12 +3191,12 @@
     "receiveCurrency": "KES",
     "sendAmount": 5000,
     "fee": 49.69,
-    "exchangeRate": 166.757,
-    "receiveAmount": 825498.84,
+    "exchangeRate": 166.723,
+    "receiveAmount": 825330.53,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:00.291Z",
+    "dateCollected": "2026-12-19T11:59:24.675Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3239,12 +3207,12 @@
     "receiveCurrency": "KES",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 164.07,
-    "receiveAmount": 820350,
+    "exchangeRate": 163.89,
+    "receiveAmount": 819450,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:00.291Z",
+    "dateCollected": "2026-12-19T11:59:24.675Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3255,28 +3223,12 @@
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
     "fee": 26.11,
-    "exchangeRate": 22.66,
-    "receiveAmount": 112708.35,
+    "exchangeRate": 22.6423,
+    "receiveAmount": 112620.31,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "XE",
-    "providerSlug": "xe",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "ZAR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 22.534875,
-    "receiveAmount": 112674.37,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3287,12 +3239,28 @@
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
     "fee": 1.11,
-    "exchangeRate": 22.498,
-    "receiveAmount": 112465.1,
+    "exchangeRate": 22.514,
+    "receiveAmount": 112545.09,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "XE",
+    "providerSlug": "xe",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "ZAR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 22.506446,
+    "receiveAmount": 112532.23,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3303,28 +3271,12 @@
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 22.49,
-    "receiveAmount": 112450,
+    "exchangeRate": 22.47,
+    "receiveAmount": 112350,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "ZAR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 22.4878,
-    "receiveAmount": 112439,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3335,28 +3287,28 @@
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 22.444191,
-    "receiveAmount": 112220.96,
+    "exchangeRate": 22.415877,
+    "receiveAmount": 112079.39,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
-    "provider": "Monese",
-    "providerSlug": "monese",
+    "provider": "OFX",
+    "providerSlug": "ofx",
     "providerType": "moneyTransferProvider",
     "sendCurrency": "GBP",
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
-    "fee": 100,
-    "exchangeRate": 22.659096,
-    "receiveAmount": 111029.56,
+    "fee": 0,
+    "exchangeRate": 22.226114,
+    "receiveAmount": 111130.57,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3367,12 +3319,28 @@
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 22.097138,
-    "receiveAmount": 110419.64,
+    "exchangeRate": 22.092012,
+    "receiveAmount": 110394.11,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Monese",
+    "providerSlug": "monese",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "ZAR",
+    "sendAmount": 5000,
+    "fee": 146.82,
+    "exchangeRate": 22.6567,
+    "receiveAmount": 109957.04,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3383,12 +3351,12 @@
     "receiveCurrency": "ZAR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 21.877418,
-    "receiveAmount": 109387.09,
+    "exchangeRate": 21.849819,
+    "receiveAmount": 109249.1,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:01.397Z",
+    "dateCollected": "2026-12-19T11:59:25.897Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3399,12 +3367,12 @@
     "receiveCurrency": "EUR",
     "sendAmount": 10000,
     "fee": 33.29,
-    "exchangeRate": 1.19396,
-    "receiveAmount": 11899.85,
+    "exchangeRate": 1.19732,
+    "receiveAmount": 11933.34,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:04.325Z",
+    "dateCollected": "2026-12-19T11:59:28.162Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3415,12 +3383,12 @@
     "receiveCurrency": "EUR",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.1874628,
-    "receiveAmount": 11874.63,
+    "exchangeRate": 1.1906651,
+    "receiveAmount": 11906.65,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:04.325Z",
+    "dateCollected": "2026-12-19T11:59:28.162Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3431,12 +3399,12 @@
     "receiveCurrency": "EUR",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.1868658,
-    "receiveAmount": 11868.66,
+    "exchangeRate": 1.1900665,
+    "receiveAmount": 11900.67,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:04.325Z",
+    "dateCollected": "2026-12-19T11:59:28.162Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3446,13 +3414,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "EUR",
     "sendAmount": 10000,
-    "fee": 2.53,
-    "exchangeRate": 1.1871,
-    "receiveAmount": 11867.99,
+    "fee": 2.52,
+    "exchangeRate": 1.1898,
+    "receiveAmount": 11895.01,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:04.325Z",
+    "dateCollected": "2026-12-19T11:59:28.162Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3463,12 +3431,12 @@
     "receiveCurrency": "EUR",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.1852,
-    "receiveAmount": 11852,
+    "exchangeRate": 1.1866,
+    "receiveAmount": 11866,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:04.325Z",
+    "dateCollected": "2026-12-19T11:59:28.162Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3479,12 +3447,12 @@
     "receiveCurrency": "EUR",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 1.1797016,
-    "receiveAmount": 11797.02,
+    "exchangeRate": 1.182883,
+    "receiveAmount": 11828.83,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:04.325Z",
+    "dateCollected": "2026-12-19T11:59:28.162Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3495,12 +3463,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 48.23,
-    "exchangeRate": 1.97942,
-    "receiveAmount": 29595.83,
+    "exchangeRate": 1.97686,
+    "receiveAmount": 29557.56,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3511,28 +3479,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.9684536,
-    "receiveAmount": 29526.8,
+    "exchangeRate": 1.9659873,
+    "receiveAmount": 29489.81,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "CurrencyFair",
-    "providerSlug": "currencyfair",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "AUD",
-    "sendAmount": 15000,
-    "fee": 2.03,
-    "exchangeRate": 1.968,
-    "receiveAmount": 29516.01,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3543,12 +3495,44 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.967464,
-    "receiveAmount": 29511.96,
+    "exchangeRate": 1.9649988,
+    "receiveAmount": 29474.98,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "CurrencyFair",
+    "providerSlug": "currencyfair",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "AUD",
+    "sendAmount": 15000,
+    "fee": 2.04,
+    "exchangeRate": 1.964,
+    "receiveAmount": 29455.99,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:29.249Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Currencies Direct",
+    "providerSlug": "currencies-direct",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "AUD",
+    "sendAmount": 15000,
+    "fee": 0,
+    "exchangeRate": 1.9531377,
+    "receiveAmount": 29297.07,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3559,12 +3543,28 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 1.9645,
-    "receiveAmount": 29467.5,
+    "exchangeRate": 1.9521,
+    "receiveAmount": 29281.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "AUD",
+    "sendAmount": 15000,
+    "fee": 0,
+    "exchangeRate": 1.9497,
+    "receiveAmount": 29245.5,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3575,44 +3575,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 1.99,
-    "exchangeRate": 1.9570641,
-    "receiveAmount": 29352.06,
+    "exchangeRate": 1.9498,
+    "receiveAmount": 29243.11,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Currencies Direct",
-    "providerSlug": "currencies-direct",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "AUD",
-    "sendAmount": 15000,
-    "fee": 0,
-    "exchangeRate": 1.9555879,
-    "receiveAmount": 29333.82,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "AUD",
-    "sendAmount": 15000,
-    "fee": 0,
-    "exchangeRate": 1.952,
-    "receiveAmount": 29280,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3622,13 +3590,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
-    "fee": 300,
-    "exchangeRate": 1.9792099,
-    "receiveAmount": 29094.39,
+    "fee": 450,
+    "exchangeRate": 1.9747,
+    "receiveAmount": 28731.88,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3639,12 +3607,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 9.5,
-    "exchangeRate": 1.9100341,
-    "receiveAmount": 28632.36,
+    "exchangeRate": 1.90833,
+    "receiveAmount": 28606.83,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3655,12 +3623,12 @@
     "receiveCurrency": "AUD",
     "sendAmount": 15000,
     "fee": 2.99,
-    "exchangeRate": 1.9008293,
-    "receiveAmount": 28506.76,
+    "exchangeRate": 1.894656,
+    "receiveAmount": 28414.17,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:05.565Z",
+    "dateCollected": "2026-12-19T11:59:29.249Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3671,12 +3639,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 7.99,
-    "exchangeRate": 1.8432628,
-    "receiveAmount": 16574.65,
+    "exchangeRate": 1.8419501,
+    "receiveAmount": 16562.83,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3687,12 +3655,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 29.35,
-    "exchangeRate": 1.8437,
-    "receiveAmount": 16539.19,
+    "exchangeRate": 1.84223,
+    "receiveAmount": 16526,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3703,12 +3671,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 0,
-    "exchangeRate": 1.8322501,
-    "receiveAmount": 16490.25,
+    "exchangeRate": 1.8311766,
+    "receiveAmount": 16480.59,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3719,28 +3687,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 2.18,
-    "exchangeRate": 1.8309,
-    "receiveAmount": 16474.11,
+    "exchangeRate": 1.8312,
+    "receiveAmount": 16476.81,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "CAD",
-    "sendAmount": 9000,
-    "fee": 0,
-    "exchangeRate": 1.8298,
-    "receiveAmount": 16468.2,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3751,12 +3703,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 0,
-    "exchangeRate": 1.8267202,
-    "receiveAmount": 16440.48,
+    "exchangeRate": 1.8256499,
+    "receiveAmount": 16430.85,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3767,12 +3719,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 0,
-    "exchangeRate": 1.8227,
-    "receiveAmount": 16404.3,
+    "exchangeRate": 1.8212,
+    "receiveAmount": 16390.8,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3783,28 +3735,28 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 0,
-    "exchangeRate": 1.8211903,
-    "receiveAmount": 16390.71,
+    "exchangeRate": 1.8201232,
+    "receiveAmount": 16381.11,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
-    "provider": "Monese",
-    "providerSlug": "monese",
+    "provider": "OFX",
+    "providerSlug": "ofx",
     "providerType": "moneyTransferProvider",
     "sendCurrency": "GBP",
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
-    "fee": 180,
-    "exchangeRate": 1.84365,
-    "receiveAmount": 16261,
+    "fee": 0,
+    "exchangeRate": 1.8187,
+    "receiveAmount": 16368.3,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3815,12 +3767,28 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 0,
-    "exchangeRate": 1.8009345,
-    "receiveAmount": 16208.41,
+    "exchangeRate": 1.801,
+    "receiveAmount": 16209,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Monese",
+    "providerSlug": "monese",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "CAD",
+    "sendAmount": 9000,
+    "fee": 270,
+    "exchangeRate": 1.8399,
+    "receiveAmount": 16062.32,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3831,12 +3799,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 9.5,
-    "exchangeRate": 1.7852364,
-    "receiveAmount": 16050.16,
+    "exchangeRate": 1.7839284,
+    "receiveAmount": 16038.42,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3847,12 +3815,12 @@
     "receiveCurrency": "CAD",
     "sendAmount": 9000,
     "fee": 2.99,
-    "exchangeRate": 1.7587159,
-    "receiveAmount": 15823.18,
+    "exchangeRate": 1.758489,
+    "receiveAmount": 15821.14,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:06.718Z",
+    "dateCollected": "2026-12-19T11:59:30.446Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3863,12 +3831,12 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 20.98,
-    "exchangeRate": 206.45,
-    "receiveAmount": 1027918.68,
+    "exchangeRate": 206.63,
+    "receiveAmount": 1028814.9,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:07.822Z",
+    "dateCollected": "2026-12-19T11:59:31.724Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3879,28 +3847,12 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 205.19937,
-    "receiveAmount": 1025996.86,
+    "exchangeRate": 205.39022,
+    "receiveAmount": 1026951.1,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:07.822Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "JPY",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 204.9147,
-    "receiveAmount": 1024573.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:07.822Z",
+    "dateCollected": "2026-12-19T11:59:31.724Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3911,12 +3863,28 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 204.37362,
-    "receiveAmount": 1021868.1,
+    "exchangeRate": 204.5637,
+    "receiveAmount": 1022818.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:07.822Z",
+    "dateCollected": "2026-12-19T11:59:31.724Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "JPY",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 203.9897,
+    "receiveAmount": 1019948.5,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:31.724Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3927,12 +3895,12 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 203.36,
-    "receiveAmount": 1016800,
+    "exchangeRate": 203.43,
+    "receiveAmount": 1017150,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:07.822Z",
+    "dateCollected": "2026-12-19T11:59:31.724Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3943,12 +3911,12 @@
     "receiveCurrency": "JPY",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 196.61092,
-    "receiveAmount": 982466.15,
+    "exchangeRate": 196.51089,
+    "receiveAmount": 981966.77,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:07.822Z",
+    "dateCollected": "2026-12-19T11:59:31.724Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3959,12 +3927,12 @@
     "receiveCurrency": "CNY",
     "sendAmount": 5000,
     "fee": 46.51,
-    "exchangeRate": 8.57713,
-    "receiveAmount": 42486.73,
+    "exchangeRate": 8.56284,
+    "receiveAmount": 42415.94,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:08.863Z",
+    "dateCollected": "2026-12-19T11:59:32.930Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3975,12 +3943,12 @@
     "receiveCurrency": "CNY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 8.4942792,
-    "receiveAmount": 42471.4,
+    "exchangeRate": 8.4772116,
+    "receiveAmount": 42386.06,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:08.863Z",
+    "dateCollected": "2026-12-19T11:59:32.930Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -3991,12 +3959,12 @@
     "receiveCurrency": "CNY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 8.4594,
-    "receiveAmount": 42297,
+    "exchangeRate": 8.4437,
+    "receiveAmount": 42218.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:08.863Z",
+    "dateCollected": "2026-12-19T11:59:32.930Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4007,12 +3975,12 @@
     "receiveCurrency": "BDT",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 159.55,
-    "receiveAmount": 797750,
+    "exchangeRate": 159.67,
+    "receiveAmount": 798350,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:10.776Z",
+    "dateCollected": "2026-12-19T11:59:34.061Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4023,12 +3991,12 @@
     "receiveCurrency": "BDT",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 158.05097,
-    "receiveAmount": 790254.85,
+    "exchangeRate": 158.17522,
+    "receiveAmount": 790876.1,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:10.776Z",
+    "dateCollected": "2026-12-19T11:59:34.061Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4039,12 +4007,12 @@
     "receiveCurrency": "BDT",
     "sendAmount": 5000,
     "fee": 36.9,
-    "exchangeRate": 159.005,
-    "receiveAmount": 789157.72,
+    "exchangeRate": 159.117,
+    "receiveAmount": 789713.58,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:10.776Z",
+    "dateCollected": "2026-12-19T11:59:34.061Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4055,12 +4023,12 @@
     "receiveCurrency": "BDT",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 155.90494,
-    "receiveAmount": 779524.71,
+    "exchangeRate": 155.86196,
+    "receiveAmount": 779309.8,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:10.776Z",
+    "dateCollected": "2026-12-19T11:59:34.061Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4071,12 +4039,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 20.08,
-    "exchangeRate": 5.29675,
-    "receiveAmount": 26377.39,
+    "exchangeRate": 5.30458,
+    "receiveAmount": 26416.38,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4087,12 +4055,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.2662915,
-    "receiveAmount": 26331.46,
+    "exchangeRate": 5.2730507,
+    "receiveAmount": 26365.25,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4103,12 +4071,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.2621,
-    "receiveAmount": 26310.5,
+    "exchangeRate": 5.2667,
+    "receiveAmount": 26333.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4119,28 +4087,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 1.9,
-    "exchangeRate": 5.26,
-    "receiveAmount": 26290.02,
+    "exchangeRate": 5.267,
+    "receiveAmount": 26325.02,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "PLN",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 5.2569,
-    "receiveAmount": 26284.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4151,12 +4103,28 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.2450992,
-    "receiveAmount": 26225.5,
+    "exchangeRate": 5.2518312,
+    "receiveAmount": 26259.16,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "PLN",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 5.2347,
+    "receiveAmount": 26173.5,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4167,12 +4135,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.2081187,
-    "receiveAmount": 26040.59,
+    "exchangeRate": 5.2138781,
+    "receiveAmount": 26069.39,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4183,12 +4151,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.206536,
-    "receiveAmount": 26032.68,
+    "exchangeRate": 5.2097055,
+    "receiveAmount": 26048.53,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4198,13 +4166,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
-    "fee": 99.93,
-    "exchangeRate": 5.2968195,
-    "receiveAmount": 25954.79,
+    "fee": 150,
+    "exchangeRate": 5.3041201,
+    "receiveAmount": 25725,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4215,12 +4183,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5.1126472,
-    "receiveAmount": 25563.24,
+    "exchangeRate": 5.1192092,
+    "receiveAmount": 25596.05,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4231,12 +4199,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 9.5,
-    "exchangeRate": 5.1130695,
-    "receiveAmount": 25516.77,
+    "exchangeRate": 5.1165876,
+    "receiveAmount": 25534.32,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4247,12 +4215,12 @@
     "receiveCurrency": "PLN",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 5.0677697,
-    "receiveAmount": 25323.69,
+    "exchangeRate": 5.0669373,
+    "receiveAmount": 25319.55,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:11.790Z",
+    "dateCollected": "2026-12-19T11:59:35.134Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4263,12 +4231,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 52.89,
-    "exchangeRate": 2.38784,
-    "receiveAmount": 35691.31,
+    "exchangeRate": 2.38564,
+    "receiveAmount": 35658.42,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4279,12 +4247,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 2.3739006,
-    "receiveAmount": 35608.51,
+    "exchangeRate": 2.3713262,
+    "receiveAmount": 35569.89,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4295,28 +4263,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 2.11,
-    "exchangeRate": 2.3706,
-    "receiveAmount": 35553.99,
+    "exchangeRate": 2.3676,
+    "receiveAmount": 35509.01,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "NZD",
-    "sendAmount": 15000,
-    "fee": 0,
-    "exchangeRate": 2.3697,
-    "receiveAmount": 35545.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4327,12 +4279,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 2.3667359,
-    "receiveAmount": 35501.04,
+    "exchangeRate": 2.3641692,
+    "receiveAmount": 35462.54,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4343,12 +4295,28 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 2.3595712,
-    "receiveAmount": 35393.57,
+    "exchangeRate": 2.3570123,
+    "receiveAmount": 35355.18,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "NZD",
+    "sendAmount": 15000,
+    "fee": 0,
+    "exchangeRate": 2.3563,
+    "receiveAmount": 35344.5,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4359,12 +4327,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 0,
-    "exchangeRate": 2.3475002,
-    "receiveAmount": 35212.5,
+    "exchangeRate": 2.3463786,
+    "receiveAmount": 35195.68,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4375,12 +4343,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 9.5,
-    "exchangeRate": 2.3016414,
-    "receiveAmount": 34502.76,
+    "exchangeRate": 2.3075045,
+    "receiveAmount": 34590.65,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4391,12 +4359,12 @@
     "receiveCurrency": "NZD",
     "sendAmount": 15000,
     "fee": 2.99,
-    "exchangeRate": 2.2793954,
-    "receiveAmount": 34184.12,
+    "exchangeRate": 2.273537,
+    "receiveAmount": 34096.25,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:12.865Z",
+    "dateCollected": "2026-12-19T11:59:36.248Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4407,28 +4375,12 @@
     "receiveCurrency": "TRY",
     "sendAmount": 5000,
     "fee": 18.1,
-    "exchangeRate": 65.7784,
-    "receiveAmount": 327701.41,
+    "exchangeRate": 65.644,
+    "receiveAmount": 327031.84,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:14.063Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "OFX",
-    "providerSlug": "ofx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "TRY",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 65.3155,
-    "receiveAmount": 326577.5,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:14.063Z",
+    "dateCollected": "2026-12-19T11:59:37.260Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4439,12 +4391,12 @@
     "receiveCurrency": "TRY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 65.229262,
-    "receiveAmount": 326146.31,
+    "exchangeRate": 65.250136,
+    "receiveAmount": 326250.68,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:14.063Z",
+    "dateCollected": "2026-12-19T11:59:37.260Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4455,12 +4407,28 @@
     "receiveCurrency": "TRY",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 65.1,
-    "receiveAmount": 325500,
+    "exchangeRate": 64.89,
+    "receiveAmount": 324450,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:14.063Z",
+    "dateCollected": "2026-12-19T11:59:37.260Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "OFX",
+    "providerSlug": "ofx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "TRY",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 64.677969,
+    "receiveAmount": 323389.85,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:37.260Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4471,12 +4439,12 @@
     "receiveCurrency": "TRY",
     "sendAmount": 5000,
     "fee": 9.5,
-    "exchangeRate": 63.406844,
-    "receiveAmount": 316431.92,
+    "exchangeRate": 63.455046,
+    "receiveAmount": 316672.45,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:14.063Z",
+    "dateCollected": "2026-12-19T11:59:37.260Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4487,28 +4455,12 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 25.92,
-    "exchangeRate": 426.213,
-    "receiveAmount": 2120017.56,
+    "exchangeRate": 426.374,
+    "receiveAmount": 2120818.39,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:15.186Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "LKR",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 423.7,
-    "receiveAmount": 2118500,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:15.186Z",
+    "dateCollected": "2026-12-19T11:59:38.456Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4519,12 +4471,28 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 423.68852,
-    "receiveAmount": 2118442.62,
+    "exchangeRate": 423.81576,
+    "receiveAmount": 2119078.78,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:15.186Z",
+    "dateCollected": "2026-12-19T11:59:38.456Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "LKR",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 423.75,
+    "receiveAmount": 2118750,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:38.456Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4535,12 +4503,12 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 421.1209,
-    "receiveAmount": 2105604.5,
+    "exchangeRate": 421.146,
+    "receiveAmount": 2105730,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:15.186Z",
+    "dateCollected": "2026-12-19T11:59:38.456Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4551,12 +4519,12 @@
     "receiveCurrency": "LKR",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 416.0702,
-    "receiveAmount": 2080351.02,
+    "exchangeRate": 416.17074,
+    "receiveAmount": 2080853.72,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:15.186Z",
+    "dateCollected": "2026-12-19T11:59:38.456Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4567,12 +4535,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 27.45,
-    "exchangeRate": 25.4823,
-    "receiveAmount": 126712.01,
+    "exchangeRate": 25.6848,
+    "receiveAmount": 127718.95,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4583,12 +4551,28 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 25.3305,
-    "receiveAmount": 126652.5,
+    "exchangeRate": 25.530691,
+    "receiveAmount": 127653.46,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Remitly",
+    "providerSlug": "remitly",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "MXN",
+    "sendAmount": 5000,
+    "fee": 0,
+    "exchangeRate": 25.42,
+    "receiveAmount": 127100,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4599,28 +4583,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 25.2876,
-    "receiveAmount": 126438,
+    "exchangeRate": 25.2896,
+    "receiveAmount": 126448,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Remitly",
-    "providerSlug": "remitly",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "MXN",
-    "sendAmount": 5000,
-    "fee": 0,
-    "exchangeRate": 25.21,
-    "receiveAmount": 126050,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4631,12 +4599,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 2.5,
-    "exchangeRate": 25.2087,
-    "receiveAmount": 125980.4,
+    "exchangeRate": 25.2386,
+    "receiveAmount": 126129.81,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4647,12 +4615,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 24.985019,
-    "receiveAmount": 124925.1,
+    "exchangeRate": 25.2037,
+    "receiveAmount": 126018.5,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4662,13 +4630,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
-    "fee": 100,
-    "exchangeRate": 25.474,
-    "receiveAmount": 124822.58,
+    "fee": 150,
+    "exchangeRate": 25.6588,
+    "receiveAmount": 124445.09,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4679,12 +4647,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 9.5,
-    "exchangeRate": 24.61923,
-    "receiveAmount": 122862.36,
+    "exchangeRate": 24.820078,
+    "receiveAmount": 123864.55,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4695,12 +4663,12 @@
     "receiveCurrency": "MXN",
     "sendAmount": 5000,
     "fee": 2.99,
-    "exchangeRate": 24.199412,
-    "receiveAmount": 120924.61,
+    "exchangeRate": 24.280315,
+    "receiveAmount": 121329.05,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:16.119Z",
+    "dateCollected": "2026-12-19T11:59:39.601Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4711,12 +4679,12 @@
     "receiveCurrency": "UGX",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5517.694,
-    "receiveAmount": 27588470,
+    "exchangeRate": 5500.4879,
+    "receiveAmount": 27502439.3,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:17.358Z",
+    "dateCollected": "2026-12-19T11:59:41.014Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4726,29 +4694,13 @@
     "sendCurrency": "GBP",
     "receiveCurrency": "UGX",
     "sendAmount": 5000,
-    "fee": 75.67,
-    "exchangeRate": 5551.44,
-    "receiveAmount": 27337122.54,
+    "fee": 76.65,
+    "exchangeRate": 5533.69,
+    "receiveAmount": 27244292.66,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:17.358Z",
-    "source": "exiap-www.exiap.co.uk"
-  },
-  {
-    "provider": "Xoom",
-    "providerSlug": "xoom",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "GBP",
-    "receiveCurrency": "UGX",
-    "sendAmount": 5000,
-    "fee": 2.99,
-    "exchangeRate": 5385.6248,
-    "receiveAmount": 26912033.9,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:17.358Z",
+    "dateCollected": "2026-12-19T11:59:41.014Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4759,12 +4711,28 @@
     "receiveCurrency": "UGX",
     "sendAmount": 5000,
     "fee": 0,
-    "exchangeRate": 5349.69,
-    "receiveAmount": 26748450,
+    "exchangeRate": 5343.83,
+    "receiveAmount": 26719150,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:17.358Z",
+    "dateCollected": "2026-12-19T11:59:41.014Z",
+    "source": "exiap-www.exiap.co.uk"
+  },
+  {
+    "provider": "Xoom",
+    "providerSlug": "xoom",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "GBP",
+    "receiveCurrency": "UGX",
+    "sendAmount": 5000,
+    "fee": 2.99,
+    "exchangeRate": 5332.7233,
+    "receiveAmount": 26647660.11,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:41.014Z",
     "source": "exiap-www.exiap.co.uk"
   },
   {
@@ -4780,7 +4748,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4796,7 +4764,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4812,7 +4780,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4828,7 +4796,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4844,7 +4812,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4860,7 +4828,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4876,7 +4844,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:18.537Z",
+    "dateCollected": "2026-12-19T11:59:42.237Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4892,7 +4860,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4908,7 +4876,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4924,7 +4892,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4940,7 +4908,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4956,7 +4924,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4972,7 +4940,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -4988,7 +4956,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:22.338Z",
+    "dateCollected": "2026-12-19T11:59:45.471Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5004,7 +4972,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5020,7 +4988,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5036,7 +5004,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5052,7 +5020,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5068,7 +5036,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5084,7 +5052,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5100,7 +5068,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:24.911Z",
+    "dateCollected": "2026-12-19T11:59:48.087Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5116,7 +5084,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5132,7 +5100,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5148,7 +5116,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5164,7 +5132,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5180,7 +5148,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5196,7 +5164,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5212,7 +5180,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:26.005Z",
+    "dateCollected": "2026-12-19T11:59:49.569Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5228,7 +5196,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5244,7 +5212,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5260,7 +5228,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5276,7 +5244,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5292,7 +5260,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5308,7 +5276,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5324,7 +5292,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:27.276Z",
+    "dateCollected": "2026-12-19T11:59:50.720Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5340,7 +5308,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5356,7 +5324,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5372,7 +5340,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5388,7 +5356,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5404,7 +5372,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5420,7 +5388,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5436,7 +5404,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:28.589Z",
+    "dateCollected": "2026-12-19T11:59:51.940Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5452,7 +5420,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5468,7 +5436,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5484,7 +5452,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5500,7 +5468,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5516,7 +5484,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5532,7 +5500,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5548,7 +5516,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:29.841Z",
+    "dateCollected": "2026-12-19T11:59:52.905Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5564,7 +5532,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5580,7 +5548,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5596,7 +5564,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5612,7 +5580,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5628,7 +5596,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5644,7 +5612,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5660,7 +5628,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:30.847Z",
+    "dateCollected": "2026-12-19T11:59:54.033Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5676,7 +5644,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5692,7 +5660,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5708,7 +5676,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5724,7 +5692,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5740,7 +5708,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5756,7 +5724,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5772,7 +5740,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:31.901Z",
+    "dateCollected": "2026-12-19T11:59:55.103Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5788,7 +5756,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5804,7 +5772,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5820,7 +5788,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5836,7 +5804,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5852,7 +5820,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5868,7 +5836,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5884,7 +5852,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:32.909Z",
+    "dateCollected": "2026-12-19T11:59:56.050Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5895,28 +5863,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 10000,
     "fee": 33.55,
-    "exchangeRate": 0.842097,
-    "receiveAmount": 8392.72,
+    "exchangeRate": 0.841642,
+    "receiveAmount": 8388.18,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
-    "source": "exiap-www.thecurrencyshop.com.au"
-  },
-  {
-    "provider": "TorFX",
-    "providerSlug": "torfx",
-    "providerType": "moneyTransferProvider",
-    "sendCurrency": "AUD",
-    "receiveCurrency": "SGD",
-    "sendAmount": 10000,
-    "fee": 0,
-    "exchangeRate": 0.83720491,
-    "receiveAmount": 8372.05,
-    "paymentMethod": null,
-    "deliveryMethod": null,
-    "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
+    "dateCollected": "2026-12-19T11:59:57.076Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5932,7 +5884,23 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
+    "dateCollected": "2026-12-19T11:59:57.076Z",
+    "source": "exiap-www.thecurrencyshop.com.au"
+  },
+  {
+    "provider": "TorFX",
+    "providerSlug": "torfx",
+    "providerType": "moneyTransferProvider",
+    "sendCurrency": "AUD",
+    "receiveCurrency": "SGD",
+    "sendAmount": 10000,
+    "fee": 0,
+    "exchangeRate": 0.83701297,
+    "receiveAmount": 8370.13,
+    "paymentMethod": null,
+    "deliveryMethod": null,
+    "deliveryEstimate": null,
+    "dateCollected": "2026-12-19T11:59:57.076Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5943,12 +5911,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 0.83678399,
-    "receiveAmount": 8367.84,
+    "exchangeRate": 0.83659215,
+    "receiveAmount": 8365.92,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
+    "dateCollected": "2026-12-19T11:59:57.076Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5959,12 +5927,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 0.8355,
-    "receiveAmount": 8355,
+    "exchangeRate": 0.8303,
+    "receiveAmount": 8303,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
+    "dateCollected": "2026-12-19T11:59:57.076Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5975,12 +5943,12 @@
     "receiveCurrency": "SGD",
     "sendAmount": 10000,
     "fee": 0,
-    "exchangeRate": 0.8158,
-    "receiveAmount": 8158,
+    "exchangeRate": 0.815,
+    "receiveAmount": 8150,
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
+    "dateCollected": "2026-12-19T11:59:57.076Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -5996,7 +5964,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:34.047Z",
+    "dateCollected": "2026-12-19T11:59:57.076Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6012,7 +5980,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6028,7 +5996,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6044,7 +6012,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6060,7 +6028,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6076,7 +6044,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6092,7 +6060,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6108,7 +6076,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:35.080Z",
+    "dateCollected": "2026-12-19T11:59:58.254Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6124,7 +6092,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6140,7 +6108,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6156,7 +6124,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6172,7 +6140,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6188,7 +6156,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6204,7 +6172,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6220,7 +6188,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:36.051Z",
+    "dateCollected": "2026-12-19T11:59:59.430Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6236,7 +6204,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6252,7 +6220,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6268,7 +6236,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6284,7 +6252,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6300,7 +6268,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6316,7 +6284,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6332,7 +6300,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:37.167Z",
+    "dateCollected": "2026-12-19T12:00:00.689Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6348,7 +6316,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6364,7 +6332,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6380,7 +6348,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6396,7 +6364,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6412,7 +6380,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6428,7 +6396,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6444,7 +6412,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:38.091Z",
+    "dateCollected": "2026-12-19T12:00:01.660Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6460,7 +6428,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6476,7 +6444,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6492,7 +6460,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6508,7 +6476,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6524,7 +6492,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6540,7 +6508,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6556,7 +6524,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:39.019Z",
+    "dateCollected": "2026-12-19T12:00:02.858Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6572,7 +6540,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6588,7 +6556,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6604,7 +6572,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6620,7 +6588,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6636,7 +6604,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6652,7 +6620,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6668,7 +6636,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:40.155Z",
+    "dateCollected": "2026-12-19T12:00:03.904Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6684,7 +6652,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6700,7 +6668,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6716,7 +6684,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6732,7 +6700,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6748,7 +6716,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6764,7 +6732,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   },
   {
@@ -6780,7 +6748,7 @@
     "paymentMethod": null,
     "deliveryMethod": null,
     "deliveryEstimate": null,
-    "dateCollected": "2026-12-19T04:54:41.340Z",
+    "dateCollected": "2026-12-19T12:00:05.100Z",
     "source": "exiap-www.thecurrencyshop.com.au"
   }
 ]
